@@ -1,4 +1,4 @@
-import { canKeepIntakeTeam, isGuardian, type Account, type FamilyIntake, type Learner, type SupportProfile } from "@tl/data";
+import { canKeepIntakeTeam, canSeeHealth, isGuardian, type Account, type FamilyIntake, type Learner, type SupportProfile } from "@tl/data";
 import { useEffect, useState } from "react";
 import { useServices } from "../../platform";
 import { ClinicalIntake, SupportOnly } from "./Clinical";
@@ -14,7 +14,11 @@ export function IntakeView({ me, learner }: { me: Account; learner: Learner }) {
   const [state, setState] = useState<{ intake: FamilyIntake | null; support: SupportProfile | null }>(), [n, setN] = useState(0);
   useEffect(() => {
     let live = true;
-    void Promise.all([s.intake(learner.id), s.supportProfile(learner.id)]).then(([intake, support]) => { if (live) setState({ intake, support }); });
+    void Promise.all([s.intake(learner.id), s.supportProfile(learner.id)]).then(([intake, support]) => {
+      if (live) setState({ intake, support });
+      // CR-7: the intake holds health answers, so opening it is a view of health data for the audit log.
+      if (live && intake && canSeeHealth(me, learner)) void s.logHealthView(learner.id, "intake").catch(() => {});
+    });
     return () => { live = false; };
   }, [store, me, learner.id, n]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!state) return <p>Loading…</p>;
