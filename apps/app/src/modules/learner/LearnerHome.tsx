@@ -6,12 +6,14 @@ import { lazy, Suspense, useCallback, useEffect, useRef, useState, type ReactNod
 import { useServices, type DeviceLearner } from "../../platform";
 import type { Row } from "@tl/adaptation";
 import { domainById, type Area, type DomainId, type Unit, type WordHelp } from "@tl/content";
-import { defaultSettings, type ConcernRow, type LearnerSettings, type LearnerSpace, type Message, type PlanStep } from "@tl/data";
+import { defaultSettings, type ConcernPlace, type ConcernRow, type LearnerSettings, type LearnerSpace, type Message, type PlanStep } from "@tl/data";
 import { Buddies, type BuddyEvent, type Place } from "../buddies";
 import { CaptionBar, MyWay, usePrefs, useSay } from "../my-way";
 import { UNSAFE, UnsafeDialog } from "../safety";
 import type { GameId, LabSetup } from "../thinking-lab";
 import { PLAN_KINDS, PLAN_MAX } from "./plan";
+import { Assent, Paused } from "./Assent";
+import { WORDING_VERSION } from "../privacy";
 import { AvatarBuilder, AvatarStage } from "../avatar";
 import { BATTERY_EVERY, BatteryCheck, BreakScreen, Feelings, HelpCard, TalkBoard } from "../wellbeing";
 
@@ -44,6 +46,8 @@ function LearnerScreens({ learner, onDone, prefs, changePrefs, say }: { learner:
   const [subject, setSubject] = useState<Area>();
   const [domain, setDomain] = useState<DomainId | null>(null), [fromExplore, setFromExplore] = useState(false);
   const [settings, setSettings] = useState<LearnerSettings>(defaultSettings(learner.learnerId));
+  // CR-1 and CR-2: consent still in place, and the learner's own yes, before anything else.
+  const [gate, setGate] = useState<"checking" | "ask" | "paused" | "open">("checking");
   const [lesson, setLesson] = useState<{ unit: Unit; words?: WordHelp; history: Row[] } | null>(null), [unsafe, setUnsafe] = useState(false);
   const [ratings, setRatings] = useState<Record<string, string>>({});
   const [plan, setPlan] = useState<{ steps: PlanStep[]; by: string | null; at: number } | null>(null);
@@ -72,6 +76,8 @@ function LearnerScreens({ learner, onDone, prefs, changePrefs, say }: { learner:
       if (!adult) return setNote("The grown-up who set up this device needs to sign in again.");
       const sp = await store.learnerSpace(adult, learner.learnerId);
       const [box, st] = await Promise.all([sp.inbox(), sp.settings()]);
+      const [consented, assent] = await Promise.all([sp.consentInPlace(), sp.assent()]);
+      setGate(!consented ? "paused" : assent === "yes" ? "open" : "ask");
       setSettings(st); setInbox(box); setSpace(sp); // settings first, so the learner never sees the old levels
       if (st.prefs) changePrefs(st.prefs as Partial<Prefs>); // My way, as chosen on another device
       const made = await sp.takePlan(); // an adult's plan for this session is used once
@@ -87,10 +93,17 @@ function LearnerScreens({ learner, onDone, prefs, changePrefs, say }: { learner:
   // Which page Pholo and Hlompho are on, so they talk about it.
   const place: Place = check === "feelings" ? "feeling" : check === "battery" || check === "break" ? "break" : check === "help" ? "help"
     : lesson ? "lesson" : screen === "explore" ? (domain ? "domain" : "explore") : screen === "home" || screen === "learn" || screen === "lab" || screen === "myway" || screen === "avatar" ? screen : "game";
-  const companions = space && !unsafe && !talk && prefs.buddies !== false ? <Buddies place={place} cohort={space.learner.cohort} calm={prefs.calm} say={say} onHelp={() => setCheck("help")} onBreak={() => setCheck("break")} event={happened} /> : null;
+  // Where "I feel unsafe" was pressed, for the safeguarding lead.
+  const where: ConcernPlace = gate === "ask" ? "assent" : gate === "paused" ? "paused" : check === "feelings" || check === "battery" ? "check-in" : check === "break" ? "break" : check === "help" ? "help"
+    : lesson ? "lesson" : screen === "home" ? "home" : screen === "learn" ? "learn" : screen === "lab" ? "thinking lab" : screen === "explore" ? "explore" : screen === "myway" ? "my way" : screen === "avatar" ? "character" : "game";
+  const companions = space && gate === "open" && !unsafe && !talk && prefs.buddies !== false ? <Buddies place={place} cohort={space.learner.cohort} calm={prefs.calm} say={say} onHelp={() => setCheck("help")} onBreak={() => setCheck("break")} event={happened} /> : null;
   const view = ((): ReactNode => {
     if (unsafe) return <UnsafeDialog older={older} country={null} onClose={() => setUnsafe(false)} />;
     if (!space) return note ? <section className="card"><p role="alert">{note}</p><Button onClick={onDone}>Back</Button></section> : <Loading />;
+    if (gate === "checking") return <Loading />;
+    if (gate === "paused") return <Paused onDone={onDone} />;
+    if (gate === "ask") return <Assent picture={space.learner.cohort === "early"} say={say} onDone={onDone}
+      onAnswer={yes => { void space.recordAssent(yes ? "yes" : "no", space.learner.cohort === "early" ? "picture" : "words", WORDING_VERSION); if (yes) setGate("open"); }} />;
     if (check === "feelings") return <Feelings older={older} say={say} onDone={n => { setCheck(n === "start" ? null : n); if (n === "start") react("ready"); }} />;
     if (check === "battery") return <BatteryCheck say={say} onDone={c => { setAsked(started); if (c === "break") setCheck("break"); else { if (c === "short") setShort(true); resume(); } }} />;
     if (check === "break") return <BreakScreen say={say} onReady={() => { resume(); react("back"); }} />;
@@ -181,12 +194,16 @@ function LearnerScreens({ learner, onDone, prefs, changePrefs, say }: { learner:
         </form>
         <p role="status">{note}</p>
         </section>
-        <div className="tl-row"><Button onClick={onDone}>I'm done</Button><Button onClick={() => raiseConcern("home")}><SymbolIcon name="shield" />{UNSAFE}</Button></div>
+        <div className="tl-row"><Button onClick={onDone}>I'm done</Button></div>
       </Card>
     );
   })();
   return <>
-    {unsafe ? null : <div className="talk-fab"><button ref={talkBtn} className="btn" onClick={() => setTalk(true)}><SymbolIcon name="message" /><span>Talk board</span></button></div>}
+    {/* CR-5: "I feel unsafe" on every learner screen, before and after assent, and when consent is withdrawn. */}
+    {unsafe ? null : <div className="talk-fab">
+      <button className="btn" onClick={() => raiseConcern(where)}><SymbolIcon name="shield" /><span>{UNSAFE}</span></button>
+      {gate === "open" ? <button ref={talkBtn} className="btn" onClick={() => setTalk(true)}><SymbolIcon name="message" /><span>Talk board</span></button> : null}
+    </div>}
     <div className="learner-view" data-look={band.look} data-page={place} style={{ "--target": band.minTargetPx + "px" } as React.CSSProperties}>{view}</div>
     {place !== "home" && companions}
     {talk ? <TalkBoard say={say} onClose={closeTalk} onUnsafe={() => { setTalk(false); raiseConcern("talk board"); }} /> : null}

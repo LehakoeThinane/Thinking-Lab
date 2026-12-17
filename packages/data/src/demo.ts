@@ -59,5 +59,10 @@ export async function seedDemo(store: LocalStore) {
   await store.receive("goals", DEMO_GOALS);
   await store.receive("observations", DEMO_OBSERVATIONS);
   await store.receive("notes", DEMO_NOTES);
+  // Consent and assent are in place for the demo children, so the demo opens straight into the learner's space.
+  // A child added in the demo is asked for their assent like any other.
+  await store.receive("consent_records", [DEMO.kid, DEMO.teen].map((l, i) => ({ id: id(950 + i), learnerId: l, givenBy: "Demo Parent", relationship: "parent" as const,
+    purposes: ["learning records"], wording: "demo", givenAt: "2026-10-01T08:00:00Z", withdrawnAt: null })));
+  await store.receive("assent", [DEMO.kid, DEMO.teen].map((l, i) => ({ id: id(960 + i), learnerId: l, answer: "yes" as const, format: "words" as const, wording: "demo", at: "2026-10-01T08:05:00Z" })));
   await store.receive("health_log", [{ id: id(401), learnerId: DEMO.kid, at: "2026-10-12T07:00:00Z", by: "Demo Parent", text: "Started Example medicine (made up), 10 mg, Mornings, with breakfast" }]);
 }

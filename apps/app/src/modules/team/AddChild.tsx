@@ -3,7 +3,7 @@ import type { Account, Learner } from "@tl/data";
 import { SymbolIcon, Button, Card, Field } from "@tl/ui";
 import { useState } from "react";
 import { useServices } from "../../platform";
-import { PrivacyNotice } from "../privacy";
+import { CONSENT_PURPOSES, consentText, PrivacyNotice, RELATIONSHIPS, WORDING_VERSION, type Relationship } from "../privacy";
 
 // A parent or guardian adds their child (the server links them as guardian and records their consent).
 // Children are known by a nickname: no real name, birthday or school is asked for.
@@ -16,6 +16,7 @@ export function AddChild({ me, first, onAdded }: { me: Account; first: boolean; 
   const { registerLearner, store, syncNow } = useServices();
   const [open, setOpen] = useState(first), [nickname, setNickname] = useState(""), [cohort, setCohort] = useState<Learner["cohort"]>("child");
   const [level, setLevel] = useState(""), [curriculum, setCurriculum] = useState("");
+  const [relationship, setRelationship] = useState<Relationship | "">("");
   const [agree, setAgree] = useState(false), [error, setError] = useState(""), [busy, setBusy] = useState(false);
   if (!open) return <div className="tl-row"><Button onClick={() => setOpen(true)}><SymbolIcon name="plus" />Add a child</Button></div>;
   const notSure = level === "not-sure";
@@ -24,12 +25,14 @@ export function AddChild({ me, first, onAdded }: { me: Account; first: boolean; 
     if (!level) return setError("Please choose a level, or Not sure yet.");
     if (!curriculum) return setError("Please choose a curriculum.");
     if (!agree) return setError("Please tick the box to agree, so we can keep your child's learning records.");
+    if (!relationship) return setError("Please choose your relationship to the child.");
     setBusy(true); setError("");
     try {
-      const id = await registerLearner(me, { nickname: nickname.trim(), cohort, curriculum, level: notSure ? "" : levelName(Number(level)) });
+      const id = await registerLearner(me, { nickname: nickname.trim(), cohort, curriculum, level: notSure ? "" : levelName(Number(level)),
+        consent: { relationship, purposes: CONSENT_PURPOSES, wording: WORDING_VERSION } });
       // Not sure yet: every subject is recorded as waiting, so no app version falls back to another level.
       if (notSure) { await store.as(me).changeLevels(id, Object.fromEntries(Object.keys(AREAS).map(a => [a, LEVEL_UNASSIGNED])), "Levels: not chosen yet when added"); void syncNow().catch(() => {}); }
-      setNickname(""); setAgree(false); setLevel(""); setCurriculum(""); setOpen(false); onAdded();
+      setNickname(""); setAgree(false); setRelationship(""); setLevel(""); setCurriculum(""); setOpen(false); onAdded();
     } catch (e) { setError((e as Error).message); } finally { setBusy(false); }
   };
   return (
@@ -51,8 +54,13 @@ export function AddChild({ me, first, onAdded }: { me: Account; first: boolean; 
             {CURRICULA.map(c => <option key={c} value={c}>{CURRICULUM_NAME[c]}</option>)}</select>
           {cohort === "early" ? <p className="tl-muted">Many early-years settings use NCF. Choose what fits your child.</p> : null}</div>
         <details className="privacy-box"><summary>How we look after your child's information (please read)</summary><PrivacyNotice /></details>
+        <h3>{consentText.heading}</h3>
+        <div className="tl-field"><label htmlFor="acRel">{consentText.relationship} *</label>
+          <select id="acRel" value={relationship} onChange={e => setRelationship(e.target.value as Relationship)}>
+            <option value="">Choose…</option>
+            {RELATIONSHIPS.map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></div>
         <label className="consent"><input type="checkbox" checked={agree} onChange={e => setAgree(e.target.checked)} />
-          <span>I am this child's parent or guardian. I have read how 2to.iQ looks after their information, and I agree to it keeping their learning records. Only I can see them until I choose to share them with a teacher or therapist.</span></label>
+          <span>{consentText.agree} Only you can see their records until you choose to share them with a teacher or therapist.</span></label>
         {error && nickname.trim() ? <p className="tl-error" role="alert">{error}</p> : null}
         <div className="tl-row"><Button type="submit" variant="primary" disabled={busy}>{busy ? "Adding…" : "Add child"}</Button>{first ? null : <Button variant="quiet" onClick={() => setOpen(false)}>Cancel</Button>}</div>
       </form>

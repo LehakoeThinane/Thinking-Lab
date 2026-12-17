@@ -1,9 +1,10 @@
 import { PictureGrid } from "../../components/PictureGrid";
-import { canChangeConsent, type Account, type Learner, type TeamInvite } from "@tl/data";
+import { canChangeConsent, type Account, type ConsentRecord, type Learner, type TeamInvite } from "@tl/data";
 import { Button, Card, Field, More, Notice } from "@tl/ui";
 import { useState } from "react";
 import { addDeviceLearner, PICTURES, useServices } from "../../platform";
 import { useLoad } from "./use-load";
+import { CONSENT_PURPOSES, consentText, RELATIONSHIPS, WORDING_VERSION, type Relationship } from "../privacy";
 
 const CONSENTS: [keyof Pick<Learner["consent"], "share" | "support" | "health">, string][] = [
   ["share", "Share with the teachers and specialists on the team"],
@@ -17,11 +18,14 @@ export function Sharing({ me, learner, onChanged, onDeleted }: { me: Account; le
   const s = store.as(me), family = canChangeConsent(me, learner);
   const [people] = useLoad(async () => Promise.all(learner.team.map(async t => ({ t, a: await store.account(t.userId) }))), [store, learner]);
   const done = () => { onChanged(); void syncNow().catch(() => {}); };
+  const [records, reloadRecords] = useLoad(() => s.consentRecords(learner.id), [store, me, learner]);
+  const active = records?.find(r => !r.withdrawnAt), withdrawn = !!records?.length && !active;
   return (
     <div className="tl-stack">
       <h2>Consent</h2>
+      {family && records ? <ConsentStatus me={me} learner={learner} active={active ?? null} withdrawn={withdrawn} onChanged={() => { reloadRecords(); onChanged(); }} /> : null}
       {family ? CONSENTS.map(([k, label]) => (
-        <label key={k} className="tl-row"><input type="checkbox" checked={learner.consent[k]} onChange={e => void s.setConsent(learner.id, { [k]: e.target.checked }).then(done)} /> {label}</label>))
+        <label key={k} className="tl-row"><input type="checkbox" disabled={withdrawn} checked={learner.consent[k]} onChange={e => void s.setConsent(learner.id, { [k]: e.target.checked }).then(done)} /> {label}</label>))
         : <p className="tl-muted">Only {learner.nickname}'s family can change consent. Health records shared: {learner.consent.health ? "yes" : "no"}.</p>}
       <p className="tl-muted">Under {learner.consent.law}. Every change is recorded with the date and who made it.</p>
       <h2>The team</h2>
@@ -39,6 +43,39 @@ export function Sharing({ me, learner, onChanged, onDeleted }: { me: Account; le
       {family && onDeleted ? <DeleteProfile me={me} learner={learner} onDeleted={onDeleted} /> : null}
     </div>
   );
+}
+
+/** CR-1: the consent in place (who gave it, when, which wording), re-confirming it, withdrawing it and giving it again. */
+function ConsentStatus({ me, learner, active, withdrawn, onChanged }: { me: Account; learner: Learner; active: ConsentRecord | null; withdrawn: boolean; onChanged: () => void }) {
+  const { withdrawConsent, giveConsent } = useServices();
+  const [mode, setMode] = useState<"idle" | "withdraw" | "give">("idle"), [reason, setReason] = useState("");
+  const [relationship, setRelationship] = useState<Relationship | "">(""), [error, setError] = useState(""), [busy, setBusy] = useState(false);
+  const run = (p: Promise<void>) => { setBusy(true); setError(""); p.then(() => { setMode("idle"); setReason(""); onChanged(); }, (e: Error) => setError(e.message)).finally(() => setBusy(false)); };
+  const give = () => relationship ? run(giveConsent(me, learner.id, { relationship, purposes: CONSENT_PURPOSES, wording: WORDING_VERSION })) : setError("Please choose your relationship to the child.");
+  const outdated = active && active.wording !== WORDING_VERSION && active.wording !== "demo";
+  return (
+    <Card as="section">
+      {active ? <p>Consent given by {active.givenBy || "you"} on {active.givenAt.slice(0, 10)}{active.relationship !== "not recorded" ? ` (${active.relationship})` : ""}.</p>
+        : withdrawn ? <Notice>{consentText.withdrawn}</Notice> : null}
+      {outdated && mode === "idle" ? <p className="tl-muted">{consentText.reconfirm} <Button small onClick={() => setMode("give")}>{consentText.confirm}</Button></p> : null}
+      {mode === "give" || (withdrawn && mode === "idle") ? <div className="tl-stack">
+        <p>{consentText.agree}</p>
+        <div className="tl-field"><label htmlFor="scRel">{consentText.relationship}</label>
+          <select id="scRel" value={relationship} onChange={e => setRelationship(e.target.value as Relationship)}>
+            <option value="">Choose…</option>{RELATIONSHIPS.map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></div>
+        <div className="tl-row"><Button variant="primary" disabled={busy} onClick={give}>{withdrawn ? consentText.giveAgain : consentText.confirm}</Button>
+          {mode === "give" ? <Button variant="quiet" onClick={() => setMode("idle")}>Cancel</Button> : null}</div>
+      </div> : null}
+      {active && mode === "idle" ? <div className="tl-row"><Button variant="quiet" onClick={() => setMode("withdraw")}>{consentText.withdrawButton}</Button></div> : null}
+      {mode === "withdraw" ? <div className="tl-stack">
+        <h3>{consentText.withdrawHeading}</h3>
+        <p>{consentText.withdrawIntro}</p>
+        <Field label={consentText.withdrawReason} value={reason} onChange={setReason} />
+        <div className="tl-row"><Button variant="primary" disabled={busy} onClick={() => run(withdrawConsent(me, learner.id, reason.trim()))}>{consentText.withdrawConfirm}</Button>
+          <Button variant="quiet" onClick={() => setMode("idle")}>Keep consent</Button></div>
+      </div> : null}
+      {error ? <p className="tl-error" role="alert">{error}</p> : null}
+    </Card>);
 }
 
 /** The family adds a teacher or specialist by email: at once if they have an account, otherwise when they register. */

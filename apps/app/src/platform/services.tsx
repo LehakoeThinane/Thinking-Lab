@@ -1,4 +1,4 @@
-import { DEMO, DEMO_ACCOUNTS, IdbKv, LocalOrgAdmin, LocalSafeguarding, LocalStore, LocalTeamSharing, type TeamSharing, prune, seedDemo, sync, type Account, type Learner, type OrgAdmin, type Safeguarding, type SyncResult } from "@tl/data";
+import { DEMO, DEMO_ACCOUNTS, IdbKv, LocalOrgAdmin, LocalSafeguarding, LocalStore, LocalTeamSharing, type TeamSharing, prune, seedDemo, sync, type Account, type ConsentRecord, type Learner, type OrgAdmin, type Safeguarding, type SyncResult } from "@tl/data";
 import { createContext, useContext, type ReactNode } from "react";
 import { DemoAuth, type AuthAdapter } from "./auth";
 import { removeDeviceLearner } from "./learner-lock";
@@ -22,8 +22,14 @@ export interface Services {
   registerLearner(me: Account, child: NewLearner): Promise<string>;
   /** A parent or guardian deletes their child's profile and everything about them. Needs the server. */
   deleteLearner(me: Account, learnerId: string): Promise<void>;
+  /** CR-1: the family withdraws consent: no new records, and the team loses access. Needs the server. */
+  withdrawConsent(me: Account, learnerId: string, reason: string): Promise<void>;
+  /** CR-1: the family gives consent again, or re-confirms it with the current wording. Needs the server. */
+  giveConsent(me: Account, learnerId: string, consent: GivenConsent): Promise<void>;
 }
-export interface NewLearner { nickname: string; cohort: Learner["cohort"]; curriculum: string; level: string }
+/** What the guardian agreed to, and which version of the wording they saw (apps/app/src/modules/privacy/wording.ts). */
+export interface GivenConsent { relationship: string; purposes: string[]; wording: string }
+export interface NewLearner { nickname: string; cohort: Learner["cohort"]; curriculum: string; level: string; consent: GivenConsent }
 
 export async function createServices(env: ImportMetaEnv = import.meta.env, store = new LocalStore(new IdbKv())): Promise<Services> {
   const url = env.VITE_SUPABASE_URL, key = env.VITE_SUPABASE_ANON_KEY;
@@ -35,7 +41,7 @@ export async function createServices(env: ImportMetaEnv = import.meta.env, store
     const transport = new SupabaseTransport(client);
     const syncNow = async () => { const { session } = (await client.auth.getSession()).data; return session ? sync(store, transport, session.user.id) : null; };
     const registerLearner = async (_me: Account, c: NewLearner) => {
-      const { data, error } = await client.rpc("register_learner", { p_nickname: c.nickname, p_cohort: c.cohort, p_curriculum: c.curriculum, p_level: c.level });
+      const { data, error } = await client.rpc("register_learner", { p_nickname: c.nickname, p_cohort: c.cohort, p_curriculum: c.curriculum, p_level: c.level, p_consent: c.consent });
       if (error) throw new Error(navigator.onLine ? error.message : "Adding a child needs an internet connection. Please try again when you're online.");
       await syncNow();
       return data as string;
@@ -47,7 +53,18 @@ export async function createServices(env: ImportMetaEnv = import.meta.env, store
       await forget(store, id);
       await syncNow();
     };
-    return { mode: "supabase", store, auth: new SupabaseAuth(client, store, syncNow, link), syncNow, safeguarding: () => new SupabaseSafeguarding(client), admin: me => new SupabaseOrgAdmin(client, me.orgId ?? ""), team: () => new SupabaseTeamSharing(client), registerLearner, deleteLearner };
+    const online = (what: string) => (error: { message: string } | null) => {
+      if (error) throw new Error(navigator.onLine ? error.message : `${what} needs an internet connection. Please try again when you're online.`);
+    };
+    const withdrawConsent = async (_me: Account, id: string, reason: string) => {
+      online("Withdrawing consent")((await client.rpc("withdraw_consent", { p_learner: id, p_reason: reason })).error);
+      await syncNow();
+    };
+    const giveConsent = async (_me: Account, id: string, consent: GivenConsent) => {
+      online("Giving consent")((await client.rpc("give_consent", { p_learner: id, p_consent: consent })).error);
+      await syncNow();
+    };
+    return { mode: "supabase", store, auth: new SupabaseAuth(client, store, syncNow, link), syncNow, safeguarding: () => new SupabaseSafeguarding(client), admin: me => new SupabaseOrgAdmin(client, me.orgId ?? ""), team: () => new SupabaseTeamSharing(client), registerLearner, deleteLearner, withdrawConsent, giveConsent };
   }
   const accounts = await store.accounts();
   if (!accounts.length) await seedDemo(store);
@@ -55,18 +72,39 @@ export async function createServices(env: ImportMetaEnv = import.meta.env, store
     // Older demos keep their existing sharing choices. The family can invite teacher@example.org.
     await store.receive("accounts", DEMO_ACCOUNTS.filter(a => a.id === DEMO.teacher));
   }
-  const registerLearner = async (me: Account, c: NewLearner) => {
+  // Demo mode mirrors the server: consent records on the device only.
+  const record = (learnerId: string, me: Account, c: GivenConsent) => store.receive("consent_records", [{ id: crypto.randomUUID(), learnerId, givenBy: me.name,
+    relationship: c.relationship as ConsentRecord["relationship"], purposes: c.purposes, wording: c.wording, givenAt: new Date().toISOString(), withdrawnAt: null }]);
+  const guardianOf = async (me: Account, id: string) => {
+    const L = (await store.kv.all("learners")).find(x => x.id === id);
+    if (!L || !L.guardianIds.includes(me.id)) throw new Error("Only the child's parent or guardian can change consent");
+    return L;
+  };
+  const closeRecords = async (id: string, reason: string) => store.receive("consent_records", (await store.kv.all("consent_records"))
+    .filter(r => r.learnerId === id && !r.withdrawnAt).map(r => ({ ...r, withdrawnAt: new Date().toISOString(), withdrawalReason: reason })));
+  const registerLearner = async (me: Account, { consent, ...c }: NewLearner) => {
     const id = crypto.randomUUID();
     await store.receive("learners", [{ id, orgId: me.orgId ?? "", ...c, guardianIds: [me.id], team: [],
       consent: { guardian: true, support: false, share: false, health: false, law: "POPIA", updatedAt: new Date().toISOString() } }]);
+    await record(id, me, consent);
     return id;
+  };
+  const withdrawConsent = async (me: Account, id: string, reason: string) => {
+    const L = await guardianOf(me, id);
+    await closeRecords(id, reason);
+    await store.receive("learners", [{ ...L, team: [], consent: { ...L.consent, share: false, support: false, health: false, updatedAt: new Date().toISOString() } }]);
+  };
+  const giveConsent = async (me: Account, id: string, consent: GivenConsent) => {
+    await guardianOf(me, id);
+    await closeRecords(id, "replaced by a newer consent");
+    await record(id, me, consent);
   };
   const deleteLearner = async (me: Account, id: string) => {
     const L = (await store.kv.all("learners")).find(x => x.id === id);
     if (!L || !L.guardianIds.includes(me.id)) throw new Error("Only the child's parent or guardian can delete their profile");
     await forget(store, id);
   };
-  return { mode: "demo", store, auth: new DemoAuth(store), syncNow: async () => null, safeguarding: me => new LocalSafeguarding(store, me), admin: me => new LocalOrgAdmin(store, me), team: me => new LocalTeamSharing(store, me), registerLearner, deleteLearner };
+  return { mode: "demo", store, auth: new DemoAuth(store), syncNow: async () => null, safeguarding: me => new LocalSafeguarding(store, me), admin: me => new LocalOrgAdmin(store, me), team: me => new LocalTeamSharing(store, me), registerLearner, deleteLearner, withdrawConsent, giveConsent };
 }
 
 /** An email link that didn't work comes back with the reason in the address. Read it, then tidy the address. */
