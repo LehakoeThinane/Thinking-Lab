@@ -6,6 +6,7 @@ import { adult, as, freshDb } from "./db";
 const PARENT = "00000000-0000-4000-8000-000000000001", OTHER_PARENT = "00000000-0000-4000-8000-000000000002";
 const SPECIALIST = "00000000-0000-4000-8000-000000000003", STRANGER = "00000000-0000-4000-8000-000000000004";
 const uuid = (n: number) => `10000000-0000-4000-8000-${String(n).padStart(12, "0")}`;
+const CONSENT = JSON.stringify({ relationship: "parent", purposes: ["learning records"], wording: "test" });
 let db: PGlite, kid = "";
 
 const push = (who: string, entries: unknown[]) => as(db, who, q => q<{ r: { applied: string[]; rejected: { id: string; reason: string }[] } }>("select public.sync_push($1::jsonb) as r", [JSON.stringify(entries)])).then(r => r[0]!.r);
@@ -15,8 +16,8 @@ beforeAll(async () => {
   db = await freshDb();
   await adult(db, PARENT, "Demo Parent"); await adult(db, OTHER_PARENT, "Other Parent");
   await adult(db, SPECIALIST, "Demo Specialist"); await adult(db, STRANGER, "Stranger");
-  kid = await as(db, PARENT, async q => (await q<{ id: string }>("select public.register_learner('Brave Meerkat', 'child', 'D-CAPS', 'Foundation level') as id"))[0]!.id);
-  await as(db, OTHER_PARENT, q => q("select public.register_learner('Calm Owl', 'child', 'CAPS', 'Grade 3')"));
+  kid = await as(db, PARENT, async q => (await q<{ id: string }>("select public.register_learner('Brave Meerkat', 'child', 'D-CAPS', 'Foundation level', '" + CONSENT + "'::jsonb) as id"))[0]!.id);
+  await as(db, OTHER_PARENT, q => q("select public.register_learner('Calm Owl', 'child', 'CAPS', 'Grade 3', '" + CONSENT + "'::jsonb)"));
   await as(db, PARENT, async q => {
     await q("update public.learner_consent set share = true, updated_by = $2 where learner_id = $1", [kid, PARENT]);
     await q("insert into public.learner_team (learner_id, user_id, granted_by) values ($1, $2, $3)", [kid, SPECIALIST, PARENT]);
@@ -311,7 +312,7 @@ describe("what each person may still see", () => {
 
 describe("deleting a child's profile", () => {
   it("only a guardian can, not while a safeguarding concern is open, and everything about the child goes", async () => {
-    const child = (await as(db, PARENT, q => q<{ id: string }>("select public.register_learner('To Delete', 'child', 'CAPS', 'Grade 4') as id")))[0]!.id;
+    const child = (await as(db, PARENT, q => q<{ id: string }>("select public.register_learner('To Delete', 'child', 'CAPS', 'Grade 4', '" + CONSENT + "'::jsonb) as id")))[0]!.id;
     await as(db, PARENT, q => q("select public.sync_push($1::jsonb)", [JSON.stringify([{ id: uuid(90), table: "messages", row: { id: uuid(91), learnerId: child, fromRole: "", audience: "team", body: "Hello", createdAt: new Date().toISOString(), readBy: [] } }])]));
     await expect(as(db, SPECIALIST, q => q("select public.delete_learner($1)", [child]))).rejects.toThrow(/Only the child's parent or guardian/);
     await db.query("insert into safeguarding.concerns (id, learner_id, raised_at, raised_from, recorded_by) values ($1, $2, now(), 'home', $3)", [uuid(92), child, PARENT]);
@@ -478,7 +479,7 @@ describe("daily records", () => {
     const teacher = uuid(800);
     await adult(db, teacher, "Daily Teacher");
     await as(db, teacher, q => q("select public.register_adult('Daily Teacher', 'teacher')"));
-    const id = await as(db, PARENT, async q => (await q<{ id: string }>("select public.register_learner('Daily', 'child', 'CAPS', 'Grade 4') as id"))[0]!.id);
+    const id = await as(db, PARENT, async q => (await q<{ id: string }>("select public.register_learner('Daily', 'child', 'CAPS', 'Grade 4', '" + CONSENT + "'::jsonb) as id"))[0]!.id);
     const mark = (n: number, value: string) => ({ id: uuid(n), table: "attendance", row: { learnerId: id, day: "2026-02-10", mark: value, by: STRANGER } });
     const event = (n: number) => ({ id: uuid(n), table: "behaviour", row: { learnerId: id, id: uuid(n + 100), by: "Other", at: new Date().toISOString(), before: "Bell", happened: "Asked for a pause", helped: "Quiet time" } });
     expect((await push(teacher, [mark(801, "absent")])).rejected).toHaveLength(1);

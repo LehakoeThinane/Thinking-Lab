@@ -624,6 +624,7 @@ describe("adding a child", () => {
     await user.selectOptions(screen.getByLabelText("Curriculum *"), "NCF");
     await user.click(screen.getByRole("button", { name: "Add child" }));
     expect(await screen.findByRole("alert")).toHaveTextContent(/tick the box/);
+    await user.selectOptions(screen.getByLabelText("Your relationship to the child *"), "parent");
     await user.click(screen.getByRole("checkbox", { name: /I am this child's parent or guardian/ }));
     await user.click(screen.getByRole("button", { name: "Add child" }));
     expect(await screen.findByRole("heading", { name: "Happy Hippo" })).toBeInTheDocument();
@@ -867,6 +868,7 @@ describe("levels chosen by adults, not by age", () => {
     await user.type(screen.getByLabelText(/^Nickname/), "Steady Kudu");
     await user.selectOptions(screen.getByLabelText("Level *"), "not-sure");
     await user.selectOptions(screen.getByLabelText("Curriculum *"), "CAPS-SID");
+    await user.selectOptions(screen.getByLabelText("Your relationship to the child *"), "parent");
     await user.click(screen.getByRole("checkbox", { name: /I am this child's parent or guardian/ }));
     await user.click(screen.getByRole("button", { name: "Add child" }));
     const card = (await screen.findByRole("heading", { name: "Steady Kudu" })).closest("article")!;

@@ -119,7 +119,22 @@ export interface PlanStep { key: string; pic: string; label: string }
 export interface SessionPlan { steps: PlanStep[]; by: string; at: string }
 
 /** A learner said they feel unsafe. Sent to the server for the safeguarding lead; never pulled back to devices. */
-export interface ConcernRow { id: string; learnerId: string; at: string; where: "home" | "lesson" | "talk board" | "tell us" | "help" }
+export type ConcernPlace = "home" | "lesson" | "talk board" | "tell us" | "help" | "learn" | "thinking lab" | "game" | "explore" | "my way" | "character" | "check-in" | "break" | "assent" | "paused";
+export interface ConcernRow { id: string; learnerId: string; at: string; where: ConcernPlace }
+
+/** CR-1: a guardian's consent for the platform to keep a learner's records. Given and withdrawn on the server. */
+export interface ConsentRecord {
+  id: string; learnerId: string; givenBy: string;
+  relationship: "parent" | "legal guardian" | "foster parent" | "court-appointed caregiver" | "not recorded";
+  purposes: string[];
+  /** Which version of the consent wording was shown. */
+  wording: string;
+  givenAt: string; withdrawnAt: string | null; withdrawalReason?: string;
+}
+/** CR-2: the learner's own yes or no, in their age band's format, before their first session. */
+export interface Assent { id: string; learnerId: string; answer: "yes" | "no"; format: "picture" | "words"; wording: string; at: string }
+/** CR-7: someone opened a learner's health records on this device. Sent to the server's audit log. */
+export interface HealthView { id: string; learnerId: string; what: string; at: string }
 
 /** A specialist's view of one adaptation rule. Id: "<rule>:<user id>", one per rule per person. */
 export interface RuleReview { id: string; rule: string; verdict: "agree" | "change" | "unsure"; comment: string; by: string; byName: string; profession: string; date: string }
@@ -182,6 +197,9 @@ export type Tables = {
   family_intakes: FamilyIntake;
   intake_team: IntakeTeam;
   support_profiles: SupportProfile;
+  consent_records: ConsentRecord;
+  assent: Assent;
+  health_views: HealthView;
 };
 export type TableName = keyof Tables;
-export const TABLES: TableName[] = ["attendance", "behaviour", "accounts", "learners", "messages", "medications", "doses", "health_log", "attempts", "concerns", "goals", "observations", "notes", "learner_settings", "rule_reviews", "school_profiles", "family_intakes", "intake_team", "support_profiles"];
+export const TABLES: TableName[] = ["attendance", "behaviour", "accounts", "learners", "messages", "medications", "doses", "health_log", "attempts", "concerns", "goals", "observations", "notes", "learner_settings", "rule_reviews", "school_profiles", "family_intakes", "intake_team", "support_profiles", "consent_records", "assent", "health_views"];

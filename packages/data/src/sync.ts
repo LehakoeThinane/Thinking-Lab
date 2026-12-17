@@ -9,7 +9,7 @@ export type Changes = { [T in TableName]?: Tables[T][] } & { visible?: Visible }
 /** Which learners this person may still see, and whose health records: anything else on the device is removed. */
 export interface Visible { learners: string[]; health: string[]; profiles?: string[]; intakes?: string[] }
 const HEALTH: TableName[] = ["medications", "doses", "health_log", "behaviour"];
-const BY_LEARNER: TableName[] = ["messages", "attempts", "concerns", "goals", "observations", "notes", "attendance", ...HEALTH];
+const BY_LEARNER: TableName[] = ["consent_records", "assent", "health_views", "messages", "attempts", "concerns", "goals", "observations", "notes", "attendance", ...HEALTH];
 
 /** Removes what this device holds for learners the person can no longer see (for example, a family stopped sharing). */
 export async function prune(store: LocalStore, v: Visible) {

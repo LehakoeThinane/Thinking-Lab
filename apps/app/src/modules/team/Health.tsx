@@ -19,7 +19,8 @@ const EMPTY = { name: "", dose: "", schedule: "", reason: "" };
 export function Health({ me, learner }: { me: Account; learner: Learner }) {
   const { store, syncNow } = useServices();
   const s = store.as(me), edit = canEditHealth(me, learner);
-  const [data, reload, error] = useLoad(async () => canSeeHealth(me, learner)
+  // CR-7: each time the records are shown, the view is queued for the server's audit log.
+  const [data, reload, error] = useLoad(async () => canSeeHealth(me, learner) && (await s.logHealthView(learner.id), true)
     ? { meds: await s.medications(learner.id), doses: await s.doses(learner.id), log: await s.healthLog(learner.id), behaviour: await s.behaviour(learner.id) } : null, [store, me, learner]);
   const [form, setForm] = useState(EMPTY), [formError, setFormError] = useState(""), [saved, setSaved] = useState("");
   const set = (k: string, v: string) => setForm(f => ({ ...f, [k]: v }));

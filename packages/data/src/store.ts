@@ -1,6 +1,6 @@
 import { AccessDenied, canChangeConsent, canEditHealth, canEditPlan, canKeepIntakeTeam, canKeepProfile, canSeeIntake, canSeeHealth, canSeeLearner, isTeamMember } from "./access";
 import type { Kv } from "./kv";
-import { GAME_CHALLENGE_KEYS, type Account, type Attempt, type AvatarLook, type ConcernRow, type Consent, type GameChallenge, type Goal, type LearnerSettings, type PlanStep, type FamilyIntake, type IntakeTeam, type IntakeValue, type ProfileRating, type RuleReview, type SchoolProfile, type SessionPlan, type SupportProfile, type Note, type Observation, type Dose, type HealthEntry, type Learner, type Medication, type Message, type TableName, type Tables } from "./types";
+import { GAME_CHALLENGE_KEYS, type Account, type Assent, type Attempt, type ConsentRecord, type AvatarLook, type ConcernRow, type Consent, type GameChallenge, type Goal, type LearnerSettings, type PlanStep, type FamilyIntake, type IntakeTeam, type IntakeValue, type ProfileRating, type RuleReview, type SchoolProfile, type SessionPlan, type SupportProfile, type Note, type Observation, type Dose, type HealthEntry, type Learner, type Medication, type Message, type TableName, type Tables } from "./types";
 
 // Offline first (docs/system-design.md, section 9): every change is saved on the device and queued in the outbox
 // in one step, so the learner and the adult never wait for the network. A Transport sends the outbox later.
@@ -69,6 +69,16 @@ export class LearnerSpace {
   }
   /** How the adults around the learner set the adaptation rules and levels. */
   settings() { return settingsOf(this.store.kv, this.learner.id); }
+  /** CR-1: false once the family has withdrawn consent. The server stops new records either way. */
+  async consentInPlace() { return consentInPlace(await this.store.kv.all("consent_records"), this.learner); }
+  /** CR-2: the learner's latest answer, or null if they haven't been asked on any device yet. */
+  async assent(): Promise<Assent["answer"] | null> {
+    const mine = (await this.store.kv.all("assent")).filter(a => a.learnerId === this.learner.id).sort((a, b) => a.at.localeCompare(b.at));
+    return mine.at(-1)?.answer ?? null;
+  }
+  async recordAssent(answer: Assent["answer"], format: Assent["format"], wording: string) {
+    await this.store.write("assent", { id: newId(), learnerId: this.learner.id, answer, format, wording, at: now() });
+  }
   /** Save the character the learner made. Their family and team see it. */
   async setAvatar(look: AvatarLook) {
     const cur = await this.settings();
@@ -127,6 +137,18 @@ export class Session {
   }
 
   // ---------- Health: entered by the family, shared with the team only with consent, never in reports ----------
+  /** CR-1: the learner's consent records, newest first. */
+  async consentRecords(learnerId: string) {
+    await this.learner(learnerId);
+    return (await this.kv.all("consent_records")).filter(c => c.learnerId === learnerId).sort((a, b) => b.givenAt.localeCompare(a.givenAt));
+  }
+  async consentInPlace(learnerId: string) { return consentInPlace(await this.kv.all("consent_records"), await this.learner(learnerId)); }
+  /** CR-7: someone opened this learner's health records here. Queued for the server's audit log, not kept on the device. */
+  async logHealthView(learnerId: string, what = "health records") {
+    await this.healthRead(learnerId);
+    const id = newId();
+    await this.kv.enqueue({ id: newId(), table: "health_views", row: { id, learnerId, what, at: now() }, at: now() });
+  }
   private healthRead(learnerId: string) { return this.learnerFor(learnerId, canSeeHealth, "this learner's health records"); }
   private healthWrite(learnerId: string) { return this.learnerFor(learnerId, canEditHealth, "changing health records (only the family can)"); }
   private async log(learnerId: string, text: string) {
@@ -390,4 +412,11 @@ export class Session {
     const L = await this.learnerFor(learnerId, canChangeConsent, "changing consent (only the family can)");
     await this.store.write("learners", { ...L, consent: { ...L.consent, ...patch, updatedAt: now() } });
   }
+}
+
+/** Consent is in place unless every record about the learner has been withdrawn. Learners with no record on the device
+ *  yet (not synced) follow the learner's consent flag. */
+export function consentInPlace(records: ConsentRecord[], learner: Learner) {
+  const mine = records.filter(r => r.learnerId === learner.id);
+  return mine.length ? mine.some(r => !r.withdrawnAt) : learner.consent.guardian;
 }
