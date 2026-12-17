@@ -1,6 +1,9 @@
+import { SymbolIcon } from "@tl/ui";
 import { toRow, type ItemRecord } from "@tl/adaptation";
 import type { Attempt, GameChallenge } from "@tl/data";
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import type { Cohort } from "../buddies";
+import { GUIDES } from "./guides";
 import { GAMES, THINK, type GameId } from "./catalogue";
 
 // The Thinking Lab kit, ported from js/activities/lab-kit.js. Every game: no timer, up to 3 hints (least to most
@@ -15,6 +18,9 @@ export type Band = "younger" | "older";
 export const BAND_OF: Record<GameChallenge, Band> = { gentler: "younger", challenging: "older" };
 export interface LabRun {
   id: GameId;
+  cohort?: Cohort | undefined;
+  feedback: (text: string) => void;
+  companionAge?: Cohort | undefined;
   band: Band;
   /** The learner's nickname, for Story Weaver's "Me". */
   learnerName: string;
@@ -25,7 +31,7 @@ export interface LabRun {
   say: (text: string) => void;
 }
 /** Starting a game: everything but the version, plus the adult's challenge setting (null: the learner chooses). */
-export type LabSetup = Omit<LabRun, "band"> & { challenge: GameChallenge | null };
+export type LabSetup = Omit<LabRun, "band" | "feedback"> & { challenge: GameChallenge | null };
 export type GameItem = ItemRecord & { title: string; checks: number; [extra: string]: unknown };
 export const newRec = (title: string, extra: Partial<GameItem> = {}): GameItem =>
   ({ title, checks: 0, hints: 0, firstMatched: null, latestMatched: false, movedOn: false, mode: "choose", exampleOpened: false, ...extra });
@@ -55,17 +61,34 @@ export function usePlayFrames(run: LabRun) {
 }
 
 export function LabHead({ run, step }: { run: LabRun; step?: string }) {
-  return <p className="eyebrow">{GAMES[run.id].name}{step ? ` · ${step}` : ""}</p>;
+  const [open, setOpen] = useState(false);
+  const steps = GUIDES[run.id];
+  return <div className="lab-guide">
+    <div className="lab-bar">
+      <p className="eyebrow">{GAMES[run.id].name}{step ? ` · ${step}` : ""}</p>
+      <button className="btn" aria-expanded={open} onClick={() => {
+        if (!open) run.say(steps.join(" "));
+        setOpen(!open);
+      }}><img width="40" height="40" src={run.companionAge ? `/companions/pholo-${run.companionAge}.webp` : `/learning/${run.id}.webp`} alt="" />How to play</button>
+    </div>
+    {open && <ol className="lab-steps">{steps.map(s => <li key={s}>{s}</li>)}</ol>}
+  </div>;
 }
 
 /** Hints, least to most specific. `use()` shows the next one; `onUse` gets how many have been used, for the record. */
 export function useHints(hints: string[], run: LabRun, onUse: (n: number) => void) {
-  const [hint, setHint] = useState(0);
+  const [hint, setHint] = useState(0), [page, setPage] = useState(0);
   return {
     hint, total: hints.length,
-    use() { const n = Math.min(hints.length, hint + 1); setHint(n); onUse(n); run.say(hints[n - 1]!); },
-    reset() { setHint(0); },
-    box: hint ? <div className="hint"><b>Hint {hint} of {hints.length}.</b> {hints[hint - 1]}</div> : null
+    use() { const n = Math.min(hints.length, hint + 1); setHint(n); setPage(n); onUse(n); run.feedback(hints[n - 1]!); },
+    reset() { setHint(0); setPage(0); },
+    box: hint ? <div className="hint">
+      <p aria-live="polite"><b>Hint {page} of {hints.length}.</b> {hints[page - 1]}</p>
+      {hint > 1 && <div className="row">
+        {hints.slice(0, hint).map((text, i) => <button key={i} className="btn" aria-pressed={page === i + 1}
+          onClick={() => { setPage(i + 1); run.feedback(text); }}>Hint {i + 1}</button>)}
+      </div>}
+    </div> : null
   };
 }
 
@@ -82,13 +105,42 @@ export function LabRow({ main, hints, extra, onSkip }: { main?: { id: string; la
 }
 
 /** "Something to think about", once the learner has started doing something. */
-export const Think = ({ run, acted }: { run: LabRun; acted: boolean }) =>
-  acted ? <p className="think"><span className="eyebrow">Something to think about</span><br />{THINK[run.id]}</p> : null;
+export function LabPortrait({ age, who }: { age: Cohort; who: "pholo" | "hlompho" }) {
+  return <span className="lab-actor" aria-hidden="true">
+    <img src={`/companions/${who}-${age}${who === "hlompho" ? "-body" : ""}.webp`} alt="" />
+    {who === "hlompho" && (age === "early" || age === "child") &&
+      <img src={`/companions/hlompho-${age}-hand-a.webp`} alt="" />}
+  </span>;
+}
 
-export const Feedback = ({ text, done }: { text: string; done?: boolean }) =>
-  text ? <div className={`feedback${done ? "" : " gentle"}`} role="status">{text}</div> : null;
+const followUp: Record<GameId, string> = {
+  light: "If you turned just one mirror, where would the beam go?",
+  rule: "Which two shapes could you test that differ in just one way?",
+  story: "What would your character say to a friend right now?",
+  invent: "Could you get water to the garden with fewer coins?",
+  literal: "If you were Bolt, what would you need to know first?",
+  veld: "What might happen a few seasons later?",
+  describe: "If you took one clue away, would Bolt still find your Blip?",
+  sure: "What could you check before you decide how sure you feel?"
+};
+export function Think({ run, acted }: { run: LabRun; acted: boolean }) {
+  const [more, setMore] = useState(false);
+  if (!acted) return null;
+  if (!run.companionAge) return <p className="think"><span className="eyebrow">Something to think about</span><br />{THINK[run.id]}</p>;
+  const next = more ? THINK[run.id] : followUp[run.id];
+  return <button type="button" className="lab-friend" onClick={() => { setMore(!more); run.say(next); }}>
+    <LabPortrait age={run.companionAge} who="hlompho" />
+    <span><strong>Hlompho</strong><span aria-live="polite">{more ? followUp[run.id] : THINK[run.id]}</span>
+      <small>{more ? "First question" : "Another question"}</small></span>
+  </button>;
+}
 
-export const Icon = ({ e }: { e: string }) => <span className="em" aria-hidden="true">{e}</span>;
+export const FeedbackMark = ({ run, done }: { run: LabRun; done?: boolean | undefined }) =>
+  run.cohort === "early" ? <span aria-hidden="true">{done ? "★ " : <SymbolIcon name="hint" />}</span> : null;
+
+export const Feedback = ({ run, text, done }: { run: LabRun; text: string; done?: boolean }) =>
+  text ? <div className={`feedback${done ? "" : " gentle"}`} role="status"><FeedbackMark run={run} done={done} />{text}</div> : null;
+
 
 /**
  * Game art, kept as the same SVG markup the live site draws so the games look identical. Only for markup built by

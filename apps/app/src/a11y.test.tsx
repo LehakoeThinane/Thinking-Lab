@@ -24,8 +24,9 @@ const tab = async (user: User, name: string) => { await user.click(screen.getByR
 describe("accessibility", () => {
   it("the front door and sign-in", async () => {
     const user = userEvent.setup(); render(<App services={services} />);
-    await screen.findByRole("heading", { name: "Welcome" });
+    await screen.findByRole("heading", { name: "Come on in." });
     await noProblems("front door");
+    await user.click(await screen.findByRole("button", { name: "Grown-ups: sign in" }));
     await user.click(screen.getAllByRole("button", { name: "Sign in or register" })[0]!);
     await noProblems("sign in");
   });

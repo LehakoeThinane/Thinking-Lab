@@ -1,5 +1,6 @@
+import { SymbolIcon } from "@tl/ui";
 import { useRef, useState } from "react";
-import { Feedback, Icon, LabHead, LabRow, newRec, Think, useHints, useLater, type GameItem, type GameProps, type LabRun } from "../../kit";
+import { Feedback, LabHead, LabRow, newRec, Think, useHints, useLater, type GameItem, type GameProps, type LabRun } from "../../kit";
 import { LIGHT_PUZZLES, lightTrace, nextMirror, where, type Mirror, type Trace } from "./logic";
 
 // Light the Village (Logical and Analytical Thinking: planning). Records whether the learner plans the mirrors
@@ -34,7 +35,10 @@ function Village({ run, pi, count, onNext }: { run: LabRun; pi: number; count: n
   const at = (list: [number, number][], r: number, c: number) => list.some(x => x[0] === r && x[1] === c);
   const ghosts = hints.hint >= 3 ? pz.fix : hints.hint === 2 ? [pz.fix[0]!] : [];
   const placed = Object.keys(mirrors).length;
-  const change = (m: Record<string, Mirror>) => { setMirrors(m); rec.current.changes = (rec.current.changes as number) + 1; setActed(true); setShown(null); setFb(""); };
+  const [history, setHistory] = useState<Record<string, Mirror>[]>([]);
+  const change = (m: Record<string, Mirror>, remember = true) => {
+    setHistory(h => remember ? [...h.slice(-29), mirrors] : h.slice(0, -1));
+    setMirrors(m); rec.current.changes = (rec.current.changes as number) + 1; setActed(true); setShown(null); setFb(""); };
 
   const shine = () => {
     const r = rec.current; r.shines = (r.shines as number) + 1; r.checks++; setActed(true);
@@ -48,7 +52,7 @@ function Village({ run, pi, count, onNext }: { run: LabRun; pi: number; count: n
       const msg = t.all
         ? (pz.lamps.length > 1 ? "Every hut has light!" : "The hut has light!") + (r.shines === 1 ? W(" You got it on your first try.", " First try.") : W(" You kept going until it worked.", " You tested and adjusted until it worked."))
         : `The light reached ${t.lit.size} of ${pz.lamps.length} hut${pz.lamps.length > 1 ? "s" : ""}. ${t.stop === "rock" ? "It hit a rock" : "It left the village"} at ${where(end[0], end[1])}. ${W("Move a mirror and try again.", "Adjust a mirror and shine again.")}`;
-      setDone(t.all); setFb(msg); run.say(msg);
+      setDone(t.all); setFb(msg); run.feedback(msg);
     });
   };
 
@@ -84,10 +88,12 @@ function Village({ run, pi, count, onNext }: { run: LabRun; pi: number; count: n
         {pz.rocks.length ? ` Rocks are at ${pz.rocks.map(l => where(l[0], l[1])).join("; ")}.` : ""} {placed} mirror{placed === 1 ? "" : "s"} placed.</p>
       <Think run={run} acted={acted} />
       {hints.box}
-      <Feedback text={fb} done={done} />
+      <Feedback run={run} text={fb} done={done} />
       {done ? <div className="row"><button className="btn primary" autoFocus onClick={() => onNext(rec.current)}>{pi + 1 < count ? "Next village" : "Finish"}</button></div>
-        : <LabRow main={{ id: "ltShine", label: <><Icon e="☀️" /><span>Shine the light</span></>, onClick: shine, disabled: busy }} hints={hints}
-            extra={placed ? <button className="btn" disabled={busy} onClick={() => change({})}>Take all the mirrors away</button> : null}
+        : <LabRow main={{ id: "ltShine", label: <><SymbolIcon name="sun" /><span>Shine the light</span></>, onClick: shine, disabled: busy }} hints={hints}
+            extra={<>
+              {history.length > 0 && <button className="btn" disabled={busy} onClick={() => change(history[history.length - 1]!, false)}>Undo mirror change</button>}
+              {placed ? <button className="btn" disabled={busy} onClick={() => change({})}>Take all the mirrors away</button> : null}</>}
             onSkip={() => { rec.current.movedOn = true; onNext(rec.current); }} />}
     </section>
   );

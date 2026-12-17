@@ -39,38 +39,42 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "What is the next number? 5, 10, 15, 20, …",
-     "answer": "25",
-     "options": [
+     "type": "order",
+     "q": "Continue 5, 10, 15. Order the next four terms.",
+     "items": [
+      "20",
       "25",
       "30",
-      "21",
-      "24"
+      "35"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Look at how much the numbers grow each time.",
-      "Work out 10 − 5 and 15 − 10.",
-      "The pattern adds 5 each time. What is 20 + 5?"
+      "Find the difference between neighbours."
      ],
-     "explain": "The rule is add 5, so 20 + 5 = 25."
+     "explain": "Adding five each time takes you from 15 to 35 in four steps."
     },
     {
-     "type": "mcq",
-     "q": "What is the rule? 100, 90, 80, 70",
-     "options": [
-      "Subtract 10",
-      "Add 10",
+     "type": "sort",
+     "q": "Match each pattern to its rule.",
+     "items": [
+      "100 → 90 → 80",
+      "20 → 40 → 60",
+      "80 → 60 → 40"
+     ],
+     "bins": [
       "Subtract 20",
-      "Divide by 10"
+      "Subtract 10",
+      "Add 20"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Are the numbers getting bigger or smaller?",
-      "Work out 100 − 90.",
-      "The numbers get 10 smaller each time."
+      "Check both the direction and size of each step."
      ],
-     "explain": "Each number is 10 less than the one before, so the rule is subtract 10."
+     "explain": "The first pattern falls by ten, the second rises by twenty and the third falls by twenty."
     },
     {
      "type": "num",
@@ -109,21 +113,19 @@
      "explain": "Working backwards, 75 − 25 = 50. Check: 50 + 25 = 75."
     },
     {
-     "type": "num",
-     "q": "What number is missing? 3, 6, 12, __, 48",
-     "answer": "24",
-     "options": [
+     "type": "order",
+     "q": "Start at 3 and double each time. Order the next four terms.",
+     "items": [
+      "6",
+      "12",
       "24",
-      "18",
-      "20",
-      "36"
+      "48"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "The numbers grow faster each time. Is the pattern adding or multiplying?",
-      "6 is 3 × 2, and 12 is 6 × 2.",
-      "Multiply 12 by 2."
+      "Add each number to itself."
      ],
-     "explain": "The rule is multiply by 2: 12 × 2 = 24, and 24 × 2 = 48."
+     "explain": "Each term is twice the previous one. Doubling 24 gives 48."
     },
     {
      "type": "mcq",
@@ -195,21 +197,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who warned the animals about the flood?",
-     "options": [
-      "Grandmother Tortoise",
-      "Mouse",
+     "type": "sort",
+     "q": "Match the actions to the characters.",
+     "items": [
+      "Warned the animals",
+      "Raced a shadow",
+      "Ignored the warning"
+     ],
+     "bins": [
       "Hare",
-      "The birds"
+      "Grandmother Tortoise"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Look near the start of the story.",
-      "Find who \"called all the animals together\".",
-      "It was the oldest, slowest animal."
+      "Read the start of the tale again."
      ],
-     "explain": "Grandmother Tortoise warned them that the river would flood."
+     "explain": "Grandmother Tortoise warned the animals while Hare was busy racing his shadow."
     },
     {
      "type": "mcq",
@@ -310,21 +317,28 @@
      "explain": "river, ears and rocks are nouns. short, cold and wise are adjectives."
     },
     {
-     "type": "mcq",
-     "q": "Which word is a proper noun in this story?",
-     "options": [
-      "Tortoise",
+     "type": "sort",
+     "q": "Sort names and common nouns from the tale.",
+     "items": [
+      "Hare",
       "river",
       "rocks",
-      "wind"
+      "Grandmother Tortoise"
      ],
-     "answer": 0,
+     "bins": [
+      "Common noun",
+      "Character name"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "A proper noun names a particular character.",
-      "It starts with a capital letter in the story.",
-      "Look for a character's name."
+      "Which words name particular characters?"
      ],
-     "explain": "\"Tortoise\" is used as a character's name, so it is a proper noun with a capital letter."
+     "explain": "The characters have capitalised names. River and rocks are common nouns."
     }
    ],
    "reflect": {
@@ -408,21 +422,18 @@
      "explain": "Dogs, trees and mushrooms are living. Rocks, clouds and bicycles are non-living."
     },
     {
-     "type": "mcq",
-     "q": "A plant on a windowsill bends towards the light. Which life process is this?",
-     "options": [
-      "Sensing and responding",
-      "Excreting",
-      "Reproducing",
-      "Breathing"
+     "type": "order",
+     "q": "Order the stages of a seedling growing towards a window.",
+     "items": [
+      "A shoot emerges",
+      "Light reaches one side",
+      "The shoot bends towards the light"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The plant notices something around it.",
-      "Then it reacts.",
-      "Noticing and reacting is called ..."
+      "Find the first sign of growth."
      ],
-     "explain": "The plant senses the light and responds by bending towards it."
+     "explain": "Once the shoot emerges it can respond to light from the window."
     },
     {
      "type": "mcq",
@@ -459,21 +470,28 @@
      "explain": "A seed is living. It is resting until it gets water and warmth, then it grows."
     },
     {
-     "type": "mcq",
-     "q": "Musa puts one plant in a dark cupboard and one in the sun. Both get the same water. What do you predict?",
-     "options": [
-      "The plant in the sun grows better",
-      "Both grow the same",
-      "The plant in the cupboard grows better",
-      "Neither plant changes"
+     "type": "sort",
+     "q": "Test how light affects growth. Sort the parts of a fair test.",
+     "items": [
+      "Amount of water",
+      "Hours of light",
+      "Type of plant",
+      "Pot size"
      ],
-     "answer": 0,
+     "bins": [
+      "Change",
+      "Keep the same"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "What do plants need to grow?",
-      "The only difference is light.",
-      "Which plant has everything it needs?"
+      "Change just the factor you are testing."
      ],
-     "explain": "Plants need light to grow well, so the plant in the sun will grow better. The plant in the dark will turn pale and weak."
+     "explain": "Vary the light while keeping water, plant type and pot size alike."
     },
     {
      "type": "mcq",
@@ -574,38 +592,42 @@
      "explain": "Drawing, building and singing are things people do well. Kind, honest and patient are good qualities."
     },
     {
-     "type": "mcq",
-     "q": "Zizi is good at drawing but finds spelling hard. What is a good way for her to use her strength?",
-     "options": [
-      "Draw pictures to help her remember words",
-      "Stop doing spelling",
-      "Only draw all day",
-      "Copy a friend's spelling"
+     "type": "sort",
+     "q": "Match each strength to a way of learning spelling.",
+     "items": [
+      "Drawing",
+      "Singing",
+      "Building"
      ],
-     "answer": 0,
+     "bins": [
+      "Make letters from blocks",
+      "Sketch word clues",
+      "Chant the letters"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Her strength can help with the hard thing.",
-      "Pictures can help us remember.",
-      "Which answer uses drawing to help with spelling?"
+      "Which activity uses a tune?"
      ],
-     "explain": "Zizi uses her drawing to help her remember spelling words."
+     "explain": "Pictures, songs and models can all help someone practise spelling."
     },
     {
-     "type": "mcq",
-     "q": "Thabo's team lost a soccer match. What could help him learn from it?",
-     "options": [
-      "Think about what to practise next time",
-      "Never play again",
-      "Blame the referee",
-      "Shout at his team"
+     "type": "order",
+     "q": "Put a team’s practice plan in order after a match.",
+     "items": [
+      "Watch the replay",
+      "Choose a skill from the replay",
+      "Practise that skill",
+      "Check progress in the next match"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "A less successful experience can still teach us something.",
-      "What can Thabo do to improve?",
-      "Which answer looks forward to next time?"
+      "What informs the choice of skill?"
      ],
-     "explain": "Thinking about what to practise turns a loss into learning."
+     "explain": "The team uses the replay to plan practice and then checks progress."
     },
     {
      "type": "mcq",
@@ -706,38 +728,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the value of the 7 in 4 735?",
-     "options": [
-      "700",
-      "7",
-      "70",
-      "7 000"
+     "type": "sort",
+     "q": "Match each number to the value of its 6.",
+     "items": [
+      "6 052",
+      "2 650",
+      "5 062"
      ],
-     "answer": 0,
+     "bins": [
+      "60",
+      "6 000",
+      "600"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Find the place the 7 is in.",
-      "Count from the right: units, tens, hundreds, thousands.",
-      "The 7 is in the hundreds place."
+      "Count places from the right."
      ],
-     "explain": "The 7 is in the hundreds place, so it is worth 700."
+     "explain": "The 6 is worth six thousands, six hundreds or six tens depending on its place."
     },
     {
-     "type": "mcq",
-     "q": "Which shows 6 052 in expanded notation?",
-     "options": [
+     "type": "sort",
+     "q": "Match each expanded number to its numeral.",
+     "items": [
       "6 000 + 50 + 2",
       "6 000 + 500 + 2",
-      "600 + 50 + 2",
-      "6 000 + 5 + 2"
+      "6 000 + 500 + 20"
      ],
-     "answer": 0,
+     "bins": [
+      "6 502",
+      "6 520",
+      "6 052"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Break the number into thousands, hundreds, tens and units.",
-      "There are 0 hundreds.",
-      "6 thousands, 5 tens and 2 units."
+      "Use zero for a missing place."
      ],
-     "explain": "6 052 = 6 000 + 50 + 2. There are no hundreds."
+     "explain": "The missing places are hundreds in 6 052, tens in 6 502 and ones in 6 520."
     },
     {
      "type": "num",
@@ -871,20 +905,19 @@
      "explain": "3 out of 8 equal parts are shaded: 3/8."
     },
     {
-     "type": "mcq",
-     "q": "Which is bigger: 1/3 or 1/7?",
-     "options": [
+     "type": "order",
+     "q": "Order these shares of one loaf from smallest to largest.",
+     "items": [
+      "1/8",
+      "1/5",
       "1/3",
-      "1/7"
+      "1/2"
      ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Both have 1 part.",
-      "Which whole is cut into fewer pieces?",
-      "Fewer pieces means bigger pieces."
+      "Imagine cutting identical loaves into different numbers of equal slices."
      ],
-     "explain": "A third is bigger than a seventh."
+     "explain": "More equal slices make each single slice smaller."
     },
     {
      "type": "mcq",
@@ -937,21 +970,28 @@
      "explain": "8 − 5 = 3 slices are left: 3/8 of the loaf."
     },
     {
-     "type": "mcq",
-     "q": "2/6 + 3/6 = ?",
-     "options": [
-      "5/6",
-      "5/12",
-      "1/6",
-      "6/6"
+     "type": "sort",
+     "q": "Group the sums by their total.",
+     "items": [
+      "2/6 + 3/6",
+      "1/6 + 2/6",
+      "4/6 + 1/6",
+      "2/6 + 1/6"
      ],
-     "answer": 0,
+     "bins": [
+      "3/6",
+      "5/6"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "The denominators are the same.",
-      "Add the numerators.",
-      "2 + 3 = 5."
+      "Add the top numbers and keep the sixths."
      ],
-     "explain": "2/6 + 3/6 = 5/6."
+     "explain": "Two and three sixths make five sixths. One and two sixths make three sixths."
     }
    ],
    "reflect": {
@@ -1001,38 +1041,52 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word rhymes with \"fall\"?",
-     "options": [
-      "wall",
-      "roof",
+     "type": "sort",
+     "q": "Group words by their ending sound.",
+     "items": [
+      "fall",
       "rain",
-      "tin"
+      "wall",
+      "train"
      ],
-     "answer": 0,
+     "bins": [
+      "Rhymes with lane",
+      "Rhymes with tall"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Look at the end of line 2.",
-      "Rhyming words end with the same sound.",
-      "f-all, w-all."
+      "Read each word aloud."
      ],
-     "explain": "\"Fall\" and \"wall\" rhyme."
+     "explain": "Fall and wall rhyme. Rain and train form the other pair."
     },
     {
-     "type": "mcq",
-     "q": "Which of these is a sound word?",
-     "options": [
+     "type": "sort",
+     "q": "Sort the words by what they help you imagine.",
+     "items": [
       "patters",
-      "garden",
-      "silver",
-      "morning"
+      "sparkles",
+      "glitters",
+      "splashes loudly"
      ],
-     "answer": 0,
+     "bins": [
+      "Sound",
+      "Light"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "A sound word sounds like the noise it describes.",
-      "Which word sounds like rain hitting something?",
-      "Say each one aloud."
+      "Which words could describe something you hear?"
      ],
-     "explain": "\"Patters\" sounds like light rain landing."
+     "explain": "Patters and splashes loudly suggest sounds. Sparkles and glitters describe light."
     },
     {
      "type": "mcq",
@@ -1197,21 +1251,19 @@
      "explain": "fold, pour and check are command verbs. first, next and finally are sequence words."
     },
     {
-     "type": "mcq",
-     "q": "Why are the steps numbered?",
-     "options": [
-      "So you do them in the right order",
-      "To make the text longer",
-      "Because numbers look nice",
-      "To count the beans"
+     "type": "order",
+     "q": "Put the signposts for a set of instructions in order.",
+     "items": [
+      "First",
+      "Second",
+      "Third",
+      "Finally"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Does the order matter here?",
-      "Could you water the beans before putting them in?",
-      "Numbers show the order."
+      "Find the word that closes the instructions."
      ],
-     "explain": "The numbers help you do the steps in the right order."
+     "explain": "Sequence words show when to do each step."
     },
     {
      "type": "mcq",
@@ -1308,38 +1360,41 @@
      "explain": "Dolphins and fish live in the ocean, gemsbok and meerkats in the desert, frogs and ducks in wetlands."
     },
     {
-     "type": "mcq",
-     "q": "Which of these does a habitat NOT need to give an animal?",
-     "options": [
-      "A television",
+     "type": "sort",
+     "q": "Match the examples to the needs they meet.",
+     "items": [
+      "A burrow to hide in",
+      "A pool to drink from",
+      "Grass to eat"
+     ],
+     "bins": [
       "Food",
       "Shelter",
       "Water"
      ],
-     "answer": 0,
-     "hints": [
-      "Think about what animals need to survive.",
-      "Food, water, shelter and space.",
-      "Which one is a human object?"
+     "answer": [
+      1,
+      2,
+      0
      ],
-     "explain": "Animals need food, water, shelter and space. They do not need a television."
+     "hints": [
+      "Think about the purpose of each resource."
+     ],
+     "explain": "The burrow gives shelter, the pool supplies water and grass provides food."
     },
     {
-     "type": "mcq",
-     "q": "A wetland is drained to build houses. What will happen to the frogs?",
-     "options": [
-      "They lose their habitat and may die or move",
-      "They will live in the houses",
-      "Nothing will change",
-      "They will learn to swim in the sea"
+     "type": "order",
+     "q": "Follow what happens when a wetland is drained.",
+     "items": [
+      "Water is removed",
+      "The pools dry up",
+      "Frogs lose their watery habitat"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "What do frogs need water for?",
-      "Where will they lay their eggs?",
-      "Without water, the habitat is gone."
+      "Begin with the change people make."
      ],
-     "explain": "The frogs lose the water they need, so they must move or they may die."
+     "explain": "Removing water changes the habitat that frogs depend on."
     },
     {
      "type": "mcq",
@@ -1487,21 +1542,18 @@
      "explain": "Air is a gas. It spreads out to fill the balloon."
     },
     {
-     "type": "mcq",
-     "q": "An ice block is left in the sun. What happens?",
-     "options": [
-      "It melts into water",
-      "It turns into stone",
-      "It gets bigger",
-      "It stays the same"
+     "type": "order",
+     "q": "Follow an ice block as it warms and melts completely.",
+     "items": [
+      "Solid ice",
+      "Ice and liquid water",
+      "Only liquid water"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The sun heats the ice.",
-      "Heating a solid can change its state.",
-      "Ice becomes a liquid."
+      "What remains when some ice has melted?"
      ],
-     "explain": "Heat from the sun melts the solid ice into liquid water."
+     "explain": "While ice melts, solid and liquid are both present."
     },
     {
      "type": "order",
@@ -1592,21 +1644,28 @@
      "explain": "Washing hands and drinking clean water care for the body. Too little sleep and pills from a stranger do not."
     },
     {
-     "type": "mcq",
-     "q": "A friend wants a hug, but Nomsa does not want one today. What is true?",
-     "options": [
-      "It is okay for Nomsa to say no",
-      "Nomsa must always hug friends",
-      "Nomsa should be punished",
-      "Nomsa should keep it a secret"
+     "type": "sort",
+     "q": "Sort responses to a friend saying no to a hug.",
+     "items": [
+      "Offer a wave",
+      "Keep insisting",
+      "Ask again and again",
+      "Give them space"
      ],
-     "answer": 0,
+     "bins": [
+      "Respects the answer",
+      "Pressures the friend"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Who does Nomsa's body belong to?",
-      "Respect works both ways.",
-      "She can say no kindly, like \"Can we high-five instead?\""
+      "Which responses accept the first answer?"
      ],
-     "explain": "Nomsa's body belongs to her, so she can say no. A good friend will respect that."
+     "explain": "A wave or some space respects the friend’s choice."
     },
     {
      "type": "mcq",
@@ -1626,21 +1685,19 @@
      "explain": "There should be no secrets about touching. The child should tell a trusted grown-up."
     },
     {
-     "type": "mcq",
-     "q": "How can you show respect for someone else's body?",
-     "options": [
-      "Ask before you hug, and stop if they say no",
-      "Push them when you are cross",
-      "Tease them about how they look",
-      "Grab their things"
+     "type": "order",
+     "q": "Build a respectful reply. Start with Thank you.",
+     "items": [
+      "Thank you",
+      "for telling me.",
+      "I will",
+      "give you space."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Respect means caring how others feel.",
-      "Asking first shows respect.",
-      "Stopping when someone says no shows respect."
+      "Finish the thanks before saying what you will do."
      ],
-     "explain": "Asking first and stopping when someone says no shows respect."
+     "explain": "The reply acknowledges the choice and respects it."
     },
     {
      "type": "mcq",
@@ -1706,21 +1763,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is an \"I statement\"?",
-     "options": [
-      "\"I feel sad when you take my pencil.\"",
-      "\"You always take my things!\"",
-      "\"Give it back now!\"",
-      "\"You're mean.\""
+     "type": "order",
+     "q": "Build an I statement. Start with the feeling and end with a request.",
+     "items": [
+      "I feel upset",
+      "when I am interrupted.",
+      "Please let me",
+      "finish speaking."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "An I statement starts with \"I feel…\".",
-      "It talks about your feeling, not blaming.",
-      "Which one sounds calm?"
+      "Which words describe how you feel?"
      ],
-     "explain": "\"I feel sad when…\" explains your feeling without blaming."
+     "explain": "The speaker names a feeling, explains what happened and makes a request."
     },
     {
      "type": "order",
@@ -1856,38 +1911,42 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A rectangle is 5 m by 2 m. What is its perimeter in m?",
-     "answer": "14",
-     "options": [
-      "14",
-      "10",
-      "7",
-      "20"
+     "type": "order",
+     "q": "Order the rectangles by perimeter, shortest first. All sides are in metres.",
+     "items": [
+      "2 by 3",
+      "2 by 5",
+      "3 by 5",
+      "4 by 6"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "5 + 2 = 7.",
-      "Double it.",
-      "14."
+      "Add the length and width and double the result."
      ],
-     "explain": "2 × (5 + 2) = 14 m."
+     "explain": "The perimeters are 10, 14, 16 and 20 metres."
     },
     {
-     "type": "num",
-     "q": "A square has sides of 6 cm. What is its perimeter in cm?",
-     "answer": "24",
-     "options": [
-      "24",
-      "36",
-      "12",
-      "6"
+     "type": "sort",
+     "q": "Match each square to its perimeter.",
+     "items": [
+      "Side 6 cm",
+      "Side 4 cm",
+      "Side 5 cm"
+     ],
+     "bins": [
+      "20 cm",
+      "24 cm",
+      "16 cm"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "A square has 4 equal sides.",
-      "4 × 6.",
-      "24."
+      "A square has four equal sides."
      ],
-     "explain": "4 × 6 = 24 cm."
+     "explain": "Multiply each side by four to get 24 cm, 16 cm and 20 cm respectively."
     },
     {
      "type": "mcq",
@@ -1959,21 +2018,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "'The sky growls like a hungry lion' is a…",
-     "options": [
-      "simile",
-      "fact",
-      "question",
-      "list"
+     "type": "sort",
+     "q": "Sort the lines by how they describe a storm.",
+     "items": [
+      "The sky growls like a lion",
+      "The rain falls",
+      "The wind blows",
+      "Clouds drift like ships"
      ],
-     "answer": 0,
+     "bins": [
+      "Literal description",
+      "Simile"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It uses 'like'.",
-      "It compares two things.",
-      "Simile."
+      "Look for a comparison using like."
      ],
-     "explain": "It compares using 'like', so it's a simile."
+     "explain": "The lion and ship comparisons are similes. The other lines describe events directly."
     },
     {
      "type": "mcq",
@@ -1993,21 +2059,28 @@
      "explain": "Repeating 'drums' echoes the steady sound of rain."
     },
     {
-     "type": "mcq",
-     "q": "What mood does the poem create?",
-     "options": [
-      "Wild and dramatic",
-      "Calm and sleepy",
-      "Silly and funny",
-      "Sad and lonely"
+     "type": "sort",
+     "q": "Group the words by the mood they suggest.",
+     "items": [
+      "thunders",
+      "whispers",
+      "roars",
+      "murmurs"
      ],
-     "answer": 0,
+     "bins": [
+      "Gentle",
+      "Dramatic"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Growling, drumming, cracking.",
-      "Strong, loud words.",
-      "Dramatic."
+      "Imagine the volume of each sound."
      ],
-     "explain": "The loud, strong images create a wild, dramatic mood."
+     "explain": "Thunder and roaring suggest drama. Whispers and murmurs sound gentle."
     }
    ],
    "reflect": {
@@ -2062,38 +2135,40 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does the skull protect?",
-     "options": [
-      "The brain",
-      "The heart",
-      "The stomach",
-      "The lungs"
+     "type": "sort",
+     "q": "Match each body part to the bones that protect it.",
+     "items": [
+      "Brain",
+      "Lungs",
+      "Heart"
      ],
-     "answer": 0,
+     "bins": [
+      "Rib cage",
+      "Skull"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "It's in your head.",
-      "You think with it.",
-      "The brain."
+      "Which organ is in the head?"
      ],
-     "explain": "The skull protects the brain."
+     "explain": "The skull protects the brain. The rib cage protects the heart and lungs."
     },
     {
-     "type": "mcq",
-     "q": "Muscles move bones by…",
-     "options": [
-      "pulling",
-      "pushing",
-      "spinning",
-      "melting"
+     "type": "order",
+     "q": "Order the events as a muscle moves a bone.",
+     "items": [
+      "The muscle contracts",
+      "It pulls on the bone",
+      "The bone moves at the joint"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "They contract and get shorter.",
-      "They can't push.",
-      "Pulling."
+      "What produces the pull?"
      ],
-     "explain": "Muscles can only pull."
+     "explain": "A contracting muscle pulls a bone and moves it at a joint."
     },
     {
      "type": "mcq",
@@ -2165,21 +2240,27 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "4 rows of 5 chairs. How many chairs?",
-     "answer": "20",
-     "options": [
-      "20",
-      "9",
-      "45",
-      "25"
+     "type": "sort",
+     "q": "Match each array to its total number of dots.",
+     "items": [
+      "4 rows of 5",
+      "3 rows of 7",
+      "6 rows of 4"
+     ],
+     "bins": [
+      "21",
+      "24",
+      "20"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "4 × 5.",
-      "Count in fives four times.",
-      "20."
+      "Multiply rows by dots per row."
      ],
-     "explain": "4 × 5 = 20."
+     "explain": "Four fives make 20, three sevens make 21 and six fours make 24."
     },
     {
      "type": "num",
@@ -2199,21 +2280,28 @@
      "explain": "7 × 3 = 21."
     },
     {
-     "type": "mcq",
-     "q": "Which is the same as 6 × 8?",
-     "options": [
-      "8 × 6",
-      "6 + 8",
-      "68",
-      "6 × 6"
+     "type": "sort",
+     "q": "Group arrays that contain the same number of dots.",
+     "items": [
+      "6 × 4",
+      "3 × 6",
+      "4 × 6",
+      "6 × 3"
      ],
-     "answer": 0,
+     "bins": [
+      "18",
+      "24"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Turn the array around.",
-      "Same answer.",
-      "8 × 6."
+      "Imagine turning the array sideways."
      ],
-     "explain": "Multiplication works in any order."
+     "explain": "Swapping the rows and columns keeps the total unchanged."
     },
     {
      "type": "num",
@@ -2285,21 +2373,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a command verb?",
-     "options": [
-      "Mix",
-      "Happy",
-      "Kitchen",
-      "Slowly"
+     "type": "sort",
+     "q": "Sort words from a recipe by their job.",
+     "items": [
+      "Pour",
+      "Water in the jug",
+      "Stir",
+      "Flour in the bowl"
      ],
-     "answer": 0,
+     "bins": [
+      "Ingredient",
+      "Command"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "It tells you to do something.",
-      "An action.",
-      "Mix."
+      "Which words tell you to act?"
      ],
-     "explain": "'Mix' tells the reader what to do."
+     "explain": "Pour and stir give commands. Water and flour are ingredients."
     },
     {
      "type": "mcq",
@@ -2446,21 +2541,18 @@
      "explain": "Air is a gas."
     },
     {
-     "type": "mcq",
-     "q": "What happens to ice when it is heated?",
-     "options": [
-      "It melts",
-      "It freezes",
-      "It becomes a stone",
-      "Nothing"
+     "type": "order",
+     "q": "Follow water as it warms from ice to vapour.",
+     "items": [
+      "Solid ice",
+      "Liquid water",
+      "Water vapour"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Think of a hot day.",
-      "It turns into water.",
-      "Melts."
+      "Melting comes before evaporation."
      ],
-     "explain": "Heat melts ice into water."
+     "explain": "Ice melts into water. Water can then evaporate."
     },
     {
      "type": "sort",
@@ -2540,21 +2632,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which two primary colours make green?",
-     "options": [
-      "Yellow and blue",
-      "Red and blue",
+     "type": "sort",
+     "q": "Match each pair of paints to the colour it makes.",
+     "items": [
       "Red and yellow",
-      "Green and white"
+      "Blue and yellow",
+      "Red and blue"
      ],
-     "answer": 0,
+     "bins": [
+      "Green",
+      "Purple",
+      "Orange"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Think of grass and sky.",
-      "One is the sun's colour.",
-      "Yellow and blue."
+      "Think about mixing yellow into blue paint."
      ],
-     "explain": "Yellow and blue make green."
+     "explain": "Red and yellow make orange, blue and yellow make green, and red and blue make purple."
     },
     {
      "type": "sort",
@@ -2651,38 +2749,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A tin of beans is a…",
-     "options": [
-      "cylinder",
-      "cone",
-      "sphere",
-      "pyramid"
+     "type": "sort",
+     "q": "Match everyday objects to their shapes.",
+     "items": [
+      "Tin of beans",
+      "Football",
+      "Ordinary die"
      ],
-     "answer": 0,
+     "bins": [
+      "Cube",
+      "Cylinder",
+      "Sphere"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Flat circles at both ends.",
-      "A curved side.",
-      "Cylinder."
+      "Compare curved surfaces and flat faces."
      ],
-     "explain": "A tin is a cylinder."
+     "explain": "A tin is cylindrical, a ball is spherical and a die is a cube."
     },
     {
-     "type": "num",
-     "q": "How many faces does a cube have?",
-     "answer": "6",
-     "options": [
-      "6",
-      "4",
-      "8",
-      "12"
+     "type": "order",
+     "q": "Order these solids by number of flat faces, fewest first.",
+     "items": [
+      "Sphere",
+      "Cylinder",
+      "Square pyramid",
+      "Cube"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Like a dice.",
-      "Count all the sides.",
-      "6."
+      "Count only the flat surfaces."
      ],
-     "explain": "A cube has 6 faces."
+     "explain": "The numbers of flat faces are zero, two, five and six."
     },
     {
      "type": "mcq",
@@ -2753,38 +2855,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Sipho and I went home. ___ were tired.",
-     "options": [
+     "type": "sort",
+     "q": "Match each subject to its pronoun.",
+     "items": [
+      "Sipho and I",
+      "The books",
+      "The ball"
+     ],
+     "bins": [
+      "It",
       "We",
-      "They",
-      "He",
-      "Us"
+      "They"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Sipho and I.",
-      "Includes me.",
-      "We."
+      "Which group includes the speaker?"
      ],
-     "explain": "Sipho and I = we."
+     "explain": "We includes the speaker. They replaces the books and it replaces the ball."
     },
     {
-     "type": "mcq",
-     "q": "Give the book to Lerato. Give it to ___.",
-     "options": [
+     "type": "sort",
+     "q": "Replace the words after “to” with a pronoun.",
+     "items": [
+      "Give it to me and my team",
+      "Give it to the girls",
+      "Give it to my sister"
+     ],
+     "bins": [
       "her",
-      "she",
-      "him",
-      "they"
+      "us",
+      "them"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Lerato is a girl.",
-      "After 'to', use her.",
-      "Her."
+      "Use an object pronoun after to."
      ],
-     "explain": "'Her' replaces Lerato after 'to'."
+     "explain": "The object pronouns are us for my team and me, them for the girls and her for Lerato."
     },
     {
      "type": "mcq",
@@ -2855,21 +2969,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a benefit of exercise?",
-     "options": [
-      "A stronger heart",
-      "Worse sleep",
-      "Weaker muscles",
-      "Less energy"
+     "type": "sort",
+     "q": "Sort the activities by the kind of movement.",
+     "items": [
+      "Skipping",
+      "Reading while seated",
+      "Running",
+      "Sitting to draw"
      ],
-     "answer": 0,
+     "bins": [
+      "Active movement",
+      "Seated activity"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "It's good for your body.",
-      "Your heart is a muscle.",
-      "A stronger heart."
+      "Which activities get your whole body moving?"
      ],
-     "explain": "Exercise makes your heart stronger."
+     "explain": "Skipping and running involve the whole body. The other examples are seated."
     },
     {
      "type": "order",
@@ -3058,21 +3179,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is 4 p.m. in 24-hour time?",
-     "options": [
-      "16:00",
-      "04:00",
+     "type": "sort",
+     "q": "Match each afternoon or evening time to the 24-hour clock.",
+     "items": [
+      "4 p.m.",
+      "7 p.m.",
+      "2 p.m."
+     ],
+     "bins": [
       "14:00",
-      "40:00"
+      "16:00",
+      "19:00"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Add 12 to afternoon hours.",
-      "4 + 12.",
-      "16:00."
+      "Add twelve to an afternoon hour after noon."
      ],
-     "explain": "4 p.m. is 16:00."
+     "explain": "Four becomes 16, seven becomes 19 and two becomes 14."
     },
     {
      "type": "mcq",
@@ -3109,21 +3236,19 @@
      "explain": "3 × 7 = 21 days."
     },
     {
-     "type": "mcq",
-     "q": "What is 19:30 in 12-hour time?",
-     "options": [
-      "7:30 p.m.",
-      "9:30 p.m.",
+     "type": "order",
+     "q": "Put these times on the same day in order, earliest first.",
+     "items": [
       "7:30 a.m.",
-      "1:30 p.m."
+      "12 noon",
+      "16:00",
+      "7:30 p.m."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Subtract 12 from 19.",
-      "19 − 12 = 7.",
-      "It is evening."
+      "Convert both half past seven times to 24-hour time."
      ],
-     "explain": "19:30 is 7:30 p.m."
+     "explain": "07:30 comes before noon. 16:00 comes before 19:30."
     }
    ],
    "reflect": {
@@ -3322,21 +3447,27 @@
      "explain": "The key explains what each symbol on the map stands for."
     },
     {
-     "type": "mcq",
-     "q": "A shop is in column A, row 4. What is its grid reference?",
-     "options": [
+     "type": "sort",
+     "q": "Match each position to its grid reference.",
+     "items": [
+      "Column A row 4",
+      "Column D row 1",
+      "Column B row 3"
+     ],
+     "bins": [
+      "B3",
       "A4",
-      "4A",
-      "A",
-      "4"
+      "D1"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Letter first.",
-      "Then the number.",
-      "A4."
+      "Write the column letter before the row number."
      ],
-     "explain": "Write the letter first and then the number: A4."
+     "explain": "The references are A4, D1 and B3."
     },
     {
      "type": "mcq",
@@ -3451,38 +3582,50 @@
      "explain": "One of 8 equal parts is 1/8."
     },
     {
-     "type": "num",
-     "q": "What is 1/4 of 16?",
-     "answer": "4",
-     "options": [
+     "type": "sort",
+     "q": "Match each set of counters to half the set.",
+     "items": [
+      "8 counters",
+      "12 counters",
+      "10 counters"
+     ],
+     "bins": [
+      "5",
       "4",
-      "12",
-      "8",
-      "64"
+      "6"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Divide by 4.",
-      "16 ÷ 4.",
-      "4."
+      "Share each set equally between two people."
      ],
-     "explain": "16 ÷ 4 = 4."
+     "explain": "The equal shares are four, six and five counters."
     },
     {
-     "type": "num",
-     "q": "What is 3/4 of 12?",
-     "answer": "9",
-     "options": [
-      "9",
-      "3",
-      "4",
-      "16"
+     "type": "sort",
+     "q": "Match each total to three quarters of it.",
+     "items": [
+      "12 counters",
+      "8 counters",
+      "16 counters"
+     ],
+     "bins": [
+      "6",
+      "12",
+      "9"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "1/4 of 12 = 3.",
-      "Three of those.",
-      "3 × 3."
+      "Find one quarter first. Then triple it."
      ],
-     "explain": "3 × 3 = 9."
+     "explain": "Three quarters of 12 is 9, of 8 is 6 and of 16 is 12."
     },
     {
      "type": "mcq",
@@ -3553,21 +3696,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is the best slogan?",
-     "options": [
-      "Bin it, don't drop it!",
-      "Litter exists in many places around the school grounds.",
-      "Hello.",
-      "Rubbish."
+     "type": "sort",
+     "q": "Sort the poster lines by purpose.",
+     "items": [
+      "Join our club!",
+      "We meet on Tuesdays.",
+      "Sign up today!",
+      "The room has six tables."
      ],
-     "answer": 0,
+     "bins": [
+      "Gives information",
+      "Calls for action"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Short and catchy.",
-      "Tells you what to do.",
-      "The first."
+      "Look for a verb asking the reader to act."
      ],
-     "explain": "It is short, catchy and tells people what to do."
+     "explain": "Join and sign up ask the reader to do something."
     },
     {
      "type": "mcq",
@@ -3604,21 +3754,19 @@
      "explain": "Pictures catch attention fast."
     },
     {
-     "type": "mcq",
-     "q": "Which reason best persuades people to save water?",
-     "options": [
-      "'Every drop we save helps our town in a drought.'",
-      "'Water is wet.'",
-      "'I like water.'",
-      "'Taps are metal.'"
+     "type": "order",
+     "q": "Build a persuasive message. Start with the request and give the reason last.",
+     "items": [
+      "Please bring",
+      "a reusable bottle",
+      "because it helps us",
+      "cut down on waste."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It explains why it matters.",
-      "A real reason.",
-      "The first."
+      "Find the word that introduces a reason."
      ],
-     "explain": "It gives a real reason that matters."
+     "explain": "The message asks for an action and explains how it helps."
     }
    ],
    "reflect": {
@@ -3673,42 +3821,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a lever?",
-     "pics": [
-      "🎢",
-      "🪜",
-      "🧱"
+     "type": "sort",
+     "q": "Match each object to the simple machine it uses.",
+     "items": [
+      "Seesaw",
+      "Loading ramp",
+      "Cart wheel and rod"
      ],
-     "options": [
-      "A see-saw",
-      "A ladder",
-      "A brick"
+     "bins": [
+      "Inclined plane",
+      "Wheel and axle",
+      "Lever"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It turns on a point.",
-      "Up and down.",
-      "See-saw."
+      "Which object turns on a fixed support in the middle?"
      ],
-     "explain": "A see-saw turns on a fulcrum."
+     "explain": "A seesaw is a lever. A ramp slopes and a cart wheel turns on an axle."
     },
     {
-     "type": "mcq",
-     "q": "What is a fulcrum?",
-     "options": [
-      "The point a lever turns on",
-      "A type of wheel",
-      "A heavy load",
-      "A ramp"
+     "type": "sort",
+     "q": "Match the parts of a seesaw to their jobs.",
+     "items": [
+      "Central support",
+      "Long board",
+      "Downward push"
      ],
-     "answer": 0,
+     "bins": [
+      "Effort",
+      "Fulcrum",
+      "Lever arm"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The middle of a see-saw.",
-      "Where it balances.",
-      "The turning point."
+      "Find the point around which the board turns."
      ],
-     "explain": "The fulcrum is the turning point of a lever."
+     "explain": "The support is the fulcrum, the board acts as the lever arm and the push supplies effort."
     },
     {
      "type": "mcq",
@@ -3796,25 +3952,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is an address?",
-     "pics": [
-      "🏠",
-      "🍎",
-      "⚽"
+     "type": "sort",
+     "q": "Match the made-up details to their labels.",
+     "items": [
+      "Milo",
+      "7 Example Road",
+      "Blue Town"
      ],
-     "options": [
-      "Where I live",
-      "My lunch",
-      "A game"
+     "bins": [
+      "Town",
+      "Name",
+      "Street address"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It is about your home.",
-      "Your street.",
-      "Where I live."
+      "Look for the road number."
      ],
-     "explain": "An address tells where you live."
+     "explain": "Milo is a name. The street address has a number and a road name. Blue Town is the town."
     },
     {
      "type": "mcq",
@@ -3890,25 +4048,18 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "2 cups of water. Which picture?",
-     "pics": [
-      "🥛🥛",
-      "🥛",
-      "🥛🥛🥛"
-     ],
-     "options": [
-      "Two cups",
+     "type": "order",
+     "q": "Put the amounts in order. Start with the least water.",
+     "items": [
+      "Half a cup",
       "One cup",
-      "Three cups"
+      "Two cups"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Count the cups.",
-      "One, two.",
-      "Two cups."
+      "Imagine pouring the same cup each time."
      ],
-     "explain": "🥛🥛 shows 2 cups."
+     "explain": "Two half cups fill one cup. Two full cups hold the most here."
     },
     {
      "type": "mcq",

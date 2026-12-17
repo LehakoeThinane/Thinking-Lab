@@ -19,11 +19,11 @@ const UNITS_G1 = [
     ],
     example: { q: "What number comes after 59?", steps: ["Count on one more from 59.", "Fifty-nine, …", "After 59 comes 60."] },
     questions: [
-      { type: "mcq", q: "What number comes after 34?", html: chainRow(["32", "33", "34", "?"]), options: ["35", "33", "44"], answer: 0, hints: ["Count on one more.", "Thirty-four, …", "Thirty-five."], explain: "35 comes after 34." },
+      { type: "order", q: "Start at 34. Put the next four numbers in order.", items: ["35", "36", "37", "38"], orderLabel: "first to last", hints: ["Count one more each time."], explain: "One step after 34 is 35. Keep counting to 38." },
       { type: "mcq", q: "What number comes before 70?", html: chainRow(["?", "70", "71"]), options: ["69", "60", "71"], answer: 0, hints: ["Before means one less.", "Count back one from 70.", "Sixty-nine."], explain: "69 comes before 70." },
       { type: "mcq", q: "Count in tens: 10, 20, 30, what comes next?", options: ["40", "31", "35"], answer: 0, hints: ["Add ten each time.", "Thirty and ten more.", "Forty."], explain: "10, 20, 30, 40." },
       { type: "mcq", q: "Count in fives: 5, 10, 15, what comes next?", options: ["20", "16", "25"], answer: 0, hints: ["Add five each time.", "Fifteen and five more.", "Twenty."], explain: "5, 10, 15, 20." },
-      { type: "mcq", q: "Count back: 18, 17, 16, what comes next?", options: ["15", "17", "19"], answer: 0, hints: ["Counting back means one less each time.", "Sixteen take away one.", "Fifteen."], explain: "18, 17, 16, 15." },
+      { type: "order", q: "Count back from 18. Put the next four numbers in order.", items: ["17", "16", "15", "14"], orderLabel: "first to last", hints: ["Start one less than 18."], explain: "Counting back takes one away each time. After 18 come 17, 16, 15 and 14." },
       { type: "order", q: "Put the numbers in order, smallest first.", items: ["19", "46", "83"], orderLabel: "smallest to biggest", hints: ["Look at the tens first.", "1 ten is less than 4 tens.", "8 tens is the biggest."], explain: "19, 46, 83." }
     ],
     reflect: { q: "What helped you count?", options: ["Saying the numbers out loud", "Counting in tens", "Looking at the number row", "Not sure"] },
@@ -41,10 +41,10 @@ const UNITS_G1 = [
     ],
     example: { q: "Thandi has 9 sweets. Her gogo gives her 5 more. How many does she have now?", steps: ["More sweets means we add.", "Start at 9 and count on 5: 10, 11, 12, 13, 14.", "Thandi has 14 sweets."] },
     questions: [
-      { type: "mcq", q: "What is 8 plus 4?", html: PICS(REP("🍎", 8) + " ➕ " + REP("🍎", 4), "8 apples and 4 apples"), options: ["12", "11", "4"], answer: 0, hints: ["Start at 8.", "Count on 4.", "9, 10, 11, 12."], explain: "8 + 4 = 12." },
+      { type: "sort", q: "Match each sum to its total.", items: ["8 + 4", "7 + 3", "9 + 1", "6 + 6"], bins: ["10", "12"], answer: [1, 0, 0, 1], hints: ["Start with the bigger number and count on."], explain: "Eight and four make twelve, just like six and six. The other pairs make ten." },
       { type: "mcq", q: "What is 15 take away 3?", options: ["12", "18", "13"], answer: 0, hints: ["Start at 15.", "Count back 3.", "14, 13, 12."], explain: "15 − 3 = 12." },
       { type: "mcq", q: "Which number makes 10 with 7?", options: ["3", "4", "17"], answer: 0, hints: ["7 and what make 10?", "Count on from 7 to 10.", "8, 9, 10 is three more."], explain: "7 + 3 = 10." },
-      { type: "num", q: "There are 11 children on the bus. 5 get off. How many are still on the bus?", answer: "6", options: ["6", "16", "5", "7"], hints: ["Getting off means fewer.", "Take away 5 from 11.", "Count back 5 from 11: 10, 9, 8, 7, 6."], explain: "11 − 5 = 6 children." },
+      { type: "order", q: "Children get off the bus. Put the story in order.", items: ["11 children ride the bus", "5 get off", "6 stay on the bus"], orderLabel: "first to last", hints: ["Find how many were riding before the stop."], explain: "Taking 5 away from 11 leaves 6 on the bus." },
       { type: "num", q: "Lebo has 10 crayons and finds 6 more. How many does she have now?", answer: "16", options: ["16", "4", "15", "17"], hints: ["Finding more means adding.", "Start at 10.", "10 and 6 make 16."], explain: "10 + 6 = 16 crayons." },
       { type: "sort", q: "Sort the sums. Which make 10 and which do not?", items: ["6 + 4", "5 + 4", "2 + 8", "3 + 6"], bins: ["Makes 10", "Not 10"], answer: [0, 1, 0, 1], hints: ["Work out each sum.", "5 + 4 = 9 and 3 + 6 = 9.", "6 + 4 and 2 + 8 make 10."], explain: "6 + 4 and 2 + 8 make 10. The others make 9." }
     ],
@@ -63,11 +63,11 @@ const UNITS_G1 = [
     ],
     example: { q: "Share 12 biscuits between 3 friends. How many does each friend get?", steps: ["Give one biscuit to each friend, again and again.", "Keep going until there are none left.", "Each friend gets 4 biscuits."] },
     questions: [
-      { type: "mcq", q: "Share 8 apples between 2 children. How many does each child get?", html: PICS(REP("🍎", 8), "8 apples"), options: ["4", "6", "2"], answer: 0, hints: ["Give one to each child at a time.", "Keep going until all are given.", "Each child gets 4."], explain: "8 shared between 2 is 4 each." },
+      { type: "order", q: "Share 8 apples fairly. Put the steps in order.", items: ["Start with 8 apples", "Give one to each child", "Keep taking turns until none are left", "Count 4 apples each"], orderLabel: "first to last", hints: ["Give both children the same number."], explain: "Four apples for each of two children makes eight in all." },
       { type: "mcq", q: "How many groups of 5 can you make with 15 marbles?", options: ["3", "5", "10"], answer: 0, hints: ["Count in fives.", "5, 10, 15.", "That is 3 groups."], explain: "15 makes 3 groups of 5." },
-      { type: "mcq", q: "What is 4 plus 4 plus 4?", options: ["12", "8", "16"], answer: 0, hints: ["Add the 4s one at a time.", "4 and 4 is 8.", "8 and 4 more is 12."], explain: "4 + 4 + 4 = 12." },
+      { type: "order", q: "Count the marbles as you add three groups of four. Start with one group.", items: ["4", "8", "12"], orderLabel: "first to last", hints: ["Add four each time."], explain: "Four and four make eight. Four more make twelve." },
       { type: "mcq", q: "Share 9 pencils between 2 children. How many are left over?", options: ["1", "0", "2"], answer: 0, hints: ["Each child gets 4.", "4 and 4 make 8.", "9 take away 8 is 1."], explain: "Each child gets 4, and 1 pencil is left over." },
-      { type: "mcq", q: "Which is a fair share?", pics: ["🍪🍪🍪 | 🍪🍪🍪", "🍪🍪🍪🍪 | 🍪🍪"], options: ["3 and 3", "4 and 2"], fixed: true, answer: 0, hints: ["Fair means the same.", "Is 4 the same as 2?", "3 and 3 are the same."], explain: "3 and 3 is fair because each child gets the same." }
+      { type: "sort", q: "Two friends share fruit. Sort the pairs of shares.", items: ["3 and 3", "4 and 2", "1 and 5", "2 and 2"], bins: ["Equal", "Unequal"], answer: [0, 1, 1, 0], hints: ["Compare the two numbers in each pair."], explain: "Equal shares give both friends the same number of pieces." }
     ],
     reflect: { q: "What helped you share?", options: ["Giving one at a time", "Counting in groups", "Drawing it", "Not sure"] },
     parent: "Your child shared things fairly, made equal groups and found what was left over.",
@@ -84,8 +84,8 @@ const UNITS_G1 = [
     ],
     example: { q: "A juice costs R6. You pay with a R10 note. How much change do you get?", steps: ["Change is what is left after you pay.", "Count on from 6 to 10: 7, 8, 9, 10.", "That is R4 change."] },
     questions: [
-      { type: "mcq", q: "Which is the biggest amount?", options: ["R5", "R2", "R1"], answer: 0, hints: ["Look at the numbers.", "5 is more than 2.", "R5 is the most."], explain: "R5 is more than R2 and R1." },
-      { type: "mcq", q: "R2 and R2 and R1. How much is that?", options: ["R5", "R4", "R3"], answer: 0, hints: ["Add the first two.", "R2 + R2 = R4.", "R4 + R1 = R5."], explain: "R2 + R2 + R1 = R5." },
+      { type: "order", q: "Put the rand amounts in order. Start with the least money.", items: ["R1", "R2", "R5", "R10"], orderLabel: "first to last", hints: ["Read the number after the R."], explain: "One rand is the least here and ten rand is the most." },
+      { type: "sort", q: "Match each group of coins to its total.", items: ["R2 + R2", "R2 + R2 + R1", "R2 + R1 + R1", "R2 + R1 + R2"], bins: ["R5", "R4"], answer: [1, 0, 1, 0], hints: ["Count the two-rand coins first. Add the ones."], explain: "Two twos make four rand. Another rand makes five." },
       { type: "mcq", q: "A pencil costs R3. You pay R5. How much change?", options: ["R2", "R8", "R3"], answer: 0, hints: ["Count on from 3 to 5.", "4, 5.", "That is 2."], explain: "R5 − R3 = R2 change." },
       { type: "num", q: "You buy an apple for R4 and a bun for R7. How much do you pay?", answer: "R11", options: ["R11", "R3", "R10", "R12"], hints: ["Add the two prices.", "Start at 7 and count on 4.", "8, 9, 10, 11."], explain: "R4 + R7 = R11." },
       { type: "sort", q: "Sort into coins and notes.", items: ["R20", "50c", "R10", "R5"], bins: ["Coin", "Note"], answer: [1, 0, 1, 0], hints: ["Notes are paper.", "R10 and R20 are notes.", "50c and R5 are coins."], explain: "50c and R5 are coins. R10 and R20 are notes." }
@@ -107,8 +107,8 @@ const UNITS_G1 = [
     example: { q: "Change the first sound of hop to t. What word do you make?", steps: ["Hop is h, o, p.", "Take away h and put t: t, o, p.", "The new word is top."] },
     questions: [
       { type: "mcq", q: "Which word is in the same family as cat?", options: ["hat", "cup", "dog"], answer: 0, hints: ["Cat ends with a t.", "Which word ends with a t?", "Hat."], explain: "Cat and hat both end with -at." },
-      { type: "mcq", q: "Which word is in the same family as pig?", pics: ["🪵", "☀️", "🎩"], options: ["big", "sun", "hat"], answer: 0, hints: ["Pig ends with i g.", "Say each word.", "Big ends with i g."], explain: "Pig and big are in the -ig family." },
-      { type: "mcq", q: "Blend the sounds s, u, n. What is the word?", pics: ["☀️", "🐶", "🧺"], options: ["sun", "son", "sat"], answer: 0, hints: ["Say the sounds slowly.", "s, u, n.", "Sun."], explain: "s-u-n makes sun." },
+      { type: "sort", q: "Sort the words by their endings.", items: ["pig", "run", "fun", "big"], bins: ["Ends in un", "Ends in ig"], answer: [1, 0, 0, 1], hints: ["Say each word and listen to the last two sounds."], explain: "Pig and big end in ig. Run and fun end in un." },
+      { type: "order", q: "Blend the sounds. Build the word sun.", items: ["s", "u", "n"], orderLabel: "first to last", hints: ["Stretch out the first sound in sun."], explain: "The sounds s, u and n blend to make sun." },
       { type: "mcq", q: "What is the first sound in mop?", options: ["m", "o", "p"], answer: 0, hints: ["Say mop slowly.", "Which sound comes first?", "m."], explain: "Mop starts with the m sound." },
       { type: "sort", q: "Sort the words into their families.", items: ["mat", "dig", "sat", "wig"], bins: ["-at family", "-ig family"], answer: [0, 1, 0, 1], hints: ["Look at how each word ends.", "Mat and sat end in a t.", "Dig and wig end in i g."], explain: "Mat and sat are -at words. Dig and wig are -ig words." }
     ],
@@ -127,8 +127,8 @@ const UNITS_G1 = [
     ],
     example: { q: "Fix this sentence: my mum cooks.", steps: ["A sentence starts with a capital letter.", "Change my to My.", "My mum cooks. It already ends with a full stop."] },
     questions: [
-      { type: "mcq", q: "Which one is a sentence?", options: ["The bird sings.", "the bird", "sings bird the"], answer: 0, hints: ["A sentence makes sense.", "It starts with a capital and ends with a full stop.", "The bird sings."], explain: "The bird sings. It makes sense, starts with a capital and ends with a full stop." },
-      { type: "mcq", q: "Which sentence is written correctly?", options: ["I like rice.", "i like rice.", "I like rice"], answer: 0, hints: ["Check the first letter.", "Check the end.", "Capital I and a full stop."], explain: "I like rice. has a capital letter and a full stop." },
+      { type: "order", q: "Build a sentence about a bird.", items: ["The", "bird", "can", "fly."], orderLabel: "first to last", hints: ["Start with the capital letter. Look for the full stop."], explain: "The bird can fly. The words tell us what the bird can do." },
+      { type: "sort", q: "Sort the lines. Look for a capital letter and a full stop.", items: ["We run.", "dogs bark.", "I jump", "She sings."], bins: ["Ready", "Needs a fix"], answer: [0, 1, 1, 0], hints: ["Check the first letter and the last mark."], explain: "“We run.” and “She sings.” both start with capitals and end with full stops." },
       { type: "mcq", q: "What goes at the end of this sentence? We go to school", options: ["A full stop", "A capital letter", "Nothing"], answer: 0, hints: ["The sentence has ended.", "What shows a sentence has ended?", "A full stop."], explain: "We go to school. It needs a full stop." },
       { type: "order", q: "Put the words in order to make a sentence.", items: ["The", "sun", "is", "hot."], orderLabel: "first word to last word", hints: ["Which word has a capital letter?", "The comes first.", "Which word has the full stop?"], explain: "The sun is hot." },
       { type: "mcq", q: "Which word should start with a capital letter? the baby sleeps.", options: ["the", "baby", "sleeps"], answer: 0, hints: ["Which word is first?", "The first word needs a capital.", "The."], explain: "The baby sleeps. The first word needs a capital." }
@@ -149,8 +149,8 @@ const UNITS_G1 = [
     ],
     example: { q: "What happened at the beginning of the story?", steps: ["Think about the first part.", "Sipho was in the garden.", "Sipho found a big seed."] },
     questions: [
-      { type: "mcq", q: "What did Sipho find?", pics: ["🌰", "🐛", "🪨"], options: ["A big seed", "A worm", "A stone"], answer: 0, hints: ["Look at the title.", "It is something that grows.", "A big seed."], explain: "Sipho found a big seed in the garden." },
-      { type: "mcq", q: "What did Sipho give the seed every day?", pics: ["💧", "🍞", "🎈"], options: ["Water", "Bread", "A balloon"], answer: 0, hints: ["Plants need something to drink.", "He watered it.", "Water."], explain: "Sipho watered the seed every day." },
+      { type: "sort", q: "Match each clue to the seed or the sunflower in Sipho’s story.", items: ["Found in the garden", "Tall and yellow", "Taller than Sipho", "Put in a hole"], bins: ["Sunflower", "Seed"], answer: [1, 0, 0, 1], hints: ["Think about what Sipho had before he planted anything."], explain: "Sipho put the seed in a hole. The tall yellow sunflower grew later." },
+      { type: "sort", q: "Sort Sipho’s actions and the plant’s changes.", items: ["Gave water", "Sent up a shoot", "Grew tall", "Dug a hole"], bins: ["Sipho", "Plant"], answer: [0, 1, 1, 0], hints: ["Who could hold a watering can?"], explain: "Sipho dug and watered. The plant sent up a shoot and grew tall." },
       { type: "mcq", q: "How did Sipho feel when he saw the green shoot?", options: ["Happy and excited", "Sad", "Angry"], answer: 0, hints: ["He shouted.", "What did he shout?", "You are growing!"], explain: "He shouted, so he was happy and excited." },
       { type: "mcq", q: "What did the seed grow into?", pics: ["🌻", "🌳", "🍎"], options: ["A sunflower", "A tree", "An apple"], answer: 0, hints: ["It was tall and yellow.", "Look at the end of the story.", "A sunflower."], explain: "The seed grew into a tall yellow sunflower." },
       { type: "order", q: "Put the story in order.", items: ["Sipho found a seed.", "He planted and watered it.", "A sunflower grew."], orderLabel: "beginning to end", hints: ["What happened first?", "Then what did he do?", "How did it end?"], explain: "He found the seed, planted and watered it, and a sunflower grew." }
@@ -172,8 +172,8 @@ const UNITS_G1 = [
     questions: [
       { type: "mcq", q: "Which word is a naming word?", options: ["table", "jump", "run"], answer: 0, hints: ["A naming word is a thing.", "Can you touch it?", "Table."], explain: "Table is a noun. It names a thing." },
       { type: "mcq", q: "Which word is a doing word?", options: ["swim", "tree", "girl"], answer: 0, hints: ["A doing word is an action.", "Can you do it?", "Swim."], explain: "Swim is a verb. It is an action." },
-      { type: "mcq", q: "One book, two …", options: ["books", "book", "bookes"], answer: 0, hints: ["More than one.", "Add s.", "Books."], explain: "One book, two books." },
-      { type: "mcq", q: "Thabo kicks the ball. Which word tells what Thabo does?", options: ["kicks", "ball", "Thabo"], answer: 0, hints: ["What does Thabo do?", "He …", "Kicks."], explain: "Kicks is the doing word." },
+      { type: "sort", q: "Sort the naming words. Do they name one or more than one?", items: ["books", "dog", "shoe", "trees"], bins: ["One", "More than one"], answer: [1, 0, 0, 1], hints: ["Look for the ending that tells you there are several."], explain: "Books and trees name more than one. Dog and shoe name one each." },
+      { type: "order", q: "Build the sentence. Tell what Thabo does with the ball.", items: ["Thabo", "kicks", "the", "ball."], orderLabel: "first to last", hints: ["Put the action after Thabo’s name."], explain: "Thabo kicks the ball. Kicks tells what Thabo does." },
       { type: "sort", q: "Sort into naming words and doing words.", items: ["cat", "sing", "house", "eat"], bins: ["Naming word", "Doing word"], answer: [0, 1, 0, 1], hints: ["Can you do it, or is it a thing?", "Sing and eat are actions.", "Cat and house are things."], explain: "Cat and house are nouns. Sing and eat are verbs." }
     ],
     reflect: { q: "What helped you most?", options: ["Asking: can I do it?", "Thinking of pictures", "Using the word in a sentence", "Not sure"] },
@@ -192,8 +192,8 @@ const UNITS_G1 = [
     ],
     example: { q: "Ayanda has just played in the sand. Now it is lunch time. What should she do first?", steps: ["Her hands may have germs.", "Germs can make her sick.", "She should wash her hands with soap first."] },
     questions: [
-      { type: "mcq", q: "When should you wash your hands?", options: ["Before you eat", "Only on Sunday", "Never"], answer: 0, hints: ["Germs can get on our food.", "Think about meal times.", "Before you eat."], explain: "Wash your hands before you eat and after the toilet." },
-      { type: "mcq", q: "Which snack is the healthiest?", pics: ["🍌", "🍭", "🍟"], options: ["A banana", "A lollipop", "Chips"], answer: 0, hints: ["Which one is fruit?", "Fruit is good for you.", "A banana."], explain: "A banana is fruit, so it is the healthiest." },
+      { type: "order", q: "Put the steps for clean hands before a snack in order.", items: ["Wet hands", "Rub with soap", "Rinse", "Dry hands"], orderLabel: "first to last", hints: ["What washes the soap away?"], explain: "Rinse the soap off before drying your hands." },
+      { type: "sort", q: "Pack the lunch box. Sort the fruit and vegetables.", items: ["Carrot", "Apple", "Banana", "Spinach"], bins: ["Fruit", "Vegetables"], answer: [1, 0, 0, 1], hints: ["Think of the fruits you can peel."], explain: "Apple and banana are fruits. Carrot and spinach are vegetables." },
       { type: "mcq", q: "What is the best drink when you are thirsty?", pics: ["💧", "🥤"], options: ["Water", "Fizzy cooldrink"], fixed: true, answer: 0, hints: ["Which one has no sugar?", "Your body needs it every day.", "Water."], explain: "Water is the best drink." },
       { type: "sort", q: "Sort into healthy and not healthy.", items: ["Brushing teeth", "Staying up very late", "Playing outside", "Eating lots of sweets"], bins: ["Healthy", "Not healthy"], answer: [0, 1, 0, 1], hints: ["Which ones help your body?", "Sleep and exercise help.", "Too many sweets and late nights do not."], explain: "Brushing teeth and playing outside are healthy." },
       { type: "mcq", q: "Why do we use soap?", options: ["It washes germs away", "It makes our hands dirty", "It is food"], answer: 0, hints: ["Germs can make us sick.", "Soap cleans.", "It washes germs away."], explain: "Soap washes germs away." }
@@ -213,11 +213,11 @@ const UNITS_G1 = [
     ],
     example: { q: "Lwazi finds a bottle with a skull on it under the sink. What should he do?", steps: ["A skull means poison.", "Poison can make you very sick.", "He should not touch it and should tell a grown-up."] },
     questions: [
-      { type: "mcq", q: "Which of these is dangerous to play with?", pics: ["🔥", "🧸", "📚"], options: ["Matches", "A teddy bear", "A book"], answer: 0, hints: ["Which one can burn?", "Fire is dangerous.", "Matches."], explain: "Matches can start a fire. Do not play with them." },
+      { type: "sort", q: "Sort the things at home. Which are toys?", items: ["Ball", "Matches", "Plug", "Teddy"], bins: ["Toy", "Leave alone"], answer: [0, 1, 1, 0], hints: ["Find the things made for play."], explain: "Balls and teddies are toys. Matches and plugs are not for play." },
       { type: "mcq", q: "Who should give you medicine?", options: ["A grown-up you trust", "A friend", "Nobody, take it yourself"], answer: 0, hints: ["Medicine can be dangerous.", "Only a grown-up knows how much.", "A grown-up you trust."], explain: "Only take medicine from a grown-up you trust." },
       { type: "mcq", q: "What number do you call for the police?", options: ["10111", "10177", "123"], answer: 0, hints: ["Police has three ones.", "One, zero, one, one, one.", "10111."], explain: "10111 is the police number." },
       { type: "sort", q: "Sort into safe and not safe.", items: ["Playing with plugs", "Telling a grown-up about a danger", "Touching a hot pot", "Learning your address"], bins: ["Safe", "Not safe"], answer: [1, 0, 1, 0], hints: ["Which ones could hurt you?", "Plugs and hot pots can hurt.", "Telling a grown-up and knowing your address keep you safe."], explain: "Telling a grown-up and knowing your address are safe things to do." },
-      { type: "mcq", q: "A pot is boiling on the stove. What should you do?", options: ["Stay away", "Touch it", "Put your hand in"], answer: 0, hints: ["Boiling water is very hot.", "It can burn you.", "Stay away."], explain: "Stay away from hot pots and the stove." }
+      { type: "sort", q: "Group the toys and the things that can burn you.", items: ["Hot pot", "Doll", "Toy car", "Hot stove"], bins: ["Toys", "Can burn"], answer: [1, 0, 0, 1], hints: ["Look for the things that are hot."], explain: "A hot stove and a hot pot can burn. Leave them alone." }
     ],
     reflect: { q: "What will you remember?", options: ["Stay away from hot things", "Ask before taking medicine", "The emergency numbers", "Not sure"] },
     parent: "Your child learned about dangers at home, medicine safety and South African emergency numbers. Please practise your home address together.",
@@ -234,7 +234,7 @@ const UNITS_G1 = [
     ],
     example: { q: "A plant was kept in a dark cupboard. It turned yellow. Why?", steps: ["Think about what plants need.", "A cupboard has no sunlight.", "The plant needs sunlight to stay green and healthy."] },
     questions: [
-      { type: "mcq", q: "Which part of the plant is under the ground?", options: ["The roots", "The flower", "The leaves"], answer: 0, hints: ["It drinks water from the soil.", "You cannot see it.", "The roots."], explain: "The roots are under the ground." },
+      { type: "order", q: "Build a sunflower from the bottom up.", items: ["Roots", "Stem", "Flower"], orderLabel: "first to last", hints: ["Start with the part in the soil."], explain: "Roots grow in the soil. The stem holds the flower up." },
       { type: "mcq", q: "Which of these does a plant need?", pics: ["☀️", "🍫", "📺"], options: ["Sunlight", "Chocolate", "Television"], answer: 0, hints: ["Plants make food with light.", "It comes from the sky.", "Sunlight."], explain: "Plants need sunlight." },
       { type: "mcq", q: "What holds the plant up?", options: ["The stem", "The flower", "The seed"], answer: 0, hints: ["It is like a body.", "It is between the roots and the leaves.", "The stem."], explain: "The stem holds the plant up." },
       { type: "order", q: "Put the steps in order to grow a bean.", items: ["Plant the seed in soil", "Water it", "A shoot grows"], orderLabel: "first to last", hints: ["What do you do first?", "Then it needs water.", "Then it grows."], explain: "Plant it, water it, and a shoot grows." },
@@ -255,11 +255,11 @@ const UNITS_G1 = [
     ],
     example: { q: "You bump into a friend and their juice spills. What can you say?", steps: ["It was an accident, but it upset your friend.", "Kind words help.", "Say sorry, and help clean up."] },
     questions: [
-      { type: "mcq", q: "A friend gives you a crayon. What do you say?", options: ["Thank you", "Go away", "Nothing"], answer: 0, hints: ["They did something kind.", "Which words show you are glad?", "Thank you."], explain: "We say thank you when someone helps us." },
+      { type: "order", q: "Put the conversation in order.", items: ["May I borrow a crayon?", "Here you are.", "Thank you.", "You are welcome."], orderLabel: "first to last", hints: ["Who needs to ask first?"], explain: "Ask politely, thank the person who helps and answer kindly." },
       { type: "mcq", q: "Your teacher is talking. What should you do?", options: ["Listen and wait", "Shout over her", "Walk away"], answer: 0, hints: ["Good manners mean taking turns.", "Wait for your turn.", "Listen and wait."], explain: "We listen and wait for our turn to speak." },
       { type: "mcq", q: "You broke a cup by mistake. What is the honest thing to do?", options: ["Tell a grown-up", "Hide it", "Blame your brother"], answer: 0, hints: ["Honest means telling the truth.", "Hiding it is not honest.", "Tell a grown-up."], explain: "Telling the truth is honest." },
       { type: "sort", q: "Sort into kind and unkind.", items: ["Sharing your ball", "Pushing in the line", "Saying please", "Laughing at someone who fell"], bins: ["Kind", "Unkind"], answer: [0, 1, 0, 1], hints: ["How would the other person feel?", "Sharing and saying please feel good.", "Pushing and laughing hurt others."], explain: "Sharing and saying please are kind." },
-      { type: "mcq", q: "How do you greet your teacher in the morning?", options: ["Good morning", "Bye", "What?"], answer: 0, hints: ["It is morning.", "A friendly greeting.", "Good morning."], explain: "We say good morning to greet someone in the morning." }
+      { type: "sort", q: "Sort the words you use when you meet or leave someone.", items: ["Good morning", "See you later", "Goodbye", "Hello"], bins: ["Leaving", "Meeting"], answer: [1, 0, 0, 1], hints: ["Imagine arriving at school in the morning."], explain: "Hello and good morning are greetings. Goodbye and see you later are ways to leave." }
     ],
     reflect: { q: "Which kind action will you try?", options: ["Saying thank you", "Taking turns", "Telling the truth", "Sharing"] },
     parent: "Your child learned about kind words, listening, taking turns and being honest.",

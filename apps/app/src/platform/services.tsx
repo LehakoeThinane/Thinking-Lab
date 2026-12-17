@@ -1,4 +1,4 @@
-import { IdbKv, LocalOrgAdmin, LocalSafeguarding, LocalStore, LocalTeamSharing, type TeamSharing, prune, seedDemo, sync, type Account, type Learner, type OrgAdmin, type Safeguarding, type SyncResult } from "@tl/data";
+import { DEMO, DEMO_ACCOUNTS, IdbKv, LocalOrgAdmin, LocalSafeguarding, LocalStore, LocalTeamSharing, type TeamSharing, prune, seedDemo, sync, type Account, type Learner, type OrgAdmin, type Safeguarding, type SyncResult } from "@tl/data";
 import { createContext, useContext, type ReactNode } from "react";
 import { DemoAuth, type AuthAdapter } from "./auth";
 import { removeDeviceLearner } from "./learner-lock";
@@ -49,7 +49,12 @@ export async function createServices(env: ImportMetaEnv = import.meta.env, store
     };
     return { mode: "supabase", store, auth: new SupabaseAuth(client, store, syncNow, link), syncNow, safeguarding: () => new SupabaseSafeguarding(client), admin: me => new SupabaseOrgAdmin(client, me.orgId ?? ""), team: () => new SupabaseTeamSharing(client), registerLearner, deleteLearner };
   }
-  if (!(await store.accounts()).length) await seedDemo(store);
+  const accounts = await store.accounts();
+  if (!accounts.length) await seedDemo(store);
+  else if (!accounts.some(a => a.id === DEMO.teacher)) {
+    // Older demos keep their existing sharing choices. The family can invite teacher@example.org.
+    await store.receive("accounts", DEMO_ACCOUNTS.filter(a => a.id === DEMO.teacher));
+  }
   const registerLearner = async (me: Account, c: NewLearner) => {
     const id = crypto.randomUUID();
     await store.receive("learners", [{ id, orgId: me.orgId ?? "", ...c, guardianIds: [me.id], team: [],

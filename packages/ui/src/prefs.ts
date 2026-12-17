@@ -13,6 +13,7 @@ export interface Prefs {
   plain: boolean;         // plain-language boxes
   pictures: boolean;      // pictures with key words
   speak: boolean;         // read aloud automatically
+  sign: boolean;          // show available SASL clips with captions
   captions: boolean;      // show the words when it talks
   rate: "slow" | "normal";
   scan: boolean;          // single-switch scanning: the highlight moves by itself; a switch (Space or Enter) chooses
@@ -25,7 +26,7 @@ export interface Prefs {
   look: ExploreLook;
 }
 export type ExploreLook = "auto" | "playful" | "adventure" | "modern" | "mature";
-export const DEFAULT_PREFS: Prefs = { theme: "system", contrast: false, grey: false, palette: "standard", font: "atkinson", size: "normal", spacing: false, calm: false, motion: false, plain: false, pictures: false, speak: false, captions: false, rate: "normal", scan: false, scanSpeed: "medium", dwell: false, dwellSpeed: "medium", voiceIn: false, buddies: true, look: "auto" };
+export const DEFAULT_PREFS: Prefs = { theme: "system", contrast: false, grey: false, palette: "standard", font: "atkinson", size: "normal", spacing: false, calm: false, motion: false, plain: false, pictures: false, speak: false, sign: false, captions: false, rate: "normal", scan: false, scanSpeed: "medium", dwell: false, dwellSpeed: "medium", voiceIn: false, buddies: true, look: "auto" };
 /** Text size scales the whole page (every rem), not only body text, so headings, buttons and choices grow too. */
 const SIZES = { normal: "100%", large: "112.5%", larger: "130%" };
 

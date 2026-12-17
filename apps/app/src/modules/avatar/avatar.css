@@ -1,0 +1,53 @@
+.av-card.card { padding:clamp(.8rem,2.5vw,2rem); box-shadow:none; }
+.studio-head { display:flex; align-items:center; justify-content:space-between; gap:.75rem; }
+.studio-head h1 { font-size:clamp(1.6rem,3vw,2.5rem); margin:0; outline:none; }
+.av-card .av-layout { gap:clamp(.75rem,3vw,2rem); }
+.av-card .av-preview { background:var(--bg); border-radius:var(--radius); padding:1rem; align-self:start; }
+.av-preview .av-tap svg { width:min(100%,244px); height:auto; }
+.av-card .av-preview .av-stage { margin-top:2.4rem; }
+.studio-preview-controls { display:grid; gap:.6rem; width:100%; }
+.studio-preview-controls p { margin:0; }
+.studio-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:.4rem; }
+.studio-actions .btn,.studio-menu .btn { flex:auto; justify-content:center; padding:.45rem .6rem; border-radius:.8rem; line-height:1.2; font-size:1rem; }
+.studio-actions .primary { flex-basis:100%; }
+.studio-menu { display:flex; flex-wrap:wrap; gap:.4rem; }
+.studio-menu .btn[aria-pressed=true] { background:var(--brand); color:var(--brand-ink); border-color:var(--brand); }
+.av-options .av-group,.av-layout .av-options { min-width:0; }
+.av-options .eyebrow { font:700 1rem/1.35 var(--font-body); letter-spacing:0; text-transform:none; color:var(--ink); margin-bottom:.55rem; }
+.av-options .choice .lbl { font:600 .94rem/1.2 var(--font-body); overflow-wrap:anywhere; }
+.av-options .portraits .choice { flex-direction:column; justify-content:start; }
+.av-options .av-choices,.av-options .av-sets { grid-template-columns:repeat(auto-fit,minmax(min(100%,6rem),1fr)); }
+.av-options .av-set,.av-options .av-choices .choice { border-radius:1rem; }
+.av-options .swatches .choice { flex-direction:column; }
+.av-options .swatches .swatch { width:2rem; height:2rem; border:1px solid var(--muted); border-radius:50%; }
+.av-options .av-name-input { max-width:none; font-family:var(--font-body); }
+.av-namebox summary { cursor:pointer; padding:.65rem 0; color:var(--brand); font-weight:600; min-height:44px; }
+.av-card .av-options { gap:1.35rem; }
+.av-card .av-preview .av-bubble { font-size:.94rem; line-height:1.2; }
+@media(min-width:760px) {
+  .av-card .av-layout { grid-template-columns:minmax(16rem,31%) minmax(0,1fr); }
+  .av-card .av-preview { position:sticky; top:1rem; }
+}
+@media(max-width:759px) {
+  .av-card .av-preview { display:grid; grid-template-columns:minmax(0,36%) minmax(0,1fr); padding:.65rem; }
+  .av-preview .av-stage,.av-preview .av-tap,.av-preview .av-pic { max-width:100%; }
+  .av-card .av-preview .av-stage { margin-top:0; }
+  .av-card .av-preview .av-name { font-size:1.1rem; }
+  .av-card .av-preview .av-tip { display:none; }
+  .studio-actions .btn { font-size:.9rem; padding:.4rem; }
+  .av-card .studio-menu .btn { font-size:.93rem; padding:.4rem; }
+  .av-card .av-preview .av-bubble { left:0; --bx:0%; --tail:25%; }
+}
+@media(max-width:759px) and (min-height:690px) {
+  .av-card .av-preview { position:sticky; top:4.6rem; z-index:2; }
+  .av-options :is(button,input,summary) { scroll-margin-top:18rem; }
+}
+:root[data-anim] #main :is(.av3d,.av3d *,.av-bubble) { animation:none; transition:none; }
+:root[data-anim] #main .av-tap:active .av3d { transform:none; }
+@media(min-width:760px) {
+  .av-options .portraits,.av-options .av-sets { grid-template-columns:repeat(auto-fit,minmax(min(100%,5.6rem),1fr)); }
+  .av-options .portraits .choice { padding:.4rem; }
+}
+@media(max-width:759px) and (min-height:690px) {
+  .talk-fab:has(+ .learner-view .av-card) { top:0; background:var(--bg); align-items:center; min-height:4.6rem; }
+}

@@ -1,6 +1,6 @@
 import { levelWhenAdded } from "@tl/content";
 import type { Account, Learner, ProfilePart, ProfilePlanRow, ProfileRating, SchoolProfile } from "@tl/data";
-import { Button, Card, More, Notice, TabPanel, Tabs } from "@tl/ui";
+import { SymbolIcon, Button, Card, More, Notice, TabPanel, Tabs } from "@tl/ui";
 import { useEffect, useState } from "react";
 import { useServices } from "../../platform";
 import * as B from "./bank";
@@ -192,7 +192,7 @@ function Concerns({ p, learner, phase, concerns }: { p: SchoolProfile; learner: 
   return (
     <div className="tl-stack">
       <p>This page fills in on its own. It is the page the support team reads first. <b>Every line is a prompt to check something, not a conclusion.</b></p>
-      {concerns ? <div className="safety-alert" role="alert"><h2><span aria-hidden="true">🛟</span> {learner.nickname} said they feel unsafe in the app ({concerns} time{concerns > 1 ? "s" : ""})</h2><p>Follow your organisation's child protection policy and tell its designated safeguarding lead today.</p></div> : null}
+      {concerns ? <div className="safety-alert" role="alert"><h2><SymbolIcon name="shield" /> {learner.nickname} said they feel unsafe in the app ({concerns} time{concerns > 1 ? "s" : ""})</h2><p>Follow your organisation's child protection policy and tell its designated safeguarding lead today.</p></div> : null}
       <div className="pf-scroll"><table className="pf-table"><tbody>
         <tr><th scope="row">Learner</th><td>{learner.nickname}, {levelWhenAdded(learner.level)}{phase ? `, ${B.PHASE_NAME[phase]}` : ""}</td></tr>
         <tr><th scope="row">SIAS stage</th><td>{stage || "Not entered"}</td></tr>
@@ -251,7 +251,7 @@ function SupportMap({ p, learner, items, save, onPlan }: { p: SchoolProfile; lea
   };
   return (
     <div className="tl-stack">
-      <div className="tl-row pf-noprint"><Button onClick={() => window.print()}><span aria-hidden="true">🖨️</span>Print the one page summary</Button></div>
+      <div className="tl-row pf-noprint"><Button onClick={() => window.print()}><SymbolIcon name="print" />Print the one page summary</Button></div>
       <h2>One page summary: share this with every teacher who sees {learner.nickname}</h2>
       <div className="pf-scroll"><table className="pf-table"><tbody>{summary.map(([k, val]) => <tr key={k}><th scope="row">{k}</th><td>{val?.trim() || "Not entered"}</td></tr>)}</tbody></table></div>
       <div className="pf-noprint"><More label="Health and emergency contacts">Health conditions and allergies: see the family's health records. Emergency contacts: held by the family and the school office.</More></div>

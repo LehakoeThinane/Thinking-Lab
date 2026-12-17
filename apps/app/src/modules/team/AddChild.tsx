@@ -1,6 +1,6 @@
 import { ALL_LEVELS, AREAS, COHORTS, CURRICULA, CURRICULUM_NAME, LEVEL_UNASSIGNED, levelName } from "@tl/content";
 import type { Account, Learner } from "@tl/data";
-import { Button, Card, Field } from "@tl/ui";
+import { SymbolIcon, Button, Card, Field } from "@tl/ui";
 import { useState } from "react";
 import { useServices } from "../../platform";
 import { PrivacyNotice } from "../privacy";
@@ -17,7 +17,7 @@ export function AddChild({ me, first, onAdded }: { me: Account; first: boolean; 
   const [open, setOpen] = useState(first), [nickname, setNickname] = useState(""), [cohort, setCohort] = useState<Learner["cohort"]>("child");
   const [level, setLevel] = useState(""), [curriculum, setCurriculum] = useState("");
   const [agree, setAgree] = useState(false), [error, setError] = useState(""), [busy, setBusy] = useState(false);
-  if (!open) return <div className="tl-row"><Button onClick={() => setOpen(true)}><span aria-hidden="true">➕</span>Add a child</Button></div>;
+  if (!open) return <div className="tl-row"><Button onClick={() => setOpen(true)}><SymbolIcon name="plus" />Add a child</Button></div>;
   const notSure = level === "not-sure";
   const save = async () => {
     if (!nickname.trim()) return setError("Please give your child a nickname.");

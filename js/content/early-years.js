@@ -22,10 +22,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "Thando played in the sand. Now it is time to eat. What must he do first?", steps: ["Thando's hands touched the sand.", "There may be germs on his hands.", "He must wash his hands before he eats."] },
     questions: [
-      { type: "mcq", q: "What do we use to wash our hands?", pics: ["🧼", "🖍️", "🧸"], options: ["Soap and water", "Crayons", "A teddy"], answer: 0, hints: ["It makes bubbles.", "We use it in the bathroom.", "Soap and water wash germs away."], explain: "Soap and water wash the germs off our hands." },
+      { type: "sort", q: "Sort the things we use.", items: ["Soap", "Teddy", "Towel", "Crayon"], bins: ["Washing", "Drawing or play"], answer: [0, 1, 0, 1], hints: ["Think about what you take to the basin."], explain: "Soap cleans hands and a towel dries them." },
       { type: "mcq", q: "When must we wash our hands?", pics: ["🚽", "😴", "📺"], options: ["After the toilet", "When we sleep", "When we watch TV"], answer: 0, hints: ["Think about the bathroom.", "Germs come from the toilet.", "We always wash after the toilet."], explain: "We wash our hands after the toilet, so we do not spread germs." },
       { type: "order", q: "Put the hand washing steps in order.", items: ["Wet your hands", "Rub with soap", "Rinse with water", "Dry your hands"], orderLabel: "first to last", hints: ["What do you do first?", "The soap comes after the water.", "Drying comes last."], explain: "Wet, soap, rinse, dry." },
-      { type: "mcq", q: "Lebo is going to eat an apple. What should she do first?", pics: ["👐", "🏃", "🐶"], options: ["Wash her hands", "Run outside", "Pat the dog"], answer: 0, hints: ["She is going to eat.", "Before eating, we make our hands clean.", "Washing comes before eating."], explain: "Lebo washes her hands before she eats." },
+      { type: "order", q: "Lebo wants an apple. What happens first?", items: ["Wash hands", "Dry hands", "Eat the apple"], orderLabel: "first to last", hints: ["Start with clean hands."], explain: "Lebo washes and dries her hands before she eats." },
       { type: "mcq", q: "Can we see germs?", pics: ["🙈", "👀"], options: ["No, they are too tiny", "Yes, they are big"], fixed: true, answer: 0, hints: ["Germs are very, very small.", "Can you see them on your hands?", "They are too small to see."], explain: "Germs are too tiny to see. That is why we wash even when our hands look clean." }
     ],
     reflect: { q: "What will you remember?", options: ["Use soap", "Wash before eating", "Wash after the toilet", "Not sure"] },
@@ -43,10 +43,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "Sipho sees a box of matches on the table. What should he do?", steps: ["Matches can make fire.", "Fire is hot and can hurt.", "Sipho should not touch them. He should tell a grown-up."] },
     questions: [
-      { type: "mcq", q: "Which one is safe to play with?", pics: ["⚽", "🔪", "🔥"], options: ["A ball", "A knife", "Fire"], answer: 0, hints: ["Which one can hurt you?", "Knives are sharp and fire is hot.", "We play with a ball."], explain: "A ball is safe to play with. Knives and fire can hurt us." },
+      { type: "sort", q: "Sort things for play and things to leave alone.", items: ["Ball", "Matches", "Pills", "Doll"], bins: ["Play", "Leave alone"], answer: [0, 1, 1, 0], hints: ["Find the toys first."], explain: "Play with the ball and doll. Leave matches and pills for a grown-up." },
       { type: "mcq", q: "You see pills on the floor. What do you do?", pics: ["🧑", "👄", "🙈"], options: ["Tell a grown-up", "Eat them", "Hide them"], answer: 0, hints: ["Pills are medicine.", "Medicine can make us sick if it is not for us.", "A grown-up will know what to do."], explain: "Medicine is only for grown-ups to give. Tell a grown-up." },
       { type: "sort", q: "Sort these into safe and not safe to touch.", items: ["Teddy", "Hot pot", "Book", "Scissors"], bins: ["Safe", "Not safe"], answer: [0, 1, 0, 1], hints: ["Can it hurt you?", "A hot pot burns and scissors are sharp.", "Teddy and book are safe."], explain: "A teddy and a book are safe. A hot pot and scissors can hurt us." },
-      { type: "mcq", q: "You are lost at the shops. What should you do?", pics: ["🧍", "🏃", "🚗"], options: ["Stay and tell a safe grown-up", "Run away", "Get into a car"], answer: 0, hints: ["Running makes it harder to find you.", "Who can help you?", "Stay where you are and ask a shop worker or police officer."], explain: "Stay where you are and tell a safe grown-up your name." },
+      { type: "order", q: "You cannot see your grown-up at the shop. Put the steps in order.", items: ["Stop walking", "Call for help", "Wait with a shop worker"], orderLabel: "first to last", hints: ["Stay where a helper can find you."], explain: "Stop, ask for help and wait with a shop worker." },
       { type: "mcq", q: "Why do we not touch the stove?", pics: ["🔥", "🧊"], options: ["It is hot", "It is cold"], fixed: true, answer: 0, hints: ["We cook food on the stove.", "Cooking needs heat.", "It is hot and can burn."], explain: "The stove is hot. It can burn us." }
     ],
     reflect: { q: "What helps you stay safe?", options: ["Stop and do not touch", "Tell a grown-up", "Know my name", "Not sure"] },
@@ -64,9 +64,9 @@ const UNITS_EARLY = [
     ],
     example: { q: "Amahle says, \"I can put on my shoes by myself!\" How does she feel?", steps: ["Amahle learned to do something new.", "She did it by herself.", "She feels proud."] },
     questions: [
-      { type: "mcq", q: "Which one is something you can do with your feet?", pics: ["🦘", "👏", "👂"], options: ["Jump", "Clap", "Listen"], answer: 0, hints: ["Feet are at the bottom of your legs.", "We clap with hands and listen with ears.", "We jump with our feet."], explain: "We jump with our feet." },
-      { type: "mcq", q: "Zola wears glasses and Ben does not. What is true?", pics: ["🤝", "🚫"], options: ["They can both be friends", "They cannot play together"], fixed: true, answer: 0, hints: ["Being different is fine.", "Glasses help Zola to see.", "Different people can be friends."], explain: "People can be different and still be friends." },
-      { type: "mcq", q: "You learned to ride a bike. How might you feel?", pics: ["😊", "😢", "😠"], options: ["Proud", "Sad", "Cross"], answer: 0, hints: ["You learned something new.", "It was hard, but you did it.", "Doing something hard feels good."], explain: "We feel proud when we learn to do something new." },
+      { type: "sort", q: "Sort what you do and what you wear.", items: ["Jump", "Hat", "Shoes", "Sing"], bins: ["Do", "Wear"], answer: [0, 1, 1, 0], hints: ["Can you put it on?"], explain: "Jumping and singing are things you do. Hats and shoes are things you wear." },
+      { type: "sort", q: "Help Zola and Ben pack. Zola has glasses and a hat. Ben has boots and a bag.", items: ["Boots", "Glasses", "Bag", "Hat"], bins: ["Zola", "Ben"], answer: [1, 0, 1, 0], hints: ["Find Zola’s things first."], explain: "Zola and Ben each have their own things." },
+      { type: "order", q: "Put the bike story in order.", items: ["Start learning", "Practise riding", "Ride on my own"], orderLabel: "first to last", hints: ["What happens before you can ride alone?"], explain: "Learning and practice help you do new things." },
       { type: "mcq", q: "Which is the same for all children?", pics: ["❤️", "👟", "🎨"], options: ["We all have feelings", "We all wear the same shoes", "We all like the same colour"], answer: 0, hints: ["Shoes and colours are different for different people.", "Everyone feels happy or sad sometimes.", "All people have feelings."], explain: "Everyone has feelings, even though we like different things." },
       { type: "mcq", q: "What makes you special?", pics: ["🌟", "🌑"], options: ["There is only one me", "Nothing"], fixed: true, answer: 0, hints: ["Think about your name and face.", "Is there another child exactly like you?", "There is only one you."], explain: "There is only one you. That makes you special." }
     ],
@@ -85,10 +85,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "Two children want the same swing. What can they do?", steps: ["There is only one swing.", "They can take turns.", "One child swings first. Then the other child has a turn."] },
     questions: [
-      { type: "mcq", q: "Your friend has no crayons. What can you do?", pics: ["🖍️", "🙅", "🏃"], options: ["Share your crayons", "Say no", "Run away"], answer: 0, hints: ["Your friend wants to draw too.", "You have crayons.", "You can let your friend use some."], explain: "Sharing your crayons means you can both draw." },
-      { type: "mcq", q: "It is not your turn on the slide. What do you do?", pics: ["🧍", "👊", "😭"], options: ["Wait in the line", "Push", "Cry and shout"], answer: 0, hints: ["Everyone gets a turn.", "Pushing can hurt someone.", "Your turn will come if you wait."], explain: "We wait in the line. Our turn will come." },
+      { type: "sort", q: "Sort the ways to play with friends.", items: ["Share", "Grab", "Push", "Take turns"], bins: ["Kind", "Can hurt"], answer: [0, 1, 1, 0], hints: ["How might your friend feel?"], explain: "Sharing and taking turns help friends play together." },
+      { type: "order", q: "Put your turn on the slide in order.", items: ["Wait for space", "Climb up", "Slide down"], orderLabel: "first to last", hints: ["Let the child ahead finish first."], explain: "Wait for space before you climb and slide." },
       { type: "mcq", q: "What can help you while you wait?", pics: ["😮‍💨", "🦶"], options: ["Breathe and count", "Stamp your feet"], fixed: true, answer: 0, hints: ["Something that helps you feel calm.", "Breathing slowly calms our body.", "Breathe and count to five."], explain: "Breathing and counting help us feel calm while we wait." },
-      { type: "mcq", q: "Nomsa shared her orange with you. What do you say?", pics: ["🙏", "🤐"], options: ["Thank you", "Nothing"], fixed: true, answer: 0, hints: ["Nomsa was kind.", "What do we say when someone is kind?", "We say thank you."], explain: "We say thank you when someone shares with us." },
+      { type: "order", q: "Tell the story of sharing an orange.", items: ["Peel it", "Split it", "Offer a piece"], orderLabel: "first to last", hints: ["The peel comes off first."], explain: "Nomsa peels the orange and splits it so she can share." },
       { type: "mcq", q: "Why do we take turns?", pics: ["😊", "😞"], options: ["So everyone gets a chance", "So only I can play"], fixed: true, answer: 0, hints: ["Think about your friends.", "Would it be fair if only one child played?", "Taking turns is fair."], explain: "Taking turns is fair. Everyone gets a chance to play." }
     ],
     reflect: { q: "What is easy for you?", options: ["Sharing", "Taking turns", "Waiting", "Not sure"] },
@@ -106,10 +106,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "What says moo?", steps: ["Think of the animal sounds.", "A dog says woof and a cat says meow.", "A cow says moo."] },
     questions: [
-      { type: "mcq", q: "Which animal says woof?", pics: ["🐕", "🐄", "🦆"], options: ["Dog", "Cow", "Duck"], answer: 0, hints: ["It is a pet.", "It barks.", "A dog says woof."], explain: "A dog says woof." },
+      { type: "sort", q: "Match the animals to their sounds.", items: ["Dog", "Duck", "Dog pup", "Duckling"], bins: ["Quack", "Woof"], answer: [1, 0, 1, 0], hints: ["A pup is a young dog."], explain: "Dogs bark and ducks quack." },
       { type: "mcq", q: "Which animal says quack?", pics: ["🦆", "🐈", "🐑"], options: ["Duck", "Cat", "Sheep"], answer: 0, hints: ["It swims on a pond.", "It has a flat beak.", "A duck says quack."], explain: "A duck says quack." },
-      { type: "mcq", q: "Which one makes a loud sound?", pics: ["🥁", "🪶"], options: ["Drum", "Feather"], fixed: true, answer: 0, hints: ["Which one do you bang?", "A feather is very quiet.", "A drum is loud."], explain: "A drum makes a loud sound. A feather is very quiet." },
-      { type: "mcq", q: "What do we hear with?", pics: ["👂", "👃", "👄"], options: ["Ears", "Nose", "Mouth"], answer: 0, hints: ["We smell with our nose.", "We eat with our mouth.", "We hear with our ears."], explain: "We hear with our ears." },
+      { type: "sort", q: "Sort these sounds.", items: ["Whisper", "Thunder", "Shout", "Soft hum"], bins: ["Loud", "Quiet"], answer: [1, 0, 0, 1], hints: ["Think of a sleeping baby."], explain: "Thunder and shouting are loud. A whisper and a soft hum are quiet." },
+      { type: "sort", q: "Sort by the sense you use.", items: ["Bell ringing", "Blue sky", "Red hat", "Bird singing"], bins: ["Hear", "See"], answer: [0, 1, 1, 0], hints: ["Which ones can you hear with your eyes closed?"], explain: "Ears hear sounds and eyes see colours." },
       { type: "mcq", q: "A baby is sleeping. How should we talk?", pics: ["🤫", "📢"], options: ["Softly", "Loudly"], fixed: true, answer: 0, hints: ["We do not want to wake the baby.", "Loud sounds wake people up.", "We talk softly."], explain: "We talk softly so the baby can sleep." }
     ],
     reflect: { q: "Which sound do you like?", options: ["Animal sounds", "Music", "Quiet sounds", "Not sure"] },
@@ -148,11 +148,11 @@ const UNITS_EARLY = [
     ],
     example: { q: "There are two balls on the grass. How many balls?", steps: ["Touch the first ball and say one.", "Touch the next ball and say two.", "There are 2 balls."] },
     questions: [
-      { type: "mcq", q: "How many stars?", html: PICS(REP("⭐", 3), "3 stars"), options: ["3", "2", "5"], answer: 0, hints: ["Touch each star.", "One, two, …", "One, two, three."], explain: "One, two, three. There are 3 stars." },
+      { type: "sort", q: "Count the stars. Match each group to a number.", items: ["★ ★", "★", "★ ★ ★"], bins: ["1", "2", "3"], answer: [1, 0, 2], hints: ["Touch each star once."], explain: "One star goes with 1, two with 2 and three with 3." },
       { type: "mcq", q: "How many fish?", html: PICS(REP("🐟", 5), "5 fish"), options: ["5", "4", "3"], answer: 0, hints: ["Count slowly.", "Say one number for each fish.", "One, two, three, four, five."], explain: "There are 5 fish." },
       { type: "mcq", q: "How many cars?", html: PICS("🚗", "1 car"), options: ["1", "2", "3"], answer: 0, hints: ["Look carefully.", "Is there more than one?", "There is just one."], explain: "There is 1 car." },
-      { type: "mcq", q: "Which number comes after 3?", html: chainRow(["1", "2", "3", "?"]), options: ["4", "5", "2"], answer: 0, hints: ["Count: one, two, three, …", "What do you say next?", "After three comes four."], explain: "One, two, three, four. 4 comes after 3." },
-      { type: "mcq", q: "Which has more?", pics: [REP("🍪", 4), REP("🍪", 2)], options: ["4 biscuits", "2 biscuits"], fixed: true, answer: 0, hints: ["Count each group.", "Which number is bigger?", "4 is more than 2."], explain: "4 biscuits is more than 2 biscuits." }
+      { type: "order", q: "Count on from two.", items: ["3", "4", "5"], orderLabel: "first to last", hints: ["Say two and count on."], explain: "After two come three, four and five." },
+      { type: "order", q: "Put the groups in order. Start with the fewest dots.", items: ["●", "● ●", "● ● ●"], orderLabel: "first to last", hints: ["Touch each dot once."], explain: "One is less than two and two is less than three." }
     ],
     reflect: { q: "How did you count?", options: ["Touching each one", "Saying the numbers", "Looking carefully", "Not sure"] },
     parent: "Your child counted groups up to 5. Count stairs, spoons or shoes together at home.",
@@ -169,9 +169,9 @@ const UNITS_EARLY = [
     ],
     example: { q: "A slice of watermelon has 3 sides. What shape is it like?", steps: ["Count the sides: 3.", "Which shape has 3 sides?", "A triangle has 3 sides."] },
     questions: [
-      { type: "mcq", q: "Which shape is round?", pics: ["⚪", "🟥", "🔺"], options: ["Circle", "Square", "Triangle"], answer: 0, hints: ["Round means no corners.", "A square and a triangle have corners.", "A circle is round."], explain: "A circle is round with no corners." },
+      { type: "sort", q: "Sort the shapes by their edges.", items: ["Circle", "Square", "Triangle", "Oval"], bins: ["Curved", "Straight"], answer: [0, 1, 1, 0], hints: ["Trace each edge with your finger."], explain: "Circles and ovals curve. Squares and triangles have straight sides." },
       { type: "mcq", q: "How many sides does a triangle have?", html: PICS("🔺", "A triangle"), options: ["3", "4", "0"], answer: 0, hints: ["Count the sides.", "Tri means three.", "A triangle has 3 sides."], explain: "A triangle has 3 sides." },
-      { type: "mcq", q: "Which is shaped like a circle?", pics: ["🛞", "📘", "⛺"], options: ["A wheel", "A book", "A tent"], answer: 0, hints: ["Which one is round?", "Wheels roll.", "A wheel is a circle."], explain: "A wheel is round like a circle." },
+      { type: "sort", q: "Sort these by shape.", items: ["Coin", "Door", "Wheel", "Book cover"], bins: ["Rectangle", "Circle"], answer: [1, 0, 1, 0], hints: ["Look for round edges."], explain: "Coins and wheels are circles. Doors and book covers are usually rectangles." },
       { type: "sort", q: "Sort by colour.", items: ["Red ball", "Blue car", "Red apple", "Blue cup"], bins: ["Red", "Blue"], answer: [0, 1, 0, 1], hints: ["Look at the colour word.", "Ball and apple are red.", "Car and cup are blue."], explain: "Red ball and red apple go together. Blue car and blue cup go together." },
       { type: "mcq", q: "Which is bigger?", pics: ["🐘", "🐭"], options: ["Elephant", "Mouse"], fixed: true, answer: 0, hints: ["Think about how big they are.", "A mouse is tiny.", "An elephant is huge."], explain: "An elephant is much bigger than a mouse." }
     ],
@@ -190,10 +190,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "Lindiwe mixes red and yellow paint. What colour does she get?", steps: ["She has red and yellow.", "Red and yellow mix together.", "She gets orange."] },
     questions: [
-      { type: "mcq", q: "What colour is grass?", pics: ["🟩", "🟥", "🟦"], options: ["Green", "Red", "Blue"], answer: 0, hints: ["Look outside.", "Leaves are the same colour.", "Grass is green."], explain: "Grass is green." },
-      { type: "mcq", q: "Yellow and blue make…", pics: ["🟩", "🟧", "🟪"], options: ["Green", "Orange", "Purple"], answer: 0, hints: ["Look at the mixing picture.", "Blue and yellow together.", "They make green."], explain: "Yellow and blue make green." },
+      { type: "sort", q: "Sort the colours you see outside.", items: ["Green grass", "Yellow sun", "Yellow flower", "Green leaf"], bins: ["Yellow", "Green"], answer: [1, 0, 0, 1], hints: ["Find the things that match the grass."], explain: "The leaf matches the grass and the flower matches the sun." },
+      { type: "order", q: "Make green paint. Put the steps in order.", items: ["Start with yellow", "Add blue", "Stir to make green"], orderLabel: "first to last", hints: ["Start with the yellow paint."], explain: "Mixing yellow and blue paint makes green." },
       { type: "mcq", q: "What colour is a banana?", pics: ["🟨", "🟦", "⬛"], options: ["Yellow", "Blue", "Black"], answer: 0, hints: ["Think of a ripe banana.", "It is the same colour as the sun in pictures.", "A banana is yellow."], explain: "A ripe banana is yellow." },
-      { type: "mcq", q: "Red and yellow make…", pics: ["🟧", "🟩"], options: ["Orange", "Green"], fixed: true, answer: 0, hints: ["Like the colour of an orange.", "Red and yellow together.", "They make orange."], explain: "Red and yellow make orange." },
+      { type: "sort", q: "Sort the paint pairs by the colour they make.", items: ["Red and yellow", "Blue and yellow", "Yellow and red"], bins: ["Green", "Orange"], answer: [1, 0, 1], hints: ["Think about mixing sunshine yellow with red."], explain: "Red and yellow make orange. Blue and yellow make green." },
       { type: "mcq", q: "What colour is the sky on a sunny day?", pics: ["🟦", "🟫"], options: ["Blue", "Brown"], fixed: true, answer: 0, hints: ["Look up on a sunny day.", "It is not the colour of soil.", "The sky is blue."], explain: "On a sunny day the sky is blue." }
     ],
     reflect: { q: "What would you like to paint?", options: ["Animals", "My family", "The sky", "Not sure"] },
@@ -211,9 +211,9 @@ const UNITS_EARLY = [
     ],
     example: { q: "The music is slow and soft. How can you move?", steps: ["Slow means not fast.", "Soft means gentle.", "You can sway slowly, like a tree in a soft wind."] },
     questions: [
-      { type: "mcq", q: "Which animal is fast?", pics: ["🐆", "🐢", "🐌"], options: ["Cheetah", "Tortoise", "Snail"], answer: 0, hints: ["Which one runs?", "Tortoises and snails move slowly.", "A cheetah is very fast."], explain: "A cheetah is fast." },
-      { type: "mcq", q: "Which sound is soft?", pics: ["🤫", "📢", "🥁"], options: ["A whisper", "A shout", "A big drum"], answer: 0, hints: ["Soft means quiet.", "Shouts and drums are loud.", "A whisper is soft."], explain: "A whisper is soft." },
-      { type: "mcq", q: "The music is fast. How do you move?", pics: ["🏃", "🧘"], options: ["Quickly", "Very slowly"], fixed: true, answer: 0, hints: ["Match your body to the music.", "Fast music, fast feet.", "Move quickly."], explain: "Fast music, fast moves!" },
+      { type: "sort", q: "Sort the animals by how they usually move.", items: ["Cheetah", "Snail", "Tortoise", "Horse"], bins: ["Fast", "Slow"], answer: [0, 1, 1, 0], hints: ["Imagine each animal in a race."], explain: "A cheetah and a horse can run fast. Snails and tortoises move slowly." },
+      { type: "sort", q: "Sort the music sounds.", items: ["Soft hum", "Big drum boom", "Gentle tap", "Loud clap"], bins: ["Loud", "Soft"], answer: [1, 0, 1, 0], hints: ["Listen in your mind for a gentle sound."], explain: "A hum and a gentle tap are soft. A boom and a loud clap are loud." },
+      { type: "order", q: "Copy this beat. Clap, tap, clap.", items: ["Clap", "Tap", "Clap"], orderLabel: "first to last", hints: ["What sound is in the middle?"], explain: "One tap comes between two claps." },
       { type: "mcq", q: "Which can make music?", pics: ["🥁", "🧦", "🥄"], options: ["A drum", "A sock", "A pillow"], answer: 0, hints: ["Which one makes a sound when you tap it?", "A sock is soft and quiet.", "You bang a drum."], explain: "A drum makes music when you tap it." },
       { type: "mcq", q: "A tortoise is…", pics: ["🐢", "⚡"], options: ["Slow", "Fast"], fixed: true, answer: 0, hints: ["Think of how a tortoise walks.", "It carries a heavy shell.", "A tortoise is slow."], explain: "A tortoise is slow." }
     ],
@@ -232,11 +232,11 @@ const UNITS_EARLY = [
     ],
     example: { q: "What is a baby chicken called?", steps: ["Chickens lay eggs.", "A baby comes out of the egg.", "It is called a chick."] },
     questions: [
-      { type: "mcq", q: "What is a baby dog called?", pics: ["🐶", "🐱", "🐣"], options: ["Puppy", "Kitten", "Chick"], answer: 0, hints: ["It barks.", "A kitten is a baby cat.", "A baby dog is a puppy."], explain: "A baby dog is a puppy." },
+      { type: "sort", q: "Put the babies with their families.", items: ["Puppy", "Kitten", "Lamb"], bins: ["Cat", "Sheep", "Dog"], answer: [2, 0, 1], hints: ["A puppy barks."], explain: "A dog has a puppy, a cat has a kitten and a sheep has a lamb." },
       { type: "mcq", q: "What is a baby cat called?", pics: ["🐱", "🐑", "🐄"], options: ["Kitten", "Lamb", "Calf"], answer: 0, hints: ["It says meow.", "A lamb is a baby sheep.", "A baby cat is a kitten."], explain: "A baby cat is a kitten." },
       { type: "mcq", q: "Who is the lamb's mother?", pics: ["🐑", "🐄", "🐔"], options: ["Sheep", "Cow", "Chicken"], answer: 0, hints: ["A lamb has woolly hair.", "Which grown-up animal has wool?", "A lamb's mother is a sheep."], explain: "A lamb is a baby sheep." },
-      { type: "mcq", q: "What do all animals need?", pics: ["💧", "📱"], options: ["Water", "A phone"], fixed: true, answer: 0, hints: ["Something living things drink.", "Animals do not use phones.", "All animals need water."], explain: "All animals need water to live." },
-      { type: "mcq", q: "What comes out of an egg?", pics: ["🐣", "🐶"], options: ["A chick", "A puppy"], fixed: true, answer: 0, hints: ["Chickens lay eggs.", "Puppies are born from their mother dog.", "A chick comes out of an egg."], explain: "A chick hatches out of an egg." }
+      { type: "sort", q: "Sort what a pet needs every day and what is for play.", items: ["Water", "Ball", "Food", "Toy mouse"], bins: ["Play", "Daily care"], answer: [1, 0, 1, 0], hints: ["What helps a pet eat and drink?"], explain: "Pets need food and water. They can play with toys." },
+      { type: "order", q: "Tell the chick story.", items: ["Egg", "Shell cracks", "Chick comes out"], orderLabel: "first to last", hints: ["Where is the chick at the start?"], explain: "The chick hatches from an egg." }
     ],
     reflect: { q: "Which baby animal do you like?", options: ["Puppy", "Kitten", "Chick", "Lamb"] },
     parent: "Your child matched animals to their babies and talked about what animals need.",
@@ -253,11 +253,11 @@ const UNITS_EARLY = [
     ],
     example: { q: "It is raining. What should Kabelo take outside?", steps: ["Rain makes us wet.", "What keeps us dry?", "An umbrella or a raincoat."] },
     questions: [
-      { type: "mcq", q: "It is sunny and hot. What do you wear?", pics: ["👒", "🧣", "🧤"], options: ["A sun hat", "A scarf", "Gloves"], answer: 0, hints: ["The sun is hot.", "Scarves and gloves keep us warm.", "A hat keeps the sun off your face."], explain: "A sun hat protects us from the sun." },
-      { type: "mcq", q: "What keeps you dry in the rain?", pics: ["☂️", "🕶️", "🩳"], options: ["An umbrella", "Sunglasses", "Shorts"], answer: 0, hints: ["Rain falls from the sky.", "What do you hold above your head?", "An umbrella."], explain: "An umbrella keeps the rain off." },
+      { type: "sort", q: "Pack for a hot day or a cold day.", items: ["Scarf", "Sun hat", "Shorts", "Mittens"], bins: ["Hot", "Cold"], answer: [1, 0, 0, 1], hints: ["What keeps your hands warm?"], explain: "Mittens and a scarf keep you warm. Shorts and a sun hat suit a hot day." },
+      { type: "sort", q: "Sort the things that help in rain or bright sun.", items: ["Umbrella", "Raincoat", "Sunglasses", "Sun cream"], bins: ["Bright sun", "Rain"], answer: [1, 1, 0, 0], hints: ["What keeps your clothes dry?"], explain: "A raincoat and umbrella keep rain off. Sunglasses and sun cream help in sunshine." },
       { type: "mcq", q: "The trees are moving and a hat blows away. What weather is it?", pics: ["💨", "☀️", "❄️"], options: ["Windy", "Sunny", "Snowy"], answer: 0, hints: ["Something is pushing the trees.", "We cannot see it, but we feel it.", "It is windy."], explain: "The wind moves the trees and blows hats away." },
       { type: "mcq", q: "It is very cold. What do you wear?", pics: ["🧶", "👙"], options: ["A warm jersey", "A swimming costume"], fixed: true, answer: 0, hints: ["Cold means we need to be warm.", "A costume is for swimming on hot days.", "A jersey keeps us warm."], explain: "A warm jersey keeps us warm on a cold day." },
-      { type: "mcq", q: "What can grey clouds bring?", pics: ["🌧️", "🌈"], options: ["Rain", "Nothing ever"], fixed: true, answer: 0, hints: ["Look at the sky before it rains.", "The clouds go dark and grey.", "Grey clouds can bring rain."], explain: "Grey clouds often bring rain." }
+      { type: "order", q: "Tell the rain story.", items: ["Clouds gather", "Rain falls", "Puddles form"], orderLabel: "first to last", hints: ["Where does the water in puddles come from?"], explain: "Rain falls from clouds and can make puddles." }
     ],
     reflect: { q: "Which weather do you like?", options: ["Sunny", "Rainy", "Windy", "Cold"] },
     parent: "Your child talked about weather and what to wear. Look at the sky together each morning.",
@@ -275,9 +275,9 @@ const UNITS_EARLY = [
     ],
     example: { q: "Seven birds sit on a wire. Count them.", steps: ["Touch each bird and say a number.", "One, two, three, four, five, six, seven.", "There are 7 birds."] },
     questions: [
-      { type: "mcq", q: "How many apples?", html: PICS(REP("🍎", 6), "6 apples"), options: ["6", "5", "8"], answer: 0, hints: ["Touch each apple.", "Count slowly.", "1, 2, 3, 4, 5, 6."], explain: "There are 6 apples." },
+      { type: "sort", q: "Count the dots and match them to numbers.", items: ["● ● ● ●", "● ●", "● ● ●"], bins: ["2", "3", "4"], answer: [2, 0, 1], hints: ["Touch one dot for each number you say."], explain: "The groups have four, two and three dots." },
       { type: "mcq", q: "How many balloons?", html: PICS(REP("🎈", 9), "9 balloons"), options: ["9", "10", "7"], answer: 0, hints: ["Count each balloon once.", "Do not skip any.", "1, 2, 3, 4, 5, 6, 7, 8, 9."], explain: "There are 9 balloons." },
-      { type: "mcq", q: "What number comes after 7?", html: chainRow(["5", "6", "7", "?"]), options: ["8", "6", "9"], answer: 0, hints: ["Count on from 7.", "Seven, …", "Seven, eight."], explain: "8 comes after 7." },
+      { type: "order", q: "Count on from six.", items: ["7", "8", "9", "10"], orderLabel: "first to last", hints: ["Say six. What comes next?"], explain: "Seven, eight, nine and ten follow six." },
       { type: "mcq", q: "Which group has more?", pics: [REP("🐞", 8), REP("🐞", 5)], options: ["8 ladybirds", "5 ladybirds"], fixed: true, answer: 0, hints: ["Count each group.", "Which number is bigger?", "8 is more than 5."], explain: "8 is more than 5." },
       { type: "mcq", q: "How many cats are on the empty mat?", html: PICS("🟫", "An empty mat"), options: ["0", "1", "10"], answer: 0, hints: ["Look carefully at the mat.", "Is there any cat?", "None means zero."], explain: "There are no cats, so the answer is 0." },
       { type: "order", q: "Put the numbers in order, smallest first.", items: ["2", "5", "9"], orderLabel: "smallest to biggest", hints: ["Which number do you say first when you count?", "2 comes before 5.", "9 is the biggest."], explain: "2, 5, 9." }
@@ -297,10 +297,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "What comes next? Apple, banana, apple, banana, apple, …", steps: ["The part that repeats is apple, banana.", "After apple comes banana.", "Next is banana."] },
     questions: [
-      { type: "mcq", q: "What comes next?", html: PICS("🔴 🟡 🔴 🟡 🔴 ?", "Red, yellow, red, yellow, red, what next"), pics: ["🟡", "🔴", "🔵"], options: ["Yellow", "Red", "Blue"], answer: 0, hints: ["Red, yellow repeats.", "After red comes…", "Yellow."], explain: "Red, yellow, red, yellow, red, yellow." },
-      { type: "mcq", q: "What comes next?", html: PICS("🐶 🐱 🐱 🐶 🐱 🐱 🐶 ?", "Dog, cat, cat, dog, cat, cat, dog, what next"), pics: ["🐱", "🐶"], options: ["Cat", "Dog"], fixed: true, answer: 0, hints: ["The part is dog, cat, cat.", "After dog comes…", "Cat."], explain: "Dog, cat, cat repeats, so cat comes next." },
+      { type: "order", q: "Build a repeating pattern. Start with red and change colour each time.", items: ["Red", "Yellow", "Red", "Yellow"], orderLabel: "first to last", hints: ["The first pair is red then yellow."], explain: "Red and yellow repeat in the same order." },
+      { type: "order", q: "Start with a dog. Put two cats after each dog.", items: ["Dog", "Cat", "Cat", "Dog", "Cat", "Cat"], orderLabel: "first to last", hints: ["Make the first group of three, then copy it."], explain: "Dog, cat, cat is the part that repeats." },
       { type: "mcq", q: "What is missing?", html: PICS("⬛ ⬜ ⬛ ? ⬛ ⬜", "Black, white, black, missing, black, white"), pics: ["⬜", "⬛"], options: ["White", "Black"], fixed: true, answer: 0, hints: ["Black and white take turns.", "What comes after black?", "White."], explain: "Black, white, black, white." },
-      { type: "mcq", q: "Clap, stamp, clap, stamp, clap … what next?", pics: ["🦶", "👏"], options: ["Stamp", "Clap"], fixed: true, answer: 0, hints: ["Clap and stamp take turns.", "The last one was clap.", "Stamp comes next."], explain: "After clap comes stamp." },
+      { type: "order", q: "Copy this rhythm twice. Clap, stamp.", items: ["Clap", "Stamp", "Clap", "Stamp"], orderLabel: "first to last", hints: ["Start with a clap."], explain: "Each clap is followed by a stamp." },
       { type: "mcq", q: "Which one is a pattern?", pics: ["🔺🔵🔺🔵🔺🔵", "🔺🔵🔵🟩🔺⭐"], options: ["Triangle, circle, triangle, circle", "Mixed up shapes"], fixed: true, answer: 0, hints: ["A pattern repeats.", "Does the same part come again?", "Triangle, circle repeats."], explain: "Triangle, circle, triangle, circle repeats, so it is a pattern." }
     ],
     reflect: { q: "How did you find the pattern?", options: ["Saying it out loud", "Finding the part that repeats", "Clapping it", "Not sure"] },
@@ -319,9 +319,9 @@ const UNITS_EARLY = [
     example: { q: "Will a tin of beans roll?", steps: ["A tin has a round side.", "Round sides can roll.", "Yes. If it lies on its side, it rolls."] },
     questions: [
       { type: "mcq", q: "Which one rolls?", pics: ["⚽", "📦", "📘"], options: ["Ball", "Box", "Book"], answer: 0, hints: ["Which one is round all over?", "Boxes and books have flat sides.", "A ball rolls."], explain: "A ball is round, so it rolls." },
-      { type: "mcq", q: "Which is a box shape?", pics: ["📦", "🍊", "🌍"], options: ["Gift box", "Orange", "Globe"], answer: 0, hints: ["Box shapes have flat sides.", "An orange and a globe are round.", "The gift box is a box shape."], explain: "A gift box has flat sides." },
+      { type: "sort", q: "Group objects by shape.", items: ["Gift box", "Orange", "Globe", "Brick"], bins: ["Ball shape", "Box shape"], answer: [1, 0, 0, 1], hints: ["Look for flat faces."], explain: "A brick and a gift box have flat faces. An orange and globe are round." },
       { type: "sort", q: "Sort these into roll and slide.", items: ["Ball", "Box", "Orange", "Brick"], bins: ["Rolls", "Slides"], answer: [0, 1, 0, 1], hints: ["Round things roll.", "Things with flat sides slide.", "Ball and orange roll."], explain: "Ball and orange roll. Box and brick slide." },
-      { type: "mcq", q: "The bird is above the tree. Where is the bird?", pics: ["⬆️", "⬇️"], options: ["Above the tree", "Under the tree"], fixed: true, answer: 0, hints: ["Listen to the question.", "Above means higher up.", "Above the tree."], explain: "The bird is above the tree." },
+      { type: "sort", q: "Sort these by where you see them when you stand outside.", items: ["Clouds", "Grass underfoot", "Sun", "Path underfoot"], bins: ["Above you", "Below you"], answer: [0, 1, 0, 1], hints: ["What do you see when you look down?"], explain: "The sun and clouds are above you. The path and grass are below." },
       { type: "mcq", q: "You put your shoes under the bed. Where are they?", pics: ["🛏️⬇️👟", "🛏️⬆️👟"], options: ["Under the bed", "On top of the bed"], fixed: true, answer: 0, hints: ["Under means below.", "They are on the floor, lower than the bed.", "Under the bed."], explain: "The shoes are under the bed." }
     ],
     reflect: { q: "What helped you most?", options: ["Thinking about round sides", "Thinking about flat sides", "The position words", "Not sure"] },
@@ -340,8 +340,8 @@ const UNITS_EARLY = [
     example: { q: "Which is heavier, a watermelon or a grape?", steps: ["Imagine holding each one.", "A watermelon is big and hard to lift.", "The watermelon is heavier."] },
     questions: [
       { type: "mcq", q: "Which is taller?", pics: ["🦒", "🐁"], options: ["Giraffe", "Mouse"], fixed: true, answer: 0, hints: ["Which one reaches up high?", "A mouse is tiny.", "A giraffe is very tall."], explain: "A giraffe is taller than a mouse." },
-      { type: "mcq", q: "Which is lighter?", pics: ["🪶", "🧱"], options: ["Feather", "Brick"], fixed: true, answer: 0, hints: ["Lighter means easier to lift.", "A brick is heavy.", "A feather is light."], explain: "A feather is lighter than a brick." },
-      { type: "mcq", q: "Which bottle holds no water?", pics: ["🫙", "🍶"], options: ["The empty one", "The full one"], fixed: true, answer: 0, hints: ["No water means…", "Empty.", "The empty one."], explain: "An empty bottle has no water." },
+      { type: "order", q: "Put these in order from lightest to heaviest.", items: ["Feather", "School bag", "Car"], orderLabel: "first to last", hints: ["Which could float in the air?"], explain: "A feather is lighter than a school bag. The car is heaviest." },
+      { type: "order", q: "Fill the bottle. Start with no water.", items: ["Empty", "Half full", "Full"], orderLabel: "first to last", hints: ["Each step adds water."], explain: "An empty bottle has no water. Half full is between empty and full." },
       { type: "mcq", q: "Which is longer?", pics: ["🐍", "🐛"], options: ["Snake", "Caterpillar"], fixed: true, answer: 0, hints: ["Imagine them lying side by side.", "A caterpillar is small.", "A snake is longer."], explain: "A snake is longer than a caterpillar." },
       { type: "order", q: "Put these in order from shortest to tallest.", items: ["Ant", "Dog", "Giraffe"], orderLabel: "shortest to tallest", hints: ["Which is the tiniest?", "A dog is in the middle.", "A giraffe is the tallest."], explain: "Ant, dog, giraffe." }
     ],
@@ -360,10 +360,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "Does dog rhyme with frog?", steps: ["Say dog. Say frog.", "Both end with og.", "Yes, dog and frog rhyme."] },
     questions: [
-      { type: "mcq", q: "Which word rhymes with cat?", pics: ["🎩", "🐕", "🍎"], options: ["Hat", "Dog", "Apple"], answer: 0, hints: ["Cat ends with at.", "Which one ends with at too?", "Hat."], explain: "Cat and hat rhyme." },
-      { type: "mcq", q: "Which word rhymes with bee?", pics: ["🌳", "🐄", "🚗"], options: ["Tree", "Cow", "Car"], answer: 0, hints: ["Bee ends with ee.", "Say each word.", "Tree ends with ee."], explain: "Bee and tree rhyme." },
+      { type: "sort", q: "Match words that rhyme with cat or sun.", items: ["Hat", "Run", "Fun", "Mat"], bins: ["Cat", "Sun"], answer: [0, 1, 1, 0], hints: ["Say each word and listen to the end."], explain: "Hat and mat rhyme with cat. Run and fun rhyme with sun." },
+      { type: "sort", q: "Sort the rhyming words.", items: ["Tree", "Boat", "Goat", "See"], bins: ["Coat", "Bee"], answer: [1, 0, 0, 1], hints: ["Listen for the long ee sound."], explain: "Tree and see rhyme with bee. Boat and goat rhyme with coat." },
       { type: "mcq", q: "Which word rhymes with sun?", pics: ["🍞", "🌙", "⭐"], options: ["Bun", "Moon", "Star"], answer: 0, hints: ["Sun ends with un.", "Which one ends with un?", "Bun."], explain: "Sun and bun rhyme." },
-      { type: "mcq", q: "Do fish and dish rhyme?", pics: ["👍", "👎"], options: ["Yes", "No"], fixed: true, answer: 0, hints: ["Say fish. Say dish.", "Both end with ish.", "They rhyme."], explain: "Fish and dish both end in -ish, so they rhyme." },
+      { type: "sort", q: "Match the words that end like fish or bell.", items: ["Dish", "Shell", "Wish", "Well"], bins: ["Bell", "Fish"], answer: [1, 0, 1, 0], hints: ["Listen for ish at the end."], explain: "Dish and wish rhyme with fish. Shell and well rhyme with bell." },
       { type: "mcq", q: "Which word does not rhyme with log?", pics: ["🐸", "🐕", "🐈"], options: ["Frog", "Dog", "Cat"], answer: 2, hints: ["Log ends with og.", "Frog and dog end with og.", "Cat ends with at."], explain: "Cat does not rhyme with log. Frog and dog do." }
     ],
     reflect: { q: "What helped you hear rhymes?", options: ["Saying it out loud", "Listening to the end", "The pictures", "Not sure"] },
@@ -381,11 +381,11 @@ const UNITS_EARLY = [
     ],
     example: { q: "What sound does dog start with?", steps: ["Say dog slowly: d … og.", "The first sound is d.", "Dog starts with d."] },
     questions: [
-      { type: "mcq", q: "Which starts with the same sound as sun?", pics: ["🧦", "🐕", "🍎"], options: ["Sock", "Dog", "Apple"], answer: 0, hints: ["Sun starts with s.", "Say each word slowly.", "Sock starts with s."], explain: "Sun and sock both start with s." },
-      { type: "mcq", q: "Which starts with b?", pics: ["⚽", "🐈", "🐟"], options: ["Ball", "Cat", "Fish"], answer: 0, hints: ["b, b, b.", "Say ball, cat, fish.", "Ball starts with b."], explain: "Ball starts with b." },
+      { type: "sort", q: "Group words that start like sun or moon.", items: ["Milk", "Soap", "Mat", "Sock"], bins: ["Sun", "Moon"], answer: [1, 0, 1, 0], hints: ["Stretch the first sound of each word."], explain: "Milk and mat start like moon. Soap and sock start like sun." },
+      { type: "sort", q: "Sort by the first sound.", items: ["Ball", "Dog", "Duck", "Bag"], bins: ["B", "D"], answer: [0, 1, 1, 0], hints: ["Say the start of ball slowly."], explain: "Ball and bag begin with b. Dog and duck begin with d." },
       { type: "mcq", q: "What is the first sound in milk?", pics: ["Ⓜ️", "🅿️"], options: ["m", "p"], fixed: true, answer: 0, hints: ["Say milk slowly.", "m … ilk.", "The first sound is m."], explain: "Milk starts with m." },
       { type: "mcq", q: "Which starts with the same sound as fish?", pics: ["🐸", "🐄", "🦁"], options: ["Frog", "Cow", "Lion"], answer: 0, hints: ["Fish starts with f.", "Say each word.", "Frog starts with f."], explain: "Fish and frog both start with f." },
-      { type: "mcq", q: "Which word starts with a?", pics: ["🍎", "🍌", "🍊"], options: ["Apple", "Banana", "Orange"], answer: 0, hints: ["a, a, a.", "Say each fruit name slowly.", "Apple starts with a."], explain: "Apple starts with a." }
+      { type: "sort", q: "Which words start like apple or fish? Sort them.", items: ["Ant", "Fan", "Fig", "Axe"], bins: ["Fish", "Apple"], answer: [1, 0, 0, 1], hints: ["Say the first sound in apple."], explain: "Ant and axe start like apple. Fan and fig start like fish." }
     ],
     reflect: { q: "How did you find the first sound?", options: ["Saying it slowly", "Looking at the picture", "Thinking of other words", "Not sure"] },
     parent: "Your child listened for first sounds in words. Play \"I spy something that starts with…\"",
@@ -402,9 +402,9 @@ const UNITS_EARLY = [
     ],
     example: { q: "How many claps in banana?", steps: ["Say it slowly: ba-na-na.", "Clap for each part.", "Ba-na-na has 3 claps."] },
     questions: [
-      { type: "mcq", q: "How many claps in dog?", pics: ["👏", "👏👏", "👏👏👏"], options: ["1", "2", "3"], answer: 0, hints: ["Say dog slowly.", "Is it one part or more?", "Dog has one part."], explain: "Dog has 1 syllable." },
+      { type: "sort", q: "Sort the words by claps.", items: ["Dog", "Tiger", "Rabbit", "Cat"], bins: ["One clap", "Two claps"], answer: [0, 1, 1, 0], hints: ["Clap once for each word part."], explain: "Dog and cat have one clap. Tiger and rabbit have two." },
       { type: "mcq", q: "How many claps in tiger?", pics: ["👏👏", "👏", "👏👏👏"], options: ["2", "1", "3"], answer: 0, hints: ["Say ti-ger.", "Clap each part.", "Ti-ger: 2."], explain: "Ti-ger has 2 syllables." },
-      { type: "mcq", q: "How many claps in butterfly?", pics: ["👏👏👏", "👏👏", "👏"], options: ["3", "2", "1"], answer: 0, hints: ["Say but-ter-fly.", "Clap each part.", "But-ter-fly: 3."], explain: "But-ter-fly has 3 syllables." },
+      { type: "order", q: "Put the words in order. Start with one clap.", items: ["Fish", "Apple", "Butterfly"], orderLabel: "first to last", hints: ["Clap each word slowly."], explain: "Fish has one clap, apple two and butterfly three." },
       { type: "mcq", q: "Which word has 2 claps?", pics: ["🐒", "🐈", "🐘"], options: ["Monkey", "Cat", "Elephant"], answer: 0, hints: ["Clap each word.", "Cat is 1 and elephant is 3.", "Mon-key is 2."], explain: "Mon-key has 2 claps." },
       { type: "order", q: "Put these in order: fewest claps first.", items: ["Sun", "Pencil", "Banana"], orderLabel: "fewest to most claps", hints: ["Clap each word.", "Sun is 1, pen-cil is 2.", "Ba-na-na is 3."], explain: "Sun (1), pen-cil (2), ba-na-na (3)." }
     ],
@@ -424,10 +424,10 @@ const UNITS_EARLY = [
     ],
     example: { q: "What colour was Lulu's hat?", steps: ["Think back to the beginning of the story.", "Lulu had a hat that she wore every day.", "Her hat was red."] },
     questions: [
-      { type: "mcq", q: "What made Lulu's hat fly away?", pics: ["💨", "🌧️", "🐶"], options: ["The wind", "The rain", "The puppy"], answer: 0, hints: ["It was a windy morning.", "Something blew the hat.", "The wind."], explain: "The wind blew Lulu's hat away." },
+      { type: "order", q: "Tell how Lulu lost her hat.", items: ["Lulu wore her hat", "The wind blew", "The hat flew away"], orderLabel: "first to last", hints: ["What was on Lulu’s head at the start?"], explain: "The wind blew Lulu’s hat away." },
       { type: "mcq", q: "Who found the hat?", pics: ["🐶", "👩", "🐈"], options: ["Kofi the puppy", "Mum", "A cat"], answer: 0, hints: ["Lulu heard a bark.", "Who barks?", "Kofi the puppy."], explain: "Kofi the puppy found the hat." },
       { type: "order", q: "Put the story in order.", items: ["The wind blew the hat away", "Lulu looked for the hat", "Kofi brought the hat back"], orderLabel: "beginning to end", hints: ["What happened first?", "Then Lulu searched.", "Kofi found it at the end."], explain: "The hat blew away, Lulu looked, then Kofi brought it back." },
-      { type: "mcq", q: "Where did Lulu look first?", pics: ["🪑", "🌳"], options: ["Under the bench", "Behind the tree"], fixed: true, answer: 0, hints: ["Listen to the middle of the story again.", "She looked in two places.", "She looked under the bench first."], explain: "She looked under the bench first, then behind the tree." },
+      { type: "sort", q: "Sort the places Lulu searched and the things that moved.", items: ["Bench", "Hat", "Tree", "Puppy"], bins: ["Search places", "Things that moved"], answer: [0, 1, 0, 1], hints: ["Where did Lulu look for the hat?"], explain: "Lulu searched by the bench and tree. The hat flew and the puppy ran." },
       { type: "mcq", q: "How did Lulu feel at the end?", pics: ["😊", "😢"], options: ["Happy", "Sad"], fixed: true, answer: 0, hints: ["She got her hat back.", "She gave Kofi a hug.", "She felt happy."], explain: "Lulu was happy. She hugged Kofi and said thank you." }
     ],
     reflect: { q: "What helped you remember?", options: ["The pictures in my head", "Listening again", "Thinking about order", "Not sure"] },
@@ -445,11 +445,11 @@ const UNITS_EARLY = [
     ],
     example: { q: "What do we use to smell a flower?", steps: ["Think about the parts of your face.", "We see with eyes and hear with ears.", "We smell with our nose."] },
     questions: [
-      { type: "mcq", q: "What do we see with?", pics: ["👀", "👂", "👃"], options: ["Eyes", "Ears", "Nose"], answer: 0, hints: ["Close them and you cannot see.", "Ears are for hearing.", "Eyes."], explain: "We see with our eyes." },
-      { type: "mcq", q: "How many hands do you have?", pics: ["✋✋", "✋", "✋✋✋"], options: ["2", "1", "3"], answer: 0, hints: ["Hold them up.", "Count them.", "One, two."], explain: "We have 2 hands." },
+      { type: "sort", q: "Match each job to a body part.", items: ["Hear a bell", "See a bird", "See a star", "Hear music"], bins: ["Eyes", "Ears"], answer: [1, 0, 0, 1], hints: ["Listen for the jobs that use sound."], explain: "We use our eyes to see and our ears to hear." },
+      { type: "sort", q: "Group the body parts by how many most people have.", items: ["Nose", "Hands", "Feet", "Mouth"], bins: ["Two", "One"], answer: [1, 0, 0, 1], hints: ["Think about pairs."], explain: "Most people have two hands and two feet, one nose and one mouth." },
       { type: "mcq", q: "Who does your body belong to?", pics: ["🙋", "👥"], options: ["Me", "Everyone"], fixed: true, answer: 0, hints: ["It is your body.", "You choose who hugs you.", "It belongs to you."], explain: "Your body belongs to you." },
       { type: "mcq", q: "A touch feels wrong. What do you do?", pics: ["🗣️", "🤐"], options: ["Say no and tell a trusted grown-up", "Keep it a secret"], fixed: true, answer: 0, hints: ["You can always tell.", "Trusted grown-ups help keep you safe.", "Say no, go away and tell."], explain: "Say no, go away and tell a trusted grown-up. It is never your fault." },
-      { type: "mcq", q: "What keeps your body healthy?", pics: ["🥕", "🍭"], options: ["Fruit and vegetables", "Only sweets"], fixed: true, answer: 0, hints: ["Some food helps us grow.", "Sweets are for sometimes.", "Fruit and vegetables."], explain: "Fruit and vegetables help our bodies stay healthy." }
+      { type: "sort", q: "Sort these routines by what they help you do.", items: ["Brush teeth", "Run", "Wash hands", "Dance"], bins: ["Move", "Keep clean"], answer: [1, 0, 1, 0], hints: ["Which ones wash away dirt or food?"], explain: "Brushing and washing keep us clean. Running and dancing get us moving." }
     ],
     reflect: { q: "Who could you tell if something worries you?", options: ["A parent or caregiver", "A teacher", "Another trusted grown-up", "Not sure"] },
     parent: "Your child learned body parts and the senses, and that their body belongs to them. Talk together about who their trusted grown-ups are.",
@@ -467,8 +467,8 @@ const UNITS_EARLY = [
     example: { q: "Today is Thursday. What day is tomorrow?", steps: ["Say the days in order.", "Monday, Tuesday, Wednesday, Thursday, …", "Tomorrow is Friday."] },
     questions: [
       { type: "mcq", q: "How many days are in a week?", options: ["7", "5", "10"], answer: 0, hints: ["Count the days.", "Monday, Tuesday, Wednesday, …", "There are seven."], explain: "There are 7 days in a week." },
-      { type: "mcq", q: "Which day comes after Monday?", options: ["Tuesday", "Sunday", "Friday"], answer: 0, hints: ["Say the days in order.", "Monday, …", "Monday, Tuesday."], explain: "Tuesday comes after Monday." },
-      { type: "mcq", q: "Which days are the weekend?", options: ["Saturday and Sunday", "Monday and Tuesday", "Wednesday and Thursday"], answer: 0, hints: ["Most children do not go to school then.", "They are the last two days.", "Saturday and Sunday."], explain: "Saturday and Sunday are the weekend." },
+      { type: "order", q: "Start on Monday. Put the next three days in order.", items: ["Tuesday", "Wednesday", "Thursday"], orderLabel: "first to last", hints: ["Say the days from Monday."], explain: "Tuesday comes after Monday, then Wednesday and Thursday." },
+      { type: "sort", q: "Sort the days into weekdays and weekends.", items: ["Saturday", "Tuesday", "Friday", "Sunday"], bins: ["Weekday", "Weekend"], answer: [1, 0, 0, 1], hints: ["The weekend starts after Friday."], explain: "Saturday and Sunday are the weekend." },
       { type: "mcq", q: "Today is Wednesday. What was yesterday?", options: ["Tuesday", "Thursday", "Saturday"], answer: 0, hints: ["Yesterday is the day before.", "What comes before Wednesday?", "Tuesday."], explain: "Yesterday was Tuesday." },
       { type: "order", q: "Put these days in order.", items: ["Monday", "Tuesday", "Wednesday"], orderLabel: "first to last", hints: ["The school week starts on Monday.", "Then Tuesday.", "Then Wednesday."], explain: "Monday, Tuesday, Wednesday." }
     ],
@@ -487,11 +487,11 @@ const UNITS_EARLY = [
     ],
     example: { q: "How can you cross the sea?", steps: ["The sea is water.", "Which transport goes on water?", "A ship or a boat. An aeroplane can also fly over it."] },
     questions: [
-      { type: "mcq", q: "Which one flies?", pics: ["✈️", "🚌", "⛵"], options: ["Aeroplane", "Bus", "Boat"], answer: 0, hints: ["It goes up in the sky.", "A bus drives and a boat floats.", "An aeroplane flies."], explain: "An aeroplane flies in the air." },
+      { type: "sort", q: "Group the vehicles by where they travel.", items: ["Plane", "Car", "Bus", "Helicopter"], bins: ["Road", "Air"], answer: [1, 0, 0, 1], hints: ["Which ones can fly?"], explain: "Planes and helicopters fly. Cars and buses travel on roads." },
       { type: "mcq", q: "Which one travels on water?", pics: ["🚢", "🚗", "🚁"], options: ["Ship", "Car", "Helicopter"], answer: 0, hints: ["It floats.", "Cars drive on roads.", "A ship sails on water."], explain: "A ship travels on water." },
       { type: "sort", q: "Sort into land and water.", items: ["Train", "Boat", "Bicycle", "Ship"], bins: ["Land", "Water"], answer: [0, 1, 0, 1], hints: ["Which ones need roads or tracks?", "Boats and ships float.", "Train and bicycle go on land."], explain: "Train and bicycle travel on land. Boat and ship travel on water." },
       { type: "mcq", q: "How did people travel long ago?", pics: ["🐎", "✈️"], options: ["On horses", "By aeroplane"], fixed: true, answer: 0, hints: ["Long ago there were no aeroplanes.", "People used animals.", "On horses."], explain: "Long ago people rode horses or used ox-wagons." },
-      { type: "mcq", q: "What should you wear in a car?", pics: ["🔒", "🕶️"], options: ["A seat belt", "Sunglasses"], fixed: true, answer: 0, hints: ["It keeps you safe if the car stops fast.", "It clicks.", "A seat belt."], explain: "A seat belt keeps us safe in a car." }
+      { type: "order", q: "Put a safe car trip in order.", items: ["Sit in your seat", "Fasten your seat belt", "Start the trip"], orderLabel: "first to last", hints: ["What keeps you secure before the car moves?"], explain: "Sit down and buckle up before the car moves." }
     ],
     reflect: { q: "Which transport would you like to try?", options: ["Train", "Aeroplane", "Boat", "Not sure"] },
     parent: "Your child learned about transport on land, water and in the air, and long ago.",
@@ -508,9 +508,9 @@ const UNITS_EARLY = [
     ],
     example: { q: "Is a zebra wild or tame?", steps: ["Who looks after a zebra?", "Zebras live in the wild and find their own food.", "A zebra is a wild animal."] },
     questions: [
-      { type: "mcq", q: "Which is a wild animal?", pics: ["🦁", "🐕", "🐔"], options: ["Lion", "Dog", "Chicken"], answer: 0, hints: ["Which one is not a pet or farm animal?", "Dogs and chickens live with people.", "A lion is wild."], explain: "A lion is a wild animal." },
+      { type: "sort", q: "Sort wild animals and common pets.", items: ["Lion", "Dog", "Cat", "Elephant"], bins: ["Pet", "Wild"], answer: [1, 0, 0, 1], hints: ["Which animals might you see at a game reserve?"], explain: "Lions and elephants are wild animals. Cats and dogs are common pets." },
       { type: "mcq", q: "Where does a hippo live?", pics: ["🏞️", "🌳", "🏜️"], options: ["In a river", "In a tree", "In a desert"], answer: 0, hints: ["Hippos like water.", "They are too heavy for trees.", "In a river."], explain: "Hippos live in rivers and lakes." },
-      { type: "mcq", q: "What does an elephant use to drink?", pics: ["🐘", "🦶"], options: ["Its trunk", "Its feet"], fixed: true, answer: 0, hints: ["It has a long nose.", "It sucks up water.", "Its trunk."], explain: "An elephant drinks with its trunk." },
+      { type: "order", q: "Put the elephant’s drink in order.", items: ["Lower trunk to water", "Draw water into trunk", "Squirt water into mouth"], orderLabel: "first to last", hints: ["Where does the trunk go first?"], explain: "An elephant uses its trunk to lift water to its mouth." },
       { type: "sort", q: "Sort into wild and tame.", items: ["Zebra", "Cat", "Giraffe", "Sheep"], bins: ["Wild", "Tame"], answer: [0, 1, 0, 1], hints: ["Who looks after the animal?", "Cats and sheep are looked after by people.", "Zebra and giraffe are wild."], explain: "Zebra and giraffe are wild. Cat and sheep are tame." },
       { type: "mcq", q: "Where do monkeys like to live?", pics: ["🌳", "🌊"], options: ["In trees", "In the sea"], fixed: true, answer: 0, hints: ["Monkeys climb.", "They do not swim in the sea.", "In trees."], explain: "Monkeys live in trees." }
     ],

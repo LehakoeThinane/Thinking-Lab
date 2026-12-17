@@ -1,3 +1,4 @@
+import { PictureGrid } from "../../components/PictureGrid";
 import { canChangeConsent, type Account, type Learner, type TeamInvite } from "@tl/data";
 import { Button, Card, Field, More, Notice } from "@tl/ui";
 import { useState } from "react";
@@ -7,7 +8,7 @@ import { useLoad } from "./use-load";
 const CONSENTS: [keyof Pick<Learner["consent"], "share" | "support" | "health">, string][] = [
   ["share", "Share with the teachers and specialists on the team"],
   ["support", "Record support needs"],
-  ["health", "Share medicines and health records with the people I choose below"]
+  ["health", "Share medicines, daily diary, observations and health records with the people I choose below"]
 ];
 
 /** Consent and who sees what: the family decides. Team members see who else is on the team. */
@@ -28,7 +29,7 @@ export function Sharing({ me, learner, onChanged, onDeleted }: { me: Account; le
         <Card key={t.userId} as="article">
           <p><b>{a?.name ?? "Team member"}</b>{a?.profession ? `, ${a.profession}` : ""}</p>
           {family ? <label className="tl-row"><input type="checkbox" checked={t.healthAccess} disabled={!learner.consent.health}
-            onChange={e => void s.setHealthAccess(learner.id, t.userId, e.target.checked).then(done)} /> Can see medicines and health records</label>
+            onChange={e => void s.setHealthAccess(learner.id, t.userId, e.target.checked).then(done)} /> Can see medicines, daily diary, observations and health records</label>
             : <p className="tl-muted">{t.healthAccess && learner.consent.health ? "Can see health records" : "Doesn't see health records"}</p>}
           {family ? <RemoveMember me={me} learner={learner} userId={t.userId} name={a?.name ?? "this person"} onDone={done} /> : null}
         </Card>))}
@@ -116,16 +117,14 @@ function OpenOnDevice({ me, learner }: { me: Account; learner: Learner }) {
     if (next.length < 3) return setPics(next);
     await addDeviceLearner(store.kv, { learnerId: learner.id, nickname: learner.nickname, adultId: me.id }, next);
     setPics([]);
-    setMsg(`Done. ${learner.nickname}'s pictures are ${next.map(n => PICTURES[n]![1]).join(", then ")}. Help them remember. To give them the device now, use "Hand over to ${learner.nickname}" on your home screen.`);
+    setMsg(`Done. ${learner.nickname}'s pictures are ${next.map(n => PICTURES[n]!).join(", then ")}. Help them remember. To give them the device now, use "Hand over to ${learner.nickname}" on your home screen.`);
   };
   return (
     <Card>
       <h2>Use this device for {learner.nickname}</h2>
       <p>Choose three pictures, in order, as {learner.nickname}'s picture password on this device.</p>
       <p role="status" aria-live="polite">{pics.length ? `${pics.length} of 3 chosen.` : msg}</p>
-      <div className="tl-row" role="group" aria-label="Pictures">
-        {PICTURES.map(([em, name], i) => <Button key={name} aria-label={name} onClick={() => void pick(i)}><span aria-hidden="true" style={{ fontSize: "1.6rem" }}>{em}</span></Button>)}
-      </div>
+      <PictureGrid pick={pick} />
       {msg ? <Notice tone="ok">Keep the picture password private between you and {learner.nickname}.</Notice> : null}
     </Card>
   );

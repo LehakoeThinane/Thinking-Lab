@@ -22,7 +22,7 @@
     questions: [
       { type: "num", q: "🍎🍎🍎🍌: how many apples?", answer: "3", options: ["3", "1", "4", "2"], hints: ["Point to each apple.", "One, two, three.", "3."], explain: "There are 3 apples." },
       { type: "sort", q: "Sort by shape.", items: ["⚪", "🟥", "⚪", "🟥"], bins: ["Circles", "Squares"], answer: [0, 1, 0, 1], hints: ["Circles are round.", "Squares have corners.", "Round ones go together."], explain: "The round ones are circles; the ones with corners are squares." },
-      { type: "mcq", q: "🐶🐶🐱: which group has more?", options: ["Dogs", "Cats"], answer: 0, fixed: true, hints: ["Count the dogs.", "Count the cats.", "2 is more than 1."], explain: "There are 2 dogs and 1 cat, so there are more dogs." }
+      { type: "sort", q: "Sort the animals. Then count each group.", items: ["Puppy", "Kitten", "Dog"], bins: ["Cats", "Dogs"], answer: [1, 0, 1], hints: ["A puppy is a young dog."], explain: "There are two in the dog group and one in the cat group." }
     ],
     reflect: R("Sorting first", "Counting each group", "The pictures"),
     parent: "Your child sorted objects into groups and counted them. Sort laundry or toys together and count each group.",
@@ -39,7 +39,7 @@
     ],
     example: { q: "A shape has 3 sides and 3 corners. What is it?", steps: ["Count the sides: 3.", "A shape with 3 sides is a triangle.", "It is a triangle."] },
     questions: [
-      { type: "num", q: "How many sides does a triangle have?", answer: "3", options: ["3", "4", "0", "5"], hints: ["Tri means three.", "Count the straight lines.", "3."], explain: "A triangle has 3 sides." },
+      { type: "sort", q: "Match each shape to its number of straight sides.", items: ["Square", "Triangle", "Circle", "Rectangle"], bins: ["0", "3", "4"], answer: [2, 1, 0, 2], hints: ["Trace the edge and count the straight sides."], explain: "A circle has no straight sides, a triangle has three and both a square and a rectangle have four." },
       { type: "mcq", q: "Which shape has no corners?", options: ["Circle", "Square", "Triangle", "Rectangle"], answer: 0, hints: ["It is round.", "Like a coin.", "Circle."], explain: "A circle is round and has no corners." },
       { type: "mcq", q: "A shape has 4 sides: two long and two short. What is it?", options: ["Rectangle", "Square", "Triangle", "Circle"], answer: 0, hints: ["4 sides: square or rectangle.", "The sides are not all the same.", "Rectangle."], explain: "A rectangle has two long sides and two short sides." },
       { type: "sort", q: "Sort these shapes.", items: ["🔺", "⚪", "🟥", "🔵"], bins: ["Has corners", "No corners"], answer: [0, 1, 0, 1], hints: ["Round shapes have no corners.", "Triangles and squares have corners.", "Circles go together."], explain: "The triangle and square have corners; the circles don't." }
@@ -53,14 +53,14 @@
     category: "Pattern Thinking", caps: caps(2, "Data handling: collect and organise data with tally marks, and read pictographs"),
     intention: "Today I am counting with tally marks and reading a pictograph.", prompt: "How could you find out the class's favourite fruit?",
     lesson: [
-      { h: "Tally marks", say: "A tally mark is a short line for each thing you count. The fifth line crosses the first four, so you can count in fives.", html: BIG("|||| ||") + P("That is 5 + 2 = 7.") },
+      { h: "Tally marks", say: "A tally mark is a short line for each thing you count. The fifth line crosses the first four, so you can count in fives.", html: `<svg role="img" aria-label="Four upright marks crossed by a fifth, then two single marks" viewBox="0 0 128 48" width="160"><path d="M8 6V42 M24 6V42 M40 6V42 M56 6V42 M2 38L62 10 M88 6V42 M104 6V42" fill="none" stroke="currentColor" stroke-width="3"/></svg>` + P("That is 5 + 2 = 7.") },
       { h: "A pictograph", say: "A pictograph uses small pictures to show data. Each picture stands for one, or sometimes for more than one.", html: P("🍎🍎🍎 apple · 🍌🍌 banana") },
       { h: "Reading it", say: "To read a pictograph, count the pictures in each row. The longest row is the most popular.", html: P("Most popular: apple (3).") }
     ],
-    example: { q: "How many is |||| |||?", steps: ["The crossed group is 5.", "Then 3 more.", "5 + 3 = 8."] },
+    example: { q: "There is one crossed tally group and three single marks. How many marks are there?", steps: ["The crossed group is 5.", "Then 3 more.", "5 + 3 = 8."] },
     questions: [
-      { type: "num", q: "How many is |||| ||||?", answer: "10", options: ["10", "8", "9", "5"], hints: ["Each crossed group is 5.", "There are two groups.", "5 + 5."], explain: "Two groups of five make 10." },
-      { type: "num", q: "How many is |||| |?", answer: "6", options: ["6", "5", "4", "7"], hints: ["One group of 5.", "Then one more.", "5 + 1."], explain: "5 + 1 = 6." },
+      { type: "sort", q: "Each full tally group is five. Match the groups to their totals.", items: ["Two full groups", "One full group", "Three full groups"], bins: ["15", "10", "5"], answer: [1, 2, 0], hints: ["Count in fives. Say one number for each full group."], explain: "One full group is five, two make ten and three make fifteen." },
+      { type: "order", q: "Put the tally counts in order. Start with the fewest marks.", items: ["Four single marks", "One full group of five", "One full group and one more", "Two full groups of five"], orderLabel: "first to last", hints: ["A full group is worth five marks."], explain: "The counts go from four to five to six to ten." },
       { type: "mcq", q: "Pictograph: 🍊🍊🍊🍊 oranges, 🍇🍇 grapes. Which fruit is more popular?", options: ["Oranges", "Grapes"], answer: 0, fixed: true, hints: ["Count each row.", "4 and 2.", "4 is more."], explain: "4 oranges is more than 2 grapes." },
       { type: "num", q: "In a pictograph, each ⭐ means 2 children. A row has ⭐⭐⭐. How many children?", answer: "6", options: ["6", "3", "5", "2"], hints: ["Each star is 2.", "Count in twos: 2, 4, 6.", "6."], explain: "3 stars × 2 = 6 children." }
     ],
@@ -80,7 +80,7 @@
     example: { q: "Does the letter A have a line of symmetry?", steps: ["Imagine folding A down the middle, top to bottom.", "The left and right halves match.", "Yes, it has a vertical line of symmetry."] },
     questions: [
       { type: "mcq", q: "What is a line of symmetry?", options: ["A fold line where both halves match", "The longest side of a shape", "A line that goes round the shape", "Any line inside a shape"], answer: 0, hints: ["Think about folding.", "Both sides are the same.", "Matching halves."], explain: "A line of symmetry divides a shape into two matching halves." },
-      { type: "num", q: "How many lines of symmetry does a square have?", answer: "4", options: ["4", "2", "1", "0"], hints: ["Fold it top to bottom and side to side.", "Also corner to corner, both ways.", "4."], explain: "A square has 4 lines of symmetry: 2 straight and 2 diagonal." },
+      { type: "sort", q: "Match each shape to its number of lines of symmetry.", items: ["Square", "Non-square rectangle", "Equilateral triangle"], bins: ["3", "4", "2"], answer: [1, 2, 0], hints: ["Imagine folding the shape so both halves match exactly."], explain: "A square has four matching folds, a non-square rectangle has two and an equilateral triangle has three." },
       { type: "sort", q: "Which letters have a line of symmetry?", items: ["A", "F", "M", "J"], bins: ["Symmetrical", "Not symmetrical"], answer: [0, 1, 0, 1], hints: ["Fold each letter down the middle.", "A and M match.", "F and J don't."], explain: "A and M have a line of symmetry; F and J don't." },
       { type: "mcq", q: "Which of these is symmetrical?", options: ["A butterfly", "A hand print of one hand", "The letter G", "A question mark"], answer: 0, hints: ["Look at both wings.", "They match.", "A butterfly."], explain: "A butterfly's wings match on both sides." }
     ],
@@ -99,10 +99,10 @@
     ],
     example: { q: "A film starts at 14:00 and ends at 15:45. How long is it?", steps: ["14:00 to 15:00 is 1 hour.", "15:00 to 15:45 is 45 minutes.", "1 hour 45 minutes."] },
     questions: [
-      { type: "mcq", q: "What is 4 p.m. in 24-hour time?", options: ["16:00", "04:00", "14:00", "40:00"], answer: 0, hints: ["Add 12 to afternoon hours.", "4 + 12.", "16:00."], explain: "4 p.m. is 16:00." },
+      { type: "sort", q: "Match each afternoon or evening time to the 24-hour clock.", items: ["4 p.m.", "7 p.m.", "2 p.m."], bins: ["14:00", "16:00", "19:00"], answer: [1, 2, 0], hints: ["Add twelve to an afternoon hour after noon."], explain: "Four becomes 16, seven becomes 19 and two becomes 14." },
       { type: "mcq", q: "A lesson starts at 09:10 and lasts 45 minutes. When does it end?", options: ["09:55", "10:55", "09:45", "10:10"], answer: 0, hints: ["Add 45 minutes to 09:10.", "10 + 45 = 55.", "09:55."], explain: "09:10 + 45 minutes = 09:55." },
       { type: "num", q: "How many days are in 3 weeks?", answer: "21", options: ["21", "10", "14", "30"], hints: ["1 week is 7 days.", "3 × 7.", "21."], explain: "3 × 7 = 21 days." },
-      { type: "mcq", q: "What is 19:30 in 12-hour time?", options: ["7:30 p.m.", "9:30 p.m.", "7:30 a.m.", "1:30 p.m."], answer: 0, hints: ["Subtract 12 from 19.", "19 − 12 = 7.", "It is evening."], explain: "19:30 is 7:30 p.m." }
+      { type: "order", q: "Put these times on the same day in order, earliest first.", items: ["7:30 a.m.", "12 noon", "16:00", "7:30 p.m."], orderLabel: "first to last", hints: ["Convert both half past seven times to 24-hour time."], explain: "07:30 comes before noon. 16:00 comes before 19:30." }
     ],
     reflect: R("Adding 12 for p.m.", "Counting on", "The example"),
     parent: "Your child converted between 12-hour and 24-hour time and calculated how long things take. Ask them to read times on a phone or bus timetable.",
@@ -119,10 +119,10 @@
     ],
     example: { q: "A square has sides of 4 cm. Find its perimeter and area.", steps: ["Perimeter: 4 + 4 + 4 + 4 = 16 cm.", "Area: 4 × 4 = 16 cm².", "Same number, different units and meaning."] },
     questions: [
-      { type: "num", q: "A rectangle is 6 cm long and 2 cm wide. What is its perimeter in cm?", answer: "16", options: ["16", "12", "8", "24"], hints: ["Add all four sides.", "6 + 2 + 6 + 2.", "16."], explain: "6 + 2 + 6 + 2 = 16 cm." },
+      { type: "sort", q: "Match each rectangle to its perimeter. Sides are in centimetres.", items: ["6 by 2", "5 by 2", "4 by 5"], bins: ["14 cm", "18 cm", "16 cm"], answer: [2, 0, 1], hints: ["Double the sum of two adjacent sides."], explain: "The side sums are 8, 7 and 9. Doubling them gives 16, 14 and 18 cm." },
       { type: "num", q: "What is the area of that 6 cm by 2 cm rectangle, in cm²?", answer: "12", options: ["12", "16", "8", "36"], hints: ["Area = length × breadth.", "6 × 2.", "12."], explain: "6 × 2 = 12 cm²." },
       { type: "mcq", q: "You want to put a fence around a garden. Do you need the perimeter or the area?", options: ["Perimeter", "Area"], answer: 0, fixed: true, hints: ["A fence goes around the edge.", "Around means perimeter.", "Perimeter."], explain: "A fence goes around the edge, so you need the perimeter." },
-      { type: "mcq", q: "Which unit is used for area?", options: ["cm²", "cm", "kg", "ℓ"], answer: 0, hints: ["Area counts squares.", "Square centimetres.", "cm²."], explain: "Area is measured in square units, such as cm²." }
+      { type: "sort", q: "Group the units by what they measure.", items: ["cm²", "m", "cm", "m²"], bins: ["Length", "Area"], answer: [1, 0, 0, 1], hints: ["Look for the small raised two."], explain: "Area uses square units. Length uses metres or centimetres." }
     ],
     reflect: R("Around vs inside", "Length × breadth", "The example"),
     parent: "Your child found the perimeter and area of rectangles. Measure a table or room together.",
@@ -140,7 +140,7 @@
     example: { q: "An angle measures 120°. What kind is it?", steps: ["It is more than 90°.", "It is less than 180°.", "It is obtuse."] },
     questions: [
       { type: "mcq", q: "What kind of angle is 45°?", options: ["Acute", "Right", "Obtuse", "Reflex"], answer: 0, hints: ["Compare with 90°.", "It is smaller.", "Acute."], explain: "45° is less than 90°, so it is acute." },
-      { type: "mcq", q: "What kind of angle is 200°?", options: ["Reflex", "Obtuse", "Straight", "Acute"], answer: 0, hints: ["It is more than 180°.", "Bigger than a straight line.", "Reflex."], explain: "200° is more than 180°, so it is reflex." },
+      { type: "sort", q: "Match each angle to its type.", items: ["200°", "90°", "120°"], bins: ["Right", "Obtuse", "Reflex"], answer: [2, 0, 1], hints: ["Compare each angle with a right angle and a straight angle."], explain: "A right angle is 90°. An angle of 120° is obtuse and 200° is reflex." },
       { type: "sort", q: "Sort these angles.", items: ["30°", "150°", "80°", "100°"], bins: ["Acute", "Obtuse"], answer: [0, 1, 0, 1], hints: ["Acute is less than 90°.", "Obtuse is between 90° and 180°.", "30° and 80° are acute."], explain: "30° and 80° are acute; 150° and 100° are obtuse." },
       { type: "num", q: "How many degrees is a straight angle?", answer: "180", options: ["180", "90", "360", "100"], hints: ["Two right angles make a straight line.", "90 + 90.", "180."], explain: "A straight angle is 180°." }
     ],
@@ -159,8 +159,8 @@
     ],
     example: { q: "A triangle has a base of 10 cm and a height of 6 cm. Find its area.", steps: ["½ × base × height.", "½ × 10 × 6.", "30 cm²."] },
     questions: [
-      { type: "num", q: "A triangle has base 8 cm and height 5 cm. What is its area in cm²?", answer: "20", options: ["20", "40", "13", "26"], hints: ["½ × 8 × 5.", "8 × 5 = 40.", "Half of 40."], explain: "½ × 8 × 5 = 20 cm²." },
-      { type: "num", q: "A rectangle is 12 cm by 4 cm. What is the area of a triangle that is half of it, in cm²?", answer: "24", options: ["24", "48", "16", "32"], hints: ["Rectangle area = 12 × 4.", "That's 48.", "Half of 48."], explain: "12 × 4 = 48; half is 24 cm²." },
+      { type: "order", q: "Order the calculation for a triangle with base 8 cm and height 5 cm.", items: ["8 × 5 ÷ 2", "40 ÷ 2", "20 cm²"], orderLabel: "first to last", hints: ["Multiply the base and height first."], explain: "The triangle covers half the corresponding rectangle." },
+      { type: "sort", q: "Match each rectangle to the area of half of it.", items: ["12 cm × 4 cm", "6 cm × 4 cm", "8 cm × 4 cm"], bins: ["12 cm²", "16 cm²", "24 cm²"], answer: [2, 0, 1], hints: ["Multiply the dimensions and halve the result."], explain: "Half of 48 is 24. Half of 24 is 12 and half of 32 is 16." },
       { type: "mcq", q: "The height of a triangle must be…", options: ["perpendicular to the base", "the longest side", "parallel to the base", "half the base"], answer: 0, hints: ["It meets the base at a right angle.", "Perpendicular means at 90°.", "Perpendicular."], explain: "The height is measured perpendicular to the base." },
       { type: "num", q: "A triangle has an area of 18 cm² and a base of 6 cm. What is its height in cm?", answer: "6", options: ["6", "3", "12", "108"], hints: ["18 = ½ × 6 × h.", "18 = 3 × h.", "h = 6."], explain: "18 = ½ × 6 × h = 3h, so h = 6 cm." }
     ],
@@ -179,8 +179,8 @@
     ],
     example: { q: "Test marks: 4, 7, 7, 8, 9. Find the mean, median, mode and range.", steps: ["Mean: 35 ÷ 5 = 7.", "Median: the middle value is 7. Mode: 7 appears twice.", "Range: 9 − 4 = 5."] },
     questions: [
-      { type: "num", q: "Find the mean of 2, 4, 6, 8.", answer: "5", options: ["5", "4", "20", "6"], hints: ["Add them: 20.", "There are 4 values.", "20 ÷ 4."], explain: "20 ÷ 4 = 5." },
-      { type: "num", q: "Find the median of 3, 9, 5, 1, 7.", answer: "5", options: ["5", "9", "3", "7"], hints: ["Put them in order: 1, 3, 5, 7, 9.", "Find the middle.", "5."], explain: "In order, 1, 3, 5, 7, 9: the middle value is 5." },
+      { type: "order", q: "Find the mean of 3, 5 and 7.", items: ["Add the values", "Divide 15 by the number of values", "Record 5"], orderLabel: "first to last", hints: ["The mean shares the total equally."], explain: "Add the values → Divide 15 by the number of values → Record 5." },
+      { type: "order", q: "Put the values in ascending order to find the median.", items: ["2", "4", "5", "8", "12"], orderLabel: "first to last", hints: ["Find the middle after sorting."], explain: "The median is 5." },
       { type: "num", q: "Find the mode of 2, 3, 3, 4, 3, 5.", answer: "3", options: ["3", "4", "2", "5"], hints: ["Which value appears most?", "3 appears three times.", "3."], explain: "3 appears most often, so the mode is 3." },
       { type: "num", q: "Find the range of 12, 5, 20, 8.", answer: "15", options: ["15", "20", "5", "45"], hints: ["Highest is 20.", "Lowest is 5.", "20 − 5."], explain: "20 − 5 = 15." }
     ],
@@ -199,8 +199,8 @@
     ],
     example: { q: "A box is 5 cm long, 4 cm wide and 3 cm high. Find its volume.", steps: ["V = l × b × h.", "5 × 4 × 3.", "60 cm³."] },
     questions: [
-      { type: "num", q: "A cube has sides of 3 cm. What is its volume in cm³?", answer: "27", options: ["27", "9", "18", "54"], hints: ["V = 3 × 3 × 3.", "3 × 3 = 9.", "9 × 3."], explain: "3 × 3 × 3 = 27 cm³." },
-      { type: "num", q: "A rectangular prism is 10 cm × 2 cm × 4 cm. What is its volume in cm³?", answer: "80", options: ["80", "16", "112", "40"], hints: ["Multiply all three.", "10 × 2 = 20.", "20 × 4."], explain: "10 × 2 × 4 = 80 cm³." },
+      { type: "order", q: "Order cubes by volume, smallest first.", items: ["Side 2 cm", "Side 3 cm", "Side 5 cm"], orderLabel: "first to last", hints: ["Cube each edge length."], explain: "Volumes are 8, 27 and 125 cm³." },
+      { type: "sort", q: "Match dimensions in cm to volume.", items: ["2 × 3 × 4", "4 × 5 × 4", "2 × 4 × 10"], bins: ["80 cm³", "24 cm³"], answer: [1, 0, 0], hints: ["Multiply all three lengths."], explain: "2 × 3 × 4 → 24 cm³. 4 × 5 × 4 → 80 cm³. 2 × 4 × 10 → 80 cm³." },
       { type: "num", q: "What is the surface area of a cube with sides of 2 cm, in cm²?", answer: "24", options: ["24", "8", "12", "16"], hints: ["A cube has 6 faces.", "Each face is 2 × 2 = 4 cm².", "6 × 4."], explain: "6 faces × 4 cm² = 24 cm²." },
       { type: "mcq", q: "You want to know how much water a tank holds. Do you need the volume or the surface area?", options: ["Volume", "Surface area"], answer: 0, fixed: true, hints: ["Water fills the space inside.", "Space inside is volume.", "Volume."], explain: "The space inside is the volume." }
     ],

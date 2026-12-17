@@ -22,9 +22,9 @@
     ],
     example: { q: "How many balls? ⚽ ⚽", steps: ["Touch the first ball: one.", "Touch the next ball: two.", "There are 2 balls."] },
     questions: [
-      { type: "mcq", q: "How many stars? ⭐ ⭐ ⭐", pics: ["3️⃣", "1️⃣", "2️⃣"], options: ["3", "1", "2"], answer: 0, hints: ["Touch each star.", "One, two, three.", "3."], explain: "There are 3 stars." },
+      { type: "order", q: "Count from one to three.", items: ["1", "2", "3"], orderLabel: "first to last", hints: ["Start with one."], explain: "One, two, three." },
       { type: "mcq", q: "How many cups? ☕", pics: ["1️⃣", "3️⃣", "2️⃣"], options: ["1", "3", "2"], answer: 0, hints: ["Touch the cup.", "One.", "1."], explain: "There is 1 cup." },
-      { type: "mcq", q: "Which picture shows 2 dogs?", pics: ["🐶🐶", "🐶", "🐶🐶🐶"], options: ["Two dogs", "One dog", "Three dogs"], answer: 0, hints: ["Count the dogs in each picture.", "One, two.", "Two dogs."], explain: "🐶🐶 shows 2 dogs." }
+      { type: "sort", q: "Match dots to numbers.", items: ["● ●", "● ● ●", "●"], bins: ["1", "2", "3"], answer: [1, 2, 0], hints: ["Touch each dot once."], explain: "The groups have two, three and one dot." }
     ],
     reflect: R("Touching each one", "Saying the numbers aloud"),
     parent: "Your child counted up to 3 things, touching each one.",
@@ -41,8 +41,8 @@
     ],
     example: { q: "What colour is the sun? ☀️", steps: ["Look at the sun.", "It is bright.", "The sun is yellow."] },
     questions: [
-      { type: "mcq", q: "Which one is red?", pics: ["🔴", "🟡", "🔵"], options: ["Red", "Yellow", "Blue"], answer: 0, hints: ["Red is like a tomato.", "🍅", "The first one."], explain: "🔴 is red." },
-      { type: "mcq", q: "What colour is a banana? 🍌", pics: ["🟡", "🔴", "🔵"], options: ["Yellow", "Red", "Blue"], answer: 0, hints: ["Look at the banana.", "Like the sun.", "Yellow."], explain: "A banana is yellow." },
+      { type: "sort", q: "Put the matching colours together.", items: ["Red ball", "Blue cup", "Red hat"], bins: ["Blue", "Red"], answer: [1, 0, 1], hints: ["Find the two red things."], explain: "The ball and hat are red. The cup is blue." },
+      { type: "sort", q: "Match each thing to its colour.", items: ["Ripe yellow banana", "Red tomato", "Yellow lemon"], bins: ["Red", "Yellow"], answer: [1, 0, 1], hints: ["Look for yellow."], explain: "The banana and lemon are yellow. The tomato is red." },
       { type: "mcq", q: "Which colour is the sky?", pics: ["🔵", "🔴", "🟡"], options: ["Blue", "Red", "Yellow"], answer: 0, hints: ["Look up outside.", "Like water.", "Blue."], explain: "The sky is blue." }
     ],
     reflect: R("Looking at the pictures", "Finding colours around me"),
@@ -61,7 +61,7 @@
     example: { q: "Gogo comes to visit. What do you say?", steps: ["Gogo has just arrived.", "We are meeting her.", "We say: Hello, Gogo!"] },
     questions: [
       { type: "mcq", q: "Your teacher arrives in the morning. What do you say?", pics: ["👋", "😴", "🍎"], options: ["Hello", "Goodnight", "Apple"], answer: 0, hints: ["You are meeting your teacher.", "We greet people we meet.", "Hello."], explain: "We say hello when we meet someone." },
-      { type: "mcq", q: "Your friend is going home. What do you say?", pics: ["👋", "🎂", "🐶"], options: ["Goodbye", "Happy birthday", "Dog"], answer: 0, hints: ["Your friend is leaving.", "What do we say when someone leaves?", "Goodbye."], explain: "We say goodbye when someone leaves." },
+      { type: "sort", q: "Sort the words we use to meet and leave.", items: ["Hello", "Goodbye", "Good morning"], bins: ["Leaving", "Meeting"], answer: [1, 0, 1], hints: ["Think of a friend arriving."], explain: "Hello and good morning are greetings. Goodbye is for leaving." },
       { type: "order", q: "Put it in order.", items: ["Look at the person", "Smile", "Say hello"], orderLabel: "first to last", hints: ["First we look.", "Then we smile.", "Then we say hello."], explain: "Look, smile, say hello." }
     ],
     reflect: R("Practising with someone", "The pictures"),
@@ -80,7 +80,7 @@
     example: { q: "It is bedtime. What do you do before you sleep?", steps: ["It is night.", "We brush our teeth at night.", "Brush your teeth, then sleep."] },
     questions: [
       { type: "mcq", q: "When do we brush our teeth?", pics: ["🌙", "🏫", "⚽"], options: ["At night, before bed", "Only at school", "When playing soccer"], answer: 0, hints: ["Morning and…", "…night.", "Before bed."], explain: "We brush in the morning and at night." },
-      { type: "mcq", q: "What do we brush our teeth with?", pics: ["🪥", "🍴", "🖍️"], options: ["A toothbrush", "A fork", "A crayon"], answer: 0, hints: ["It has soft bristles.", "Not for eating or drawing.", "A toothbrush."], explain: "We use a toothbrush." },
+      { type: "sort", q: "Sort the things you use for your teeth and your hair.", items: ["Comb", "Toothpaste", "Toothbrush", "Hairbrush"], bins: ["Teeth", "Hair"], answer: [1, 0, 0, 1], hints: ["Which brush goes in your mouth?"], explain: "Toothpaste goes on a toothbrush. A comb and a hairbrush are for hair." },
       { type: "order", q: "Put the steps in order.", items: ["Wet the brush", "Put on toothpaste", "Brush every tooth", "Spit and rinse"], orderLabel: "first to last", hints: ["First we wet the brush.", "Toothpaste comes next.", "Spit and rinse comes last."], explain: "Wet, toothpaste, brush, spit and rinse." }
     ],
     reflect: R("Doing the steps in order", "Practising at home"),
@@ -98,8 +98,8 @@
     ],
     example: { q: "A sweet costs R2. You have R1 and R1. Can you buy it?", steps: ["Count your money: R1 and R1.", "R1 + R1 = R2.", "Yes, you can buy the sweet."] },
     questions: [
-      { type: "mcq", q: "Which coin is worth the most?", options: ["R5", "R2", "R1"], answer: 0, hints: ["Look at the numbers.", "Which number is biggest?", "5."], explain: "R5 is worth the most." },
-      { type: "mcq", q: "Two R1 coins make…", options: ["R2", "R5", "R1"], answer: 0, hints: ["R1 and R1.", "1 + 1.", "R2."], explain: "R1 + R1 = R2." },
+      { type: "order", q: "Put the coins in order. Start with the smallest value.", items: ["R1", "R2", "R5"], orderLabel: "first to last", hints: ["Look at the number on each coin."], explain: "One rand is less than two rand. Five rand is worth the most here." },
+      { type: "sort", q: "Match each price to the coins that pay for it.", items: ["R2", "R5", "R1"], bins: ["One R5 coin", "One R1 coin", "Two R1 coins"], answer: [2, 0, 1], hints: ["Count the two one-rand coins together."], explain: "Two R1 coins pay R2. One R5 coin pays R5 and one R1 coin pays R1." },
       { type: "mcq", q: "An apple costs R5. Which coin pays for it?", options: ["One R5 coin", "One R1 coin", "One R2 coin"], answer: 0, hints: ["The apple costs R5.", "Which coin is R5?", "The R5 coin."], explain: "One R5 coin pays R5." }
     ],
     reflect: R("Looking at the numbers on coins", "Adding coins together"),
@@ -117,8 +117,8 @@
     ],
     example: { q: "Sipho's tower fell down. His hands are fists and his face is red. How does he feel?", steps: ["Look at the clues: fists and a red face.", "These are clues for angry.", "Sipho feels angry. He can breathe slowly."] },
     questions: [
-      { type: "mcq", q: "Which face is happy?", pics: ["😊", "😢", "😠"], options: ["Happy", "Sad", "Angry"], answer: 0, hints: ["Look for a smile.", "Happy faces smile.", "The first one."], explain: "😊 is happy." },
-      { type: "mcq", q: "Thandi lost her toy and is crying. How does she feel?", pics: ["😢", "😊", "😴"], options: ["Sad", "Happy", "Sleepy"], answer: 0, hints: ["She is crying.", "Crying can mean…", "…sad."], explain: "Thandi feels sad." },
+      { type: "sort", q: "Match the words that mean nearly the same thing.", items: ["Glad", "Afraid", "Cross"], bins: ["Scared", "Angry", "Happy"], answer: [2, 0, 1], hints: ["Think of another word for feeling glad."], explain: "Glad can mean happy. Afraid means scared and cross can mean angry." },
+      { type: "order", q: "Listen to Thandi’s story. Put it in order.", items: ["Thandi lost her toy", "She told Gran she felt sad", "Gran helped her look", "They found the toy"], orderLabel: "first to last", hints: ["Why did Thandi ask Gran for help?"], explain: "Thandi said how she felt after losing her toy. Gran helped her look for it." },
       { type: "mcq", q: "You feel very angry. What can you do?", pics: ["🌬️", "👊", "🏃"], options: ["Breathe slowly", "Hit someone", "Run away from everyone"], answer: 0, hints: ["Choose something safe.", "Something that calms you.", "Breathe slowly."], explain: "Breathing slowly helps the angry feeling get smaller." }
     ],
     reflect: R("The faces", "Thinking about my body"),
@@ -136,8 +136,8 @@
     ],
     example: { q: "You need the bathroom at the shops. Which sign do you look for?", steps: ["You need the bathroom.", "The bathroom sign says TOILET.", "Look for the TOILET sign 🚻."] },
     questions: [
-      { type: "mcq", q: "What does STOP mean?", pics: ["🛑", "🏃", "🎉"], options: ["Do not go", "Run fast", "Party"], answer: 0, hints: ["The sign is red.", "It tells you not to move.", "Do not go."], explain: "STOP means do not go." },
-      { type: "mcq", q: "Which sign shows the way out?", pics: ["🚪", "🍔", "🛏️"], options: ["EXIT", "FOOD", "BED"], answer: 0, hints: ["Out of a building.", "Through a door.", "EXIT."], explain: "EXIT shows the way out." },
+      { type: "sort", q: "Match each sign to its message.", items: ["STOP", "EXIT", "TOILET"], bins: ["Way out", "Bathroom", "Do not go"], answer: [2, 0, 1], hints: ["Which sign tells you where to leave?"], explain: "STOP means do not go. EXIT marks the way out. TOILET marks the bathroom." },
+      { type: "order", q: "Build the word on the way-out sign.", items: ["E", "X", "I", "T"], orderLabel: "first to last", hints: ["Start with E. Say the word EXIT."], explain: "The way-out sign reads EXIT." },
       { type: "mcq", q: "You see a ⚠️ DANGER sign. What do you do?", pics: ["🙅", "👉", "🧗"], options: ["Stay away and tell a grown-up", "Touch it", "Climb on it"], answer: 0, hints: ["Danger means it can hurt you.", "Stay away.", "Tell a grown-up."], explain: "Stay away and tell a grown-up." },
       { type: "mcq", q: "Where is the bathroom?", pics: ["🚻", "🛑", "⚠️"], options: ["TOILET", "STOP", "DANGER"], answer: 0, hints: ["Which sign is for the bathroom?", "It shows people.", "TOILET."], explain: "The TOILET sign shows the bathroom." }
     ],
@@ -157,7 +157,7 @@
     example: { q: "Do you eat breakfast in the morning or at night?", steps: ["Breakfast is the first meal.", "We eat it when we wake up.", "Breakfast is in the morning."] },
     questions: [
       { type: "mcq", q: "When do we sleep?", pics: ["🌙", "🌅", "☀️"], options: ["At night", "In the morning", "In the afternoon"], answer: 0, hints: ["It is dark.", "The moon is out.", "Night."], explain: "We sleep at night." },
-      { type: "mcq", q: "When do we eat breakfast?", pics: ["🌅", "🌙", "☀️"], options: ["In the morning", "At night", "In the afternoon"], answer: 0, hints: ["It is the first meal.", "After we wake up.", "Morning."], explain: "Breakfast is in the morning." },
+      { type: "sort", q: "Match the routine from the story to the time of day.", items: ["Eat breakfast", "Play after lunch", "Go to sleep"], bins: ["Night", "Morning", "Afternoon"], answer: [1, 2, 0], hints: ["Remember what happens just after waking up."], explain: "In this story breakfast is in the morning, play is in the afternoon and sleep is at night." },
       { type: "order", q: "Put the meals in order.", items: ["Breakfast", "Lunch", "Supper"], orderLabel: "first to last", hints: ["Which meal is first?", "Breakfast, then…", "…lunch, then supper."], explain: "Breakfast, lunch, supper." }
     ],
     reflect: R("Thinking about my own day", "The pictures"),
@@ -177,7 +177,7 @@
     example: { q: "You want to get off at the next corner. What do you say?", steps: ["The driver needs to know.", "Use the taxi words.", "Say: Short left, please."] },
     questions: [
       { type: "mcq", q: "What should you have ready before the taxi comes?", pics: ["💰", "🍦", "🎮"], options: ["The right money", "An ice cream", "A game"], answer: 0, hints: ["You must pay.", "Have it in your hand.", "The right money."], explain: "Have the right money ready to pay." },
-      { type: "mcq", q: "How do you tell the driver you want to get off?", pics: ["🗣️", "🤫", "😴"], options: ["Say 'Short left, please'", "Say nothing", "Fall asleep"], answer: 0, hints: ["The driver must hear you.", "Use the taxi words.", "Short left."], explain: "Say 'Short left, please' before your stop." },
+      { type: "order", q: "Build a polite request for the next stop.", items: ["Driver,", "short left,", "please."], orderLabel: "first to last", hints: ["Address the driver first."], explain: "Driver, short left, please asks to get off at the next stop." },
       { type: "mcq", q: "You feel unsafe in a taxi. What do you do?", pics: ["📞", "🙈", "🏃"], options: ["Get off at a busy place and phone someone", "Close your eyes", "Jump out while it moves"], answer: 0, hints: ["Choose the safe way.", "Somewhere with people.", "Then phone someone."], explain: "Get off safely where there are people, and phone someone you trust." },
       { type: "order", q: "Put the trip in order.", items: ["Tell someone where you are going", "Get the right money ready", "Pay the driver", "Say 'Short left' at your stop"], orderLabel: "first to last", hints: ["Start at home.", "Money before paying.", "Getting off is last."], explain: "Tell someone, get money ready, pay, then say 'Short left'." }
     ],
@@ -196,9 +196,9 @@
     ],
     example: { q: "You have R50. Bread is R18 and milk is R20. Can you buy both?", steps: ["Add: R18 + R20 = R38.", "R38 is less than R50.", "Yes. You get R12 change."] },
     questions: [
-      { type: "num", q: "Bread costs R18 and milk costs R20. What is the total, in rand?", answer: "38", options: ["38", "28", "48", "2"], hints: ["Add the prices.", "18 + 20.", "38."], explain: "R18 + R20 = R38." },
+      { type: "sort", q: "Match each shopping basket to its total.", items: ["R18 + R20", "R10 + R20", "R18 + R10"], bins: ["R30", "R28", "R38"], answer: [2, 0, 1], hints: ["Add the two prices in each basket."], explain: "Bread at R18 and milk at R20 cost R38 together." },
       { type: "mcq", q: "You have R50. Can you buy things that cost R38 in total?", options: ["Yes", "No"], answer: 0, hints: ["Is R38 more or less than R50?", "Less.", "Yes."], explain: "R38 is less than R50, so yes." },
-      { type: "num", q: "You pay R50 for things that cost R38. How much change do you get, in rand?", answer: "12", options: ["12", "22", "38", "88"], hints: ["Change = money paid − cost.", "50 − 38.", "12."], explain: "R50 − R38 = R12." },
+      { type: "sort", q: "Match the cost to the change from R50.", items: ["Spend R38", "Spend R40", "Spend R25"], bins: ["R10", "R25", "R12"], answer: [2, 0, 1], hints: ["Take the cost away from R50."], explain: "R50 less R38 leaves R12. R40 leaves R10 and R25 leaves R25." },
       { type: "mcq", q: "What should you do before you leave the till?", pics: ["🪙", "🏃", "📱"], options: ["Count your change", "Run out", "Play on your phone"], answer: 0, hints: ["Check your money.", "Is the change right?", "Count it."], explain: "Count your change to check it is right." }
     ],
     reflect: R("Making a list", "Adding the prices", "Checking my change"),
@@ -217,7 +217,7 @@
     example: { q: "Your supervisor says: 'Fold the towels, then put them on the shelf.' What do you do first?", steps: ["There are two steps.", "The first step is to fold the towels.", "Fold the towels first, then put them on the shelf."] },
     questions: [
       { type: "mcq", q: "Your supervisor is talking. What do you do?", pics: ["👀", "📱", "🚶"], options: ["Look and listen", "Play on your phone", "Walk away"], answer: 0, hints: ["Pay attention.", "Eyes and ears.", "Look and listen."], explain: "Look at your supervisor and listen to every word." },
-      { type: "mcq", q: "You do not understand the instruction. What do you do?", pics: ["🙋", "🤷", "😴"], options: ["Ask a question", "Guess", "Go to sleep"], answer: 0, hints: ["It is good to ask.", "Don't guess.", "Ask."], explain: "Ask, so you do the job right." },
+      { type: "sort", q: "Match each situation to what you could say.", items: ["I missed a step.", "I need a tool.", "I finished."], bins: ["What is next?", "Please repeat that.", "May I use the brush?"], answer: [1, 2, 0], hints: ["Think about what you need now."], explain: "Ask for the missing step, the tool or the next task." },
       { type: "order", q: "'Sweep the floor, then empty the bin, then wash your hands.' Put the steps in order.", items: ["Sweep the floor", "Empty the bin", "Wash your hands"], orderLabel: "first to last", hints: ["Listen to the order.", "Sweep comes first.", "Wash your hands last."], explain: "Sweep, empty the bin, wash your hands." },
       { type: "mcq", q: "You have finished your task. What do you say?", pics: ["🗣️", "🤐", "🏠"], options: ["'I am done. What next?'", "Nothing", "Go home without telling anyone"], answer: 0, hints: ["Your supervisor needs to know.", "Tell them.", "What next?"], explain: "Tell your supervisor and ask what is next." }
     ],
@@ -236,8 +236,8 @@
     ],
     example: { q: "A customer asks where the bread is, but you don't know. What do you say?", steps: ["You don't know the answer.", "Don't guess or ignore them.", "Say: Let me call someone to help you."] },
     questions: [
-      { type: "mcq", q: "A customer walks in. What do you do first?", pics: ["😊", "🙈", "📱"], options: ["Smile and greet them", "Hide", "Look at your phone"], answer: 0, hints: ["Make them feel welcome.", "Look and smile.", "Greet them."], explain: "Smile and greet the customer." },
-      { type: "mcq", q: "Which greeting is best at nine o'clock in the morning?", options: ["'Good morning, how can I help you?'", "'Good night!'", "'What do you want?'"], answer: 0, hints: ["It is morning.", "Be polite.", "Good morning."], explain: "'Good morning, how can I help you?' is polite and right for the time." },
+      { type: "order", q: "Put this customer visit in order.", items: ["Welcome the customer", "Ask what they need", "Find the item they request", "Say goodbye"], orderLabel: "first to last", hints: ["Start when the customer arrives."], explain: "The request comes before you find the item." },
+      { type: "sort", q: "Match each time to a greeting.", items: ["09:00", "15:00", "19:00"], bins: ["Good afternoon", "Good evening", "Good morning"], answer: [2, 0, 1], hints: ["Noon separates morning and afternoon."], explain: "Nine is in the morning, three is in the afternoon and seven at night is evening." },
       { type: "mcq", q: "You can't answer a customer's question. What do you say?", options: ["'Let me call someone to help you.'", "'I don't know. Go away.'", "Say nothing"], answer: 0, hints: ["Stay polite.", "Find someone who knows.", "Call someone."], explain: "Politely get someone who can help." },
       { type: "mcq", q: "A customer says thank you. What do you say?", pics: ["😊", "😠", "🤐"], options: ["'You're welcome.'", "'Whatever.'", "Nothing"], answer: 0, hints: ["Be polite back.", "A friendly answer.", "You're welcome."], explain: "Say 'You're welcome.'" }
     ],
@@ -257,8 +257,8 @@
     example: { q: "You see a blue sign with gloves on it. What does it mean?", steps: ["Blue signs tell you what you must do.", "The picture shows gloves.", "You must wear gloves here."] },
     questions: [
       { type: "mcq", q: "Which colour means safe, like the way out?", pics: ["🟢", "🔴", "🟡"], options: ["Green", "Red", "Yellow"], answer: 0, hints: ["Think of the exit sign.", "It is like 'go'.", "Green."], explain: "Green means safe." },
-      { type: "mcq", q: "A sign shows a mask. What must you do?", pics: ["😷", "🍔", "🎧"], options: ["Wear a mask", "Eat lunch", "Listen to music"], answer: 0, hints: ["The sign shows what to wear.", "A mask.", "Wear it."], explain: "Wear a mask where the sign says so." },
-      { type: "mcq", q: "You see water spilled on the floor. What do you do?", pics: ["🗣️", "🏃", "🙈"], options: ["Tell your supervisor", "Run through it", "Ignore it"], answer: 0, hints: ["Someone could slip.", "Don't ignore it.", "Tell someone."], explain: "Tell your supervisor so nobody slips." },
+      { type: "sort", q: "Match each picture on a workplace sign to the item it shows.", items: ["Mask over a face", "Gloves on hands", "Boots on feet"], bins: ["Foot protection", "Face covering", "Hand protection"], answer: [1, 2, 0], hints: ["Look at the part of the body shown."], explain: "Masks cover the face, gloves cover hands and boots cover feet." },
+      { type: "sort", q: "Match each message to what was spotted.", items: ["Water on the floor", "A broken tile", "A blocked doorway"], bins: ["The exit is blocked.", "There is a spill.", "The tile is cracked."], answer: [1, 2, 0], hints: ["Name the problem in each message."], explain: "A clear report says what happened and where." },
       { type: "mcq", q: "What does a yellow sign usually mean?", pics: ["🟡", "🟢", "🔵"], options: ["Be careful", "The safe way out", "Free food"], answer: 0, hints: ["Yellow is a warning colour.", "Watch out.", "Be careful."], explain: "Yellow signs warn you to be careful." }
     ],
     reflect: R("Learning the colours", "Knowing who to tell"),
@@ -278,7 +278,7 @@
     questions: [
       { type: "order", q: "Put the cleaning steps in order.", items: ["Put on gloves", "Wipe the table", "Sweep the floor", "Wash your hands"], orderLabel: "first to last", hints: ["Gloves go on first.", "Top to bottom.", "Wash your hands last."], explain: "Gloves, table, floor, wash hands." },
       { type: "mcq", q: "What do you put on before using cleaning spray?", pics: ["🧤", "🧢", "🕶️"], options: ["Gloves", "A cap", "Sunglasses"], answer: 0, hints: ["Protect your hands.", "Spray can hurt skin.", "Gloves."], explain: "Gloves protect your hands from the spray." },
-      { type: "mcq", q: "Why do we clean from top to bottom?", options: ["Dirt falls down, so we clean the floor last", "It is faster to climb", "The floor is always clean", "It doesn't matter"], answer: 0, hints: ["Where does dirt go?", "It falls down.", "Floor last."], explain: "Dirt falls, so the floor is cleaned last." }
+      { type: "order", q: "Clean the shelves from top to bottom and finish with the floor.", items: ["High shelf", "Middle shelf", "Low shelf", "Floor"], orderLabel: "first to last", hints: ["Start at the highest spot."], explain: "Dust can fall onto lower surfaces as you clean." }
     ],
     reflect: R("Doing it top to bottom", "Remembering the gloves"),
     parent: "Your child learnt a cleaning routine done safely and in the right order.",
@@ -295,9 +295,9 @@
     ],
     example: { q: "The printer is jammed and you don't know how to fix it. What do you do?", steps: ["You don't know how to fix it.", "Don't force it or leave it.", "Say: Excuse me, can you help me with the printer, please?"] },
     questions: [
-      { type: "mcq", q: "You are stuck on a task. What do you do?", pics: ["🙋", "😤", "🚪"], options: ["Ask for help", "Get angry", "Leave"], answer: 0, hints: ["Asking is smart.", "Find someone.", "Ask for help."], explain: "Ask for help." },
+      { type: "order", q: "Put the steps for getting help in order.", items: ["Notice where you are stuck", "Ask about that step", "Listen to the reply", "Try the step again"], orderLabel: "first to last", hints: ["Ask before you try again."], explain: "Naming the difficult step makes it easier to ask for useful help." },
       { type: "mcq", q: "Who can you ask for help at work?", pics: ["👷", "🐶", "📺"], options: ["Your supervisor", "A dog", "The TV"], answer: 0, hints: ["A person at work.", "The one in charge.", "Your supervisor."], explain: "Ask your supervisor or a colleague." },
-      { type: "mcq", q: "Which is the best way to ask?", options: ["'Excuse me, can you help me, please?'", "'Do this for me!'", "Shout 'help' loudly"], answer: 0, hints: ["Be polite.", "Say please.", "The first one."], explain: "A polite, clear question works best." }
+      { type: "order", q: "Build a polite request for help.", items: ["Excuse me,", "could you show me", "how to do this step?"], orderLabel: "first to last", hints: ["Start by getting the person’s attention."], explain: "A clear question tells someone what help you need." }
     ],
     reflect: R("Knowing who to ask", "Practising the words"),
     parent: "Your child practised asking for help clearly and politely.",
@@ -314,8 +314,8 @@
     ],
     example: { q: "Work starts at 9:00. The taxi takes 30 minutes. When should you leave?", steps: ["Work starts at 9:00.", "The trip takes 30 minutes.", "Leave by 8:30, or a bit earlier to be safe."] },
     questions: [
-      { type: "mcq", q: "What time does 7:30 show?", options: ["Half past seven", "Seven o'clock", "Three o'clock", "Half past three"], answer: 0, hints: ["The first number is the hour: 7.", "30 minutes is half an hour.", "Half past seven."], explain: "7:30 is half past seven." },
-      { type: "mcq", q: "Work starts at 8:00. The trip takes 30 minutes. When should you leave?", options: ["By 7:30", "At 8:00", "At 8:30", "At 9:00"], answer: 0, hints: ["Leave before work starts.", "30 minutes before 8:00.", "7:30."], explain: "30 minutes before 8:00 is 7:30." },
+      { type: "sort", q: "Match the clocks to the times in words.", items: ["07:30", "07:15", "08:00"], bins: ["Eight o’clock", "Half past seven", "Quarter past seven"], answer: [1, 2, 0], hints: ["Thirty minutes is half an hour."], explain: "Fifteen minutes is a quarter hour and thirty is half." },
+      { type: "sort", q: "Match each start time to when you must leave for a 30-minute trip.", items: ["08:00", "09:00", "07:00"], bins: ["06:30", "07:30", "08:30"], answer: [1, 2, 0], hints: ["Count back half an hour."], explain: "Leaving at half past the previous hour allows 30 minutes for travel." },
       { type: "mcq", q: "The taxi is late and you will be late for work. What do you do?", pics: ["📞", "🙈", "🏠"], options: ["Phone your supervisor", "Say nothing", "Go home"], answer: 0, hints: ["Your supervisor should know.", "Tell them.", "Phone them."], explain: "Phone your supervisor to tell them." }
     ],
     reflect: R("Reading the clock", "Working out when to leave"),

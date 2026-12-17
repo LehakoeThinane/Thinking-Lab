@@ -22,6 +22,29 @@ describe("access", () => {
   });
 });
 
+describe("family diary", () => {
+  it("shares only with authorised team members and checks consent again on each read", async () => {
+    const parent = await who(DEMO.parent), clinician = await who(DEMO.specialist);
+    await parent.addDiaryEntry(DEMO.kid, { mood: " Calm ", helped: "A quiet corner" });
+    expect((await clinician.healthLog(DEMO.kid))[0]?.text).toBe("Daily diary\nMood: Calm\nWhat helped: A quiet corner");
+    expect((await store.kv.outbox()).map(e => e.table)).toEqual(["health_log"]);
+    await expect(clinician.addDiaryEntry(DEMO.kid, { sleep: "Less" })).rejects.toBeInstanceOf(AccessDenied);
+    await expect((await who(DEMO.therapist)).healthLog(DEMO.kid)).rejects.toBeInstanceOf(AccessDenied);
+    await parent.setHealthAccess(DEMO.kid, DEMO.specialist, false);
+    await expect(clinician.healthLog(DEMO.kid)).rejects.toBeInstanceOf(AccessDenied);
+    await parent.setHealthAccess(DEMO.kid, DEMO.specialist, true);
+    await parent.setConsent(DEMO.kid, { health: false });
+    await expect(clinician.healthLog(DEMO.kid)).rejects.toBeInstanceOf(AccessDenied);
+    expect((await parent.healthLog(DEMO.kid))[0]?.text).toContain("Calm");
+  });
+  it("rejects empty or oversized entries before queueing", async () => {
+    const parent = await who(DEMO.parent);
+    await expect(parent.addDiaryEntry(DEMO.kid, { hard: " " })).rejects.toThrow("Add one detail");
+    await expect(parent.addDiaryEntry(DEMO.kid, { hard: "a".repeat(1000) })).rejects.toThrow("Shorten");
+    expect(await store.kv.outbox()).toEqual([]);
+  });
+});
+
 describe("support plan", () => {
   it("is written by the team, and the family sees goals and shared notes only", async () => {
     const parent = await who(DEMO.parent), specialist = await who(DEMO.specialist);
@@ -104,5 +127,32 @@ describe("levels and game challenge", () => {
   it("gives a learner's own space no way to change levels or the game challenge", async () => {
     const space = await store.learnerSpace((await store.account(DEMO.parent))!, DEMO.kid);
     for (const m of ["changeLevels", "changeGameChallenge", "changeSettings"]) expect(m in space, m).toBe(false);
+  });
+});
+
+describe("daily records", () => {
+  it("keeps one mark per school day and checks teacher access offline", async () => {
+    const teacher = await who(DEMO.teacher), parent = await who(DEMO.parent);
+    await teacher.markAttendance(DEMO.kid, "2026-10-09", "late");
+    await teacher.markAttendance(DEMO.kid, "2026-10-09", "present");
+    expect(await parent.attendance(DEMO.kid)).toEqual([expect.objectContaining({ mark: "present", by: DEMO.teacher })]);
+    await expect(teacher.markAttendance(DEMO.kid, "2026-02-30", "late")).rejects.toThrow("school day");
+    await expect(parent.markAttendance(DEMO.kid, "2026-10-09", "late")).rejects.toBeInstanceOf(AccessDenied);
+    await parent.setConsent(DEMO.kid, { share: false });
+    await expect(teacher.attendance(DEMO.kid)).rejects.toBeInstanceOf(AccessDenied);
+  });
+  it("allows family and authorised teacher observations while keeping specialists read-only", async () => {
+    const teacher = await who(DEMO.teacher), parent = await who(DEMO.parent), clinician = await who(DEMO.specialist);
+    const note = { before: "Bell", happened: "Asked for quiet", helped: "Walk" };
+    await parent.addBehaviour(DEMO.kid, note);
+    await expect(teacher.addBehaviour(DEMO.kid, note)).rejects.toBeInstanceOf(AccessDenied);
+    await expect(clinician.addBehaviour(DEMO.kid, note)).rejects.toBeInstanceOf(AccessDenied);
+    await parent.setHealthAccess(DEMO.kid, DEMO.teacher, true);
+    await teacher.addBehaviour(DEMO.kid, note);
+    expect(await clinician.behaviour(DEMO.kid)).toHaveLength(2);
+    await parent.setConsent(DEMO.kid, { health: false });
+    await expect(clinician.behaviour(DEMO.kid)).rejects.toBeInstanceOf(AccessDenied);
+    await expect(teacher.addBehaviour(DEMO.kid, note)).rejects.toBeInstanceOf(AccessDenied);
+    expect(await parent.behaviour(DEMO.kid)).toHaveLength(2);
   });
 });

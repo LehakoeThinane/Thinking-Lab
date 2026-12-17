@@ -1,3 +1,4 @@
+import "./avatar.css";
 import type { AvatarLook } from "@tl/data";
 import { useEffect, useId, useRef, useState } from "react";
 import { AV, AV_DRAW, AV_NAME_MAX, AV_SETS, cleanAvatarName, defaultAvatar, describeAvatar, fullAvatar } from "./legacy-avatar.js";
@@ -50,14 +51,32 @@ const SWATCH = new Set<Key>(["skin", "hairCol", "top", "bg"]);
 export function AvatarBuilder({ initial, older, calm, say, onSave, onBack }: { initial?: AvatarLook | null; older: boolean; calm?: boolean; say: (t: string) => void; onSave: (a: AvatarLook) => void; onBack: () => void }) {
   const [a, setA] = useState<AvatarLook>(() => fullAvatar(initial));
   useEffect(() => { say(older ? "Design your character. Choose how they look and give them a name. You can change it any time." : "Make your own character. Choose how they look and give them a name. You can change it any time."); }, [older, say]);
-  const set = (patch: Partial<AvatarLook>) => setA(x => fullAvatar({ ...x, ...patch }));
+  const [panel, setPanel] = useState("Character");
+  const [history, setHistory] = useState<AvatarLook[]>([]);
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => { heading.current?.focus(); }, []);
+  const set = (patch: Partial<AvatarLook>) => {
+    const next = fullAvatar({ ...a, ...patch });
+    if (Object.keys(patch).every(key => a[key as keyof AvatarLook] === next[key as keyof AvatarLook])) return;
+    setHistory(previous => [...previous.slice(-19), a]);
+    setA(next);
+  };
+  const undo = () => {
+    const previous = history[history.length - 1];
+    if (!previous) return;
+    if (previous.base !== "person" && panel === "Face") setPanel("Character");
+    setA({ ...previous, name: a.name });
+    setHistory(history.slice(0, -1));
+  };
   const person = a.base === "person";
   const group = (key: Key, title: string, list: [string, string][]) => (
     <fieldset className="av-group" style={{ border: 0, padding: 0, margin: 0 }}><legend className="eyebrow">{title}</legend>
-      <div className="choices av-choices">{list.map((it, i) => {
+      <div className={SWATCH.has(key) ? "choices av-choices swatches" : "choices av-choices portraits"}>{list.map((it, i) => {
         const v = SWATCH.has(key) ? i : it[0], on = a[key] === v;
         return <button key={it[0] + i} className="choice" aria-pressed={on} onClick={() => set({ [key]: v } as Partial<AvatarLook>)}>
-          {SWATCH.has(key) ? <span className="swatch" style={{ background: it[0] }} aria-hidden="true" /> : null}<span className="lbl">{it[1]}</span></button>;
+          {SWATCH.has(key) ? <span className="swatch" style={{ background: it[0] }} aria-hidden="true" /> :
+            <AvatarPicture look={{ ...a, [key]: v }} size={64} decorative full={key === "cloth" || key === "prop"} calm={calm} />}
+          <span className="lbl">{it[1]}</span></button>;
       })}</div></fieldset>);
   const surprise = () => {
     const n = (l: unknown[]) => Math.floor(Math.random() * l.length), pick = (l: [string, string][]) => l[n(l)]![0];
@@ -65,39 +84,50 @@ export function AvatarBuilder({ initial, older, calm, say, onSave, onBack }: { i
   };
   return (
     <section className="card av-card">
-      <p className="eyebrow">My character</p>
-      <h1>{older ? "Design your character" : "Make your character"}</h1>
+      <header className="studio-head">
+        <h1 ref={heading} tabIndex={-1}>{older ? "Design your character" : "Make your character"}</h1>
+        <button className="btn quiet" onClick={onBack}>Back</button>
+      </header>
       <div className="av-layout">
         <div className="av-preview">
-          <AvatarStage look={a} size={220} calm={calm} say={say} />
-          <p className="lead av-name">{a.name.trim() || defaultAvatar().name}</p>
-          <p className="note av-tip">Tap your character to make it wave.</p>
+          <AvatarStage look={a} size={244} calm={calm} say={say} />
+          <div className="studio-preview-controls">
+            <p className="lead av-name">{a.name.trim() || defaultAvatar().name}</p>
+            <p className="note av-tip">Tap your character to say hello.</p>
+            <div className="studio-actions">
+              <button className="btn" onClick={surprise}>Surprise me</button>
+              <button className="btn" onClick={undo} disabled={!history.length}>Undo</button>
+              <button className="btn primary" onClick={() => onSave({ ...a, name: a.name.trim() || defaultAvatar().name })}>{older ? "Save my character" : "I like it"}</button>
+            </div>
+          </div>
         </div>
         <div className="av-options">
+          <div className="studio-menu" role="group" aria-label="Character sections">
+            {["Character", ...(person ? ["Face"] : []), "Outfit", "Scene"].map(item =>
+              <button key={item} className="btn" aria-pressed={panel === item} onClick={() => setPanel(item)}>{item}</button>)}
+          </div>
+          {panel === "Character" && <>
+          {group("base", "Character", [["person", "Person"], ["robot", "Robot"]])}
           <div className="av-namebox">
             <label className="eyebrow" htmlFor="avNameInput">Name for your character</label>
             <input id="avNameInput" className="av-name-input" type="text" maxLength={AV_NAME_MAX} autoComplete="off" spellCheck={false} autoCapitalize="words" value={a.name}
               aria-describedby="avNameNote" onChange={e => setA(x => ({ ...x, name: cleanAvatarName(e.target.value) }))} />
             <p className="note" id="avNameNote">{older ? "Use a nickname, not your full real name." : "Make up a name. Don't use your real full name."}</p>
-            <div className="choices av-choices av-namechips">{AV.names.map(n => <button key={n} className="choice" aria-pressed={a.name === n} onClick={() => setA(x => ({ ...x, name: n }))}><span className="lbl">{n}</span></button>)}</div>
+            <details><summary>Choose a name</summary><div className="choices av-choices av-namechips">{AV.names.map(n => <button key={n} className="choice" aria-pressed={a.name === n} onClick={() => setA(x => ({ ...x, name: n }))}><span className="lbl">{n}</span></button>)}</div></details>
           </div>
           <div><p className="eyebrow">Start from a character</p>
             <div className="av-sets">{AV_SETS.map(([t, c]) => <button key={t} className="av-set" type="button" onClick={() => set({ base: "person", ...c })}>
               <AvatarPicture look={c} size={64} decorative /><span>{t}</span><span className="sr">: {describeAvatar(c)}</span></button>)}</div></div>
-          {group("base", "Character", [["person", "Person"], ["robot", "Robot"]])}
-          {person ? <>{group("skin", "Skin tone", AV.skin)}{group("hair", "Hair or head covering", AV.hair)}
+          </>}
+          {panel === "Face" && person && <>{group("skin", "Skin tone", AV.skin)}{group("hair", "Hair or head covering", AV.hair)}
             {["doek", "hijab", "none"].includes(a.hair) ? null : group("hairCol", "Hair colour", AV.hairCol)}
-            {group("eyes", "Eyes", AV.eyes)}{group("extra", "Extras", AV.extra)}{group("mouth", "Expression", AV.mouth)}</> : null}
-          {group("cloth", "Clothes", AV.cloth)}
+            {group("eyes", "Eyes", AV.eyes)}{group("extra", "Extras", AV.extra)}{group("mouth", "Expression", AV.mouth)}</>}
+          {panel === "Outfit" && <>{group("cloth", "Clothes", AV.cloth)}
           {group("top", person ? "Clothes colour" : "Robot colour", AV.top)}
-          {group("prop", "Holding", AV.prop)}
-          {group("bg", "Background", AV.bg)}
+          </>}
+          {panel === "Scene" && <>{group("prop", "Holding", AV.prop)}
+          {group("bg", "Background", AV.bg)}</>}
         </div>
-      </div>
-      <div className="row">
-        <button className="btn primary" autoFocus onClick={() => onSave({ ...a, name: a.name.trim() || defaultAvatar().name })}>{older ? "Save my character" : "I like it"}</button>
-        <button className="btn" onClick={surprise}>Surprise me</button>
-        <button className="btn quiet" onClick={onBack}>Back</button>
       </div>
     </section>);
 }

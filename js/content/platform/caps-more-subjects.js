@@ -28,7 +28,7 @@
     example: { q: "Why does a pylon use triangles?", steps: ["A pylon is a frame structure.", "Triangles can't be pushed out of shape.", "So the pylon stays rigid in strong wind."] },
     questions: [
       { type: "sort", q: "Sort these structures.", items: ["Electricity pylon", "Egg", "Bicycle frame", "Cooldrink can"], bins: ["Frame", "Shell"], answer: [0, 1, 0, 1], hints: ["Frames are skeletons of parts.", "Shells have a hard outer skin.", "The egg and can are shells."], explain: "Pylons and bicycle frames are frames; eggs and cans are shells." },
-      { type: "mcq", q: "Why does adding a diagonal strengthen a square frame?", options: ["It makes triangles, which keep their shape", "It makes the frame heavier", "It makes the frame taller", "It uses less material"], answer: 0, hints: ["Look at the shapes it makes.", "Triangles are rigid.", "Triangulation."], explain: "The diagonal makes two triangles, and triangles don't change shape." },
+      { type: "order", q: "Order the changes when a square frame gains a diagonal brace.", items: ["Start with a square frame", "Join two opposite corners", "Count the two triangles formed"], orderLabel: "first to last", hints: ["A diagonal crosses the frame."], explain: "The brace makes two triangles that resist a change of shape." },
       { type: "mcq", q: "Which makes a structure more stable?", options: ["A wide base", "A narrow base", "A high centre of gravity", "Fewer supports"], answer: 0, hints: ["Think of a cone standing on its base.", "Wide bases resist tipping.", "A wide base."], explain: "A wide base and low centre of gravity make a structure more stable." }
     ],
     reflect: R("The three kinds", "Triangulation", "The pylon example"),
@@ -46,8 +46,8 @@
     ],
     example: { q: "A wheelbarrow lifts 600 N with an effort of 200 N. Find the mechanical advantage.", steps: ["MA = load ÷ effort.", "600 ÷ 200.", "MA = 3."] },
     questions: [
-      { type: "mcq", q: "What class of lever is a see-saw?", options: ["First class", "Second class", "Third class"], answer: 0, fixed: true, hints: ["Where is the fulcrum?", "In the middle.", "First class."], explain: "The fulcrum is in the middle, so it is a first-class lever." },
-      { type: "mcq", q: "In a wheelbarrow, what is in the middle?", options: ["The load", "The fulcrum", "The effort"], answer: 0, fixed: true, hints: ["The wheel is the fulcrum, at one end.", "You lift at the other end.", "The load is in the middle."], explain: "The load is between the wheel (fulcrum) and your hands (effort)." },
+      { type: "sort", q: "Group levers by the middle part.", items: ["Scissors", "Wheelbarrow", "Seesaw"], bins: ["Pivot", "Load"], answer: [0, 1, 0], hints: ["Look for the point that turns."], explain: "Scissors → Pivot. Wheelbarrow → Load. Seesaw → Pivot." },
+      { type: "sort", q: "Match the parts of a loaded wheelbarrow.", items: ["Wheel axle", "Cargo", "Lift at handles"], bins: ["Pivot", "Load", "Effort"], answer: [0, 1, 2], hints: ["Identify what is being moved."], explain: "Wheel axle → Pivot. Cargo → Load. Lift at handles → Effort." },
       { type: "num", q: "A crowbar lifts a 900 N rock with 300 N of effort. What is the mechanical advantage?", answer: "3", options: ["3", "1200", "600", "0.3"], hints: ["MA = load ÷ effort.", "900 ÷ 300.", "3."], explain: "900 ÷ 300 = 3." }
     ],
     reflect: R("FLE: 1, 2, 3", "Mechanical advantage", "The wheelbarrow example"),
@@ -65,8 +65,8 @@
     ],
     example: { q: "A bank vault opens only if two managers turn their keys. Which gate?", steps: ["Both keys are needed.", "Both inputs must be 1.", "An AND gate."] },
     questions: [
-      { type: "mcq", q: "An OR gate has inputs 1 and 0. What is the output?", options: ["1", "0"], answer: 0, fixed: true, hints: ["OR needs at least one input on.", "One input is 1.", "1."], explain: "OR gives 1 if either input is 1." },
-      { type: "mcq", q: "A doorbell rings if the front OR back button is pressed. Which gate?", options: ["OR", "AND", "NOT"], answer: 0, fixed: true, hints: ["Either button works.", "Either means OR.", "OR."], explain: "Either input turns it on, so it's an OR gate." },
+      { type: "sort", q: "Match AND inputs to output.", items: ["0 and 1", "1 and 1", "1 and 0"], bins: ["1", "0"], answer: [1, 0, 1], hints: ["Both inputs must be on."], explain: "0 and 1 → 0. 1 and 1 → 1. 1 and 0 → 0." },
+      { type: "sort", q: "Match OR inputs to output.", items: ["0 and 1", "1 and 0", "0 and 0"], bins: ["0", "1"], answer: [1, 1, 0], hints: ["One on input is enough."], explain: "0 and 1 → 1. 1 and 0 → 1. 0 and 0 → 0." },
       { type: "mcq", q: "What does a NOT gate do?", options: ["Gives the opposite of its input", "Needs two inputs", "Always gives 1", "Always gives 0"], answer: 0, hints: ["It has one input.", "It flips it.", "The opposite."], explain: "A NOT gate inverts its input: 1 becomes 0, and 0 becomes 1." },
       { type: "mcq", q: "Two switches in series behave like which gate?", options: ["AND", "OR", "NOT"], answer: 0, fixed: true, hints: ["In series, current must pass both.", "Both must be closed.", "AND."], explain: "Switches in series both have to be closed, like an AND gate." }
     ],
@@ -105,7 +105,7 @@
     ],
     example: { q: "Pocket money R300; transport R120, airtime R80, snacks R60. Surplus or deficit?", steps: ["Expenses: 120 + 80 + 60 = R260.", "300 − 260 = R40.", "A surplus of R40, which can be saved."] },
     questions: [
-      { type: "num", q: "Income R500; expenses R350. What is the surplus in rand?", answer: "150", options: ["150", "850", "350", "50"], hints: ["Income − expenses.", "500 − 350.", "150."], explain: "R500 − R350 = R150 surplus." },
+      { type: "sort", q: "Match each budget to its balance.", items: ["R500 in, R350 out", "R400 in, R550 out", "R300 in, R150 out"], bins: ["Surplus", "Deficit"], answer: [0, 1, 0], hints: ["Subtract spending from income."], explain: "R500 in, R350 out → Surplus. R400 in, R550 out → Deficit. R300 in, R150 out → Surplus." },
       { type: "sort", q: "Fixed or variable expense?", items: ["Monthly rent", "Groceries", "School fees", "Airtime"], bins: ["Fixed", "Variable"], answer: [0, 1, 0, 1], hints: ["Which stay the same every month?", "Rent and fees are set.", "Food and airtime change."], explain: "Rent and school fees are fixed; groceries and airtime vary." },
       { type: "mcq", q: "Expenses are bigger than income. This is called a…", options: ["deficit", "surplus", "profit", "saving"], answer: 0, hints: ["You spend more than you earn.", "It is negative.", "Deficit."], explain: "Spending more than you earn is a deficit." }
     ],
@@ -124,8 +124,8 @@
     ],
     example: { q: "Thandi bakes cakes alone from home. Which form of ownership?", steps: ["One owner.", "She runs it herself.", "A sole trader."] },
     questions: [
-      { type: "mcq", q: "Who carries all the risk in a sole trader business?", options: ["The single owner", "The government", "The customers", "The bank"], answer: 0, hints: ["Sole means one.", "One owner, all risk.", "The owner."], explain: "The sole trader carries all the risk alone." },
-      { type: "mcq", q: "What does 'limited liability' mean?", options: ["Owners can only lose what they invested", "The business can't make a profit", "Only one owner is allowed", "The business pays no tax"], answer: 0, hints: ["It protects owners' personal belongings.", "Losses are limited.", "Only what they put in."], explain: "With limited liability, owners can lose only the money they invested." },
+      { type: "sort", q: "Match the business to its owners.", items: ["Partnership", "Sole trader", "Company"], bins: ["One individual", "Partners", "Shareholders"], answer: [1, 0, 2], hints: ["Think of who holds ownership."], explain: "Partnership → Partners. Sole trader → One individual. Company → Shareholders." },
+      { type: "sort", q: "Group the ownership features.", items: ["One person takes all profits", "One sole proprietor", "Shared partnership profits"], bins: ["Sole trader", "Partnership"], answer: [0, 0, 1], hints: ["Are there partners?"], explain: "One person takes all profits → Sole trader. One sole proprietor → Sole trader. Shared partnership profits → Partnership." },
       { type: "mcq", q: "Three friends start a car wash together and share profits. What is it?", options: ["A partnership", "A sole trader", "A public company", "A franchise"], answer: 0, hints: ["Several owners.", "They share.", "A partnership."], explain: "Two or more owners sharing a business form a partnership." }
     ],
     reflect: R("Comparing the three", "Liability", "The example"),
@@ -144,8 +144,8 @@
     ],
     example: { q: "A pyramid has a very wide base. What does it suggest?", steps: ["Many young children.", "A high birth rate.", "The population is growing and needs schools and clinics."] },
     questions: [
-      { type: "mcq", q: "A pyramid with a wide base shows…", options: ["a high birth rate", "a very old population", "no children", "a falling population"], answer: 0, hints: ["The base is the youngest.", "Wide means many children.", "High birth rate."], explain: "A wide base means many young children, so a high birth rate." },
-      { type: "mcq", q: "Which age group is economically active?", options: ["15 to 64", "0 to 14", "65 and older", "0 to 5"], answer: 0, hints: ["Working age.", "Not children or retirees.", "15 to 64."], explain: "People aged 15 to 64 are the economically active group." },
+      { type: "sort", q: "Match population pyramid features.", items: ["Narrow top", "Bulging middle", "Wide base"], bins: ["Many children", "Few older adults", "Large working-age group"], answer: [1, 2, 0], hints: ["A wider bar represents more people."], explain: "Narrow top → Few older adults. Bulging middle → Large working-age group. Wide base → Many children." },
+      { type: "order", q: "Order life stages by conventional demographic age bands.", items: ["0–14", "15–64", "65 and above"], orderLabel: "first to last", hints: ["Start with the youngest band."], explain: "0–14 → 15–64 → 65 and above." },
       { type: "mcq", q: "A country with straight-sided pyramid is likely to need more…", options: ["care for older people", "primary schools", "maternity clinics", "baby food"], answer: 0, hints: ["Straight sides mean people live longer.", "More older people.", "Elderly care."], explain: "Straight sides show an ageing population that needs more care for older people." }
     ],
     reflect: R("Reading the shape", "Dependants", "The example"),
@@ -164,7 +164,7 @@
     example: { q: "Country A: GDP per capita high, life expectancy 52. Country B: GDP medium, life expectancy 75. Which is more developed?", steps: ["Wealth alone isn't development.", "B's people live much longer.", "B may be more developed in human terms; the HDI would show this."] },
     questions: [
       { type: "sort", q: "Economic or social indicator?", items: ["GDP per capita", "Life expectancy", "Average income", "Literacy rate"], bins: ["Economic", "Social"], answer: [0, 1, 0, 1], hints: ["Economic indicators are about money.", "Social ones are about people's lives.", "Life expectancy and literacy are social."], explain: "GDP and income are economic; life expectancy and literacy are social." },
-      { type: "mcq", q: "What three things does the HDI combine?", options: ["Income, life expectancy and education", "Population, area and rainfall", "Exports, imports and debt", "Cars, phones and roads"], answer: 0, hints: ["Human development.", "Wealth, health and learning.", "Income, life, education."], explain: "The HDI combines income, life expectancy and education." },
+      { type: "sort", q: "Match HDI indicators to dimensions.", items: ["Years of schooling", "GNI per person", "Life expectancy"], bins: ["Health", "Education", "Living standard"], answer: [1, 2, 0], hints: ["Separate longevity, learning and income."], explain: "Years of schooling → Education. GNI per person → Living standard. Life expectancy → Health." },
       { type: "mcq", q: "Why is GDP per capita alone not enough to measure development?", options: ["It hides inequality and ignores health and education", "It is too hard to calculate", "It is always zero", "It only counts children"], answer: 0, hints: ["An average can hide big gaps.", "It's only about money.", "Health and education matter."], explain: "GDP per capita is an average of money only; it hides inequality and ignores health and education." }
     ],
     reflect: R("Economic vs social", "The HDI", "The example"),
@@ -182,8 +182,8 @@
     ],
     example: { q: "Why do cyclones weaken over land?", steps: ["Their energy comes from warm, moist ocean air.", "Over land that supply is cut off.", "Friction with the land also slows the winds."] },
     questions: [
-      { type: "mcq", q: "What is the minimum sea temperature needed for a tropical cyclone?", options: ["About 26.5 °C", "About 10 °C", "About 0 °C", "About 40 °C"], answer: 0, hints: ["The ocean must be warm.", "Tropical waters.", "26.5 °C."], explain: "Cyclones need ocean water of at least about 26.5 °C." },
-      { type: "mcq", q: "In the Southern Hemisphere, cyclone winds spiral…", options: ["clockwise", "anticlockwise", "straight", "upwards only"], answer: 0, hints: ["The Coriolis force deflects winds to the left in the south.", "It's the opposite of the north.", "Clockwise."], explain: "Southern Hemisphere cyclones spiral clockwise." },
+      { type: "sort", q: "Group tropical cyclone conditions.", items: ["Warm ocean", "Strong vertical wind shear", "Dry air entering the storm"], bins: ["Favourable", "Disruptive"], answer: [0, 1, 1], hints: ["Consider the warm moist air supply."], explain: "Warm ocean → Favourable. Strong vertical wind shear → Disruptive. Dry air entering the storm → Disruptive." },
+      { type: "sort", q: "Match cyclone circulation to hemisphere.", items: ["North Atlantic", "East of Madagascar", "Near Mozambique"], bins: ["Clockwise", "Anticlockwise"], answer: [1, 0, 0], hints: ["Identify which side of the equator each lies."], explain: "North Atlantic → Anticlockwise. East of Madagascar → Clockwise. Near Mozambique → Clockwise." },
       { type: "mcq", q: "Which part of a cyclone is calm?", options: ["The eye", "The eye wall", "The rain bands", "The edges"], answer: 0, hints: ["It is in the centre.", "Air sinks there.", "The eye."], explain: "The eye at the centre is calm, with sinking air." },
       { type: "mcq", q: "Which action best reduces loss of life?", options: ["Early warning and evacuation", "Building on the beach", "Ignoring forecasts", "Cutting down mangroves"], answer: 0, hints: ["People need time to move.", "Warnings save lives.", "Early warning."], explain: "Early warning systems and evacuation save lives." }
     ],
@@ -203,7 +203,7 @@
     ],
     example: { q: "Why do historians reject the idea that it was a 'white man's war'?", steps: ["Black South Africans fought and worked in the war.", "Many were held in camps and died.", "So the war deeply affected black South Africans too."] },
     questions: [
-      { type: "mcq", q: "Which discovery helped cause the war?", options: ["Gold on the Witwatersrand", "Oil in the Karoo", "Coal in Cape Town", "Copper in Durban"], answer: 0, hints: ["It led to Johannesburg's growth.", "Britain wanted control of it.", "Gold."], explain: "Gold on the Witwatersrand made the Transvaal valuable to Britain." },
+      { type: "order", q: "Order the events.", items: ["Witwatersrand gold discovery", "South African War begins", "Treaty of Vereeniging"], orderLabel: "first to last", hints: ["Start in 1886."], explain: "The events occurred in 1886, 1899 and 1902." },
       { type: "mcq", q: "Who were held in concentration camps?", options: ["Boer and black civilians", "Only British soldiers", "Only Boer soldiers", "No one"], answer: 0, hints: ["Civilians, not soldiers.", "Both Boer and black families.", "Boer and black civilians."], explain: "Both Boer and black civilians were held in camps, and many died." },
       { type: "order", q: "Put these events in order.", items: ["Gold discovered on the Witwatersrand", "The South African War begins", "Union of South Africa", "SANNC founded"], orderLabel: "first to last", hints: ["Gold came first (1886).", "War 1899, Union 1910.", "SANNC 1912."], explain: "1886, 1899, 1910, 1912." }
     ],
@@ -223,7 +223,7 @@
     example: { q: "Why was 'Peace, Land and Bread' a powerful slogan?", steps: ["Peace: soldiers and families wanted the war to end.", "Land: peasants wanted their own land.", "Bread: cities were starving."] },
     questions: [
       { type: "sort", q: "Long-term or short-term cause?", items: ["Centuries of autocratic rule", "Losses in the First World War", "Peasant poverty", "Food shortages in 1917"], bins: ["Long-term", "Short-term"], answer: [0, 1, 0, 1], hints: ["Long-term causes built up over years.", "Short-term ones triggered the revolution.", "The war and 1917 shortages are short-term."], explain: "Autocracy and poverty are long-term; war losses and 1917 shortages are short-term." },
-      { type: "mcq", q: "Who led the Bolsheviks in October 1917?", options: ["Lenin", "Tsar Nicholas II", "Stalin", "Napoleon"], answer: 0, hints: ["He returned from exile.", "Not the Tsar.", "Lenin."], explain: "Vladimir Lenin led the Bolsheviks." },
+      { type: "order", q: "Order the events.", items: ["Tsar abdicates", "Bolsheviks take power", "Russian Civil War ends"], orderLabel: "first to last", hints: ["Start with the fall of the monarchy."], explain: "Tsar abdicates → Bolsheviks take power → Russian Civil War ends." },
       { type: "mcq", q: "What happened in February 1917?", options: ["The Tsar gave up the throne", "The Bolsheviks seized power", "The war ended", "Stalin became leader"], answer: 0, hints: ["The first revolution of 1917.", "Protests in Petrograd.", "The Tsar abdicated."], explain: "The February Revolution forced the Tsar to abdicate." }
     ],
     reflect: R("Long- and short-term causes", "The slogan", "Key people"),
@@ -241,7 +241,7 @@
     ],
     example: { q: "What does the source suggest about the TRC?", steps: ["The speaker valued learning the truth.", "But felt justice was not done.", "It shows both a strength and a criticism of the TRC."] },
     questions: [
-      { type: "mcq", q: "Who chaired the TRC?", options: ["Archbishop Desmond Tutu", "Nelson Mandela", "F.W. de Klerk", "Thabo Mbeki"], answer: 0, hints: ["A church leader.", "Nobel Peace Prize winner.", "Tutu."], explain: "Archbishop Desmond Tutu chaired the TRC." },
+      { type: "sort", q: "Match roles at a truth commission hearing.", items: ["Interpreter", "Witness", "Chairperson"], bins: ["Leads proceedings", "Gives testimony", "Translates speech"], answer: [2, 1, 0], hints: ["Who communicates across languages?"], explain: "Interpreter → Translates speech. Witness → Gives testimony. Chairperson → Leads proceedings." },
       { type: "mcq", q: "What did perpetrators need to do to get amnesty?", options: ["Fully disclose politically motivated acts", "Pay a fine", "Leave the country", "Apologise on TV only"], answer: 0, hints: ["Truth was the price.", "Full disclosure.", "Political motive."], explain: "Amnesty required full disclosure of politically motivated acts." },
       { type: "sort", q: "Strength or criticism of the TRC?", items: ["Uncovered the truth about many crimes", "Few perpetrators were prosecuted", "Allowed victims to be heard", "Reparations were small and slow"], bins: ["Strength", "Criticism"], answer: [0, 1, 0, 1], hints: ["Which ones helped victims and truth?", "Which ones left people unhappy?", "Truth and being heard are strengths."], explain: "Uncovering truth and hearing victims are strengths; few prosecutions and slow reparations are criticisms." }
     ],
@@ -261,8 +261,8 @@
     ],
     example: { q: "The business pays R2 000 rent in cash. Show the effect.", steps: ["Assets (bank) decrease by R2 000.", "Rent is an expense, so owner's equity decreases by R2 000.", "Both sides fall by R2 000: it balances."] },
     questions: [
-      { type: "num", q: "Assets R80 000, liabilities R30 000. What is owner's equity in rand?", answer: "50000", options: ["50000", "110000", "30000", "80000"], hints: ["A = OE + L.", "OE = A − L.", "80 000 − 30 000."], explain: "OE = 80 000 − 30 000 = R50 000." },
-      { type: "mcq", q: "The owner adds R5 000 capital. What happens?", options: ["Assets +5 000 and owner's equity +5 000", "Assets −5 000 and liabilities +5 000", "Only liabilities change", "Nothing changes"], answer: 0, hints: ["Money comes into the bank.", "It belongs to the owner.", "Assets and OE both rise."], explain: "The bank (asset) and capital (owner's equity) both increase by R5 000." },
+      { type: "sort", q: "Match assets less liabilities to equity.", items: ["60 000 less 20 000", "70 000 less 20 000", "80 000 less 30 000"], bins: ["50 000", "40 000"], answer: [1, 0, 0], hints: ["Subtract what is owed."], explain: "60 000 less 20 000 → 40 000. 70 000 less 20 000 → 50 000. 80 000 less 30 000 → 50 000." },
+      { type: "sort", q: "Classify accounts.", items: ["Cash", "Equipment", "Bank loan payable"], bins: ["Asset", "Liability"], answer: [0, 0, 1], hints: ["Separate resources from debts."], explain: "Cash → Asset. Equipment → Asset. Bank loan payable → Liability." },
       { type: "mcq", q: "Which is a liability?", options: ["A bank loan", "Equipment", "Cash in the bank", "Stock for sale"], answer: 0, hints: ["Something owed.", "It must be paid back.", "A loan."], explain: "A loan is owed, so it is a liability." }
     ],
     reflect: R("A = OE + L", "Two effects per transaction", "The rent example"),
@@ -280,8 +280,8 @@
     ],
     example: { q: "Bank charges of R85 appear only on the statement. What should the business do?", steps: ["The bank has already deducted them.", "The business must record them in the Cash Payments Journal.", "This reduces the business's bank balance by R85."] },
     questions: [
-      { type: "mcq", q: "A deposit is in the business's books but not on the bank statement. It is an…", options: ["outstanding deposit", "outstanding cheque", "bank charge", "error by the owner"], answer: 0, hints: ["The bank hasn't recorded it yet.", "It's a deposit.", "Outstanding deposit."], explain: "It is an outstanding deposit: recorded by the business, not yet by the bank." },
-      { type: "mcq", q: "Where does the business record bank charges shown on the statement?", options: ["Cash Payments Journal", "Cash Receipts Journal", "Debtors Journal", "Nowhere"], answer: 0, hints: ["Charges reduce the bank balance.", "Money going out.", "Cash Payments Journal."], explain: "Bank charges are money paid out, recorded in the Cash Payments Journal." },
+      { type: "sort", q: "Match timing differences.", items: ["Cheque awaiting payment", "Deposit awaiting bank credit", "Cash lodged but absent from statement"], bins: ["Outstanding deposit", "Unpresented cheque"], answer: [1, 0, 0], hints: ["Is the bank still to record money in or out?"], explain: "Cheque awaiting payment → Unpresented cheque. Deposit awaiting bank credit → Outstanding deposit. Cash lodged but absent from statement → Outstanding deposit." },
+      { type: "sort", q: "Match entries to journals.", items: ["Interest received", "Debit order", "Bank charges"], bins: ["Payments", "Receipts"], answer: [1, 0, 0], hints: ["Is money entering the account?"], explain: "Interest received → Receipts. Debit order → Payments. Bank charges → Payments." },
       { type: "mcq", q: "Why do outstanding cheques cause a difference?", options: ["The bank hasn't paid them yet", "They were never written", "They are bank charges", "They are deposits"], answer: 0, hints: ["The business has issued them.", "The person hasn't cashed them yet.", "Not yet paid by the bank."], explain: "The business recorded the cheques, but the bank hasn't paid them yet." }
     ],
     reflect: R("Spotting timing differences", "Updating journals first", "The example"),
@@ -299,8 +299,8 @@
     ],
     example: { q: "Current assets R600 000; current liabilities R300 000. Comment.", steps: ["Current ratio = 600 000 ÷ 300 000 = 2 : 1.", "Current assets cover current liabilities twice.", "The company can comfortably pay its short-term debts."] },
     questions: [
-      { type: "mcq", q: "Current assets R450 000; current liabilities R300 000. What is the current ratio?", options: ["1.5 : 1", "2 : 1", "0.67 : 1", "3 : 1"], answer: 0, hints: ["CA ÷ CL.", "450 ÷ 300.", "1.5."], explain: "450 000 ÷ 300 000 = 1.5 : 1." },
-      { type: "num", q: "Net profit R80 000 on sales of R400 000. What is the net profit percentage?", answer: "20", options: ["20", "5", "80", "40"], hints: ["Net profit ÷ sales × 100.", "80 000 ÷ 400 000 = 0.2.", "× 100."], explain: "80 000 ÷ 400 000 × 100 = 20%." },
+      { type: "sort", q: "Match current assets and liabilities to current ratios.", items: ["150 and 100", "200 and 100", "300 and 200"], bins: ["1.5 to 1", "2 to 1"], answer: [0, 1, 0], hints: ["Divide assets by liabilities."], explain: "150 and 100 → 1.5 to 1. 200 and 100 → 2 to 1. 300 and 200 → 1.5 to 1." },
+      { type: "sort", q: "Match profit to margin on sales of R1 000.", items: ["R100", "R200", "R250"], bins: ["20%", "10%", "25%"], answer: [1, 0, 2], hints: ["Divide by sales and multiply by 100."], explain: "R100 → 10%. R200 → 20%. R250 → 25%." },
       { type: "mcq", q: "Why does the acid-test ratio exclude inventory?", options: ["Inventory may not turn into cash quickly", "Inventory is a liability", "Inventory has no value", "It is required by law to ignore it"], answer: 0, hints: ["Think about how fast it becomes cash.", "Stock must first be sold.", "Not quickly liquid."], explain: "Inventory may take time to sell, so it isn't counted as quickly available cash." }
     ],
     reflect: R("Choosing the right ratio", "Commenting, not only calculating", "The example"),
@@ -339,7 +339,7 @@
     example: { q: "Rising data costs hurt an online business. Which SWOT category?", steps: ["The business can't control data prices.", "So it's external.", "It harms the business: a threat."] },
     questions: [
       { type: "sort", q: "Internal or external?", items: ["Skilled staff", "A new competitor", "Poor record keeping", "A growing market"], bins: ["Internal", "External"], answer: [0, 1, 0, 1], hints: ["Internal factors are inside the business.", "External ones come from outside.", "Staff and records are internal."], explain: "Skilled staff and poor records are internal; competitors and markets are external." },
-      { type: "mcq", q: "Load-shedding affects a bakery. Which SWOT category?", options: ["Threat", "Strength", "Weakness", "Opportunity"], answer: 0, hints: ["Can the bakery control it?", "It's external and harmful.", "Threat."], explain: "Load-shedding is external and harmful, so it's a threat." },
+      { type: "sort", q: "Group external factors.", items: ["New competitor", "Rising supplier costs", "Growing demand"], bins: ["Threat", "Opportunity"], answer: [0, 0, 1], hints: ["Which could help the business?"], explain: "New competitor → Threat. Rising supplier costs → Threat. Growing demand → Opportunity." },
       { type: "mcq", q: "A new mall opening nearby could bring more customers. This is a…", options: ["opportunity", "threat", "weakness", "strength"], answer: 0, hints: ["External.", "Positive.", "Opportunity."], explain: "An external, positive factor is an opportunity." }
     ],
     reflect: R("Internal vs external", "The phone-repair example", "Using the analysis"),
@@ -357,8 +357,8 @@
     ],
     example: { q: "A shop doubles the price of bread during a crisis. Is this ethical?", steps: ["It may be legal.", "It takes advantage of people in need.", "It is unethical: unfair pricing."] },
     questions: [
-      { type: "mcq", q: "Which is an unethical practice?", options: ["Accepting a bribe to award a tender", "Paying staff on time", "Giving honest product information", "Recycling waste"], answer: 0, hints: ["Which one is corrupt?", "Tenders should be fair.", "Bribery."], explain: "Accepting a bribe is unethical and corrupt." },
-      { type: "mcq", q: "How can a business encourage ethical behaviour?", options: ["Adopt and enforce a code of ethics", "Ignore complaints", "Punish whistle-blowers", "Hide its finances"], answer: 0, hints: ["A clear set of rules helps.", "It must be enforced.", "A code of ethics."], explain: "A code of ethics, enforced consistently, guides behaviour." },
+      { type: "sort", q: "Group business practices.", items: ["Falsify records", "Disclose conflicts", "Accept a bribe"], bins: ["Unethical", "Ethical"], answer: [0, 1, 0], hints: ["Look for honesty and transparency."], explain: "Falsify records → Unethical. Disclose conflicts → Ethical. Accept a bribe → Unethical." },
+      { type: "order", q: "Order the introduction of an ethics code.", items: ["Draft the rules", "Approve the draft", "Train staff on the approved code", "Review how it works"], orderLabel: "first to last", hints: ["Agree on expectations before training."], explain: "Draft the rules → Approve the draft → Train staff on the approved code → Review how it works." },
       { type: "mcq", q: "Can something be legal but unethical?", options: ["Yes", "No"], answer: 0, fixed: true, hints: ["Think about price hikes in a crisis.", "Not every unfair act is illegal.", "Yes."], explain: "Yes: some practices are legal but still morally wrong." }
     ],
     reflect: R("Legal vs ethical", "The examples", "Ways to respond"),

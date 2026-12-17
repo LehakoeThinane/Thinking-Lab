@@ -137,6 +137,44 @@ export class Session {
   async doses(learnerId: string) { await this.healthRead(learnerId); return (await this.kv.all("doses")).filter(d => d.learnerId === learnerId).sort((a, b) => b.givenAt.localeCompare(a.givenAt)); }
   async healthLog(learnerId: string) { await this.healthRead(learnerId); return (await this.kv.all("health_log")).filter(e => e.learnerId === learnerId).sort((a, b) => b.at.localeCompare(a.at)); }
 
+  /** Diary entries use the same consent, offline queue and deletion rules as the health history. */
+  async addDiaryEntry(learnerId: string, entry: Partial<Record<"sleep" | "eating" | "mood" | "feelings" | "helped" | "hard", string>>) {
+    await this.healthWrite(learnerId);
+    const labels = { sleep: "Sleep", eating: "Eating", mood: "Mood", feelings: "Big feelings", helped: "What helped", hard: "What was hard" };
+    const lines = (Object.keys(labels) as (keyof typeof labels)[]).flatMap(key => {
+      const value = entry[key]?.trim().replace(/\s+/g, " ");
+      return value ? [labels[key] + ": " + value] : [];
+    });
+    if (!lines.length) throw new Error("Add one detail before saving.");
+    const text = ["Daily diary", ...lines].join("\n");
+    if (text.length > 1000) throw new Error(`Shorten this entry by ${text.length - 1000} characters before saving.`);
+    await this.log(learnerId, text);
+  }
+
+  async attendance(learnerId: string) {
+    await this.learner(learnerId);
+    return (await this.kv.all("attendance")).filter(x => x.learnerId === learnerId).sort((a, b) => b.day.localeCompare(a.day));
+  }
+  async markAttendance(learnerId: string, day: string, mark: Tables["attendance"]["mark"]) {
+    await this.learnerFor(learnerId, (me, l) => me.role === "teacher" && isTeamMember(me, l), "marking attendance");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || !Number.isFinite(Date.parse(day)) || new Date(day).toISOString().slice(0, 10) !== day)
+      throw new Error("Choose a valid school day.");
+    if (!["present", "late", "absent"].includes(mark)) throw new Error("Choose an attendance mark.");
+    await this.store.write("attendance", { id: learnerId + ":" + day, learnerId, day, mark, by: this.me.id });
+  }
+  async behaviour(learnerId: string) {
+    await this.healthRead(learnerId);
+    return (await this.kv.all("behaviour")).filter(x => x.learnerId === learnerId);
+  }
+  async addBehaviour(learnerId: string, input: Pick<Tables["behaviour"], "before" | "happened" | "helped">) {
+    const learner = await this.healthRead(learnerId);
+    if (!canEditHealth(this.me, learner) && this.me.role !== "teacher") throw new AccessDenied("recording what happened");
+    const before = input.before.trim(), happened = input.happened.trim(), helped = input.helped.trim();
+    if (!happened) throw new Error("Describe what happened.");
+    if ([before, happened, helped].some(s => s.length > 500)) throw new Error("Use up to 500 characters in each field.");
+    await this.store.write("behaviour", { id: newId(), learnerId, at: now(), by: this.me.name, before, happened, helped });
+  }
+
   async addMedication(learnerId: string, input: NewMedication) {
     await this.healthWrite(learnerId);
     const name = input.name.trim(), dose = input.dose.trim();

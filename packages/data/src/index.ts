@@ -1,6 +1,6 @@
 // Public interface of the data module. Everything else in it is private (tools/check-boundaries.mjs enforces this).
 export { GAME_CHALLENGE_KEYS } from "./types";
-export type { Account, AdultRole, Attempt, AvatarLook, ConcernRow, Consent, GameChallenge, GameChallengeSettings, Goal, LearnerSettings, Note, PlanStep, RuleReview, SessionPlan, Observation, ProfilePlanRow, ProfileRating, ProfileReview, SchoolProfile, Dose, FamilyIntake, HealthEntry, IntakeTeam, IntakeValue, SupportProfile, Law, Learner, Medication, Message, Role, TableName, Tables, TeamMember } from "./types";
+export type { Account, AdultRole, Attendance, Behaviour, Attempt, AvatarLook, ConcernRow, Consent, GameChallenge, GameChallengeSettings, Goal, LearnerSettings, Note, PlanStep, RuleReview, SessionPlan, Observation, ProfilePlanRow, ProfileRating, ProfileReview, SchoolProfile, Dose, FamilyIntake, HealthEntry, IntakeTeam, IntakeValue, SupportProfile, Law, Learner, Medication, Message, Role, TableName, Tables, TeamMember } from "./types";
 export { AccessDenied, canChangeConsent, canEditPlan, canKeepIntakeTeam, canKeepProfile, canSeeIntake, intakeShared, canEditHealth, canSeeHealth, canSeeLearner, isGuardian, isTeamMember } from "./access";
 export { BLOCKED, IdbKv, MemoryKv, type Kv, type OutboxEntry } from "./kv";
 export { defaultSettings, LearnerSpace, LocalStore, Session, type NewMedication, type ProfilePart } from "./store";

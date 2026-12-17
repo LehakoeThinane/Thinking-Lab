@@ -31,7 +31,7 @@ export function NextSession({ me, learner }: { me: Account; learner: Learner }) 
       <div className="note"><More label="About this">Up to {PLAN_MAX} steps. {name} sees it as "My plan today" at their next session, and can still choose something else.</More></div>
       <p role="status" className="tl-muted">{said}</p>
       {steps.length ? <>
-        <ol className="plan-strip" aria-label={`${name}'s plan for next session`}>{steps.map((x, i) => <li key={i}><span className="em" aria-hidden="true">{x.pic}</span><span>{x.label}</span></li>)}</ol>
+        <ol className="plan-strip" aria-label={`${name}'s plan for next session`}>{steps.map((x, i) => <li key={i}><span aria-hidden="true">{i + 1}</span><span>{x.label}</span></li>)}</ol>
         <p className="note">Planned by {settings.plan!.by}, {day(settings.plan!.at)}.</p>
         <div className="tl-row"><Button small onClick={() => void save(steps.slice(0, -1), "Took the last step off.")}>Take the last step off</Button><Button small variant="quiet" onClick={() => void save(null, "Plan cleared.")}>Clear the plan</Button></div>
       </> : <p className="tl-muted">No plan set.{settings.lastPlan ? ` The last one was used on ${day(settings.lastPlan.used)}.` : ""}</p>}

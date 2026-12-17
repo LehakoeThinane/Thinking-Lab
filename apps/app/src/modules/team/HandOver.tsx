@@ -1,3 +1,4 @@
+import { Picture, PictureGrid } from "../../components/PictureGrid";
 import type { Account, Learner } from "@tl/data";
 import { Button, Card, Notice } from "@tl/ui";
 import { useEffect, useState } from "react";
@@ -29,9 +30,7 @@ export function HandOver({ me, learner, onStart, onBack }: { me: Account; learne
       <h2>Choose {name}'s picture password</h2>
       <p>{name} will tap these three pictures, in order, to get back into their own learning space on this device. Choose pictures they will remember, and choose them together if you like.</p>
       <p role="status" aria-live="polite">{pics.length ? `${pics.length} of 3 chosen.` : ""}</p>
-      <div className="tl-row" role="group" aria-label="Pictures">
-        {PICTURES.map(([em, pic], i) => <Button key={pic} aria-label={pic} onClick={() => void pick(i)}><span aria-hidden="true" style={{ fontSize: "2rem" }}>{em}</span></Button>)}
-      </div>
+      <PictureGrid pick={pick} />
       <div className="tl-row">{pics.length ? <Button variant="quiet" onClick={() => setPics([])}>Start again</Button> : null}<Button variant="quiet" onClick={ready ? () => setPicking(false) : onBack}>Back</Button></div>
     </Card>);
 
@@ -40,8 +39,8 @@ export function HandOver({ me, learner, onStart, onBack }: { me: Account; learne
       <h1>Hand over to {name}</h1>
       <p className="tl-muted">{ready.pics ? "Step 2 of 2" : "Ready"}</p>
       {ready.pics ? <Notice tone="ok">
-        <p>{name}'s pictures are {ready.pics.map(n => PICTURES[n]![1]).join(", then ")}.</p>
-        <p aria-hidden="true" style={{ fontSize: "2rem", margin: 0 }}>{ready.pics.map(n => PICTURES[n]![0]).join(" ")}</p>
+        <p>{name}'s pictures are {ready.pics.map(n => PICTURES[n]!).join(", then ")}.</p>
+        <p aria-hidden="true" style={{ fontSize: "2rem", margin: 0 }}>{ready.pics.map((n, i) => <Picture key={i} index={n} />)}</p>
         <p>Help {name} remember them, and keep them private between you.</p>
       </Notice> : <p>{name} already has a picture password on this device. <Button small variant="quiet" onClick={() => setPicking(true)}>Change the pictures</Button></p>}
       <h2>What happens next</h2>

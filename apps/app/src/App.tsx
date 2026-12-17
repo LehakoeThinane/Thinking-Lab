@@ -1,5 +1,5 @@
 import type { Account, Learner } from "@tl/data";
-import { applyTextSize, Button, Logo, type TextSize } from "@tl/ui";
+import { SymbolIcon, applyTextSize, Button, Logo, type TextSize } from "@tl/ui";
 import type { SpeechEngine } from "@tl/voice";
 import { VoiceProvider } from "@tl/voice/react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -54,7 +54,7 @@ export function App({ services, voice }: { services: Services; voice?: { engine:
               </div>
             </div>
           </header> : null}
-          <main id="main" className="tl-page">
+          <main id="main" className="tl-page" data-workspace={me && view.at !== "space" ? "team" : !me && ["roles", "adult", "register", "code"].includes(signInStep) ? "access" : undefined}>
             {problem ? <div className="tl-error" role="alert"><p>{problem}</p><Button small onClick={() => setProblem("")}>OK</Button></div> : null}
             {me && pw && view.at !== "space" ? <SetPassword change={pw === "change"} onDone={() => setPw(null)} /> : null}
             {starting && !me ? <section className="card"><p role="status">Signing you in…</p></section>
@@ -64,7 +64,7 @@ export function App({ services, voice }: { services: Services; voice?: { engine:
               : view.at === "handover" ? <HandOver me={me} learner={view.learner} onStart={l => void signOut({ at: "space", learner: l })} onBack={() => setView({ at: "home" })} />
               : <TeamHome me={me} onOpen={id => setView({ at: "learner", id })} onHandOver={learner => setView({ at: "handover", learner })} />}
           </main>
-          {view.at !== "space" && !starting ? <Buddies place={!me ? SIGN_IN_PLACE[signInStep] ?? "front" : view.at === "learner" ? "learner-page" : view.at === "handover" ? "handover" : "parent-home"} /> : null}
+          {view.at !== "space" && !starting && (me || signInStep !== "doors") ? <Buddies place={!me ? SIGN_IN_PLACE[signInStep] ?? "front" : view.at === "learner" ? "learner-page" : view.at === "handover" ? "handover" : "parent-home"} /> : null}
         </WhoContext.Provider>
       </VoiceProvider>
     </ServicesProvider>
@@ -80,8 +80,8 @@ function AccountMenu({ me, onPassword, onSignOut, sizePicker }: { me: Account; o
       <div className="tl-menu-panel">
         <p style={{ padding: "4px 8px" }}><b>{me.name}</b><br /><span className="tl-muted">{ROLE_NAME[me.role]}</span></p>
         {sizePicker}
-        <Button small variant="quiet" onClick={e => { e.currentTarget.closest("details")?.removeAttribute("open"); onPassword(); }}><span aria-hidden="true">🔑</span>Password</Button>
-        <Button small variant="quiet" onClick={onSignOut}><span aria-hidden="true">👋</span>Sign out</Button>
+        <Button small variant="quiet" onClick={e => { e.currentTarget.closest("details")?.removeAttribute("open"); onPassword(); }}><SymbolIcon name="key" />Password</Button>
+        <Button small variant="quiet" onClick={onSignOut}><SymbolIcon name="exit" />Sign out</Button>
       </div>
     </details>
   );
@@ -92,7 +92,7 @@ function TextSizePicker({ size, onChange }: { size: TextSize; onChange: (s: Text
   const opts: [TextSize, string, string][] = [["normal", "Usual", "0.9rem"], ["large", "Bigger", "1.1rem"], ["larger", "Biggest", "1.35rem"]];
   return (
     <div className="tl-row" role="group" aria-label="Text size" style={{ gap: 2 }}>
-      {opts.map(([k, name, fs]) => <Button key={k} small variant="quiet" aria-pressed={size === k} aria-label={`${name} text`} onClick={() => onChange(k)} style={{ fontSize: fs, minWidth: 40, textDecoration: "none" }}>A</Button>)}
+      {opts.map(([k, name, fs]) => <Button key={k} small variant="quiet" aria-pressed={size === k} aria-label={`${name} text`} onClick={() => onChange(k)} style={{ fontSize: fs, minWidth: 44, minHeight: 44, textDecoration: "none" }}>A</Button>)}
     </div>
   );
 }

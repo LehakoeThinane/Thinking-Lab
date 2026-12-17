@@ -4,7 +4,8 @@ import type { Kv } from "@tl/data";
 // come back to their own space (and not someone else's) without an email or a typed password (docs/system-design.md, section 11).
 // This is a lock for sharing a device, not strong security: 9 pictures in a row of 3 gives 729 choices, and the
 // data stays protected on the server by the adult's sign-in.
-export const PICTURES = [["🦁", "lion"], ["🐘", "elephant"], ["🦒", "giraffe"], ["🐢", "tortoise"], ["🦓", "zebra"], ["🐧", "penguin"], ["🌳", "tree"], ["⭐", "star"], ["🌙", "moon"]] as const;
+// Stored passwords use these indices. Preserve the order.
+export const PICTURES = ["lion", "elephant", "giraffe", "tortoise", "zebra", "penguin", "tree", "star", "moon"] as const;
 export interface DeviceLearner { learnerId: string; nickname: string; adultId: string; hash: string }
 
 const KEY = "device-learners";

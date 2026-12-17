@@ -1,11 +1,8 @@
-/* Pholo stands in the bottom-left corner and Hlompho sits in the bottom-right, both facing the page, each with their own
-   speech bubble above them. Room is left at the bottom of every page so they never cover the last button. Hands are
-   separate layers that turn at the wrist. */
-body:has(.buddies) .tl-page { padding-bottom: 200px; }
-.buddies { --pholo-h: 150px; --hlompho-h: 128px; --pholo-w: calc(var(--pholo-h) * 1.115); --hl-w: calc(var(--hlompho-h) * var(--hl-ratio, 0));
-  position: fixed; z-index: 25; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: flex-end;
+body:has(.buddies) .tl-page { padding-bottom: 20px; }
+.buddies { --pholo-h: 150px; --hlompho-h: 128px; --pholo-w: calc(var(--pholo-h) * 1.115); --hl-w: calc(var(--hlompho-h) * 1);
+  position: relative; width:100%; max-width:1088px; margin:0 auto; display: flex; justify-content: space-between; align-items: flex-end;
   padding: 0 max(8px, env(safe-area-inset-right, 0px)) max(4px, env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); pointer-events: none; }
-.buddy-corner { display: flex; flex-direction: column; gap: 6px; max-width: min(380px, calc(100vw - 16px)); }
+.buddy-corner { display: flex; flex-direction: column; gap: 6px; max-width: min(380px, 100%); }
 .buddy-corner.left { align-items: flex-start; }
 .buddy-corner.right { align-items: flex-end; margin-left: auto; }
 .buddy-corner > * { pointer-events: auto; }
@@ -26,7 +23,7 @@ body:has(.buddies) .tl-page { padding-bottom: 200px; }
 /* Speech bubbles: the tail points down at whoever is talking. */
 .buddy-peek, .buddy-panel { background: var(--surface); color: var(--ink); border: 2px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); position: relative; }
 .buddy-peek { margin: 0; display: flex; align-items: center; gap: 8px; padding: 10px 8px 10px 16px; max-width: 280px; font-family: var(--font-display); font-weight: 500; }
-.buddy-panel { width: min(360px, calc(100vw - 16px)); padding: 14px 16px 16px; display: grid; gap: 10px; }
+.buddy-panel { width: min(360px, 100%); padding: 14px 16px 16px; display: grid; gap: 10px; }
 .buddy-peek::after, .buddy-panel::after { content: ""; position: absolute; bottom: -10px; width: 18px; height: 18px; background: var(--surface);
   border-right: 2px solid var(--line); border-bottom: 2px solid var(--line); transform: rotate(45deg); }
 .left .buddy-peek::after, .left .buddy-panel::after { left: calc(var(--pholo-w) * 0.5 - 9px); }
@@ -34,7 +31,7 @@ body:has(.buddies) .tl-page { padding-bottom: 200px; }
 .buddy-head { display: flex; align-items: center; gap: 10px; }
 .buddy-head img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
 .buddy-head h2 { font-size: 1.15rem; margin: 0; flex: 1; outline: none; }
-.buddy-x { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.buddy-x { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer; }
 .buddy-says { margin: 0; font-size: 1.05rem; line-height: 1.5; }
 .buddy-replies { display: flex; flex-wrap: wrap; gap: 8px; }
 .buddy-chip { font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 2px solid var(--line);
@@ -42,64 +39,19 @@ body:has(.buddies) .tl-page { padding-bottom: 200px; }
 .buddy-chip:hover { border-color: var(--brand); }
 .buddy-chip.go { border-color: var(--brand); background: var(--brand-soft); }
 
-/* Movement. Each plays once, under five seconds, then they stand still.
-   Small hand movements play unless the app's own "No movement" or calm mode is on (they stay in place, so they also play
-   when the device asks for less motion). Whole-body movement (walking in, bouncing, leaning, jumping) plays only when the
-   device doesn't ask for less motion. */
-:root:not([data-motion="reduce"]) .buddy-body[data-move="arrive"] .hand-a { animation: hd-wave 1.4s ease-in-out 1.2s; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="pop"] .hand-a { animation: hd-wave 1.4s ease-in-out 1.6s; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="talk"] .hand-a { animation: hd-gesture 1.6s ease-in-out; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="talk"] .hand-b { animation: hd-gesture-b 1.6s ease-in-out; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="point"] .hand-a { animation: hd-point 3.4s ease-in-out; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="point"] .hand-b { animation: hd-gesture-b 1.4s ease-in-out; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="wave"] .hand-a { animation: hd-wave 1.4s ease-in-out; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="think"] .hand-a { animation: hd-gesture 1.8s ease-in-out; }
-:root:not([data-motion="reduce"]) .buddy-body[data-move="nod"] .hand-a { animation: hd-gesture 1.4s ease-in-out; }
-:root:not([data-motion="reduce"]) .pholo .buddy-body[data-move="cheer"] .hand-a { animation: hd-up-a 1.4s ease-in-out; }
-:root:not([data-motion="reduce"]) .pholo .buddy-body[data-move="cheer"] .hand-b { animation: hd-up-b 1.4s ease-in-out; }
-:root:not([data-motion="reduce"]) .hlompho .buddy-body[data-move="cheer"] .hand-a { animation: hd-wave 1.4s ease-in-out; }
-@media (prefers-reduced-motion: no-preference) {
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="arrive"] { animation: bd-walk 1.2s ease-out, bd-breathe 2s ease-in-out 2.6s; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="arrive"] .hand-b { animation: hd-swing 0.4s ease-in-out 3; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="pop"] { animation: bd-pop 0.6s cubic-bezier(.3, 1.6, .5, 1) 0.4s backwards; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="talk"] { animation: bd-talk 0.45s ease-in-out 3; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="point"] { animation: bd-lean 3.4s ease-in-out; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="wave"] { animation: bd-talk 0.6s ease-in-out 2; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="cheer"] { animation: bd-cheer 0.7s ease-out 2; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="think"] { animation: bd-think 1.8s ease-in-out; }
-  :root:not([data-motion="reduce"]) .buddy-body[data-move="nod"] { animation: bd-nod 0.7s ease-in-out 2; }
-  :root:not([data-motion="reduce"]) .buddy-peek, :root:not([data-motion="reduce"]) .buddy-panel { animation: bd-rise 0.25s ease-out; }
-  :root:not([data-motion="reduce"]) .buddy-spot { animation: bd-spot 1s ease-in-out 2; }
-}
-@keyframes bd-walk { /* Pholo steps in from the left edge, facing the page, bobbing with each step */
-  0% { opacity: 0; transform: translateX(-140px) translateY(0) rotate(-3deg); } 12% { opacity: 1; transform: translateX(-118px) translateY(-7px) rotate(3deg); }
-  28% { transform: translateX(-92px) translateY(0) rotate(-3deg); } 44% { transform: translateX(-64px) translateY(-7px) rotate(3deg); }
-  60% { transform: translateX(-38px) translateY(0) rotate(-3deg); } 76% { transform: translateX(-14px) translateY(-6px) rotate(2deg); }
-  90% { transform: translateX(0) translateY(0) scaleY(0.96); } 100% { transform: none; } }
-@keyframes bd-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.015, 1.035); } }
-@keyframes bd-pop { from { opacity: 0; transform: translateY(24px) scale(0.85); } to { opacity: 1; transform: none; } }
-@keyframes bd-talk { 0%, 100% { transform: translateY(0) scale(1, 1); } 50% { transform: translateY(-5px) scale(0.98, 1.03); } }
-@keyframes bd-lean { 0%, 100% { transform: rotate(0); } 15%, 85% { transform: rotate(6deg) translateX(6px); } 25% { transform: rotate(8deg) translateX(9px); } }
-@keyframes bd-think { 0%, 100% { transform: rotate(0); } 25%, 75% { transform: rotate(-5deg) translateX(-3px); } }
-@keyframes bd-nod { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(3px) rotate(-2deg); } }
-@keyframes bd-cheer { 0% { transform: scale(1.05, 0.92); } 35% { transform: translateY(-22px) scale(0.96, 1.05); } 70% { transform: translateY(0) scale(1.04, 0.95); } 100% { transform: none; } }
-@keyframes bd-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-@keyframes bd-spot { 0%, 100% { box-shadow: 0 0 0 12px rgba(246, 183, 43, 0.22); } 50% { box-shadow: 0 0 0 20px rgba(246, 183, 43, 0.1); } }
-/* Hands, turning at the wrist. */
-@keyframes hd-wave { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(-20deg); } 30% { transform: rotate(16deg); } 45% { transform: rotate(-18deg); } 60% { transform: rotate(14deg); } 75% { transform: rotate(-12deg); } 90% { transform: rotate(6deg); } }
-@keyframes hd-swing { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(10deg); } }
-@keyframes hd-gesture { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-14deg); } 55% { transform: rotate(10deg); } 80% { transform: rotate(-6deg); } }
-@keyframes hd-gesture-b { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(12deg); } 65% { transform: rotate(-4deg); } }
-@keyframes hd-point { 0%, 100% { transform: rotate(0); } 10% { transform: rotate(calc(var(--aim, 0deg) - 22deg)); } 20%, 40%, 85% { transform: rotate(var(--aim, 0deg)); } 30% { transform: rotate(calc(var(--aim, 0deg) - 12deg)); } }
-@keyframes hd-up-a { 0%, 100% { transform: rotate(0); } 25%, 75% { transform: rotate(-30deg); } 50% { transform: rotate(-18deg); } }
-@keyframes hd-up-b { 0%, 100% { transform: rotate(0); } 25%, 75% { transform: rotate(30deg); } 50% { transform: rotate(18deg); } }
-
 /* Phones: smaller figures, and an open chat uses the whole width. */
 @media (max-width: 480px) {
   .buddies { --pholo-h: 100px; --hlompho-h: 92px; }
-  body:has(.buddies) .tl-page { padding-bottom: 140px; }
-  .buddy-panel { width: calc(100vw - 16px); }
+  body:has(.buddies) .tl-page { padding-bottom: 20px; }
+  .buddy-panel { width: 100%; }
   .buddies:has(.left .buddy-panel) .right, .buddies:has(.right .buddy-panel) .left { display: none; }
 }
 /* Greyscale keeps them, desaturated like every picture. */
 :root[data-grey] .buddies img { filter: grayscale(1); }
+.buddies:has(.buddy-panel,.buddy-peek) { flex-wrap:wrap; gap:.5rem; }
+.buddy-corner:has(.buddy-panel) { width:min(100%,380px); }
+.buddy-panel { max-height:60svh; overflow:auto; }
+.buddy-head img { object-fit:contain; }
+.buddy-fig::after { display:block; content:"Ask Pholo"; color:var(--brand); font:bold 1rem/1.5 var(--font-body); }
+.buddy-fig.hlompho::after { content:"Talk to Hlompho"; }
+.buddy-fig::before { bottom:24px; }

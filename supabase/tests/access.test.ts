@@ -472,3 +472,31 @@ describe("levels and game challenge, changed by different adults", () => {
     expect((await mine(PARENT)).gameChallenge).toEqual({ light: "challenging" });
   });
 });
+
+describe("daily records", () => {
+  it("checks teacher membership and separate health sharing, stamps authors and supports corrections", async () => {
+    const teacher = uuid(800);
+    await adult(db, teacher, "Daily Teacher");
+    await as(db, teacher, q => q("select public.register_adult('Daily Teacher', 'teacher')"));
+    const id = await as(db, PARENT, async q => (await q<{ id: string }>("select public.register_learner('Daily', 'child', 'CAPS', 'Grade 4') as id"))[0]!.id);
+    const mark = (n: number, value: string) => ({ id: uuid(n), table: "attendance", row: { learnerId: id, day: "2026-02-10", mark: value, by: STRANGER } });
+    const event = (n: number) => ({ id: uuid(n), table: "behaviour", row: { learnerId: id, id: uuid(n + 100), by: "Other", at: new Date().toISOString(), before: "Bell", happened: "Asked for a pause", helped: "Quiet time" } });
+    expect((await push(teacher, [mark(801, "absent")])).rejected).toHaveLength(1);
+    await as(db, PARENT, async q => {
+      await q("update public.learner_consent set share = true, health = true, updated_by = $2 where learner_id = $1", [id, PARENT]);
+      await q("insert into public.learner_team (learner_id, user_id, granted_by) values ($1, $2, $3)", [id, teacher, PARENT]);
+    });
+    expect((await push(teacher, [mark(802, "absent"), event(803)])).applied).toEqual([uuid(802)]);
+    expect((await push(teacher, [mark(804, "late"), mark(805, "unknown")])).applied).toEqual([uuid(804)]);
+    expect((await push(PARENT, [mark(806, "present"), event(807)])).applied).toEqual([uuid(807)]);
+    expect((await pull(teacher)).behaviour).toEqual([]);
+    expect((await pull(PARENT)).attendance).toEqual([{ id: id + ":2026-02-10", learnerId: id, day: "2026-02-10", mark: "late", by: teacher }]);
+    await as(db, PARENT, q => q("update public.learner_team set health_access = true where learner_id = $1", [id]));
+    expect((await push(teacher, [event(808)])).applied).toEqual([uuid(808)]);
+    expect((await pull(PARENT)).behaviour).toContainEqual(expect.objectContaining({ by: "Daily Teacher", helped: "Quiet time" }));
+    await as(db, PARENT, q => q("update public.learner_consent set share = false, updated_by = $2 where learner_id = $1", [id, PARENT]));
+    expect((await pull(teacher)).behaviour).toEqual([]);
+    expect((await pull(teacher)).attendance).toEqual([]);
+    expect((await push(teacher, [mark(809, "present"), event(810)])).rejected).toHaveLength(2);
+  });
+});

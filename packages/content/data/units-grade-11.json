@@ -39,55 +39,73 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Solve: x² − 9x + 20 = 0",
-     "options": [
-      "x = 4 or x = 5",
-      "x = −4 or x = −5",
-      "x = 2 or x = 10",
-      "x = 9 or x = 20"
-     ],
-     "answer": 0,
-     "hints": [
-      "Multiply to 20, add to −9.",
-      "−4 and −5.",
-      "(x − 4)(x − 5) = 0."
-     ],
-     "explain": "x = 4 or x = 5."
-    },
-    {
-     "type": "mcq",
-     "q": "Solve: x² = 49",
-     "options": [
-      "x = 7 or x = −7",
-      "x = 7 only",
-      "x = 24,5",
-      "x = 49"
-     ],
-     "answer": 0,
-     "hints": [
-      "Two numbers square to 49.",
-      "Positive and negative.",
-      "±7."
-     ],
-     "explain": "x = ±7."
-    },
-    {
-     "type": "mcq",
-     "q": "What is the discriminant of x² + 4x + 5 = 0?",
-     "options": [
-      "−4",
-      "36",
+     "type": "sort",
+     "q": "Group roots of (x − 4)(x − 5) = 0.",
+     "items": [
       "4",
-      "−16"
+      "−4",
+      "5",
+      "−5"
      ],
-     "answer": 0,
+     "bins": [
+      "Root",
+      "Other"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "b² − 4ac.",
-      "16 − 20.",
-      "−4."
+      "Set each factor to zero."
      ],
-     "explain": "16 − 4(1)(5) = −4."
+     "explain": "4 → Root. −4 → Other. 5 → Root. −5 → Other."
+    },
+    {
+     "type": "sort",
+     "q": "Match each value of x to x².",
+     "items": [
+      "7",
+      "−4",
+      "−7"
+     ],
+     "bins": [
+      "49",
+      "16"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Square the entire signed number."
+     ],
+     "explain": "7 → 49. −4 → 16. −7 → 49."
+    },
+    {
+     "type": "sort",
+     "q": "Match each equation to a root.",
+     "items": [
+      "x² = 25",
+      "x² = 16",
+      "x² = 9"
+     ],
+     "bins": [
+      "−4",
+      "−3",
+      "−5"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Substitute each negative value."
+     ],
+     "explain": "x² = 25 → −5. x² = 16 → −4. x² = 9 → −3."
     },
     {
      "type": "mcq",
@@ -175,55 +193,56 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which formula is reducing-balance depreciation?",
-     "options": [
-      "A = P(1 − i)ⁿ",
-      "A = P(1 + i)ⁿ",
-      "A = P(1 − in)",
-      "A = P(1 + in)"
+     "type": "sort",
+     "q": "Match reducing-balance losses to annual factors.",
+     "items": [
+      "5%",
+      "20%",
+      "10%"
      ],
-     "answer": 0,
+     "bins": [
+      "0.9",
+      "0.8",
+      "0.95"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "Depreciation means minus.",
-      "Reducing balance compounds.",
-      "Power n."
+      "Subtract the rate from one."
      ],
-     "explain": "A = P(1 − i)ⁿ."
+     "explain": "5% → 0.95. 20% → 0.8. 10% → 0.9."
     },
     {
-     "type": "num",
-     "q": "R10 000 machine, straight-line depreciation at 10% per year. Value after 3 years?",
-     "answer": "R7 000",
-     "options": [
-      "R7 000",
-      "R7 290",
-      "R13 000",
-      "R9 700"
+     "type": "order",
+     "q": "Track straight-line depreciation of R1 000 a year from R10 000.",
+     "items": [
+      "R10 000",
+      "R9 000",
+      "R8 000",
+      "R7 000"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Loses R1 000 each year.",
-      "3 years.",
-      "R10 000 − R3 000."
+      "Subtract the same amount annually."
      ],
-     "explain": "A = 10 000(1 − 0,1 × 3) = R7 000."
+     "explain": "R10 000 → R9 000 → R8 000 → R7 000."
     },
     {
-     "type": "num",
-     "q": "R5 000 grows at 10% compound per year. Value after 2 years?",
-     "answer": "R6 050",
-     "options": [
-      "R6 050",
-      "R6 000",
-      "R5 500",
-      "R6 100"
+     "type": "order",
+     "q": "Order values at 10% annual reducing-balance depreciation, earliest first.",
+     "items": [
+      "R10 000",
+      "R9 000",
+      "R8 100"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "A = 5 000(1,1)².",
-      "1,1² = 1,21.",
-      "5 000 × 1,21."
+      "Each year retains 90%."
      ],
-     "explain": "R6 050."
+     "explain": "R10 000 → R9 000 → R8 100."
     },
     {
      "type": "mcq",
@@ -311,55 +330,72 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "The angle at the circumference is 35°. What is the angle at the centre on the same arc?",
-     "answer": "70",
-     "options": [
-      "70",
-      "35",
-      "145",
-      "17,5"
+     "type": "sort",
+     "q": "Match an angle at the circumference to the centre angle on the same arc.",
+     "items": [
+      "60°",
+      "35°",
+      "45°"
+     ],
+     "bins": [
+      "70°",
+      "90°",
+      "120°"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Centre is double.",
-      "2 × 35.",
-      "70°."
+      "Double the angle."
      ],
-     "explain": "70°."
+     "explain": "60° → 120°. 35° → 70°. 45° → 90°."
     },
     {
-     "type": "mcq",
-     "q": "What is the angle in a semicircle?",
-     "options": [
+     "type": "sort",
+     "q": "Group triangles by angle opposite the given side.",
+     "items": [
+      "Hypotenuse",
+      "Diameter of circumcircle",
+      "Longest side of equilateral triangle"
+     ],
+     "bins": [
       "90°",
-      "180°",
-      "45°",
       "60°"
      ],
-     "answer": 0,
-     "hints": [
-      "The chord is a diameter.",
-      "A right angle.",
-      "90°."
+     "answer": [
+      0,
+      0,
+      1
      ],
-     "explain": "The angle in a semicircle is 90°."
+     "hints": [
+      "Use the angle in a semicircle."
+     ],
+     "explain": "Hypotenuse → 90°. Diameter of circumcircle → 90°. Longest side of equilateral triangle → 60°."
     },
     {
-     "type": "num",
-     "q": "In a cyclic quadrilateral, one angle is 112°. Find the opposite angle.",
-     "answer": "68",
-     "options": [
-      "68",
-      "112",
-      "248",
-      "90"
+     "type": "sort",
+     "q": "Match opposite angles of a cyclic quadrilateral.",
+     "items": [
+      "75°",
+      "112°",
+      "100°"
+     ],
+     "bins": [
+      "68°",
+      "80°",
+      "105°"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Opposite angles add to 180°.",
-      "180 − 112.",
-      "68°."
+      "Opposite angles total 180°."
      ],
-     "explain": "68°."
+     "explain": "75° → 105°. 112° → 68°. 100° → 80°."
     },
     {
      "type": "mcq",
@@ -447,55 +483,63 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "R2 000 earns 5% simple interest per year. How much interest is earned after 4 years, in rand?",
-     "answer": "400",
-     "options": [
-      "400",
-      "100",
-      "2 400",
-      "500"
+     "type": "sort",
+     "q": "Match one year of simple interest on R4 000.",
+     "items": [
+      "20%",
+      "10%",
+      "5%"
+     ],
+     "bins": [
+      "R400",
+      "R200",
+      "R800"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "5% of 2 000 = R100 a year.",
-      "For 4 years.",
-      "100 × 4."
+      "Multiply by the decimal rate."
      ],
-     "explain": "R100 a year × 4 years = R400."
+     "explain": "20% → R800. 10% → R400. 5% → R200."
     },
     {
-     "type": "num",
-     "q": "R1 000 earns 10% compound interest per year. How much is there after 2 years, in rand?",
-     "answer": "1 210",
-     "options": [
-      "1 210",
-      "1 200",
-      "1 100",
-      "1 331"
+     "type": "order",
+     "q": "Order balances at 10% compound growth from deposit onwards.",
+     "items": [
+      "R1 000",
+      "R1 100",
+      "R1 210"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "After 1 year: R1 100.",
-      "Year 2: 10% of 1 100 = R110.",
-      "1 100 + 110."
+      "Multiply each balance by 1.1."
      ],
-     "explain": "1 000 → 1 100 → 1 210."
+     "explain": "R1 000 → R1 100 → R1 210."
     },
     {
-     "type": "mcq",
-     "q": "Why does compound interest grow faster than simple interest?",
-     "options": [
-      "You earn interest on earlier interest too",
-      "The rate is always higher",
-      "The bank adds a bonus",
-      "It is paid every day"
+     "type": "sort",
+     "q": "Classify the interest model.",
+     "items": [
+      "Interest on updated balance",
+      "Original principal only",
+      "Interest on interest"
      ],
-     "answer": 0,
+     "bins": [
+      "Compound",
+      "Simple"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "What is the interest worked out on?",
-      "The amount keeps growing.",
-      "Interest on interest."
+      "What amount earns interest?"
      ],
-     "explain": "Each year's interest is added, so it earns interest too."
+     "explain": "Interest on updated balance → Compound. Original principal only → Simple. Interest on interest → Compound."
     },
     {
      "type": "mcq",
@@ -583,55 +627,62 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A room is 4 m by 3 m. What is its floor area, in m²?",
-     "answer": "12",
-     "options": [
-      "12",
-      "14",
-      "7",
-      "24"
+     "type": "sort",
+     "q": "Match rectangles to area.",
+     "items": [
+      "2 m by 6 m",
+      "3 m by 4 m",
+      "3 m by 6 m"
+     ],
+     "bins": [
+      "12 m²",
+      "18 m²"
+     ],
+     "answer": [
+      0,
+      0,
+      1
      ],
      "hints": [
-      "Area = length × breadth.",
-      "4 × 3.",
-      "12."
+      "Multiply adjacent sides."
      ],
-     "explain": "4 × 3 = 12 m²."
+     "explain": "2 m by 6 m → 12 m². 3 m by 4 m → 12 m². 3 m by 6 m → 18 m²."
     },
     {
-     "type": "num",
-     "q": "How many metres of fencing go around a garden 8 m by 5 m?",
-     "answer": "26",
-     "options": [
-      "26",
-      "40",
-      "13",
-      "21"
+     "type": "sort",
+     "q": "Match rectangles to perimeter.",
+     "items": [
+      "5 m by 8 m",
+      "6 m by 7 m",
+      "4 m by 5 m"
+     ],
+     "bins": [
+      "26 m",
+      "18 m"
+     ],
+     "answer": [
+      0,
+      0,
+      1
      ],
      "hints": [
-      "Perimeter = 2 × (l + b).",
-      "8 + 5 = 13.",
-      "2 × 13."
+      "Double the sum of adjacent sides."
      ],
-     "explain": "2 × (8 + 5) = 26 m."
+     "explain": "5 m by 8 m → 26 m. 6 m by 7 m → 26 m. 4 m by 5 m → 18 m."
     },
     {
-     "type": "num",
-     "q": "Find the area of a circle with radius 10 cm, in cm². Use π = 3,14.",
-     "answer": "314",
-     "options": [
-      "314",
-      "31,4",
-      "62,8",
-      "628"
+     "type": "order",
+     "q": "Find the area of a circle with radius 10 cm using π ≈ 3.14.",
+     "items": [
+      "Square the radius",
+      "Multiply 100 by 3.14",
+      "Record 314 cm²"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "A = π × r².",
-      "10² = 100.",
-      "3,14 × 100."
+      "Use π times radius squared."
      ],
-     "explain": "3,14 × 100 = 314 cm²."
+     "explain": "Square the radius → Multiply 100 by 3.14 → Record 314 cm²."
     },
     {
      "type": "num",
@@ -719,55 +770,64 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Scale 1 : 100. A bedroom is 3,5 cm long on the plan. How long is it really, in metres?",
-     "answer": "3,5",
-     "options": [
-      "3,5",
-      "35",
-      "350",
-      "0,35"
+     "type": "sort",
+     "q": "Match plan lengths at scale 1 to 100.",
+     "items": [
+      "3.5 cm",
+      "4 cm",
+      "7 cm"
+     ],
+     "bins": [
+      "3.5 m",
+      "4 m",
+      "7 m"
+     ],
+     "answer": [
+      0,
+      1,
+      2
      ],
      "hints": [
-      "3,5 × 100 = 350 cm.",
-      "100 cm = 1 m.",
-      "350 ÷ 100."
+      "100 cm represents one metre."
      ],
-     "explain": "350 cm = 3,5 m."
+     "explain": "3.5 cm → 3.5 m. 4 cm → 4 m. 7 cm → 7 m."
     },
     {
-     "type": "num",
-     "q": "A car travels at 80 km/h for 3 hours. How far does it go, in km?",
-     "answer": "240",
-     "options": [
-      "240",
-      "83",
-      "26,7",
-      "160"
+     "type": "sort",
+     "q": "Match lengths on a plan at 1 to 50 to actual lengths.",
+     "items": [
+      "2 cm",
+      "4.8 cm",
+      "3 cm"
+     ],
+     "bins": [
+      "240 cm",
+      "100 cm",
+      "150 cm"
+     ],
+     "answer": [
+      1,
+      0,
+      2
      ],
      "hints": [
-      "Distance = speed × time.",
-      "80 × 3.",
-      "240."
+      "Multiply by 50."
      ],
-     "explain": "80 × 3 = 240 km."
+     "explain": "2 cm → 100 cm. 4.8 cm → 240 cm. 3 cm → 150 cm."
     },
     {
-     "type": "mcq",
-     "q": "A trip is 150 km at 100 km/h. How long does it take?",
-     "options": [
-      "1 hour 30 minutes",
-      "1 hour 50 minutes",
-      "2 hours 30 minutes",
-      "15 minutes"
+     "type": "order",
+     "q": "Order durations from shortest to longest.",
+     "items": [
+      "75 min",
+      "1 hour 30 min",
+      "2 hours"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Time = distance ÷ speed.",
-      "150 ÷ 100 = 1,5 hours.",
-      "0,5 hours = 30 minutes."
+      "Convert hours to minutes."
      ],
-     "explain": "1,5 hours = 1 hour 30 minutes, not 1 hour 50 minutes."
+     "explain": "75 min → 1 hour 30 min → 2 hours."
     },
     {
      "type": "mcq",
@@ -855,55 +915,64 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which graph best shows how the price of petrol changed over 12 months?",
-     "options": [
-      "A line graph",
-      "A pie chart",
-      "A tally",
-      "A map"
+     "type": "sort",
+     "q": "Match charts to uses.",
+     "items": [
+      "Compare categories",
+      "Trend over time",
+      "Parts of a whole"
      ],
-     "answer": 0,
+     "bins": [
+      "Line",
+      "Pie",
+      "Bar"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "The question is about change over time.",
-      "Which graph shows time?",
-      "A line graph."
+      "Which display connects successive values?"
      ],
-     "explain": "Line graphs show change over time."
+     "explain": "Compare categories → Bar. Trend over time → Line. Parts of a whole → Pie."
     },
     {
-     "type": "mcq",
-     "q": "Which graph best shows how a budget is split between food, rent and transport?",
-     "options": [
-      "A pie chart",
-      "A line graph",
-      "A grid map",
-      "A number line"
+     "type": "sort",
+     "q": "Match pie chart shares to angles.",
+     "items": [
+      "Quarter",
+      "Third",
+      "Half"
      ],
-     "answer": 0,
+     "bins": [
+      "180°",
+      "90°",
+      "120°"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The parts make up one whole budget.",
-      "Parts of a whole.",
-      "A pie chart."
+      "Multiply by 360°."
      ],
-     "explain": "A pie chart shows parts of a whole."
+     "explain": "Quarter → 90°. Third → 120°. Half → 180°."
     },
     {
-     "type": "num",
-     "q": "In a pie chart, a slice is 50% of the whole. How many degrees is it?",
-     "answer": "180",
-     "options": [
-      "180",
-      "50",
-      "90",
-      "360"
+     "type": "order",
+     "q": "Find the sector angle for 15 out of 30 learners.",
+     "items": [
+      "Divide 15 by 30",
+      "Multiply 0.5 by 360°",
+      "Draw a 180° sector"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "The whole is 360°.",
-      "50% is half.",
-      "Half of 360."
+      "The whole circle represents all learners."
      ],
-     "explain": "Half of 360° = 180°."
+     "explain": "Divide 15 by 30 → Multiply 0.5 by 360° → Draw a 180° sector."
     },
     {
      "type": "mcq",
@@ -991,55 +1060,63 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "200 vaccinated people: 10 got flu. What percentage got flu? (Type the number only.)",
-     "answer": "5",
-     "options": [
-      "5",
-      "10",
-      "20",
-      "50"
+     "type": "sort",
+     "q": "Match counts to percentages.",
+     "items": [
+      "5 in 10",
+      "5 in 100",
+      "20 in 100"
+     ],
+     "bins": [
+      "5%",
+      "20%",
+      "50%"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "10 ÷ 200.",
-      "= 0,05.",
-      "0,05 = 5%."
+      "Write each as a number per hundred."
      ],
-     "explain": "10 ÷ 200 = 0,05 = 5%."
+     "explain": "5 in 10 → 50%. 5 in 100 → 5%. 20 in 100 → 20%."
     },
     {
-     "type": "num",
-     "q": "200 unvaccinated people: 40 got flu. What percentage got flu? (Type the number only.)",
-     "answer": "20",
-     "options": [
-      "20",
-      "40",
-      "4",
-      "80"
+     "type": "order",
+     "q": "Order risks from lowest to highest.",
+     "items": [
+      "1 in 20",
+      "1 in 5",
+      "1 in 2"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "40 ÷ 200.",
-      "= 0,2.",
-      "0,2 = 20%."
+      "Compare percentages."
      ],
-     "explain": "40 ÷ 200 = 0,2 = 20%."
+     "explain": "The risks are 5%, 20% and 50%."
     },
     {
-     "type": "mcq",
-     "q": "From these results, which group had the higher risk of flu?",
-     "options": [
-      "The unvaccinated group",
-      "The vaccinated group",
-      "Both the same",
-      "You can't tell"
+     "type": "sort",
+     "q": "Match equivalent proportions.",
+     "items": [
+      "10 in 200",
+      "1 in 20",
+      "40 in 200"
      ],
-     "answer": 0,
+     "bins": [
+      "5%",
+      "20%"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Compare 5% and 20%.",
-      "Which is higher?",
-      "20%."
+      "Divide cases by total."
      ],
-     "explain": "20% is higher than 5%."
+     "explain": "10 in 200 → 5%. 1 in 20 → 5%. 40 in 200 → 20%."
     },
     {
      "type": "mcq",
@@ -1128,55 +1205,72 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is an aside?",
-     "options": [
-      "Words spoken to the audience that other characters do not hear",
-      "A stage direction",
-      "A long speech to another character",
-      "A song"
+     "type": "sort",
+     "q": "Match dramatic forms.",
+     "items": [
+      "Movement instruction",
+      "Private remark to audience",
+      "Conversation on stage"
      ],
-     "answer": 0,
+     "bins": [
+      "Aside",
+      "Dialogue",
+      "Stage direction"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Mandla says something only we hear.",
-      "Directly to the audience.",
-      "An aside."
+      "Who hears or reads it?"
      ],
-     "explain": "An aside is heard by the audience, not by other characters."
+     "explain": "Movement instruction → Stage direction. Private remark to audience → Aside. Conversation on stage → Dialogue."
     },
     {
-     "type": "mcq",
-     "q": "What creates dramatic irony in this extract?",
-     "options": [
-      "We know about the last line, but Zodwa does not",
-      "Zodwa carries shopping",
-      "The kitchen is small",
-      "Mandla is 17"
+     "type": "sort",
+     "q": "Group details about the hidden line.",
+     "items": [
+      "Viewer has seen the line",
+      "Zodwa does not know",
+      "Audience knows"
      ],
-     "answer": 0,
+     "bins": [
+      "Informed",
+      "Unaware"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Who knows more?",
-      "The audience heard the aside.",
-      "The last line."
+      "Dramatic irony depends on unequal knowledge."
      ],
-     "explain": "The audience knows something Zodwa does not."
+     "explain": "Viewer has seen the line → Informed. Zodwa does not know → Unaware. Audience knows → Informed."
     },
     {
-     "type": "mcq",
-     "q": "What does Twelve years, and he's sorry suggest?",
-     "options": [
-      "The father has been absent for a long time",
-      "He was away on holiday",
-      "He visited often",
-      "Zodwa is twelve"
+     "type": "sort",
+     "q": "Match each clue to what it conveys.",
+     "items": [
+      "Bags lowered slowly",
+      "He’s sorry",
+      "Twelve years"
      ],
-     "answer": 0,
+     "bins": [
+      "Duration",
+      "Regret",
+      "Movement"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "Twelve years of what?",
-      "Absence.",
-      "A long absence."
+      "Separate time, words and gesture."
      ],
-     "explain": "It suggests the father was absent for twelve years."
+     "explain": "Bags lowered slowly → Movement. He’s sorry → Regret. Twelve years → Duration."
     },
     {
      "type": "mcq",
@@ -1264,21 +1358,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How long should a school-leaver's CV usually be?",
-     "options": [
-      "One or two pages",
-      "Ten pages",
-      "One line",
-      "As long as possible"
+     "type": "sort",
+     "q": "Separate CV details from letter features.",
+     "items": [
+      "Skills list",
+      "Opening salutation",
+      "Education history"
      ],
-     "answer": 0,
+     "bins": [
+      "CV",
+      "Letter"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Employers skim quickly.",
-      "Short and focused.",
-      "One or two pages."
+      "Which document uses a greeting?"
      ],
-     "explain": "One or two pages is best."
+     "explain": "Skills list → CV. Opening salutation → Letter. Education history → CV."
     },
     {
      "type": "mcq",
@@ -1298,21 +1397,19 @@
      "explain": "Explain why you suit the specific job."
     },
     {
-     "type": "mcq",
-     "q": "Which sentence suits a covering letter?",
-     "options": [
-      "I am writing to apply for the position of junior administrator.",
-      "Hey, I want the job.",
-      "Yo, check my CV.",
-      "Give me a call, bro."
+     "type": "order",
+     "q": "Order an application letter.",
+     "items": [
+      "Name the position",
+      "Give evidence of suitability",
+      "Request an interview",
+      "Sign off"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Formal register.",
-      "No slang.",
-      "The first one."
+      "Say why you are writing first."
      ],
-     "explain": "It is formal and clear."
+     "explain": "Name the position → Give evidence of suitability → Request an interview → Sign off."
     },
     {
      "type": "mcq",
@@ -1401,55 +1498,71 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word has a positive connotation?",
-     "options": [
-      "determined",
-      "stubborn",
-      "pig-headed",
-      "obstinate"
+     "type": "sort",
+     "q": "Group connotations.",
+     "items": [
+      "Persistent",
+      "Determined",
+      "Stubborn"
      ],
-     "answer": 0,
+     "bins": [
+      "Positive",
+      "Negative"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "They mean similar things.",
-      "Which one sounds like praise?",
-      "Determined."
+      "Which word praises someone for continuing?"
      ],
-     "explain": "Determined sounds positive."
+     "explain": "Persistent → Positive. Determined → Positive. Stubborn → Negative."
     },
     {
-     "type": "mcq",
-     "q": "Which is a euphemism?",
-     "options": [
-      "passed away",
-      "died",
-      "killed",
-      "dead"
+     "type": "sort",
+     "q": "Match euphemisms to meanings.",
+     "items": [
+      "Let go from work",
+      "Between jobs",
+      "Passed away"
      ],
-     "answer": 0,
+     "bins": [
+      "Died",
+      "Dismissed",
+      "Unemployed"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "A softer way to say something.",
-      "Gentle wording.",
-      "Passed away."
+      "Look for gentler expressions."
      ],
-     "explain": "Passed away softens died."
+     "explain": "Let go from work → Dismissed. Between jobs → Unemployed. Passed away → Died."
     },
     {
-     "type": "mcq",
-     "q": "Everyone knows this school is the best. What technique is this?",
-     "options": [
+     "type": "sort",
+     "q": "Classify claims.",
+     "items": [
+      "All teenagers are lazy.",
+      "Three arrived late today.",
+      "Nobody ever listens."
+     ],
+     "bins": [
       "Generalisation",
-      "Euphemism",
-      "Statistic",
-      "Fact"
+      "Specific"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Everyone?",
-      "A sweeping claim.",
-      "Generalisation."
+      "Look for sweeping words."
      ],
-     "explain": "It is a sweeping generalisation."
+     "explain": "All teenagers are lazy. → Generalisation. Three arrived late today. → Specific. Nobody ever listens. → Generalisation."
     },
     {
      "type": "mcq",
@@ -1537,38 +1650,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Where are most nutrients absorbed?",
-     "options": [
-      "Small intestine",
+     "type": "order",
+     "q": "Trace food after swallowing.",
+     "items": [
+      "Oesophagus",
       "Stomach",
-      "Large intestine",
-      "Oesophagus"
+      "Small intestine",
+      "Large intestine"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Villi are here.",
-      "A huge surface area.",
-      "Small intestine."
+      "Follow the digestive tract."
      ],
-     "explain": "Most absorption happens in the small intestine."
+     "explain": "Oesophagus → Stomach → Small intestine → Large intestine."
     },
     {
-     "type": "mcq",
-     "q": "Which enzyme breaks down starch?",
-     "options": [
+     "type": "sort",
+     "q": "Match enzymes to food components.",
+     "items": [
       "Amylase",
-      "Lipase",
       "Protease",
-      "Bile"
+      "Lipase"
      ],
-     "answer": 0,
+     "bins": [
+      "Starch",
+      "Fat",
+      "Protein"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "Found in saliva.",
-      "Starch → sugar.",
-      "Amylase."
+      "Look for the substrate each enzyme acts on."
      ],
-     "explain": "Amylase digests starch."
+     "explain": "Amylase → Starch. Protease → Protein. Lipase → Fat."
     },
     {
      "type": "mcq",
@@ -1674,55 +1791,65 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "30 animals are marked. Later 60 are caught and 15 are marked. Estimate the population.",
-     "answer": "120",
-     "options": [
-      "120",
-      "105",
-      "90",
-      "450"
+     "type": "sort",
+     "q": "Group population changes.",
+     "items": [
+      "Immigration",
+      "Deaths",
+      "Births",
+      "Emigration"
+     ],
+     "bins": [
+      "Increase",
+      "Decrease"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
      ],
      "hints": [
-      "N = (M × C) ÷ R.",
-      "(30 × 60) ÷ 15.",
-      "1 800 ÷ 15."
+      "Count arrivals and departures."
      ],
-     "explain": "N = 120."
+     "explain": "Immigration → Increase. Deaths → Decrease. Births → Increase. Emigration → Decrease."
     },
     {
-     "type": "mcq",
-     "q": "What is carrying capacity?",
-     "options": [
-      "The largest population the environment can support",
-      "The fastest growth rate",
-      "The number of predators",
-      "The first stage of growth"
+     "type": "order",
+     "q": "Order populations relative to a carrying capacity of 120, smallest first.",
+     "items": [
+      "20 below capacity",
+      "At capacity",
+      "15 above capacity"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Where the curve levels off.",
-      "Limited by resources.",
-      "The maximum supported."
+      "Use 120 as the reference."
      ],
-     "explain": "Carrying capacity is the maximum sustainable population."
+     "explain": "The counts are 100, 120 and 135."
     },
     {
-     "type": "mcq",
-     "q": "Oxpeckers eat ticks off buffalo. Both benefit. What is this?",
-     "options": [
+     "type": "sort",
+     "q": "Classify species interactions.",
+     "items": [
+      "One benefits and the other is unaffected",
+      "Both benefit",
+      "One benefits and harms the host"
+     ],
+     "bins": [
       "Mutualism",
       "Parasitism",
-      "Competition",
-      "Predation"
+      "Commensalism"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Both benefit.",
-      "A plus-plus relationship.",
-      "Mutualism."
+      "Track the effect on each species."
      ],
-     "explain": "Both benefit, so it is mutualism."
+     "explain": "One benefits and the other is unaffected → Commensalism. Both benefit → Mutualism. One benefits and harms the host → Parasitism."
     },
     {
      "type": "mcq",
@@ -1810,21 +1937,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which gas is mainly linked to the enhanced greenhouse effect?",
-     "options": [
-      "Carbon dioxide",
-      "Oxygen",
-      "Nitrogen",
-      "Helium"
+     "type": "sort",
+     "q": "Group emissions by source.",
+     "items": [
+      "Cattle digestion",
+      "Burning petrol",
+      "Burning coal"
      ],
-     "answer": 0,
+     "bins": [
+      "Fossil fuel",
+      "Agriculture"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Released by burning fossil fuels.",
-      "CO₂.",
-      "Carbon dioxide."
+      "Identify the activity."
      ],
-     "explain": "Carbon dioxide is the main greenhouse gas from human activity."
+     "explain": "Cattle digestion → Agriculture. Burning petrol → Fossil fuel. Burning coal → Fossil fuel."
     },
     {
      "type": "mcq",
@@ -1844,21 +1976,26 @@
      "explain": "It is acidic, metal-rich water that pollutes rivers."
     },
     {
-     "type": "mcq",
-     "q": "Which is a renewable energy source?",
-     "options": [
-      "Solar power",
+     "type": "sort",
+     "q": "Classify energy resources.",
+     "items": [
       "Coal",
-      "Oil",
-      "Natural gas"
+      "Solar",
+      "Wind"
      ],
-     "answer": 0,
+     "bins": [
+      "Renewable",
+      "Non-renewable"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "It does not run out.",
-      "From the sun.",
-      "Solar."
+      "Which replenish naturally in a short time?"
      ],
-     "explain": "Solar power is renewable."
+     "explain": "Coal → Non-renewable. Solar → Renewable. Wind → Renewable."
     },
     {
      "type": "mcq",
@@ -1989,38 +2126,41 @@
      "explain": "Incitement to violence is not protected."
     },
     {
-     "type": "mcq",
-     "q": "What is a sign of fake news?",
-     "options": [
-      "No source and an emotional headline",
-      "Many trusted outlets report it",
-      "It has a date and author",
-      "It quotes official documents"
+     "type": "sort",
+     "q": "Group signs of evidence quality.",
+     "items": [
+      "Named primary source",
+      "Anonymous rumour",
+      "Linked original report"
      ],
-     "answer": 0,
+     "bins": [
+      "Traceable",
+      "Unverified"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Warning signs.",
-      "Who wrote it?",
-      "No source, emotional."
+      "Can you find the original evidence?"
      ],
-     "explain": "No source and emotional bait are warning signs."
+     "explain": "Named primary source → Traceable. Anonymous rumour → Unverified. Linked original report → Traceable."
     },
     {
-     "type": "mcq",
-     "q": "How does the media hold leaders accountable?",
-     "options": [
-      "By investigating and reporting what they do",
-      "By hiding information",
-      "By only printing praise",
-      "By banning opinions"
+     "type": "order",
+     "q": "Order a fact check.",
+     "items": [
+      "Identify the claim",
+      "Locate its original source",
+      "Compare independent reports",
+      "Decide whether to share"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Watchdog role.",
-      "Exposing wrongdoing.",
-      "Investigating."
+      "Check before sharing."
      ],
-     "explain": "Investigative reporting holds leaders accountable."
+     "explain": "Identify the claim → Locate its original source → Compare independent reports → Decide whether to share."
     },
     {
      "type": "order",
@@ -2091,55 +2231,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which NSC pass is needed for most degrees?",
-     "options": [
-      "Bachelor's pass",
-      "Diploma pass",
-      "Higher Certificate pass",
-      "No pass needed"
+     "type": "sort",
+     "q": "Separate school credentials from application materials.",
+     "items": [
+      "Motivation letter",
+      "NSC",
+      "Completed form"
      ],
-     "answer": 0,
+     "bins": [
+      "Qualification",
+      "Application document"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Degree = bachelor's.",
-      "The highest level.",
-      "Bachelor's pass."
+      "Which item records a completed course of study?"
      ],
-     "explain": "A Bachelor's pass is needed for most degrees."
+     "explain": "Motivation letter → Application document. NSC → Qualification. Completed form → Application document."
     },
     {
-     "type": "mcq",
-     "q": "What is an APS?",
-     "options": [
-      "A score based on your subject results",
-      "A type of bursary",
-      "A university",
-      "An exam"
+     "type": "sort",
+     "q": "Match application terms.",
+     "items": [
+      "APS",
+      "Closing date",
+      "Minimum mark"
      ],
-     "answer": 0,
+     "bins": [
+      "Admission points",
+      "Deadline",
+      "Threshold"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
      "hints": [
-      "Admission Point Score.",
-      "Points for percentages.",
-      "A score."
+      "Look for a score, a date or a requirement."
      ],
-     "explain": "It totals points earned from subject results."
+     "explain": "APS → Admission points. Closing date → Deadline. Minimum mark → Threshold."
     },
     {
-     "type": "mcq",
-     "q": "Which results are often used for early offers?",
-     "options": [
-      "Grade 11 final results",
-      "Grade 8 results",
-      "Primary school results",
-      "None"
+     "type": "order",
+     "q": "Order your application milestones.",
+     "items": [
+      "Receive Grade 11 results",
+      "Submit an application using those marks",
+      "Supply final Grade 12 results"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Before matric results are out.",
-      "The year before.",
-      "Grade 11."
+      "Follow the school calendar."
      ],
-     "explain": "Grade 11 results are often used for provisional offers."
+     "explain": "Receive Grade 11 results → Submit an application using those marks → Supply final Grade 12 results."
     },
     {
      "type": "mcq",
@@ -2227,55 +2375,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a sign of a healthy relationship?",
-     "options": [
-      "Respecting each other's boundaries",
-      "Checking each other's phones",
-      "Isolating from friends",
-      "Threats"
+     "type": "sort",
+     "q": "Classify actions.",
+     "items": [
+      "Accept a refusal",
+      "Read private messages without permission",
+      "Respect a boundary"
      ],
-     "answer": 0,
+     "bins": [
+      "Respect",
+      "Control"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Mutual respect.",
-      "Space and trust.",
-      "Boundaries."
+      "Who gets to choose?"
      ],
-     "explain": "Respecting boundaries is healthy."
+     "explain": "Accept a refusal → Respect. Read private messages without permission → Control. Respect a boundary → Respect."
     },
     {
-     "type": "mcq",
-     "q": "Which is a warning sign?",
-     "options": [
-      "Extreme jealousy and control",
-      "Supporting your goals",
-      "Honest conversations",
-      "Spending time apart"
+     "type": "sort",
+     "q": "Group relationship behaviours.",
+     "items": [
+      "Demand passwords",
+      "Listen without pressure",
+      "Isolate someone from friends"
      ],
-     "answer": 0,
+     "bins": [
+      "Warning sign",
+      "Support"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Control is not love.",
-      "Jealousy that limits you.",
-      "Control."
+      "Look for pressure or isolation."
      ],
-     "explain": "Extreme jealousy and control are warning signs."
+     "explain": "Demand passwords → Warning sign. Listen without pressure → Support. Isolate someone from friends → Warning sign."
     },
     {
-     "type": "mcq",
-     "q": "What is digital abuse?",
-     "options": [
-      "Using technology to control or harass someone",
-      "Using a computer for homework",
-      "Sending a birthday message",
-      "Online learning"
+     "type": "sort",
+     "q": "Sort online actions.",
+     "items": [
+      "Share private chats without permission",
+      "Ask before posting a photo",
+      "Track someone secretly"
      ],
-     "answer": 0,
+     "bins": [
+      "Respectful",
+      "Intrusive"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Abuse through phones or apps.",
-      "Tracking, threats, sharing images.",
-      "Control or harassment."
+      "Consider consent."
      ],
-     "explain": "Digital abuse uses technology to control or harass."
+     "explain": "Share private chats without permission → Intrusive. Ask before posting a photo → Respectful. Track someone secretly → Intrusive."
     },
     {
      "type": "mcq",
@@ -2364,38 +2527,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Price rises 20%; quantity demanded falls 40%. What is PED?",
-     "options": [
+     "type": "sort",
+     "q": "Match percentage changes in quantity and price to signed elasticity.",
+     "items": [
+      "−10% and +5%",
+      "−5% and +10%",
+      "−20% and +10%"
+     ],
+     "bins": [
       "−2",
-      "−0.5",
-      "2.5",
-      "−20"
+      "−0.5"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "%ΔQd ÷ %ΔP.",
-      "−40 ÷ 20.",
-      "−2."
+      "Divide the first change by the second."
      ],
-     "explain": "−40% ÷ 20% = −2: elastic demand."
+     "explain": "−10% and +5% → −2. −5% and +10% → −0.5. −20% and +10% → −2."
     },
     {
-     "type": "mcq",
-     "q": "Which good is likely to have inelastic demand?",
-     "options": [
-      "Insulin",
-      "A particular brand of crisps",
-      "Cinema tickets",
-      "Designer sneakers"
+     "type": "sort",
+     "q": "Group demand by absolute elasticity.",
+     "items": [
+      "0.3",
+      "2.0",
+      "0.8"
      ],
-     "answer": 0,
+     "bins": [
+      "Inelastic",
+      "Elastic"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Think necessity and few substitutes.",
-      "People need it to live.",
-      "Insulin."
+      "Compare with one."
      ],
-     "explain": "Insulin is a necessity with no close substitutes, so demand is inelastic."
+     "explain": "0.3 → Inelastic. 2.0 → Elastic. 0.8 → Inelastic."
     },
     {
      "type": "mcq",
@@ -2467,38 +2640,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a formal quality?",
-     "options": [
+     "type": "sort",
+     "q": "Classify visual elements.",
+     "items": [
+      "Curved outline",
+      "Blue",
+      "Ochre"
+     ],
+     "bins": [
       "Colour",
-      "The artist's salary",
-      "The wall's owner",
-      "The weather that day"
+      "Line"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Formal qualities are visual.",
-      "Colour, line, shape.",
-      "Colour."
+      "Separate hue from contour."
      ],
-     "explain": "Colour is a formal, visual quality."
+     "explain": "Curved outline → Line. Blue → Colour. Ochre → Colour."
     },
     {
-     "type": "mcq",
-     "q": "What does the dove most likely symbolise?",
-     "options": [
+     "type": "sort",
+     "q": "Separate description from interpretation.",
+     "items": [
       "Peace",
-      "War",
-      "Wealth",
-      "Winter"
+      "A white dove",
+      "An olive branch"
      ],
-     "answer": 0,
+     "bins": [
+      "Image",
+      "Meaning"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "A common symbol.",
-      "Often with an olive branch.",
-      "Peace."
+      "What is directly visible?"
      ],
-     "explain": "A white dove commonly symbolises peace."
+     "explain": "Peace → Meaning. A white dove → Image. An olive branch → Image."
     },
     {
      "type": "mcq",
@@ -2571,55 +2754,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is Text A's viewpoint?",
-     "options": [
-      "Phones should be kept out of the classroom",
-      "Phones are useful tools",
-      "Learners should be trusted",
-      "Phones are good for safety"
+     "type": "sort",
+     "q": "Match arguments to positions.",
+     "items": [
+      "Family contact",
+      "Learning interrupted",
+      "Phones distract"
      ],
-     "answer": 0,
+     "bins": [
+      "Restrict phones",
+      "Allow phones"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "It is the principal's newsletter.",
-      "Look at the first sentence.",
-      "'No place in the classroom.'"
+      "Consider the speaker’s purpose."
      ],
-     "explain": "Text A says phones have no place in the classroom."
+     "explain": "Family contact → Allow phones. Learning interrupted → Restrict phones. Phones distract → Restrict phones."
     },
     {
-     "type": "mcq",
-     "q": "Which phrase in Text B appeals most to emotion?",
-     "options": [
-      "'the only way to tell my gran I'm safe'",
-      "'my calculator'",
-      "'Banning phones'",
-      "'Teach us'"
+     "type": "sort",
+     "q": "Group persuasive appeals.",
+     "items": [
+      "Survey percentages",
+      "Feeling safe",
+      "Reassuring my gran"
      ],
-     "answer": 0,
+     "bins": [
+      "Emotion",
+      "Data"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Which one makes you feel something?",
-      "Think about family and safety.",
-      "Gran."
+      "Look for feelings or figures."
      ],
-     "explain": "Safety and family make an emotional appeal."
+     "explain": "Survey percentages → Data. Feeling safe → Emotion. Reassuring my gran → Emotion."
     },
     {
-     "type": "mcq",
-     "q": "'Every screen is a doorway to distraction' is an example of…",
-     "options": [
-      "a metaphor",
-      "a simile",
-      "a statistic",
-      "a question"
+     "type": "sort",
+     "q": "Classify descriptions.",
+     "items": [
+      "Time is money.",
+      "A screen is like a door.",
+      "A screen is a doorway."
      ],
-     "answer": 0,
+     "bins": [
+      "Metaphor",
+      "Simile"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "A screen isn't literally a doorway.",
-      "No 'like' or 'as'.",
-      "A metaphor."
+      "Look for an explicit comparison word."
      ],
-     "explain": "It says a screen is a doorway, without 'like' or 'as'."
+     "explain": "Time is money. → Metaphor. A screen is like a door. → Simile. A screen is a doorway. → Metaphor."
     },
     {
      "type": "mcq",
@@ -2708,55 +2906,71 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word has the most positive connotation for someone careful with money?",
-     "options": [
-      "Thrifty",
+     "type": "sort",
+     "q": "Group connotations.",
+     "items": [
       "Stingy",
-      "Mean",
-      "Tight-fisted"
+      "Wasteful",
+      "Thrifty"
      ],
-     "answer": 0,
+     "bins": [
+      "Approving",
+      "Critical"
+     ],
+     "answer": [
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "They all mean careful with money.",
-      "Three sound like criticism.",
-      "Thrifty sounds wise."
+      "Consider whether the word praises or blames."
      ],
-     "explain": "'Thrifty' suggests sensible saving; the others sound critical."
+     "explain": "Stingy → Critical. Wasteful → Critical. Thrifty → Approving."
     },
     {
-     "type": "mcq",
-     "q": "'The so-called experts were wrong again.' What is the tone?",
-     "options": [
+     "type": "sort",
+     "q": "Match remarks to tone.",
+     "items": [
+      "We did it!",
+      "Great, another delay!",
+      "I miss those days."
+     ],
+     "bins": [
       "Sarcastic",
-      "Admiring",
-      "Neutral",
-      "Joyful"
-     ],
-     "answer": 0,
-     "hints": [
-      "'So-called' doubts their title.",
-      "'Again' mocks them.",
-      "Sarcastic."
-     ],
-     "explain": "'So-called' and 'again' mock the experts."
-    },
-    {
-     "type": "mcq",
-     "q": "'We would sit on Gogo's stoep, the evening smelling of rain and woodsmoke.' What is the tone?",
-     "options": [
       "Nostalgic",
-      "Angry",
-      "Sarcastic",
-      "Urgent"
+      "Triumphant"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "'We would' looks back.",
-      "Warm sensory memories.",
-      "Fondness for the past."
+      "Read for attitude."
      ],
-     "explain": "It looks back fondly on the past: nostalgic."
+     "explain": "We did it! → Triumphant. Great, another delay! → Sarcastic. I miss those days. → Nostalgic."
+    },
+    {
+     "type": "sort",
+     "q": "Match feelings to time.",
+     "items": [
+      "Longing for childhood",
+      "Anticipating tomorrow",
+      "Remembering home"
+     ],
+     "bins": [
+      "Past",
+      "Future"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which direction does the speaker look?"
+     ],
+     "explain": "Longing for childhood → Past. Anticipating tomorrow → Future. Remembering home → Past."
     },
     {
      "type": "mcq",
@@ -2880,55 +3094,62 @@
      "explain": "Fewer accidents is a result of later starts, not a cause."
     },
     {
-     "type": "mcq",
-     "q": "The text says 'the body releases melatonin … about two hours later than it does in childhood'. Which own-words version is the most concise?",
-     "options": [
-      "Teenagers' sleep hormone arrives later.",
-      "The body releases melatonin about two hours later than in childhood.",
-      "Melatonin, a hormone, which is the hormone that makes us sleepy, comes later.",
-      "Biology tells a different story."
+     "type": "sort",
+     "q": "Group notes for a summary about teen sleep.",
+     "items": [
+      "School uniform colour",
+      "Start times",
+      "Later sleep rhythms"
      ],
-     "answer": 0,
+     "bins": [
+      "Relevant",
+      "Unrelated"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "One is copied.",
-      "One repeats itself.",
-      "Short and own words."
+      "Keep the focus on sleep."
      ],
-     "explain": "It keeps the meaning in fewer, original words."
+     "explain": "School uniform colour → Unrelated. Start times → Relevant. Later sleep rhythms → Relevant."
     },
     {
-     "type": "mcq",
-     "q": "What should you do with ideas that are repeated?",
-     "options": [
-      "Combine them into one point",
-      "Write them twice",
-      "Add your opinion",
-      "Quote them"
+     "type": "order",
+     "q": "Condense repeated ideas.",
+     "items": [
+      "Identify repeated points",
+      "Combine related details",
+      "Rewrite the shorter version in your words"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Concise means no repetition.",
-      "Merge them.",
-      "One point."
+      "Find overlap first."
      ],
-     "explain": "Combine repeated ideas to stay concise."
+     "explain": "Identify repeated points → Combine related details → Rewrite the shorter version in your words."
     },
     {
-     "type": "mcq",
-     "q": "Which is a suggested solution, not a cause?",
-     "options": [
-      "Switching off screens an hour before bed",
-      "Blue light",
-      "Early school starts",
-      "A later body clock"
+     "type": "sort",
+     "q": "Group sleep research notes.",
+     "items": [
+      "Recorded sleep duration",
+      "My favourite bedtime",
+      "Participant count"
      ],
-     "answer": 0,
+     "bins": [
+      "Measurement",
+      "Personal preference"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Causes explain the problem.",
-      "Solutions fix it.",
-      "Switching off screens."
+      "Separate data from preference."
      ],
-     "explain": "Switching off screens is a way to help, not a cause."
+     "explain": "Recorded sleep duration → Measurement. My favourite bedtime → Personal preference. Participant count → Measurement."
     }
    ],
    "reflect": {
@@ -2983,55 +3204,62 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a clear thesis statement?",
-     "options": [
-      "School uniforms should be optional in Grades 10 to 12.",
-      "Uniforms are a thing.",
-      "Some people like uniforms and some don't.",
-      "What about uniforms?"
+     "type": "sort",
+     "q": "Separate claims and evidence.",
+     "items": [
+      "Schools should start later.",
+      "Survey of 200 learners",
+      "Uniforms should stay."
      ],
-     "answer": 0,
+     "bins": [
+      "Claim",
+      "Evidence"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "A thesis takes a position.",
-      "Which one says what should happen?",
-      "The first."
+      "Which views need support?"
      ],
-     "explain": "It states a clear, arguable position."
+     "explain": "Schools should start later. → Claim. Survey of 200 learners → Evidence. Uniforms should stay. → Claim."
     },
     {
-     "type": "mcq",
-     "q": "What is a counter-argument?",
-     "options": [
-      "An opposing view you present and then answer",
-      "An argument with your teacher",
-      "A list of facts",
-      "Your conclusion"
+     "type": "order",
+     "q": "Order a rebuttal.",
+     "items": [
+      "State the opposing view",
+      "Acknowledge its strongest point",
+      "Explain why your evidence outweighs it"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Counter means against.",
-      "The other side's view.",
-      "Which you then answer."
+      "Represent the objection fairly first."
      ],
-     "explain": "You present the other side fairly, then rebut it."
+     "explain": "State the opposing view → Acknowledge its strongest point → Explain why your evidence outweighs it."
     },
     {
-     "type": "mcq",
-     "q": "Which phrase best introduces a rebuttal?",
-     "options": [
-      "However,",
-      "Firstly,",
-      "In addition,",
-      "For example,"
+     "type": "sort",
+     "q": "Sort linking words.",
+     "items": [
+      "Nevertheless",
+      "Moreover",
+      "However"
      ],
-     "answer": 0,
+     "bins": [
+      "Contrast",
+      "Addition"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "A rebuttal turns against the objection.",
-      "You need a contrast word.",
-      "However."
+      "Does the writer change direction?"
      ],
-     "explain": "'However' signals you are answering the objection."
+     "explain": "Nevertheless → Contrast. Moreover → Addition. However → Contrast."
     },
     {
      "type": "mcq",
@@ -3120,55 +3348,55 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which opening hooks the reader best?",
-     "options": [
-      "'Nobody believed Thabo when he said the river was rising.'",
-      "'This is a story about a boy.'",
-      "'Once upon a time there was a day.'",
-      "'I will now tell you a story.'"
+     "type": "sort",
+     "q": "Match openings to effects.",
+     "items": [
+      "Who hid the key?",
+      "A bell rang at noon.",
+      "Nobody believed her."
      ],
-     "answer": 0,
+     "bins": [
+      "Mystery",
+      "Time marker"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "A hook raises a question.",
-      "Which makes you want to know more?",
-      "Why didn't they believe him?"
+      "Which openings invite a question?"
      ],
-     "explain": "It raises a question and hints at danger."
+     "explain": "Who hid the key? → Mystery. A bell rang at noon. → Time marker. Nobody believed her. → Mystery."
     },
     {
-     "type": "mcq",
-     "q": "Which technique builds tension?",
-     "options": [
-      "Short sentences at a key moment",
-      "Long lists of background facts",
-      "Explaining everything at once",
-      "Skipping the climax"
+     "type": "order",
+     "q": "Order sentences by word count, shortest first.",
+     "items": [
+      "Run!",
+      "She ran.",
+      "She ran through the rain."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Tension slows things down.",
-      "Short, sharp sentences.",
-      "The first."
+      "Notice the pace."
      ],
-     "explain": "Short sentences slow the moment and raise suspense."
+     "explain": "Run! → She ran. → She ran through the rain.."
     },
     {
-     "type": "mcq",
-     "q": "What is the climax of a story?",
-     "options": [
-      "The moment of greatest tension or the turning point",
-      "The first sentence",
-      "The title",
-      "The description of the setting"
+     "type": "order",
+     "q": "Arrange a traditional plot.",
+     "items": [
+      "Exposition",
+      "Rising action",
+      "Climax",
+      "Resolution"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The tension rises towards it.",
-      "Things change here.",
-      "The turning point."
+      "Build towards peak tension."
      ],
-     "explain": "The climax is the peak of tension."
+     "explain": "Exposition → Rising action → Climax → Resolution."
     },
     {
      "type": "mcq",
@@ -3257,55 +3485,72 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Factorise x² + 7x + 10.",
-     "options": [
+     "type": "sort",
+     "q": "Match factors to constant terms after expansion.",
+     "items": [
       "(x + 5)(x + 2)",
-      "(x + 10)(x + 1)",
-      "(x + 7)(x + 3)",
+      "(x − 5)(x + 2)",
       "(x − 5)(x − 2)"
      ],
-     "answer": 0,
-     "hints": [
-      "Multiply to 10, add to 7.",
-      "5 × 2 = 10 and 5 + 2 = 7.",
-      "(x + 5)(x + 2)."
+     "bins": [
+      "10",
+      "−10"
      ],
-     "explain": "5 and 2 multiply to 10 and add to 7."
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Multiply the constants."
+     ],
+     "explain": "(x + 5)(x + 2) → 10. (x − 5)(x + 2) → −10. (x − 5)(x − 2) → 10."
     },
     {
-     "type": "mcq",
-     "q": "Solve (x − 3)(x + 6) = 0.",
-     "options": [
-      "x = 3 or x = −6",
-      "x = −3 or x = 6",
-      "x = 3 or x = 6",
-      "x = 18"
+     "type": "sort",
+     "q": "Group roots of (x − 3)(x + 6) = 0.",
+     "items": [
+      "−6",
+      "−3",
+      "6",
+      "3"
      ],
-     "answer": 0,
+     "bins": [
+      "Root",
+      "Other"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "One bracket must be zero.",
-      "x − 3 = 0 or x + 6 = 0.",
-      "x = 3 or x = −6."
+      "Set each bracket to zero."
      ],
-     "explain": "x − 3 = 0 gives 3; x + 6 = 0 gives −6."
+     "explain": "−6 → Root. −3 → Other. 6 → Other. 3 → Root."
     },
     {
-     "type": "mcq",
-     "q": "Solve x² − 9 = 0.",
-     "options": [
-      "x = 3 or x = −3",
-      "x = 3 only",
-      "x = 9",
-      "x = 4.5"
+     "type": "sort",
+     "q": "Match each value to its square.",
+     "items": [
+      "−7",
+      "−3",
+      "3"
      ],
-     "answer": 0,
+     "bins": [
+      "9",
+      "49"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "x² = 9.",
-      "Which numbers square to 9?",
-      "Don't forget the negative."
+      "Both signs give the same square."
      ],
-     "explain": "3² = 9 and (−3)² = 9."
+     "explain": "−7 → 49. −3 → 9. 3 → 9."
     },
     {
      "type": "num",
@@ -3394,55 +3639,64 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "f(x) = 5x − 2. Find f(3).",
-     "answer": "13",
-     "options": [
+     "type": "sort",
+     "q": "Match inputs to f(x) = 2x + 3.",
+     "items": [
+      "x = 2",
+      "x = 0",
+      "x = 5"
+     ],
+     "bins": [
       "13",
-      "15",
-      "1",
-      "17"
+      "7",
+      "3"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Replace x with 3.",
-      "5 × 3 − 2.",
-      "15 − 2."
+      "Double before adding."
      ],
-     "explain": "5 × 3 − 2 = 13."
+     "explain": "x = 2 → 7. x = 0 → 3. x = 5 → 13."
     },
     {
-     "type": "num",
-     "q": "f(x) = x + 4 and g(x) = 2x. Find fg(3).",
-     "answer": "10",
-     "options": [
-      "10",
-      "14",
-      "7",
-      "12"
+     "type": "order",
+     "q": "Order the steps for g(3) when g(x) = x² + 1.",
+     "items": [
+      "Substitute 3",
+      "Square to get 9",
+      "Add 1 to get 10"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Do g first: g(3) = 6.",
-      "Then f(6).",
-      "6 + 4."
+      "Powers come before addition."
      ],
-     "explain": "g(3) = 6, then f(6) = 10."
+     "explain": "Substitute 3 → Square to get 9 → Add 1 to get 10."
     },
     {
-     "type": "num",
-     "q": "f(x) = x + 4 and g(x) = 2x. Find gf(3).",
-     "answer": "14",
-     "options": [
+     "type": "sort",
+     "q": "Match inputs to h(x) = 2(x + 2).",
+     "items": [
+      "x = 5",
+      "x = 1",
+      "x = 3"
+     ],
+     "bins": [
       "14",
       "10",
-      "7",
-      "24"
+      "6"
+     ],
+     "answer": [
+      0,
+      2,
+      1
      ],
      "hints": [
-      "Do f first: f(3) = 7.",
-      "Then g(7).",
-      "2 × 7."
+      "Evaluate the bracket first."
      ],
-     "explain": "f(3) = 7, then g(7) = 14. The order matters."
+     "explain": "x = 5 → 14. x = 1 → 6. x = 3 → 10."
     },
     {
      "type": "mcq",
@@ -3531,55 +3785,71 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does the vector (−4, 1) mean?",
-     "options": [
-      "4 left and 1 up",
-      "4 right and 1 down",
-      "1 left and 4 up",
-      "4 up and 1 left"
+     "type": "sort",
+     "q": "Match vectors to directions.",
+     "items": [
+      "(−4, 1)",
+      "(4, −1)",
+      "(−1, 4)"
      ],
-     "answer": 0,
+     "bins": [
+      "Left and up",
+      "Right and down"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "The first number is across.",
-      "Negative across means left.",
-      "The second number is up."
+      "Read the signs of both components."
      ],
-     "explain": "−4 across is 4 left; 1 is 1 up."
+     "explain": "(−4, 1) → Left and up. (4, −1) → Right and down. (−1, 4) → Left and up."
     },
     {
-     "type": "mcq",
-     "q": "Find (2, 5) + (3, −1).",
-     "options": [
+     "type": "sort",
+     "q": "Match sums.",
+     "items": [
+      "(4, 0) + (1, 4)",
+      "(1, 2) + (3, 3)",
+      "(2, 1) + (3, 3)"
+     ],
+     "bins": [
       "(5, 4)",
-      "(5, 6)",
-      "(−1, 6)",
-      "(6, −5)"
+      "(4, 5)"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Add the first numbers: 2 + 3.",
-      "Add the second numbers: 5 + (−1).",
-      "(5, 4)."
+      "Add corresponding coordinates."
      ],
-     "explain": "(2 + 3, 5 − 1) = (5, 4)."
+     "explain": "(4, 0) + (1, 4) → (5, 4). (1, 2) + (3, 3) → (4, 5). (2, 1) + (3, 3) → (5, 4)."
     },
     {
-     "type": "mcq",
-     "q": "a = (1, −2). Find 3a.",
-     "options": [
+     "type": "sort",
+     "q": "Match multiples of v = (1, −2).",
+     "items": [
+      "−v",
+      "3v",
+      "2v"
+     ],
+     "bins": [
       "(3, −6)",
-      "(4, 1)",
-      "(3, −2)",
-      "(1, −6)"
+      "(2, −4)",
+      "(−1, 2)"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Multiply both numbers by 3.",
-      "3 × 1 and 3 × (−2).",
-      "(3, −6)."
+      "Scale both components."
      ],
-     "explain": "3 × (1, −2) = (3, −6)."
+     "explain": "−v → (−1, 2). 3v → (3, −6). 2v → (2, −4)."
     },
     {
      "type": "num",
@@ -3668,55 +3938,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "You know two sides and the angle between them. Which rule finds the third side?",
-     "options": [
-      "The cosine rule",
-      "The sine rule",
-      "Pythagoras only",
-      "Neither"
+     "type": "sort",
+     "q": "Match triangle information to a rule.",
+     "items": [
+      "Two angles and one side, find another side",
+      "Three sides, find an angle",
+      "Two sides and included angle, find third side"
      ],
-     "answer": 0,
+     "bins": [
+      "Cosine",
+      "Sine"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "The angle is between the two sides.",
-      "That matches a² = b² + c² − 2bc cos A.",
-      "The cosine rule."
+      "Look for known opposite pairs."
      ],
-     "explain": "Two sides and the included angle: use the cosine rule."
+     "explain": "Two angles and one side, find another side → Sine. Three sides, find an angle → Cosine. Two sides and included angle, find third side → Cosine."
     },
     {
-     "type": "mcq",
-     "q": "You know angle A, angle B and side a. Which rule finds side b?",
-     "options": [
-      "The sine rule",
-      "The cosine rule",
-      "Pythagoras",
-      "Neither"
+     "type": "sort",
+     "q": "Pair sides with opposite angles in standard notation.",
+     "items": [
+      "c",
+      "a",
+      "b"
      ],
-     "answer": 0,
+     "bins": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "You have a side and its opposite angle.",
-      "That is a matching pair.",
-      "The sine rule."
+      "Match lower and upper case."
      ],
-     "explain": "A side with its opposite angle: use the sine rule."
+     "explain": "c → C. a → A. b → B."
     },
     {
-     "type": "num",
-     "q": "b = 3, c = 4 and A = 90°. Use a² = b² + c² − 2bc cos A to find a. (cos 90° = 0)",
-     "answer": "5",
-     "options": [
-      "5",
-      "7",
-      "25",
-      "1"
+     "type": "order",
+     "q": "Find the third side with sides 3, 4 and included angle 90°.",
+     "items": [
+      "Substitute cos 90° = 0",
+      "Add 9 and 16",
+      "Take the square root of 25"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "The last term is 0.",
-      "a² = 9 + 16 = 25.",
-      "√25."
+      "The cosine term vanishes."
      ],
-     "explain": "a² = 25, so a = 5. With a right angle, the cosine rule becomes Pythagoras."
+     "explain": "The side is 5."
     },
     {
      "type": "num",
@@ -3805,55 +4083,57 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "P(rain) = 0.3 each day, independently. What is P(rain on both of two days)?",
-     "options": [
-      "0.09",
-      "0.6",
-      "0.3",
-      "0.9"
+     "type": "order",
+     "q": "Order probabilities of two independent successes, least first.",
+     "items": [
+      "0.2 on each trial",
+      "0.3 on each trial",
+      "0.5 on each trial"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Multiply along the branches.",
-      "0.3 × 0.3.",
-      "0.09."
+      "Square each probability."
      ],
-     "explain": "0.3 × 0.3 = 0.09."
+     "explain": "The results are 0.04, 0.09 and 0.25."
     },
     {
-     "type": "mcq",
-     "q": "A coin is tossed twice. What is P(two tails)?",
-     "options": [
-      "1/4",
-      "1/2",
-      "1/3",
-      "3/4"
+     "type": "sort",
+     "q": "Group two coin tosses by number of heads.",
+     "items": [
+      "HT",
+      "TT",
+      "HH",
+      "TH"
      ],
-     "answer": 0,
+     "bins": [
+      "Two",
+      "One",
+      "Zero"
+     ],
+     "answer": [
+      1,
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "P(tail) = 1/2 each time.",
-      "Multiply.",
-      "1/2 × 1/2."
+      "Count H symbols."
      ],
-     "explain": "1/2 × 1/2 = 1/4."
+     "explain": "HT → One. TT → Zero. HH → Two. TH → One."
     },
     {
-     "type": "mcq",
-     "q": "A bag has 2 red and 3 blue counters. One is taken and not replaced. If it was red, what is P(the second is red)?",
-     "options": [
-      "1/4",
-      "2/5",
-      "1/5",
-      "2/4"
+     "type": "order",
+     "q": "Find the chance of exactly one head in two fair independent tosses.",
+     "items": [
+      "List the four outcomes",
+      "Mark HT and TH",
+      "Add their probabilities"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "How many are left?",
-      "4 counters, 1 of them red.",
-      "1/4."
+      "Use both successful paths."
      ],
-     "explain": "1 red out of 4 remaining = 1/4."
+     "explain": "Each contributes ¼, giving ½."
     },
     {
      "type": "mcq",
@@ -3942,55 +4222,64 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What are enzymes?",
-     "options": [
-      "Proteins that act as biological catalysts",
-      "Fats that store energy",
-      "Sugars",
-      "Minerals"
+     "type": "sort",
+     "q": "Match terms to roles.",
+     "items": [
+      "Enzyme",
+      "Active site",
+      "Substrate"
      ],
-     "answer": 0,
+     "bins": [
+      "Catalyst",
+      "Reactant",
+      "Binding region"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "They speed up reactions.",
-      "They are made of protein.",
-      "Biological catalysts."
+      "Which part binds the substrate?"
      ],
-     "explain": "Enzymes are protein catalysts."
+     "explain": "Enzyme → Catalyst. Active site → Binding region. Substrate → Reactant."
     },
     {
-     "type": "mcq",
-     "q": "What does denatured mean?",
-     "options": [
-      "The active site has changed shape permanently",
-      "The enzyme is working fast",
-      "The enzyme is cold",
-      "The enzyme has been eaten"
+     "type": "order",
+     "q": "Order an enzyme reaction.",
+     "items": [
+      "Substrate binds to active site",
+      "Bound substrate is converted",
+      "Products leave"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It happens at high temperature.",
-      "The shape is lost.",
-      "Permanently."
+      "Begin with binding."
      ],
-     "explain": "Denaturing permanently changes the active site's shape."
+     "explain": "Substrate binds to active site → Bound substrate is converted → Products leave."
     },
     {
-     "type": "mcq",
-     "q": "What happens to enzyme activity at low temperatures?",
-     "options": [
-      "It slows down, but the enzyme is not denatured",
-      "It stops for ever",
-      "It speeds up",
-      "The enzyme melts"
+     "type": "sort",
+     "q": "Group temperature effects on a typical enzyme.",
+     "items": [
+      "Extreme heating",
+      "Cooling slightly",
+      "Heating slightly below optimum"
      ],
-     "answer": 0,
+     "bins": [
+      "Less movement",
+      "Denaturation",
+      "More movement"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Particles move slowly when cold.",
-      "Fewer collisions.",
-      "But the shape survives."
+      "Consider shape and particle movement."
      ],
-     "explain": "Cold slows enzymes, but they recover when warmed."
+     "explain": "Extreme heating → Denaturation. Cooling slightly → Less movement. Heating slightly below optimum → More movement."
     },
     {
      "type": "mcq",
@@ -4079,55 +4368,73 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which gas do plants take in for photosynthesis?",
-     "options": [
-      "Carbon dioxide",
+     "type": "sort",
+     "q": "Classify photosynthesis substances.",
+     "items": [
       "Oxygen",
-      "Nitrogen",
-      "Hydrogen"
-     ],
-     "answer": 0,
-     "hints": [
-      "It is a raw material.",
-      "Animals breathe it out.",
-      "Carbon dioxide."
-     ],
-     "explain": "Carbon dioxide is used to make glucose."
-    },
-    {
-     "type": "mcq",
-     "q": "What absorbs light energy in a leaf?",
-     "options": [
-      "Chlorophyll",
+      "Carbon dioxide",
       "Water",
-      "Starch",
       "Glucose"
      ],
-     "answer": 0,
-     "hints": [
-      "It makes leaves green.",
-      "Found in chloroplasts.",
-      "Chlorophyll."
+     "bins": [
+      "Input",
+      "Product"
      ],
-     "explain": "Chlorophyll absorbs light."
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "What is taken in?"
+     ],
+     "explain": "Oxygen → Product. Carbon dioxide → Input. Water → Input. Glucose → Product."
     },
     {
-     "type": "mcq",
-     "q": "What are the products of aerobic respiration?",
-     "options": [
-      "Carbon dioxide and water",
-      "Glucose and oxygen",
-      "Oxygen and water",
-      "Starch and carbon dioxide"
+     "type": "sort",
+     "q": "Match plant features to roles.",
+     "items": [
+      "Chlorophyll",
+      "Xylem",
+      "Stomata"
      ],
-     "answer": 0,
+     "bins": [
+      "Absorbs light",
+      "Gas exchange",
+      "Water transport"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "It is the reverse of photosynthesis.",
-      "Glucose and oxygen go in.",
-      "Carbon dioxide and water come out."
+      "Find the pigment."
      ],
-     "explain": "Respiration produces carbon dioxide and water."
+     "explain": "Chlorophyll → Absorbs light. Xylem → Water transport. Stomata → Gas exchange."
+    },
+    {
+     "type": "sort",
+     "q": "Group processes by carbon dioxide exchange.",
+     "items": [
+      "Combustion of wood",
+      "Aerobic respiration",
+      "Photosynthesis"
+     ],
+     "bins": [
+      "Uses",
+      "Releases"
+     ],
+     "answer": [
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Which process builds sugars?"
+     ],
+     "explain": "Combustion of wood → Releases. Aerobic respiration → Releases. Photosynthesis → Uses."
     },
     {
      "type": "mcq",
@@ -4216,55 +4523,73 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A solution has pH 3. What is it?",
-     "options": [
+     "type": "sort",
+     "q": "Group solutions at room temperature.",
+     "items": [
+      "pH 5",
+      "pH 2",
+      "pH 10"
+     ],
+     "bins": [
       "Acidic",
-      "Neutral",
-      "Alkaline",
-      "Pure water"
+      "Alkaline"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Compare it with 7.",
-      "Below 7.",
-      "Acidic."
+      "Compare with seven."
      ],
-     "explain": "pH 3 is below 7, so acidic."
+     "explain": "pH 5 → Acidic. pH 2 → Acidic. pH 10 → Alkaline."
     },
     {
-     "type": "mcq",
-     "q": "What are the products of neutralisation?",
-     "options": [
-      "A salt and water",
-      "An acid and a base",
-      "Oxygen and hydrogen",
-      "Carbon dioxide only"
+     "type": "sort",
+     "q": "Group terms in acid plus metal hydroxide neutralisation.",
+     "items": [
+      "Metal hydroxide",
+      "Water",
+      "Salt",
+      "Acid"
      ],
-     "answer": 0,
+     "bins": [
+      "Reactant",
+      "Product"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Acid + base → …",
-      "Two products.",
-      "Salt and water."
+      "Separate inputs from outputs."
      ],
-     "explain": "Acid + base → salt + water."
+     "explain": "Metal hydroxide → Reactant. Water → Product. Salt → Product. Acid → Reactant."
     },
     {
-     "type": "mcq",
-     "q": "Which salt is made from copper oxide and sulfuric acid?",
-     "options": [
-      "Copper sulfate",
-      "Copper chloride",
-      "Copper nitrate",
-      "Sulfur oxide"
+     "type": "sort",
+     "q": "Match acid to salt family.",
+     "items": [
+      "Sulfuric",
+      "Hydrochloric",
+      "Nitric"
      ],
-     "answer": 0,
+     "bins": [
+      "Sulfate",
+      "Chloride",
+      "Nitrate"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
      "hints": [
-      "The metal is copper.",
-      "Sulfuric acid makes…",
-      "…sulfates."
+      "Use the acid’s negative ion."
      ],
-     "explain": "Copper oxide + sulfuric acid → copper sulfate + water."
+     "explain": "Sulfuric → Sulfate. Hydrochloric → Chloride. Nitric → Nitrate."
     },
     {
      "type": "mcq",
@@ -4353,55 +4678,72 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A resistor has 12 V across it and 3 A through it. What is its resistance, in ohms?",
-     "answer": "4",
-     "options": [
-      "4",
-      "36",
-      "15",
-      "0.25"
+     "type": "sort",
+     "q": "Match current at 12 V to resistance.",
+     "items": [
+      "4 Ω",
+      "3 Ω",
+      "6 Ω"
+     ],
+     "bins": [
+      "4 A",
+      "2 A",
+      "3 A"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "R = V ÷ I.",
-      "12 ÷ 3.",
-      "4."
+      "Divide voltage by resistance."
      ],
-     "explain": "12 ÷ 3 = 4 Ω."
+     "explain": "4 Ω → 3 A. 3 Ω → 4 A. 6 Ω → 2 A."
     },
     {
-     "type": "num",
-     "q": "A 10 Ω resistor carries 2 A. What is the voltage across it, in volts?",
-     "answer": "20",
-     "options": [
-      "20",
-      "5",
-      "12",
-      "0.2"
+     "type": "sort",
+     "q": "Match potential difference to resistance at 2 A.",
+     "items": [
+      "40 V",
+      "20 V",
+      "10 V"
+     ],
+     "bins": [
+      "20 Ω",
+      "10 Ω",
+      "5 Ω"
+     ],
+     "answer": [
+      0,
+      1,
+      2
      ],
      "hints": [
-      "V = I × R.",
-      "2 × 10.",
-      "20."
+      "Divide volts by amperes."
      ],
-     "explain": "2 × 10 = 20 V."
+     "explain": "40 V → 20 Ω. 20 V → 10 Ω. 10 V → 5 Ω."
     },
     {
-     "type": "mcq",
-     "q": "How is an ammeter connected?",
-     "options": [
-      "In series",
-      "In parallel",
-      "Across the battery only",
-      "It isn't connected"
+     "type": "sort",
+     "q": "Match circuit features.",
+     "items": [
+      "Voltmeter connection",
+      "Ammeter connection",
+      "Single path"
      ],
-     "answer": 0,
+     "bins": [
+      "Series",
+      "Parallel"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "It measures the flow through the circuit.",
-      "The current must go through it.",
-      "In series."
+      "A voltmeter compares two points across a component."
      ],
-     "explain": "An ammeter goes in series so the current passes through it."
+     "explain": "Voltmeter connection → Parallel. Ammeter connection → Series. Single path → Series."
     },
     {
      "type": "mcq",
@@ -4490,55 +4832,72 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What do waves transfer?",
-     "options": [
-      "Energy, not matter",
-      "Matter, not energy",
-      "Both energy and matter",
-      "Neither"
+     "type": "sort",
+     "q": "Match quantities to units.",
+     "items": [
+      "Energy",
+      "Frequency",
+      "Wavelength"
      ],
-     "answer": 0,
+     "bins": [
+      "Joule",
+      "Hertz",
+      "Metre"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
      "hints": [
-      "A cork on a ripple bobs up and down.",
-      "It doesn't travel with the wave.",
-      "Energy only."
+      "Which quantity is a distance?"
      ],
-     "explain": "Waves carry energy; the material just vibrates in place."
+     "explain": "Energy → Joule. Frequency → Hertz. Wavelength → Metre."
     },
     {
-     "type": "mcq",
-     "q": "Which is a longitudinal wave?",
-     "options": [
-      "Sound",
+     "type": "sort",
+     "q": "Group waves by need for a material medium.",
+     "items": [
       "Light",
-      "A water ripple",
-      "A radio wave"
+      "Sound",
+      "Radio"
      ],
-     "answer": 0,
+     "bins": [
+      "Needed",
+      "Not needed"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Vibrations along the direction of travel.",
-      "Compressions and rarefactions.",
-      "Sound."
+      "Electromagnetic waves travel through a vacuum."
      ],
-     "explain": "Sound is longitudinal; the others are transverse."
+     "explain": "Light → Not needed. Sound → Needed. Radio → Not needed."
     },
     {
-     "type": "num",
-     "q": "A wave has frequency 4 Hz and wavelength 3 m. What is its speed, in m/s?",
-     "answer": "12",
-     "options": [
-      "12",
-      "7",
-      "1.33",
-      "0.75"
+     "type": "sort",
+     "q": "Match wave speeds for a wavelength of 3 m.",
+     "items": [
+      "4 Hz",
+      "3 Hz",
+      "2 Hz"
+     ],
+     "bins": [
+      "12 m·s⁻¹",
+      "6 m·s⁻¹",
+      "9 m·s⁻¹"
+     ],
+     "answer": [
+      0,
+      2,
+      1
      ],
      "hints": [
-      "v = f × λ.",
-      "4 × 3.",
-      "12."
+      "Multiply frequency by wavelength."
      ],
-     "explain": "4 × 3 = 12 m/s."
+     "explain": "4 Hz → 12 m·s⁻¹. 3 Hz → 9 m·s⁻¹. 2 Hz → 6 m·s⁻¹."
     },
     {
      "type": "mcq",
@@ -4652,21 +5011,27 @@
      "explain": "GDP and income are economic; life expectancy and literacy are social."
     },
     {
-     "type": "mcq",
-     "q": "What three things does the HDI combine?",
-     "options": [
-      "Income, life expectancy and education",
-      "Population, area and rainfall",
-      "Exports, imports and debt",
-      "Cars, phones and roads"
+     "type": "sort",
+     "q": "Match HDI indicators to dimensions.",
+     "items": [
+      "Years of schooling",
+      "GNI per person",
+      "Life expectancy"
      ],
-     "answer": 0,
+     "bins": [
+      "Health",
+      "Education",
+      "Living standard"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Human development.",
-      "Wealth, health and learning.",
-      "Income, life, education."
+      "Separate longevity, learning and income."
      ],
-     "explain": "The HDI combines income, life expectancy and education."
+     "explain": "Years of schooling → Education. GNI per person → Living standard. Life expectancy → Health."
     },
     {
      "type": "mcq",
@@ -4763,21 +5128,18 @@
      "explain": "Autocracy and poverty are long-term; war losses and 1917 shortages are short-term."
     },
     {
-     "type": "mcq",
-     "q": "Who led the Bolsheviks in October 1917?",
-     "options": [
-      "Lenin",
-      "Tsar Nicholas II",
-      "Stalin",
-      "Napoleon"
+     "type": "order",
+     "q": "Order the events.",
+     "items": [
+      "Tsar abdicates",
+      "Bolsheviks take power",
+      "Russian Civil War ends"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "He returned from exile.",
-      "Not the Tsar.",
-      "Lenin."
+      "Start with the fall of the monarchy."
      ],
-     "explain": "Vladimir Lenin led the Bolsheviks."
+     "explain": "Tsar abdicates → Bolsheviks take power → Russian Civil War ends."
     },
     {
      "type": "mcq",
@@ -4848,38 +5210,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A deposit is in the business's books but not on the bank statement. It is an…",
-     "options": [
-      "outstanding deposit",
-      "outstanding cheque",
-      "bank charge",
-      "error by the owner"
+     "type": "sort",
+     "q": "Match timing differences.",
+     "items": [
+      "Cheque awaiting payment",
+      "Deposit awaiting bank credit",
+      "Cash lodged but absent from statement"
      ],
-     "answer": 0,
+     "bins": [
+      "Outstanding deposit",
+      "Unpresented cheque"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "The bank hasn't recorded it yet.",
-      "It's a deposit.",
-      "Outstanding deposit."
+      "Is the bank still to record money in or out?"
      ],
-     "explain": "It is an outstanding deposit: recorded by the business, not yet by the bank."
+     "explain": "Cheque awaiting payment → Unpresented cheque. Deposit awaiting bank credit → Outstanding deposit. Cash lodged but absent from statement → Outstanding deposit."
     },
     {
-     "type": "mcq",
-     "q": "Where does the business record bank charges shown on the statement?",
-     "options": [
-      "Cash Payments Journal",
-      "Cash Receipts Journal",
-      "Debtors Journal",
-      "Nowhere"
+     "type": "sort",
+     "q": "Match entries to journals.",
+     "items": [
+      "Interest received",
+      "Debit order",
+      "Bank charges"
      ],
-     "answer": 0,
+     "bins": [
+      "Payments",
+      "Receipts"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Charges reduce the bank balance.",
-      "Money going out.",
-      "Cash Payments Journal."
+      "Is money entering the account?"
      ],
-     "explain": "Bank charges are money paid out, recorded in the Cash Payments Journal."
+     "explain": "Interest received → Receipts. Debit order → Payments. Bank charges → Payments."
     },
     {
      "type": "mcq",
@@ -4976,21 +5348,26 @@
      "explain": "Skilled staff and poor records are internal; competitors and markets are external."
     },
     {
-     "type": "mcq",
-     "q": "Load-shedding affects a bakery. Which SWOT category?",
-     "options": [
+     "type": "sort",
+     "q": "Group external factors.",
+     "items": [
+      "New competitor",
+      "Rising supplier costs",
+      "Growing demand"
+     ],
+     "bins": [
       "Threat",
-      "Strength",
-      "Weakness",
       "Opportunity"
      ],
-     "answer": 0,
-     "hints": [
-      "Can the bakery control it?",
-      "It's external and harmful.",
-      "Threat."
+     "answer": [
+      0,
+      0,
+      1
      ],
-     "explain": "Load-shedding is external and harmful, so it's a threat."
+     "hints": [
+      "Which could help the business?"
+     ],
+     "explain": "New competitor → Threat. Rising supplier costs → Threat. Growing demand → Opportunity."
     },
     {
      "type": "mcq",
@@ -5061,55 +5438,64 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A 2 kg ball accelerates at 4 m/s². What net force acts on it, in newtons?",
-     "answer": "8",
-     "options": [
-      "8",
-      "2",
-      "6",
-      "0.5"
+     "type": "sort",
+     "q": "Match net force for a 2 kg mass.",
+     "items": [
+      "3 m·s⁻²",
+      "5 m·s⁻²",
+      "4 m·s⁻²"
+     ],
+     "bins": [
+      "8 N",
+      "10 N",
+      "6 N"
+     ],
+     "answer": [
+      2,
+      1,
+      0
      ],
      "hints": [
-      "F = m × a.",
-      "2 × 4.",
-      "8."
+      "Multiply mass by acceleration."
      ],
-     "explain": "F = 2 × 4 = 8 N."
+     "explain": "3 m·s⁻² → 6 N. 5 m·s⁻² → 10 N. 4 m·s⁻² → 8 N."
     },
     {
-     "type": "num",
-     "q": "A net force of 50 N acts on a 10 kg trolley. What is its acceleration in m/s²?",
-     "answer": "5",
-     "options": [
-      "5",
-      "500",
-      "60",
-      "0.2"
+     "type": "sort",
+     "q": "Match acceleration under 20 N net force.",
+     "items": [
+      "4 kg",
+      "5 kg",
+      "2 kg"
+     ],
+     "bins": [
+      "5 m·s⁻²",
+      "10 m·s⁻²",
+      "4 m·s⁻²"
+     ],
+     "answer": [
+      0,
+      2,
+      1
      ],
      "hints": [
-      "a = F ÷ m.",
-      "50 ÷ 10.",
-      "5."
+      "Divide by mass."
      ],
-     "explain": "a = 50 ÷ 10 = 5 m/s²."
+     "explain": "4 kg → 5 m·s⁻². 5 kg → 4 m·s⁻². 2 kg → 10 m·s⁻²."
     },
     {
-     "type": "mcq",
-     "q": "If the same force acts on a heavier object, its acceleration is…",
-     "options": [
-      "smaller",
-      "bigger",
-      "the same",
-      "zero"
+     "type": "order",
+     "q": "Order masses by increasing acceleration under equal positive net forces.",
+     "items": [
+      "10 kg",
+      "5 kg",
+      "1 kg"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "a = F ÷ m.",
-      "A bigger m means dividing by more.",
-      "Smaller."
+      "Greater mass means less acceleration."
      ],
-     "explain": "With the same force, more mass gives less acceleration."
+     "explain": "10 kg → 5 kg → 1 kg."
     },
     {
      "type": "num",
@@ -5197,21 +5583,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which intermolecular force is the strongest?",
-     "options": [
-      "Hydrogen bonds",
-      "London forces",
-      "Dipole-dipole forces",
-      "They are all equal"
+     "type": "sort",
+     "q": "Group pure substances by hydrogen bonding between molecules.",
+     "items": [
+      "CH₄",
+      "NH₃",
+      "H₂O"
      ],
-     "answer": 0,
+     "bins": [
+      "Present",
+      "Absent"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Think of water.",
-      "It needs H bonded to N, O or F.",
-      "Hydrogen bonds."
+      "Look for H bonded to N, O or F."
      ],
-     "explain": "Hydrogen bonds are the strongest of the three."
+     "explain": "CH₄ → Absent. NH₃ → Present. H₂O → Present."
     },
     {
      "type": "mcq",
@@ -5321,55 +5712,58 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "An arithmetic sequence has u₁ = 3 and d = 5. Find u₁₀.",
-     "answer": "48",
-     "options": [
-      "48",
-      "53",
-      "50",
-      "45"
+     "type": "order",
+     "q": "Continue a geometric sequence from 6 with ratio 2.",
+     "items": [
+      "6",
+      "12",
+      "24",
+      "48"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "u₁₀ = 3 + 9 × 5.",
-      "9 × 5 = 45.",
-      "48."
+      "Double each term."
      ],
-     "explain": "3 + 45 = 48."
+     "explain": "6 → 12 → 24 → 48."
     },
     {
-     "type": "num",
-     "q": "Find the sum of the first 10 terms of 3, 8, 13, …",
-     "answer": "255",
-     "options": [
-      "255",
-      "240",
-      "48",
-      "510"
+     "type": "order",
+     "q": "Order partial sums of 1 + 2 + 4 + … from earliest to latest.",
+     "items": [
+      "1",
+      "3",
+      "7",
+      "15",
+      "31"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "S₁₀ = 10/2 (6 + 9 × 5).",
-      "5 × 51.",
-      "255."
+      "Add the next power of two."
      ],
-     "explain": "5 × (6 + 45) = 255."
+     "explain": "1 → 3 → 7 → 15 → 31."
     },
     {
-     "type": "num",
-     "q": "A geometric sequence has u₁ = 2 and r = 3. Find u₄.",
-     "answer": "54",
-     "options": [
-      "54",
+     "type": "sort",
+     "q": "Match geometric terms for first term 2 and ratio 3.",
+     "items": [
+      "Fourth",
+      "Third",
+      "Second"
+     ],
+     "bins": [
+      "6",
       "18",
-      "162",
-      "11"
+      "54"
+     ],
+     "answer": [
+      2,
+      1,
+      0
      ],
      "hints": [
-      "u₄ = 2 × 3³.",
-      "3³ = 27.",
-      "54."
+      "Multiply by three at every step."
      ],
-     "explain": "2 × 27 = 54."
+     "explain": "Fourth → 54. Third → 18. Second → 6."
     },
     {
      "type": "num",
@@ -5463,55 +5857,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which value of r shows the strongest correlation?",
-     "options": [
-      "−0.95",
-      "0.3",
-      "0.6",
-      "0"
+     "type": "order",
+     "q": "Order correlations from weakest to strongest linear association.",
+     "items": [
+      "0.1",
+      "0.7",
+      "−0.95"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the size, not the sign.",
-      "Closest to 1 or −1.",
-      "−0.95."
+      "Compare absolute values."
      ],
-     "explain": "|−0.95| is closest to 1."
+     "explain": "0.1 → 0.7 → −0.95."
     },
     {
-     "type": "num",
-     "q": "Using y = 4x + 40, predict y when x = 5.",
-     "answer": "60",
-     "options": [
+     "type": "sort",
+     "q": "Match predictions for y = 5x + 10.",
+     "items": [
+      "x = 10",
+      "x = 5",
+      "x = 2"
+     ],
+     "bins": [
       "60",
-      "45",
-      "20",
-      "200"
+      "35",
+      "20"
+     ],
+     "answer": [
+      0,
+      1,
+      2
      ],
      "hints": [
-      "Substitute x = 5.",
-      "4 × 5 + 40.",
-      "60."
+      "Multiply then add."
      ],
-     "explain": "20 + 40 = 60."
+     "explain": "x = 10 → 60. x = 5 → 35. x = 2 → 20."
     },
     {
-     "type": "mcq",
-     "q": "Data runs from x = 2 to x = 10. Predicting at x = 25 is…",
-     "options": [
-      "extrapolation, which may be unreliable",
-      "interpolation",
-      "always accurate",
-      "impossible to calculate"
+     "type": "sort",
+     "q": "Classify predictions for observed x from 2 to 10.",
+     "items": [
+      "x = 5",
+      "x = 12",
+      "x = 0"
      ],
-     "answer": 0,
+     "bins": [
+      "Interpolation",
+      "Extrapolation"
+     ],
+     "answer": [
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "25 is outside the range.",
-      "Outside = extrapolation.",
-      "Unreliable."
+      "Is x inside the observed range?"
      ],
-     "explain": "Predicting outside the data range is extrapolation."
+     "explain": "x = 5 → Interpolation. x = 12 → Extrapolation. x = 0 → Extrapolation."
     },
     {
      "type": "mcq",
@@ -5606,55 +6008,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who is the most likely target audience?",
-     "options": [
-      "Young people who drive or will soon drive",
-      "Young children",
-      "Car manufacturers",
-      "Teachers only"
+     "type": "sort",
+     "q": "Match clues to likely audiences.",
+     "items": [
+      "School enrolment notice",
+      "First driving lesson offer",
+      "Learner driver message"
      ],
-     "answer": 0,
+     "bins": [
+      "New drivers",
+      "Families"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "The setting is a school.",
-      "A young person.",
-      "Young drivers."
+      "Who can act on the message?"
      ],
-     "explain": "The school desk links to young drivers."
+     "explain": "School enrolment notice → Families. First driving lesson offer → New drivers. Learner driver message → New drivers."
     },
     {
-     "type": "mcq",
-     "q": "What does the empty desk suggest?",
-     "options": [
-      "A learner has died and is missing",
-      "The class is on holiday",
-      "The desk is broken",
-      "Learners are late"
+     "type": "sort",
+     "q": "Separate observation from inference.",
+     "items": [
+      "A student is missing",
+      "Black-and-white photo",
+      "Empty desk"
      ],
-     "answer": 0,
+     "bins": [
+      "Observation",
+      "Inference"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Who should be sitting there?",
-      "She isn't there.",
-      "Loss."
+      "What is directly visible?"
      ],
-     "explain": "The empty desk symbolises a lost life."
+     "explain": "A student is missing → Inference. Black-and-white photo → Observation. Empty desk → Observation."
     },
     {
-     "type": "mcq",
-     "q": "Why is the main message in bold red?",
-     "options": [
-      "Red suggests danger and urgency",
-      "Red is the only colour",
-      "To match the phone",
-      "It is decoration"
+     "type": "sort",
+     "q": "Match features to possible effects in a warning poster.",
+     "items": [
+      "Large warning text",
+      "Monochrome scene",
+      "Bold red"
      ],
-     "answer": 0,
+     "bins": [
+      "Urgency",
+      "Somber mood"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "The rest is black and white.",
-      "Red stands out.",
-      "Danger."
+      "Compare the message with the photograph."
      ],
-     "explain": "Red signals danger and draws the eye."
+     "explain": "Large warning text → Urgency. Monochrome scene → Somber mood. Bold red → Urgency."
     },
     {
      "type": "mcq",
@@ -5748,55 +6165,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which process uses ATP?",
-     "options": [
-      "Active transport",
-      "Simple diffusion",
+     "type": "sort",
+     "q": "Classify transport processes.",
+     "items": [
+      "Energy-driven pump",
       "Osmosis",
-      "Facilitated diffusion"
+      "Simple diffusion"
      ],
-     "answer": 0,
+     "bins": [
+      "Passive",
+      "Active"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Which goes against the gradient?",
-      "It needs energy.",
-      "Active transport."
+      "Which uses energy directly?"
      ],
-     "explain": "Active transport uses ATP."
+     "explain": "Energy-driven pump → Active. Osmosis → Passive. Simple diffusion → Passive."
     },
     {
-     "type": "mcq",
-     "q": "Facilitated diffusion uses…",
-     "options": [
-      "channel or carrier proteins, without ATP",
-      "ATP and pumps",
-      "no proteins at all",
-      "vesicles only"
+     "type": "sort",
+     "q": "Match structures to functions.",
+     "items": [
+      "Carrier",
+      "Phospholipid bilayer",
+      "Channel"
      ],
-     "answer": 0,
+     "bins": [
+      "Selective passage",
+      "Barrier",
+      "Binds and changes shape"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "Facilitated means helped.",
-      "By proteins.",
-      "Still passive."
+      "Think about the route across the membrane."
      ],
-     "explain": "Proteins help, but no ATP is used."
+     "explain": "Carrier → Binds and changes shape. Phospholipid bilayer → Barrier. Channel → Selective passage."
     },
     {
-     "type": "mcq",
-     "q": "Osmosis is the movement of…",
-     "options": [
-      "water across a partially permeable membrane",
-      "ions against a gradient",
-      "glucose using ATP",
-      "proteins out of the cell"
+     "type": "order",
+     "q": "Trace water by osmosis towards lower water potential.",
+     "items": [
+      "Higher water potential side",
+      "Partially permeable membrane",
+      "Lower water potential side"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "One particular substance.",
-      "Through the membrane.",
-      "Water."
+      "Follow net movement."
      ],
-     "explain": "Osmosis is water moving across a partially permeable membrane."
+     "explain": "Higher water potential side → Partially permeable membrane → Lower water potential side."
     },
     {
      "type": "mcq",
@@ -5885,55 +6310,71 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a knowledge question?",
-     "options": [
-      "To what extent can we trust eyewitness accounts?",
-      "What year did Mandela become president?",
-      "How many bones are in the body?",
-      "What is the capital of Kenya?"
+     "type": "sort",
+     "q": "Classify research questions.",
+     "items": [
+      "Who wrote it?",
+      "When was it published?",
+      "What counts as evidence?"
      ],
-     "answer": 0,
+     "bins": [
+      "Factual",
+      "Knowledge"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It is about how we know.",
-      "It is debatable.",
-      "The first."
+      "Which question asks how we know?"
      ],
-     "explain": "It asks about the reliability of a way of knowing."
+     "explain": "Who wrote it? → Factual. When was it published? → Factual. What counts as evidence? → Knowledge."
     },
     {
-     "type": "mcq",
-     "q": "What makes a question 'contestable'?",
-     "options": [
-      "Reasonable people could disagree about the answer",
-      "It has one correct answer",
-      "It is about maths",
-      "It is very short"
+     "type": "sort",
+     "q": "Group contributions to a debate.",
+     "items": [
+      "I agree because of the data.",
+      "That is obvious.",
+      "The sample misses a group."
      ],
-     "answer": 0,
+     "bins": [
+      "Reasoned",
+      "Unsupported"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Open to debate.",
-      "More than one view.",
-      "Disagreement."
+      "Look for justification."
      ],
-     "explain": "Contestable questions allow reasonable disagreement."
+     "explain": "I agree because of the data. → Reasoned. That is obvious. → Unsupported. The sample misses a group. → Reasoned."
     },
     {
-     "type": "mcq",
-     "q": "Which is a TOK concept?",
-     "options": [
-      "Evidence",
-      "Photosynthesis",
-      "Algebra",
-      "Grammar"
+     "type": "sort",
+     "q": "Match sources to areas of knowledge.",
+     "items": [
+      "Controlled experiment",
+      "Proof by induction",
+      "Archive of letters"
      ],
-     "answer": 0,
+     "bins": [
+      "History",
+      "Natural sciences",
+      "Mathematics"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It applies to all knowledge.",
-      "Not a subject topic.",
-      "Evidence."
+      "Consider the method."
      ],
-     "explain": "Evidence is a concept used across all areas of knowledge."
+     "explain": "Controlled experiment → Natural sciences. Proof by induction → Mathematics. Archive of letters → History."
     },
     {
      "type": "mcq",
@@ -6022,55 +6463,55 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is the best research question?",
-     "options": [
-      "To what extent did load-shedding affect small businesses in Soweto in 2023?",
-      "What is electricity?",
-      "Is load-shedding bad?",
-      "Electricity in Africa."
+     "type": "order",
+     "q": "Narrow a research topic from broadest to most focused.",
+     "items": [
+      "Education",
+      "School attendance in Limpopo",
+      "Attendance at one school in 2025"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Focused.",
-      "Arguable.",
-      "The first."
+      "Limit place and time."
      ],
-     "explain": "It is focused, researchable and arguable."
+     "explain": "Education → School attendance in Limpopo → Attendance at one school in 2025."
     },
     {
-     "type": "mcq",
-     "q": "Why is 'Is pollution bad?' a weak question?",
-     "options": [
-      "It is too broad and has an obvious answer",
-      "It is too specific",
-      "It is too long",
-      "It uses a question mark"
+     "type": "sort",
+     "q": "Group research scopes.",
+     "items": [
+      "One treaty in 1919",
+      "All human migration",
+      "All wars in history"
      ],
-     "answer": 0,
+     "bins": [
+      "Broad",
+      "Focused"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Could anyone disagree?",
-      "Is it focused?",
-      "Broad and obvious."
+      "Could a short essay cover it?"
      ],
-     "explain": "It is too broad and not really arguable."
+     "explain": "One treaty in 1919 → Focused. All human migration → Broad. All wars in history → Broad."
     },
     {
-     "type": "num",
-     "q": "What is the maximum length of the Extended Essay, in words?",
-     "answer": "4 000",
-     "options": [
-      "4 000",
-      "2 000",
-      "10 000",
-      "1 500"
+     "type": "order",
+     "q": "Plan an extended essay.",
+     "items": [
+      "Check source availability",
+      "Refine the question using those sources",
+      "Draft an answer",
+      "Revise the draft"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Four thousand.",
-      "A long essay.",
-      "4 000."
+      "Check feasibility before drafting."
      ],
-     "explain": "The EE is up to 4 000 words."
+     "explain": "Check source availability → Refine the question using those sources → Draft an answer → Revise the draft."
     },
     {
      "type": "mcq",
@@ -6159,55 +6600,54 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Why does h = −5t² + 20t open downwards?",
-     "options": [
-      "The coefficient of t² is negative",
-      "The 20 is positive",
-      "t is time",
-      "It has no constant"
+     "type": "sort",
+     "q": "Group parabolas by direction.",
+     "items": [
+      "−t²",
+      "−5t² + 20t",
+      "t² − 1"
      ],
-     "answer": 0,
+     "bins": [
+      "Down",
+      "Up"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look at the t² term.",
-      "It is −5.",
-      "Negative opens down."
+      "Check the leading coefficient."
      ],
-     "explain": "A negative t² coefficient makes the parabola open downwards."
+     "explain": "−t² → Down. −5t² + 20t → Down. t² − 1 → Up."
     },
     {
-     "type": "num",
-     "q": "At what time is the ball at its highest, in seconds?",
-     "answer": "2",
-     "options": [
-      "2",
-      "4",
-      "20",
-      "10"
+     "type": "order",
+     "q": "Find the peak time for h = −5t² + 20t using its roots.",
+     "items": [
+      "Factor as 5t(4 − t)",
+      "Find times 0 and 4",
+      "Take their midpoint"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "t = −b ÷ 2a.",
-      "−20 ÷ (−10).",
-      "2."
+      "Use symmetry."
      ],
-     "explain": "t = −20 ÷ (−10) = 2 s."
+     "explain": "The peak occurs at 2 seconds."
     },
     {
-     "type": "num",
-     "q": "When does the ball land? Solve −5t² + 20t = 0 for t > 0, in seconds.",
-     "answer": "4",
-     "options": [
-      "4",
-      "2",
-      "20",
-      "5"
+     "type": "order",
+     "q": "Order the flight events.",
+     "items": [
+      "Launch at t = 0",
+      "Peak at t = 2",
+      "Landing at t = 4"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Factorise: −5t(t − 4) = 0.",
-      "t = 0 or t = 4.",
-      "t > 0."
+      "Follow increasing time."
      ],
-     "explain": "−5t(t − 4) = 0 gives t = 4 s."
+     "explain": "Launch at t = 0 → Peak at t = 2 → Landing at t = 4."
     },
     {
      "type": "mcq",
@@ -6296,55 +6736,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "P(A) = 0.3, P(B) = 0.5 and P(A and B) = 0.15. Are A and B independent?",
-     "options": [
-      "Yes, because 0.3 × 0.5 = 0.15",
-      "No",
-      "Only if they are mutually exclusive",
-      "You can't tell"
+     "type": "sort",
+     "q": "Match independent event probabilities to their intersection.",
+     "items": [
+      "0.3 and 0.4",
+      "0.6 and 0.5",
+      "0.2 and 0.5"
      ],
-     "answer": 0,
+     "bins": [
+      "0.12",
+      "0.30",
+      "0.10"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
      "hints": [
-      "Multiply P(A) and P(B).",
-      "0.15.",
-      "Compare."
+      "Multiply the probabilities."
      ],
-     "explain": "0.3 × 0.5 = 0.15 = P(A and B), so they are independent."
+     "explain": "0.3 and 0.4 → 0.12. 0.6 and 0.5 → 0.30. 0.2 and 0.5 → 0.10."
     },
     {
-     "type": "mcq",
-     "q": "P(A) = 0.6, P(B) = 0.5 and P(A and B) = 0.2. Are A and B independent?",
-     "options": [
-      "No, because 0.6 × 0.5 = 0.3, not 0.2",
-      "Yes",
-      "Yes, because 0.2 is small",
-      "You can't tell"
+     "type": "sort",
+     "q": "For P(A) = 0.6 and P(B) = 0.5, classify intersections.",
+     "items": [
+      "0.20",
+      "0.30",
+      "0.40"
      ],
-     "answer": 0,
+     "bins": [
+      "Independent",
+      "Dependent"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "0.6 × 0.5 = 0.3.",
-      "Is that 0.2?",
-      "No."
+      "Compare with the product."
      ],
-     "explain": "0.3 ≠ 0.2, so they are not independent."
+     "explain": "0.20 → Dependent. 0.30 → Independent. 0.40 → Dependent."
     },
     {
-     "type": "num",
-     "q": "A and B are mutually exclusive. P(A) = 0.25 and P(B) = 0.4. Find P(A or B).",
-     "answer": "0.65",
-     "options": [
-      "0.65",
-      "0.1",
-      "0.15",
-      "1"
+     "type": "order",
+     "q": "Find the union for probabilities 0.4 and 0.35 with overlap 0.1.",
+     "items": [
+      "Add the probabilities",
+      "Subtract the overlap from 0.75",
+      "Report 0.65"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Mutually exclusive: add.",
-      "0.25 + 0.4.",
-      "0.65."
+      "Count the overlap only once."
      ],
-     "explain": "0.25 + 0.4 = 0.65."
+     "explain": "Add the probabilities → Subtract the overlap from 0.75 → Report 0.65."
     },
     {
      "type": "mcq",
@@ -6434,55 +6882,62 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does the metaphor 'my grandmother's hands were maps' suggest?",
-     "options": [
-      "Her hands record her life journey",
-      "She was a geography teacher",
-      "She drew maps",
-      "Her hands were lost"
+     "type": "sort",
+     "q": "Group details by medium.",
+     "items": [
+      "Line break",
+      "Camera angle",
+      "Stanza"
      ],
-     "answer": 0,
+     "bins": [
+      "Poem",
+      "Photograph"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Maps show journeys.",
-      "Her hands show her life.",
-      "A record of her life."
+      "Look for written or visual form."
      ],
-     "explain": "Her hands record where life has taken her."
+     "explain": "Line break → Poem. Camera angle → Photograph. Stanza → Poem."
     },
     {
-     "type": "mcq",
-     "q": "What does 'every recipe I know is written in the margins of her palms' suggest?",
-     "options": [
-      "Her knowledge was passed on through doing, not writing",
-      "She wrote recipes on her hands",
-      "She had no recipes",
-      "The speaker can't cook"
+     "type": "sort",
+     "q": "Match ways of passing on knowledge.",
+     "items": [
+      "Writing a letter",
+      "Telling a story",
+      "Reciting from memory"
      ],
-     "answer": 0,
+     "bins": [
+      "Oral",
+      "Written"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "She never wrote a letter.",
-      "Yet the speaker knows her recipes.",
-      "Learnt by watching."
+      "How is the message delivered?"
      ],
-     "explain": "Her knowledge was passed down through cooking together."
+     "explain": "Writing a letter → Written. Telling a story → Oral. Reciting from memory → Oral."
     },
     {
-     "type": "mcq",
-     "q": "Which camera technique matches the poem's focus on detail?",
-     "options": [
-      "A close-up",
-      "A wide landscape shot",
-      "A blurred background only",
-      "A picture of a city"
+     "type": "order",
+     "q": "Move from a wide shot to a close-up.",
+     "items": [
+      "The entire room",
+      "The seated woman",
+      "The lines on her hands"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The poem looks closely.",
-      "At the hands.",
-      "Close-up."
+      "Narrow the frame."
      ],
-     "explain": "A close-up mirrors the poem's attention to detail."
+     "explain": "The entire room → The seated woman → The lines on her hands."
     },
     {
      "type": "mcq",
@@ -6571,55 +7026,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "'Either we ban all phones, or learners will fail.' What fallacy is this?",
-     "options": [
+     "type": "sort",
+     "q": "Classify argument flaws.",
+     "items": [
+      "Agree or you hate progress",
+      "Attack the speaker",
+      "Only two options when more exist"
+     ],
+     "bins": [
       "False dilemma",
-      "Ad hominem",
-      "Hasty generalisation",
-      "None"
+      "Personal attack"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Only two options are offered.",
-      "Are there others?",
-      "False dilemma."
+      "Are alternatives excluded?"
      ],
-     "explain": "It ignores other options, such as rules for phone use."
+     "explain": "Agree or you hate progress → False dilemma. Attack the speaker → Personal attack. Only two options when more exist → False dilemma."
     },
     {
-     "type": "mcq",
-     "q": "'My two cousins hated that school, so it's a terrible school.' What fallacy is this?",
-     "options": [
-      "Hasty generalisation",
-      "False dilemma",
-      "Ad hominem",
-      "None"
+     "type": "sort",
+     "q": "Group claims based on one interview.",
+     "items": [
+      "One person said this.",
+      "Everyone thinks this.",
+      "All schools agree."
      ],
-     "answer": 0,
+     "bins": [
+      "Overreach",
+      "Supported"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "How many examples?",
-      "Two.",
-      "Too few."
+      "Keep conclusions within the sample."
      ],
-     "explain": "Two examples are too few for a big conclusion."
+     "explain": "One person said this. → Supported. Everyone thinks this. → Overreach. All schools agree. → Overreach."
     },
     {
-     "type": "mcq",
-     "q": "'He's only 16, so his views on climate change are worthless.' What fallacy is this?",
-     "options": [
-      "Ad hominem",
-      "False dilemma",
-      "Hasty generalisation",
-      "None"
+     "type": "sort",
+     "q": "Group criticisms.",
+     "items": [
+      "Insult the speaker",
+      "Question the sample",
+      "Check the figures"
      ],
-     "answer": 0,
+     "bins": [
+      "Personal",
+      "Evidence"
+     ],
+     "answer": [
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "It attacks the person.",
-      "Not the argument.",
-      "Ad hominem."
+      "What is the target?"
      ],
-     "explain": "It dismisses the person, not the argument."
+     "explain": "Insult the speaker → Personal. Question the sample → Evidence. Check the figures → Evidence."
     },
     {
      "type": "mcq",
@@ -6708,55 +7178,63 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "20 out of 1 000 vaccinated people got sick. What percentage is that? (Type the number only.)",
-     "answer": "2",
-     "options": [
-      "2",
-      "20",
-      "0.2",
-      "50"
+     "type": "sort",
+     "q": "Match counts out of 1 000 to percentages.",
+     "items": [
+      "100 cases",
+      "50 cases",
+      "20 cases"
+     ],
+     "bins": [
+      "2%",
+      "5%",
+      "10%"
+     ],
+     "answer": [
+      2,
+      1,
+      0
      ],
      "hints": [
-      "20 ÷ 1 000.",
-      "= 0.02.",
-      "2%."
+      "Divide by ten to convert counts to percentages."
      ],
-     "explain": "20 ÷ 1 000 = 0.02 = 2%."
+     "explain": "100 cases → 10%. 50 cases → 5%. 20 cases → 2%."
     },
     {
-     "type": "num",
-     "q": "150 out of 1 000 unvaccinated people got sick. What percentage is that? (Type the number only.)",
-     "answer": "15",
-     "options": [
-      "15",
-      "150",
-      "1.5",
-      "85"
+     "type": "order",
+     "q": "Order proportions from smallest to largest.",
+     "items": [
+      "20 in 1 000",
+      "100 in 1 000",
+      "150 in 1 000"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "150 ÷ 1 000.",
-      "= 0.15.",
-      "15%."
+      "Compare the numerators."
      ],
-     "explain": "150 ÷ 1 000 = 15%."
+     "explain": "20 in 1 000 → 100 in 1 000 → 150 in 1 000."
     },
     {
-     "type": "mcq",
-     "q": "Which conclusion is supported by the data?",
-     "options": [
-      "In this study, vaccinated people were less likely to get sick.",
-      "Vaccines cure all diseases.",
-      "Nobody vaccinated got sick.",
-      "The study proves nothing."
+     "type": "sort",
+     "q": "Group statements about two observed rates of 2% and 15%.",
+     "items": [
+      "Gap of 13 percentage points",
+      "Everyone is protected",
+      "Rates differ"
      ],
-     "answer": 0,
+     "bins": [
+      "Supported",
+      "Unsupported"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Stay within the data.",
-      "2% against 15%.",
-      "Less likely."
+      "Use only the observed numbers."
      ],
-     "explain": "It is supported and doesn't overstate the result."
+     "explain": "Gap of 13 percentage points → Supported. Everyone is protected → Unsupported. Rates differ → Supported."
     },
     {
      "type": "mcq",
@@ -6846,55 +7324,55 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Why is a sample of 40 people a weakness?",
-     "options": [
-      "It is too small to be reliable",
-      "40 is an odd number",
-      "It is too large",
-      "It isn't a weakness"
+     "type": "order",
+     "q": "Order samples from smallest to largest.",
+     "items": [
+      "Four groups of ten",
+      "Two groups of fifty",
+      "Three groups of a hundred"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Small samples…",
-      "…can give misleading results.",
-      "Too small."
+      "Multiply group count by size."
      ],
-     "explain": "Small samples are less reliable."
+     "explain": "Four groups of ten → Two groups of fifty → Three groups of a hundred."
     },
     {
-     "type": "mcq",
-     "q": "Why is 2 weeks too short to support the claim?",
-     "options": [
-      "Heart disease develops over years",
-      "Tea takes a month to brew",
-      "Blood pressure never changes",
-      "It is long enough"
+     "type": "order",
+     "q": "Order follow-up periods from shortest to longest.",
+     "items": [
+      "Two weeks",
+      "Six months",
+      "Five years"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The claim is about heart disease.",
-      "How long does that take?",
-      "Years."
+      "Compare the units."
      ],
-     "explain": "A 2-week study can't show long-term prevention."
+     "explain": "Two weeks → Six months → Five years."
     },
     {
-     "type": "mcq",
-     "q": "What is missing that would make the study more valid?",
-     "options": [
-      "A control group that drank no tea",
-      "More capital letters",
-      "A celebrity",
-      "A shorter study"
+     "type": "sort",
+     "q": "Match study features to purposes.",
+     "items": [
+      "Repeated trials",
+      "Comparison group",
+      "Random allocation"
      ],
-     "answer": 0,
+     "bins": [
+      "Baseline",
+      "Consistency",
+      "Reduce selection bias"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "What do you compare with?",
-      "People without tea.",
-      "A control group."
+      "What problem does each address?"
      ],
-     "explain": "A control group lets you compare fairly."
+     "explain": "Repeated trials → Consistency. Comparison group → Baseline. Random allocation → Reduce selection bias."
     },
     {
      "type": "mcq",
@@ -6983,55 +7461,58 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the first step of proof by induction?",
-     "options": [
-      "Show the base case is true",
-      "Assume it is false",
-      "Check 10 examples",
-      "Differentiate"
+     "type": "order",
+     "q": "Order a proof by induction.",
+     "items": [
+      "Verify the base case",
+      "Assume the statement at k",
+      "Prove it at k + 1 using the assumption",
+      "Conclude for all integers from the base"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The first domino.",
-      "Usually n = 1.",
-      "Base case."
+      "Show where the chain begins."
      ],
-     "explain": "Start by proving the base case."
+     "explain": "Verify the base case → Assume the statement at k → Prove it at k + 1 using the assumption → Conclude for all integers from the base."
     },
     {
-     "type": "mcq",
-     "q": "In the inductive step, what do you assume?",
-     "options": [
-      "The statement is true for n = k",
-      "It is true for all n",
-      "It is false for n = k",
-      "Nothing"
+     "type": "sort",
+     "q": "Match proof roles.",
+     "items": [
+      "Derive P(k + 1)",
+      "Assume P(k)",
+      "Check n = 1"
      ],
-     "answer": 0,
+     "bins": [
+      "Base case",
+      "Hypothesis",
+      "Inductive step"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "One domino falls.",
-      "For some k.",
-      "True for n = k."
+      "Separate the assumption from the goal."
      ],
-     "explain": "You assume it holds for n = k."
+     "explain": "Derive P(k + 1) → Inductive step. Assume P(k) → Hypothesis. Check n = 1 → Base case."
     },
     {
-     "type": "mcq",
-     "q": "What must you then prove?",
-     "options": [
-      "That it is true for n = k + 1",
-      "That it is true for n = 1 again",
-      "That k is even",
-      "That it is false"
+     "type": "order",
+     "q": "Order partial sums of the positive integers starting at 1.",
+     "items": [
+      "1",
+      "3",
+      "6",
+      "10",
+      "15"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The next domino.",
-      "k + 1.",
-      "True for k + 1."
+      "Add the next integer each time."
      ],
-     "explain": "Show that truth for k implies truth for k + 1."
+     "explain": "1 → 3 → 6 → 10 → 15."
     },
     {
      "type": "num",
@@ -7120,55 +7601,71 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is i²?",
-     "options": [
+     "type": "sort",
+     "q": "Match powers of i.",
+     "items": [
+      "i³",
+      "i⁴",
+      "i²"
+     ],
+     "bins": [
       "−1",
-      "1",
-      "i",
-      "0"
+      "−i",
+      "1"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "By definition.",
-      "No real number does this.",
-      "−1."
+      "Use i² = −1."
      ],
-     "explain": "i² = −1 by definition."
+     "explain": "i³ → −i. i⁴ → 1. i² → −1."
     },
     {
-     "type": "mcq",
-     "q": "Simplify (3 + 2i) + (1 + 4i).",
-     "options": [
+     "type": "sort",
+     "q": "Match sums.",
+     "items": [
+      "2i + 4",
+      "3 + (1 + 6i)",
+      "(1 + 2i) + (3 + 4i)"
+     ],
+     "bins": [
       "4 + 6i",
-      "4 + 8i",
-      "3 + 6i",
-      "10i"
+      "4 + 2i"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "3 + 1 = 4.",
-      "2i + 4i = 6i.",
-      "4 + 6i."
+      "Combine real and imaginary parts separately."
      ],
-     "explain": "(3 + 1) + (2 + 4)i = 4 + 6i."
+     "explain": "2i + 4 → 4 + 2i. 3 + (1 + 6i) → 4 + 6i. (1 + 2i) + (3 + 4i) → 4 + 6i."
     },
     {
-     "type": "mcq",
-     "q": "Simplify (1 + 2i)(3 − i).",
-     "options": [
+     "type": "sort",
+     "q": "Match imaginary coefficients.",
+     "items": [
       "5 + 5i",
-      "3 − 2i",
-      "1 + 5i",
-      "5 − 5i"
+      "5 − 5i",
+      "2 + 5i"
      ],
-     "answer": 0,
+     "bins": [
+      "5",
+      "−5"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "3 − i + 6i − 2i².",
-      "−2i² = +2.",
-      "5 + 5i."
+      "Include the sign."
      ],
-     "explain": "3 + 5i + 2 = 5 + 5i."
+     "explain": "5 + 5i → 5. 5 − 5i → −5. 2 + 5i → 5."
     },
     {
      "type": "mcq",
@@ -7257,55 +7754,62 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Find the limit of (2x + 1) as x → 3.",
-     "answer": "7",
-     "options": [
+     "type": "sort",
+     "q": "Match limits as x approaches 2.",
+     "items": [
+      "x + 5",
+      "x²",
+      "3x + 1"
+     ],
+     "bins": [
       "7",
-      "6",
-      "3",
-      "5"
+      "4"
+     ],
+     "answer": [
+      0,
+      1,
+      0
      ],
      "hints": [
-      "Substitute x = 3.",
-      "2(3) + 1.",
-      "7."
+      "Substitute into these polynomials."
      ],
-     "explain": "2(3) + 1 = 7."
+     "explain": "x + 5 → 7. x² → 4. 3x + 1 → 7."
     },
     {
-     "type": "num",
-     "q": "Find the limit of (x² − 4) ÷ (x − 2) as x → 2.",
-     "answer": "4",
-     "options": [
-      "4",
-      "0",
-      "2",
+     "type": "order",
+     "q": "Find the limit of (x² − 4) ÷ (x − 2) as x approaches 2.",
+     "items": [
+      "Factor the numerator",
+      "Cancel x − 2 for x ≠ 2",
+      "Evaluate x + 2 at 2"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Simplify before substitution."
+     ],
+     "explain": "The limit is 4."
+    },
+    {
+     "type": "sort",
+     "q": "Classify direct substitution at x = 0.",
+     "items": [
+      "x + 2",
+      "1 ÷ x",
+      "x² ÷ x"
+     ],
+     "bins": [
+      "Defined",
       "Undefined"
      ],
+     "answer": [
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "Factorise the top.",
-      "Simplify to x + 2.",
-      "2 + 2."
+      "Check the denominator before cancelling."
      ],
-     "explain": "It simplifies to x + 2, so the limit is 4."
-    },
-    {
-     "type": "mcq",
-     "q": "Substituting gives 0 ÷ 0. What should you do?",
-     "options": [
-      "Simplify, for example by factorising",
-      "Say the limit is 0",
-      "Say the limit doesn't exist",
-      "Give up"
-     ],
-     "answer": 0,
-     "hints": [
-      "0 ÷ 0 is indeterminate.",
-      "Try to simplify.",
-      "Factorise."
-     ],
-     "explain": "0 ÷ 0 means you should simplify first."
+     "explain": "x + 2 → Defined. 1 ÷ x → Undefined. x² ÷ x → Undefined."
     },
     {
      "type": "mcq",

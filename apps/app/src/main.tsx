@@ -1,3 +1,4 @@
+import { Capacitor } from "@capacitor/core";
 import "@tl/ui/tokens.css";
 import "@tl/ui/legacy.css";
 import "@tl/ui/theme.css";
@@ -16,3 +17,12 @@ void createServices().then(services => {
   sync();
   addEventListener("online", sync);
 });
+
+// Capacitor already ships the complete app. Only install the offline shell in production browsers.
+if (import.meta.env.PROD && "serviceWorker" in navigator && !Capacitor.isNativePlatform()) {
+  window.addEventListener("load", () => {
+    void navigator.serviceWorker.register("./sw.js").catch(() => {
+      console.warn("Offline setup was unavailable. The online app can still be used.");
+    });
+  }, { once: true });
+}

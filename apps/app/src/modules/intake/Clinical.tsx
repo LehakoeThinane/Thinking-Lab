@@ -1,5 +1,5 @@
 import type { Account, IntakeValue, Learner, SupportProfile } from "@tl/data";
-import { Button, More, Notice, TabPanel, Tabs } from "@tl/ui";
+import { SymbolIcon, Button, More, Notice, TabPanel, Tabs } from "@tl/ui";
 import { useEffect, useState } from "react";
 import { useServices } from "../../platform";
 import { domainAveragesFor, ratedCount } from "../school-profile";
@@ -44,7 +44,7 @@ export function ClinicalIntake({ me, learner, family, onChange }: { me: Account;
               <div className="tl-field"><label htmlFor="in-page">Page</label><select id="in-page" value={page} onChange={e => setPage(e.target.value)}>{FAMILY_TABS.map(t => <option key={t.id} value={t.id}>{t.label}</option>)}</select></div>
               <FamilyPage tab={page} learner={learner} data={family} save={() => {}} readOnly me={me} />
             </div>
-          : tab === "support" ? <><div className="tl-row pf-noprint"><Button onClick={() => window.print()}><span aria-hidden="true">🖨️</span>Print</Button></div><SupportCard data={R.supportSnapshot(family, learner.nickname)} title={`How to support ${learner.nickname}`} /><div className="pf-noprint"><More label="Before sharing">Share it only where the family's consent allows. Check their sharing list (Consent, in the family's answers) before it leaves the team.</More></div></>
+          : tab === "support" ? <><div className="tl-row pf-noprint"><Button onClick={() => window.print()}><SymbolIcon name="print" />Print</Button></div><SupportCard data={R.supportSnapshot(family, learner.nickname)} title={`How to support ${learner.nickname}`} /><div className="pf-noprint"><More label="Before sharing">Share it only where the family's consent allows. Check their sharing list (Consent, in the family's answers) before it leaves the team.</More></div></>
           : tab === "pros" ? <Professionals d={team} save={save} />
           : tab === "safety" ? <div className="tl-stack"><p>For the team to complete after reviewing the family's safety page.</p><Sections secs={[{ title: "Safety review", questions: B.SAFETY_REVIEW }]} data={team} save={save} /></div>
           : tab === "formulation" ? <div className="tl-stack"><Notice>Nothing in the summary is a finding. Everything written here is.</Notice><Sections secs={[{ title: "Clinical formulation", questions: B.FORMULATION }]} data={team} save={save} /></div>

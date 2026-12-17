@@ -95,3 +95,20 @@ describe("content", () => {
     expect(ids({ curriculum: "CAPS" }).some(id => id.startsWith("ieb") || id.startsWith("apm"))).toBe(false);
   });
 });
+
+it.each([...new Set(CATALOGUE.map(u => u.pack))])("keeps choice items at or below half in each %s lesson (FR-8.3)", async pack => {
+  const { units } = await loadPack(pack);
+  expect(units.length).toBeGreaterThan(0);
+  for (const { id, questions } of units) {
+    const choices = questions.filter(q => q.type === "mcq" || (q.type === "num" && q.options));
+    expect(choices.length * 2, id).toBeLessThanOrEqual(questions.length);
+    for (const q of questions) {
+      if (q.type === "sort") {
+        expect(new Set(q.answer).size, id).toBe(q.bins.length);
+        // Identical pieces are valid when they share a destination.
+        q.items.forEach((item, i) => expect(q.answer[i], id).toBe(q.answer[q.items.indexOf(item)]));
+      }
+      if (q.type === "order") expect(new Set(q.items).size, id).toBeGreaterThan(1);
+    }
+  }
+});

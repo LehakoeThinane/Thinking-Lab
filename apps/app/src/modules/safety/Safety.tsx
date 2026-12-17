@@ -1,3 +1,4 @@
+import { SymbolIcon } from "@tl/ui";
 import { useState } from "react";
 
 // Child safeguarding (docs/system-design.md, section 13), ported from js/support/safety.js. A child can say they feel
@@ -26,11 +27,11 @@ export function UnsafeDialog({ older, country, onClose }: { older: boolean; coun
     </div>);
   return (
     <div className="card safety-card" role="alertdialog" aria-labelledby="sfTitle" aria-describedby="sfText">
-      <span className="safety-ic" aria-hidden="true">🛟</span>
+      <SymbolIcon name="shield" />
       <h2 id="sfTitle">Thank you for telling us</h2>
       <p id="sfText">{say}</p>
       <Helplines country={country} />
-      <div className="row"><button className="btn primary" autoFocus onClick={() => setShow(true)}><span className="em" aria-hidden="true">🙋</span><span>Show a grown-up</span></button><button className="btn" onClick={onClose}>Close</button></div>
+      <div className="row"><button className="btn primary" autoFocus onClick={() => setShow(true)}><SymbolIcon name="team" /><span>Show a grown-up</span></button><button className="btn" onClick={onClose}>Close</button></div>
     </div>
   );
 }
@@ -43,7 +44,7 @@ export function SafetyNote({ unitId, country, onUnsafe }: { unitId: string; coun
       <h2>Who can help me?</h2>
       <p>If anything ever makes you feel unsafe or worried, tell a grown-up you trust. You can keep telling until someone helps.</p>
       <Helplines country={country} />
-      <div className="row"><button className="btn" onClick={onUnsafe}><span className="em" aria-hidden="true">🛟</span><span>{UNSAFE}</span></button></div>
+      <div className="row"><button className="btn" onClick={onUnsafe}><SymbolIcon name="shield" /><span>{UNSAFE}</span></button></div>
     </div>
   );
 }

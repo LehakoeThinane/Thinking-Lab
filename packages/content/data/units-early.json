@@ -39,25 +39,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What do we use to wash our hands?",
-     "pics": [
-      "🧼",
-      "🖍️",
-      "🧸"
+     "type": "sort",
+     "q": "Sort the things we use.",
+     "items": [
+      "Soap",
+      "Teddy",
+      "Towel",
+      "Crayon"
      ],
-     "options": [
-      "Soap and water",
-      "Crayons",
-      "A teddy"
+     "bins": [
+      "Washing",
+      "Drawing or play"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "It makes bubbles.",
-      "We use it in the bathroom.",
-      "Soap and water wash germs away."
+      "Think about what you take to the basin."
      ],
-     "explain": "Soap and water wash the germs off our hands."
+     "explain": "Soap cleans hands and a towel dries them."
     },
     {
      "type": "mcq",
@@ -98,25 +101,18 @@
      "explain": "Wet, soap, rinse, dry."
     },
     {
-     "type": "mcq",
-     "q": "Lebo is going to eat an apple. What should she do first?",
-     "pics": [
-      "👐",
-      "🏃",
-      "🐶"
+     "type": "order",
+     "q": "Lebo wants an apple. What happens first?",
+     "items": [
+      "Wash hands",
+      "Dry hands",
+      "Eat the apple"
      ],
-     "options": [
-      "Wash her hands",
-      "Run outside",
-      "Pat the dog"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "She is going to eat.",
-      "Before eating, we make our hands clean.",
-      "Washing comes before eating."
+      "Start with clean hands."
      ],
-     "explain": "Lebo washes her hands before she eats."
+     "explain": "Lebo washes and dries her hands before she eats."
     },
     {
      "type": "mcq",
@@ -190,25 +186,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which one is safe to play with?",
-     "pics": [
-      "⚽",
-      "🔪",
-      "🔥"
+     "type": "sort",
+     "q": "Sort things for play and things to leave alone.",
+     "items": [
+      "Ball",
+      "Matches",
+      "Pills",
+      "Doll"
      ],
-     "options": [
-      "A ball",
-      "A knife",
-      "Fire"
+     "bins": [
+      "Play",
+      "Leave alone"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Which one can hurt you?",
-      "Knives are sharp and fire is hot.",
-      "We play with a ball."
+      "Find the toys first."
      ],
-     "explain": "A ball is safe to play with. Knives and fire can hurt us."
+     "explain": "Play with the ball and doll. Leave matches and pills for a grown-up."
     },
     {
      "type": "mcq",
@@ -258,25 +257,18 @@
      "explain": "A teddy and a book are safe. A hot pot and scissors can hurt us."
     },
     {
-     "type": "mcq",
-     "q": "You are lost at the shops. What should you do?",
-     "pics": [
-      "🧍",
-      "🏃",
-      "🚗"
+     "type": "order",
+     "q": "You cannot see your grown-up at the shop. Put the steps in order.",
+     "items": [
+      "Stop walking",
+      "Call for help",
+      "Wait with a shop worker"
      ],
-     "options": [
-      "Stay and tell a safe grown-up",
-      "Run away",
-      "Get into a car"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Running makes it harder to find you.",
-      "Who can help you?",
-      "Stay where you are and ask a shop worker or police officer."
+      "Stay where a helper can find you."
      ],
-     "explain": "Stay where you are and tell a safe grown-up your name."
+     "explain": "Stop, ask for help and wait with a shop worker."
     },
     {
      "type": "mcq",
@@ -350,66 +342,66 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which one is something you can do with your feet?",
-     "pics": [
-      "🦘",
-      "👏",
-      "👂"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort what you do and what you wear.",
+     "items": [
       "Jump",
-      "Clap",
-      "Listen"
+      "Hat",
+      "Shoes",
+      "Sing"
      ],
-     "answer": 0,
+     "bins": [
+      "Do",
+      "Wear"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Feet are at the bottom of your legs.",
-      "We clap with hands and listen with ears.",
-      "We jump with our feet."
+      "Can you put it on?"
      ],
-     "explain": "We jump with our feet."
+     "explain": "Jumping and singing are things you do. Hats and shoes are things you wear."
     },
     {
-     "type": "mcq",
-     "q": "Zola wears glasses and Ben does not. What is true?",
-     "pics": [
-      "🤝",
-      "🚫"
+     "type": "sort",
+     "q": "Help Zola and Ben pack. Zola has glasses and a hat. Ben has boots and a bag.",
+     "items": [
+      "Boots",
+      "Glasses",
+      "Bag",
+      "Hat"
      ],
-     "options": [
-      "They can both be friends",
-      "They cannot play together"
+     "bins": [
+      "Zola",
+      "Ben"
      ],
-     "fixed": true,
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Being different is fine.",
-      "Glasses help Zola to see.",
-      "Different people can be friends."
+      "Find Zola’s things first."
      ],
-     "explain": "People can be different and still be friends."
+     "explain": "Zola and Ben each have their own things."
     },
     {
-     "type": "mcq",
-     "q": "You learned to ride a bike. How might you feel?",
-     "pics": [
-      "😊",
-      "😢",
-      "😠"
+     "type": "order",
+     "q": "Put the bike story in order.",
+     "items": [
+      "Start learning",
+      "Practise riding",
+      "Ride on my own"
      ],
-     "options": [
-      "Proud",
-      "Sad",
-      "Cross"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "You learned something new.",
-      "It was hard, but you did it.",
-      "Doing something hard feels good."
+      "What happens before you can ride alone?"
      ],
-     "explain": "We feel proud when we learn to do something new."
+     "explain": "Learning and practice help you do new things."
     },
     {
      "type": "mcq",
@@ -504,46 +496,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Your friend has no crayons. What can you do?",
-     "pics": [
-      "🖍️",
-      "🙅",
-      "🏃"
+     "type": "sort",
+     "q": "Sort the ways to play with friends.",
+     "items": [
+      "Share",
+      "Grab",
+      "Push",
+      "Take turns"
      ],
-     "options": [
-      "Share your crayons",
-      "Say no",
-      "Run away"
+     "bins": [
+      "Kind",
+      "Can hurt"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Your friend wants to draw too.",
-      "You have crayons.",
-      "You can let your friend use some."
+      "How might your friend feel?"
      ],
-     "explain": "Sharing your crayons means you can both draw."
+     "explain": "Sharing and taking turns help friends play together."
     },
     {
-     "type": "mcq",
-     "q": "It is not your turn on the slide. What do you do?",
-     "pics": [
-      "🧍",
-      "👊",
-      "😭"
+     "type": "order",
+     "q": "Put your turn on the slide in order.",
+     "items": [
+      "Wait for space",
+      "Climb up",
+      "Slide down"
      ],
-     "options": [
-      "Wait in the line",
-      "Push",
-      "Cry and shout"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Everyone gets a turn.",
-      "Pushing can hurt someone.",
-      "Your turn will come if you wait."
+      "Let the child ahead finish first."
      ],
-     "explain": "We wait in the line. Our turn will come."
+     "explain": "Wait for space before you climb and slide."
     },
     {
      "type": "mcq",
@@ -566,24 +554,18 @@
      "explain": "Breathing and counting help us feel calm while we wait."
     },
     {
-     "type": "mcq",
-     "q": "Nomsa shared her orange with you. What do you say?",
-     "pics": [
-      "🙏",
-      "🤐"
+     "type": "order",
+     "q": "Tell the story of sharing an orange.",
+     "items": [
+      "Peel it",
+      "Split it",
+      "Offer a piece"
      ],
-     "options": [
-      "Thank you",
-      "Nothing"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Nomsa was kind.",
-      "What do we say when someone is kind?",
-      "We say thank you."
+      "The peel comes off first."
      ],
-     "explain": "We say thank you when someone shares with us."
+     "explain": "Nomsa peels the orange and splits it so she can share."
     },
     {
      "type": "mcq",
@@ -657,25 +639,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which animal says woof?",
-     "pics": [
-      "🐕",
-      "🐄",
-      "🦆"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Match the animals to their sounds.",
+     "items": [
       "Dog",
-      "Cow",
-      "Duck"
+      "Duck",
+      "Dog pup",
+      "Duckling"
      ],
-     "answer": 0,
+     "bins": [
+      "Quack",
+      "Woof"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "It is a pet.",
-      "It barks.",
-      "A dog says woof."
+      "A pup is a young dog."
      ],
-     "explain": "A dog says woof."
+     "explain": "Dogs bark and ducks quack."
     },
     {
      "type": "mcq",
@@ -699,45 +684,52 @@
      "explain": "A duck says quack."
     },
     {
-     "type": "mcq",
-     "q": "Which one makes a loud sound?",
-     "pics": [
-      "🥁",
-      "🪶"
+     "type": "sort",
+     "q": "Sort these sounds.",
+     "items": [
+      "Whisper",
+      "Thunder",
+      "Shout",
+      "Soft hum"
      ],
-     "options": [
-      "Drum",
-      "Feather"
+     "bins": [
+      "Loud",
+      "Quiet"
      ],
-     "fixed": true,
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Which one do you bang?",
-      "A feather is very quiet.",
-      "A drum is loud."
+      "Think of a sleeping baby."
      ],
-     "explain": "A drum makes a loud sound. A feather is very quiet."
+     "explain": "Thunder and shouting are loud. A whisper and a soft hum are quiet."
     },
     {
-     "type": "mcq",
-     "q": "What do we hear with?",
-     "pics": [
-      "👂",
-      "👃",
-      "👄"
+     "type": "sort",
+     "q": "Sort by the sense you use.",
+     "items": [
+      "Bell ringing",
+      "Blue sky",
+      "Red hat",
+      "Bird singing"
      ],
-     "options": [
-      "Ears",
-      "Nose",
-      "Mouth"
+     "bins": [
+      "Hear",
+      "See"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "We smell with our nose.",
-      "We eat with our mouth.",
-      "We hear with our ears."
+      "Which ones can you hear with your eyes closed?"
      ],
-     "explain": "We hear with our ears."
+     "explain": "Ears hear sounds and eyes see colours."
     },
     {
      "type": "mcq",
@@ -950,21 +942,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How many stars?",
-     "html": "<p class=\"pics\" role=\"img\" aria-label=\"3 stars\">⭐ ⭐ ⭐</p>",
-     "options": [
-      "3",
+     "type": "sort",
+     "q": "Count the stars. Match each group to a number.",
+     "items": [
+      "★ ★",
+      "★",
+      "★ ★ ★"
+     ],
+     "bins": [
+      "1",
       "2",
-      "5"
+      "3"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Touch each star.",
-      "One, two, …",
-      "One, two, three."
+      "Touch each star once."
      ],
-     "explain": "One, two, three. There are 3 stars."
+     "explain": "One star goes with 1, two with 2 and three with 3."
     },
     {
      "type": "mcq",
@@ -1001,41 +999,32 @@
      "explain": "There is 1 car."
     },
     {
-     "type": "mcq",
-     "q": "Which number comes after 3?",
-     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">?</span></div>",
-     "options": [
+     "type": "order",
+     "q": "Count on from two.",
+     "items": [
+      "3",
       "4",
-      "5",
-      "2"
+      "5"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Count: one, two, three, …",
-      "What do you say next?",
-      "After three comes four."
+      "Say two and count on."
      ],
-     "explain": "One, two, three, four. 4 comes after 3."
+     "explain": "After two come three, four and five."
     },
     {
-     "type": "mcq",
-     "q": "Which has more?",
-     "pics": [
-      "🍪 🍪 🍪 🍪",
-      "🍪 🍪"
+     "type": "order",
+     "q": "Put the groups in order. Start with the fewest dots.",
+     "items": [
+      "●",
+      "● ●",
+      "● ● ●"
      ],
-     "options": [
-      "4 biscuits",
-      "2 biscuits"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Count each group.",
-      "Which number is bigger?",
-      "4 is more than 2."
+      "Touch each dot once."
      ],
-     "explain": "4 biscuits is more than 2 biscuits."
+     "explain": "One is less than two and two is less than three."
     }
    ],
    "reflect": {
@@ -1089,25 +1078,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which shape is round?",
-     "pics": [
-      "⚪",
-      "🟥",
-      "🔺"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort the shapes by their edges.",
+     "items": [
       "Circle",
       "Square",
-      "Triangle"
+      "Triangle",
+      "Oval"
      ],
-     "answer": 0,
+     "bins": [
+      "Curved",
+      "Straight"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Round means no corners.",
-      "A square and a triangle have corners.",
-      "A circle is round."
+      "Trace each edge with your finger."
      ],
-     "explain": "A circle is round with no corners."
+     "explain": "Circles and ovals curve. Squares and triangles have straight sides."
     },
     {
      "type": "mcq",
@@ -1127,25 +1119,28 @@
      "explain": "A triangle has 3 sides."
     },
     {
-     "type": "mcq",
-     "q": "Which is shaped like a circle?",
-     "pics": [
-      "🛞",
-      "📘",
-      "⛺"
+     "type": "sort",
+     "q": "Sort these by shape.",
+     "items": [
+      "Coin",
+      "Door",
+      "Wheel",
+      "Book cover"
      ],
-     "options": [
-      "A wheel",
-      "A book",
-      "A tent"
+     "bins": [
+      "Rectangle",
+      "Circle"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Which one is round?",
-      "Wheels roll.",
-      "A wheel is a circle."
+      "Look for round edges."
      ],
-     "explain": "A wheel is round like a circle."
+     "explain": "Coins and wheels are circles. Doors and book covers are usually rectangles."
     },
     {
      "type": "sort",
@@ -1245,46 +1240,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What colour is grass?",
-     "pics": [
-      "🟩",
-      "🟥",
-      "🟦"
+     "type": "sort",
+     "q": "Sort the colours you see outside.",
+     "items": [
+      "Green grass",
+      "Yellow sun",
+      "Yellow flower",
+      "Green leaf"
      ],
-     "options": [
-      "Green",
-      "Red",
-      "Blue"
+     "bins": [
+      "Yellow",
+      "Green"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look outside.",
-      "Leaves are the same colour.",
-      "Grass is green."
+      "Find the things that match the grass."
      ],
-     "explain": "Grass is green."
+     "explain": "The leaf matches the grass and the flower matches the sun."
     },
     {
-     "type": "mcq",
-     "q": "Yellow and blue make…",
-     "pics": [
-      "🟩",
-      "🟧",
-      "🟪"
+     "type": "order",
+     "q": "Make green paint. Put the steps in order.",
+     "items": [
+      "Start with yellow",
+      "Add blue",
+      "Stir to make green"
      ],
-     "options": [
-      "Green",
-      "Orange",
-      "Purple"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the mixing picture.",
-      "Blue and yellow together.",
-      "They make green."
+      "Start with the yellow paint."
      ],
-     "explain": "Yellow and blue make green."
+     "explain": "Mixing yellow and blue paint makes green."
     },
     {
      "type": "mcq",
@@ -1308,24 +1299,26 @@
      "explain": "A ripe banana is yellow."
     },
     {
-     "type": "mcq",
-     "q": "Red and yellow make…",
-     "pics": [
-      "🟧",
-      "🟩"
+     "type": "sort",
+     "q": "Sort the paint pairs by the colour they make.",
+     "items": [
+      "Red and yellow",
+      "Blue and yellow",
+      "Yellow and red"
      ],
-     "options": [
-      "Orange",
-      "Green"
+     "bins": [
+      "Green",
+      "Orange"
      ],
-     "fixed": true,
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Like the colour of an orange.",
-      "Red and yellow together.",
-      "They make orange."
+      "Think about mixing sunshine yellow with red."
      ],
-     "explain": "Red and yellow make orange."
+     "explain": "Red and yellow make orange. Blue and yellow make green."
     },
     {
      "type": "mcq",
@@ -1399,66 +1392,66 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which animal is fast?",
-     "pics": [
-      "🐆",
-      "🐢",
-      "🐌"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort the animals by how they usually move.",
+     "items": [
       "Cheetah",
+      "Snail",
       "Tortoise",
-      "Snail"
+      "Horse"
      ],
-     "answer": 0,
+     "bins": [
+      "Fast",
+      "Slow"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Which one runs?",
-      "Tortoises and snails move slowly.",
-      "A cheetah is very fast."
+      "Imagine each animal in a race."
      ],
-     "explain": "A cheetah is fast."
+     "explain": "A cheetah and a horse can run fast. Snails and tortoises move slowly."
     },
     {
-     "type": "mcq",
-     "q": "Which sound is soft?",
-     "pics": [
-      "🤫",
-      "📢",
-      "🥁"
+     "type": "sort",
+     "q": "Sort the music sounds.",
+     "items": [
+      "Soft hum",
+      "Big drum boom",
+      "Gentle tap",
+      "Loud clap"
      ],
-     "options": [
-      "A whisper",
-      "A shout",
-      "A big drum"
+     "bins": [
+      "Loud",
+      "Soft"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Soft means quiet.",
-      "Shouts and drums are loud.",
-      "A whisper is soft."
+      "Listen in your mind for a gentle sound."
      ],
-     "explain": "A whisper is soft."
+     "explain": "A hum and a gentle tap are soft. A boom and a loud clap are loud."
     },
     {
-     "type": "mcq",
-     "q": "The music is fast. How do you move?",
-     "pics": [
-      "🏃",
-      "🧘"
+     "type": "order",
+     "q": "Copy this beat. Clap, tap, clap.",
+     "items": [
+      "Clap",
+      "Tap",
+      "Clap"
      ],
-     "options": [
-      "Quickly",
-      "Very slowly"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Match your body to the music.",
-      "Fast music, fast feet.",
-      "Move quickly."
+      "What sound is in the middle?"
      ],
-     "explain": "Fast music, fast moves!"
+     "explain": "One tap comes between two claps."
     },
     {
      "type": "mcq",
@@ -1553,25 +1546,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is a baby dog called?",
-     "pics": [
-      "🐶",
-      "🐱",
-      "🐣"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Put the babies with their families.",
+     "items": [
       "Puppy",
       "Kitten",
-      "Chick"
+      "Lamb"
      ],
-     "answer": 0,
+     "bins": [
+      "Cat",
+      "Sheep",
+      "Dog"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It barks.",
-      "A kitten is a baby cat.",
-      "A baby dog is a puppy."
+      "A puppy barks."
      ],
-     "explain": "A baby dog is a puppy."
+     "explain": "A dog has a puppy, a cat has a kitten and a sheep has a lamb."
     },
     {
      "type": "mcq",
@@ -1616,44 +1611,42 @@
      "explain": "A lamb is a baby sheep."
     },
     {
-     "type": "mcq",
-     "q": "What do all animals need?",
-     "pics": [
-      "💧",
-      "📱"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort what a pet needs every day and what is for play.",
+     "items": [
       "Water",
-      "A phone"
+      "Ball",
+      "Food",
+      "Toy mouse"
      ],
-     "fixed": true,
-     "answer": 0,
+     "bins": [
+      "Play",
+      "Daily care"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Something living things drink.",
-      "Animals do not use phones.",
-      "All animals need water."
+      "What helps a pet eat and drink?"
      ],
-     "explain": "All animals need water to live."
+     "explain": "Pets need food and water. They can play with toys."
     },
     {
-     "type": "mcq",
-     "q": "What comes out of an egg?",
-     "pics": [
-      "🐣",
-      "🐶"
+     "type": "order",
+     "q": "Tell the chick story.",
+     "items": [
+      "Egg",
+      "Shell cracks",
+      "Chick comes out"
      ],
-     "options": [
-      "A chick",
-      "A puppy"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Chickens lay eggs.",
-      "Puppies are born from their mother dog.",
-      "A chick comes out of an egg."
+      "Where is the chick at the start?"
      ],
-     "explain": "A chick hatches out of an egg."
+     "explain": "The chick hatches from an egg."
     }
    ],
    "reflect": {
@@ -1707,46 +1700,52 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "It is sunny and hot. What do you wear?",
-     "pics": [
-      "👒",
-      "🧣",
-      "🧤"
+     "type": "sort",
+     "q": "Pack for a hot day or a cold day.",
+     "items": [
+      "Scarf",
+      "Sun hat",
+      "Shorts",
+      "Mittens"
      ],
-     "options": [
-      "A sun hat",
-      "A scarf",
-      "Gloves"
+     "bins": [
+      "Hot",
+      "Cold"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "The sun is hot.",
-      "Scarves and gloves keep us warm.",
-      "A hat keeps the sun off your face."
+      "What keeps your hands warm?"
      ],
-     "explain": "A sun hat protects us from the sun."
+     "explain": "Mittens and a scarf keep you warm. Shorts and a sun hat suit a hot day."
     },
     {
-     "type": "mcq",
-     "q": "What keeps you dry in the rain?",
-     "pics": [
-      "☂️",
-      "🕶️",
-      "🩳"
-     ],
-     "options": [
-      "An umbrella",
+     "type": "sort",
+     "q": "Sort the things that help in rain or bright sun.",
+     "items": [
+      "Umbrella",
+      "Raincoat",
       "Sunglasses",
-      "Shorts"
+      "Sun cream"
      ],
-     "answer": 0,
+     "bins": [
+      "Bright sun",
+      "Rain"
+     ],
+     "answer": [
+      1,
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Rain falls from the sky.",
-      "What do you hold above your head?",
-      "An umbrella."
+      "What keeps your clothes dry?"
      ],
-     "explain": "An umbrella keeps the rain off."
+     "explain": "A raincoat and umbrella keep rain off. Sunglasses and sun cream help in sunshine."
     },
     {
      "type": "mcq",
@@ -1790,24 +1789,18 @@
      "explain": "A warm jersey keeps us warm on a cold day."
     },
     {
-     "type": "mcq",
-     "q": "What can grey clouds bring?",
-     "pics": [
-      "🌧️",
-      "🌈"
+     "type": "order",
+     "q": "Tell the rain story.",
+     "items": [
+      "Clouds gather",
+      "Rain falls",
+      "Puddles form"
      ],
-     "options": [
-      "Rain",
-      "Nothing ever"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the sky before it rains.",
-      "The clouds go dark and grey.",
-      "Grey clouds can bring rain."
+      "Where does the water in puddles come from?"
      ],
-     "explain": "Grey clouds often bring rain."
+     "explain": "Rain falls from clouds and can make puddles."
     }
    ],
    "reflect": {
@@ -1882,24 +1875,18 @@
      "explain": "🛝 is a slide for playing."
     },
     {
-     "type": "mcq",
-     "q": "Which comes first in the day?",
-     "pics": [
-      "🌅",
-      "🌙"
+     "type": "order",
+     "q": "Tell your day from morning to night.",
+     "items": [
+      "Wake up",
+      "Have lunch",
+      "Go to bed"
      ],
-     "options": [
-      "Morning",
-      "Night"
-     ],
-     "answer": 0,
-     "fixed": true,
+     "orderLabel": "first to last",
      "hints": [
-      "When do you wake up?",
-      "The sun comes up.",
-      "Morning."
+      "What do you do in the morning?"
      ],
-     "explain": "Morning comes before night."
+     "explain": "We wake up before lunch and go to bed at night."
     }
    ],
    "reflect": {
@@ -1974,24 +1961,18 @@
      "explain": "You can build with blocks."
     },
     {
-     "type": "mcq",
-     "q": "Which tower is taller?",
-     "pics": [
-      "🧱🧱🧱",
-      "🧱"
+     "type": "order",
+     "q": "Build up a tower. Start with one block.",
+     "items": [
+      "■",
+      "■ ■",
+      "■ ■ ■"
      ],
-     "options": [
-      "Three blocks",
-      "One block"
-     ],
-     "answer": 0,
-     "fixed": true,
+     "orderLabel": "first to last",
      "hints": [
-      "Count the blocks.",
-      "More blocks are taller.",
-      "Three."
+      "Count the blocks in each group."
      ],
-     "explain": "Three blocks make a taller tower."
+     "explain": "One more block each time makes a taller tower."
     }
    ],
    "reflect": {
@@ -2065,24 +2046,18 @@
      "explain": "The elephant is big."
     },
     {
-     "type": "mcq",
-     "q": "Which is small?",
-     "pics": [
-      "🐭",
-      "🦒"
+     "type": "order",
+     "q": "Put the animals in order. Start with the smallest.",
+     "items": [
+      "Ant",
+      "Cat",
+      "Elephant"
      ],
-     "options": [
-      "Mouse",
-      "Giraffe"
-     ],
-     "answer": 0,
-     "fixed": true,
+     "orderLabel": "first to last",
      "hints": [
-      "Which is tiny?",
-      "It squeaks.",
-      "Mouse."
+      "Which animal can sit on a leaf?"
      ],
-     "explain": "The mouse is small."
+     "explain": "An ant is smaller than a cat. An elephant is the biggest."
     }
    ],
    "reflect": {
@@ -2136,25 +2111,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "⭐🌙⭐🌙… what comes next?",
-     "pics": [
-      "⭐",
-      "🌙",
-      "☀️"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Start with a star. Take turns with the moon.",
+     "items": [
       "Star",
       "Moon",
-      "Sun"
+      "Star",
+      "Moon"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Say it: star, moon, star, moon.",
-      "After moon comes…",
-      "Star."
+      "A moon comes after each star."
      ],
-     "explain": "After moon comes star."
+     "explain": "Star and moon repeat twice."
     },
     {
      "type": "mcq",
@@ -2250,25 +2219,18 @@
      "explain": "😊 is a happy face."
     },
     {
-     "type": "mcq",
-     "q": "You feel scared. What can you do?",
-     "pics": [
-      "🧑‍🤝‍🧑",
-      "🙈",
-      "🏃"
+     "type": "order",
+     "q": "Tell the story. You feel scared and ask for help.",
+     "items": [
+      "Feel scared",
+      "Ask for help",
+      "A trusted adult listens"
      ],
-     "options": [
-      "Tell a grown-up",
-      "Hide alone",
-      "Run away"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Who keeps you safe?",
-      "A grown-up can help.",
-      "Tell a grown-up."
+      "Who can listen when you ask for help?"
      ],
-     "explain": "Telling a grown-up helps when you feel scared."
+     "explain": "When you feel scared, you can tell a trusted adult."
     }
    ],
    "reflect": {
@@ -2410,25 +2372,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which food helps you grow strong?",
-     "pics": [
-      "🥕",
-      "🍬",
-      "🍟"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort foods and drinks.",
+     "items": [
+      "Water",
       "Carrot",
-      "Sweets",
-      "Chips"
+      "Apple",
+      "Milk"
      ],
-     "answer": 0,
+     "bins": [
+      "Eat",
+      "Drink"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It is a vegetable.",
-      "Rabbits like it.",
-      "Carrot."
+      "What could you pour into a cup?"
      ],
-     "explain": "A carrot is a healthy vegetable."
+     "explain": "We eat carrots and apples. We drink water and milk."
     },
     {
      "type": "mcq",

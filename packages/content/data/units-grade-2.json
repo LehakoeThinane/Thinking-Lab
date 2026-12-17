@@ -39,20 +39,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How many tens are in 63?",
-     "options": [
-      "6",
-      "3",
-      "63"
+     "type": "sort",
+     "q": "Group the numbers by how many tens they have.",
+     "items": [
+      "63",
+      "36",
+      "39",
+      "61"
      ],
-     "answer": 0,
+     "bins": [
+      "3 tens",
+      "6 tens"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "The first digit shows the tens.",
-      "63 is 60 and 3.",
-      "60 is 6 tens."
+      "Look at the digit on the left."
      ],
-     "explain": "63 has 6 tens and 3 ones."
+     "explain": "63 and 61 have six tens. 36 and 39 have three tens."
     },
     {
      "type": "num",
@@ -106,20 +114,27 @@
      "explain": "58 − 20 = 38 sheep."
     },
     {
-     "type": "mcq",
-     "q": "Which number has 8 tens and 2 ones?",
-     "options": [
+     "type": "sort",
+     "q": "Match each number to its tens and ones.",
+     "items": [
       "82",
       "28",
-      "10"
+      "80"
      ],
-     "answer": 0,
+     "bins": [
+      "8 tens and 0 ones",
+      "8 tens and 2 ones",
+      "2 tens and 8 ones"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Tens come first.",
-      "8 tens is 80.",
-      "80 and 2 is 82."
+      "Check the ones digit after you count the tens."
      ],
-     "explain": "8 tens and 2 ones is 82."
+     "explain": "82 has eight tens and two ones. Swapping the digits gives 28. Eight tens alone make 80."
     },
     {
      "type": "order",
@@ -190,53 +205,67 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How many socks are in 4 pairs? A pair is 2.",
-     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Four pairs of socks\">🧦🧦 🧦🧦 🧦🧦 🧦🧦</p>",
-     "options": [
-      "8",
+     "type": "order",
+     "q": "Count the socks as you add one pair at a time. Start with one pair.",
+     "items": [
+      "2",
+      "4",
       "6",
-      "4"
+      "8"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "4 groups of 2.",
-      "Count in 2s: 2, 4, 6, …",
-      "2, 4, 6, 8."
+      "Each pair adds two socks."
      ],
-     "explain": "4 × 2 = 8 socks."
+     "explain": "Four pairs make eight socks. You counted in twos."
     },
     {
-     "type": "mcq",
-     "q": "What is 5 times 3?",
-     "options": [
-      "15",
-      "8",
-      "53"
+     "type": "sort",
+     "q": "Match each group of fives to its total.",
+     "items": [
+      "5 + 5 + 5",
+      "2 groups of 5",
+      "5 + 5",
+      "3 groups of 5"
      ],
-     "answer": 0,
+     "bins": [
+      "10",
+      "15"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "3 groups of 5.",
-      "Count in 5s three times.",
-      "5, 10, 15."
+      "Count the fives in each group."
      ],
-     "explain": "5 × 3 = 15."
+     "explain": "Two fives make ten and three fives make fifteen."
     },
     {
-     "type": "mcq",
-     "q": "Which is the same as 10 plus 10 plus 10?",
-     "options": [
-      "3 × 10",
-      "10 × 10",
-      "3 + 10"
+     "type": "sort",
+     "q": "Match the groups of ten to their totals.",
+     "items": [
+      "10 + 10",
+      "3 groups of 10",
+      "10 + 10 + 10",
+      "2 groups of 10"
      ],
-     "answer": 0,
+     "bins": [
+      "30",
+      "20"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "How many tens are added?",
-      "There are 3 tens.",
-      "3 groups of 10."
+      "Say ten for each group and count on."
      ],
-     "explain": "10 + 10 + 10 = 3 × 10 = 30."
+     "explain": "Two tens make twenty. Three tens make thirty."
     },
     {
      "type": "num",
@@ -358,52 +387,64 @@
      "explain": "1 of 3 equal parts is one third."
     },
     {
-     "type": "mcq",
-     "q": "Half of 10 sweets is how many?",
-     "options": [
-      "5",
-      "2",
-      "10"
+     "type": "sort",
+     "q": "Match each amount to half of it.",
+     "items": [
+      "10 sweets",
+      "6 sweets",
+      "8 sweets"
      ],
-     "answer": 0,
+     "bins": [
+      "4 sweets",
+      "5 sweets",
+      "3 sweets"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Share 10 between 2.",
-      "Each gets the same.",
-      "5 and 5."
+      "Share each amount equally between two children."
      ],
-     "explain": "Half of 10 is 5."
+     "explain": "Two lots of five make ten. Half of six is three and half of eight is four."
     },
     {
-     "type": "mcq",
-     "q": "Which is bigger, one half or one quarter of the same cake?",
-     "options": [
-      "One half",
-      "One quarter"
+     "type": "order",
+     "q": "Order the pieces of the same cake. Start with the smallest piece.",
+     "items": [
+      "One quarter",
+      "One third",
+      "One half"
      ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "More pieces means smaller pieces.",
-      "A quarter is 1 of 4 pieces.",
-      "A half is 1 of 2 bigger pieces."
+      "More equal pieces means each piece is smaller."
      ],
-     "explain": "One half is bigger than one quarter."
+     "explain": "One of four equal pieces is smaller than one of three. One of two is the biggest here."
     },
     {
-     "type": "mcq",
-     "q": "A quarter of 8 apples is how many?",
-     "options": [
-      "2",
-      "4",
-      "8"
+     "type": "sort",
+     "q": "Match each amount to one quarter of it.",
+     "items": [
+      "8 apples",
+      "4 apples",
+      "12 apples"
      ],
-     "answer": 0,
+     "bins": [
+      "3 apples",
+      "1 apple",
+      "2 apples"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "Share 8 into 4 equal groups.",
-      "Each group gets the same.",
-      "8 shared by 4 is 2."
+      "Make four equal groups. Count just one group."
      ],
-     "explain": "A quarter of 8 is 2."
+     "explain": "A quarter of eight is two. A quarter of four is one. A quarter of twelve is three."
     }
    ],
    "reflect": {
@@ -491,36 +532,41 @@
      "explain": "It is half past 2."
     },
     {
-     "type": "mcq",
-     "q": "How many minutes are in one hour?",
-     "options": [
-      "60",
-      "30",
-      "100"
+     "type": "sort",
+     "q": "Match each length of time to its minutes.",
+     "items": [
+      "One hour",
+      "Half an hour",
+      "Two half hours"
      ],
-     "answer": 0,
+     "bins": [
+      "30 minutes",
+      "60 minutes"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "The long hand goes all the way round.",
-      "Count in 5s around the clock.",
-      "60 minutes."
+      "Two half hours make one whole hour."
      ],
-     "explain": "There are 60 minutes in one hour."
+     "explain": "Half an hour is 30 minutes. Two halves make 60 minutes or one hour."
     },
     {
-     "type": "mcq",
-     "q": "It is 1 o'clock. What time will it be in one hour?",
-     "options": [
-      "2 o'clock",
-      "12 o'clock",
-      "Half past 1"
+     "type": "order",
+     "q": "Put the afternoon times in order. Start at one o’clock.",
+     "items": [
+      "One o’clock",
+      "Half past one",
+      "Two o’clock",
+      "Half past two"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "One hour later.",
-      "The short hand moves to the next number.",
-      "2 o'clock."
+      "Half past is halfway to the next hour."
      ],
-     "explain": "One hour after 1 o'clock is 2 o'clock."
+     "explain": "Half past one comes between one and two. Half past two comes next."
     },
     {
      "type": "order",
@@ -590,25 +636,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word has the ee sound?",
-     "pics": [
-      "🐝",
-      "🐱",
-      "🌙"
+     "type": "sort",
+     "q": "Sort the words by the sound in the middle.",
+     "items": [
+      "feet",
+      "moon",
+      "food",
+      "tree"
      ],
-     "options": [
-      "bee",
-      "cat",
-      "moon"
+     "bins": [
+      "oo as in moon",
+      "ee as in see"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look for two e letters.",
-      "B, e, e.",
-      "Bee."
+      "Say each word slowly. Listen for the long vowel."
      ],
-     "explain": "Bee has the ee sound."
+     "explain": "Feet and tree have the ee sound. Moon and food have the oo sound."
     },
     {
      "type": "mcq",
@@ -648,25 +697,18 @@
      "explain": "Rain has the ai sound."
     },
     {
-     "type": "mcq",
-     "q": "Which word starts with sh?",
-     "pics": [
-      "👟",
-      "🐍",
-      "🪑"
+     "type": "order",
+     "q": "Build the word shop. Start with the two letters that make one sound.",
+     "items": [
+      "sh",
+      "o",
+      "p"
      ],
-     "options": [
-      "shoe",
-      "snake",
-      "chair"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Sh is a quiet sound.",
-      "Shhh.",
-      "Shoe."
+      "Say shop slowly. Keep the first two letters together."
      ],
-     "explain": "Shoe starts with sh."
+     "explain": "The letters s and h make the first sound in shop."
     },
     {
      "type": "sort",
@@ -746,20 +788,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which mark ends this sentence? How old are you",
-     "options": [
-      "Question mark",
+     "type": "sort",
+     "q": "Match each sentence to its end mark.",
+     "items": [
+      "How old are you",
+      "I am eight",
+      "We live here",
+      "Where do you live"
+     ],
+     "bins": [
       "Full stop",
-      "Exclamation mark"
+      "Question mark"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Is it asking or telling?",
-      "It starts with how.",
-      "Questions end with a question mark."
+      "Which sentences ask someone to answer?"
      ],
-     "explain": "How old are you? It is a question."
+     "explain": "How old are you? and Where do you live? ask questions. The other two tell us something."
     },
     {
      "type": "mcq",
@@ -794,20 +844,20 @@
      "explain": "Help, the house is on fire! It shows danger."
     },
     {
-     "type": "mcq",
-     "q": "Where do the commas go? I like apples pears and grapes.",
-     "options": [
-      "After apples",
-      "After like",
-      "After grapes"
+     "type": "order",
+     "q": "Build the list sentence. Put apples first and bananas last.",
+     "items": [
+      "I like",
+      "apples",
+      ",",
+      "pears",
+      "and bananas."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Commas separate things in a list.",
-      "The list is apples, pears and grapes.",
-      "A comma goes after apples."
+      "A comma separates the first two foods."
      ],
-     "explain": "I like apples, pears and grapes."
+     "explain": "I like apples, pears and bananas. The comma comes after apples."
     },
     {
      "type": "sort",
@@ -887,36 +937,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Yesterday we … to the park.",
-     "options": [
-      "walked",
-      "walk",
-      "will walk"
+     "type": "sort",
+     "q": "Sort the actions by when they happen.",
+     "items": [
+      "I walked",
+      "I am walking",
+      "We are playing",
+      "We played"
      ],
-     "answer": 0,
+     "bins": [
+      "Happening now",
+      "Already happened"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Yesterday is in the past.",
-      "Add e d.",
-      "Walked."
+      "Look for am or are before an action ending in ing."
      ],
-     "explain": "Yesterday we walked to the park."
+     "explain": "Walked and played tell about the past. Am walking and are playing mean now."
     },
     {
-     "type": "mcq",
-     "q": "Tomorrow I … my granny.",
-     "options": [
+     "type": "order",
+     "q": "Build a sentence about tomorrow. Start with the time word.",
+     "items": [
+      "Tomorrow",
+      "I",
       "will visit",
-      "visited",
-      "visits"
+      "my granny."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Tomorrow is the future.",
-      "Use will.",
-      "Will visit."
+      "Put the person who is going to visit before the action."
      ],
-     "explain": "Tomorrow I will visit my granny."
+     "explain": "Tomorrow I will visit my granny. Will visit tells us it is still to come."
     },
     {
      "type": "mcq",
@@ -1029,20 +1086,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "In which season do leaves turn brown and fall?",
-     "options": [
-      "Autumn",
-      "Spring",
-      "Summer"
+     "type": "sort",
+     "q": "Match the clues in the poem to summer or autumn.",
+     "items": [
+      "Brown leaves",
+      "Swimming",
+      "Hot sun",
+      "Cool wind"
      ],
-     "answer": 0,
+     "bins": [
+      "Summer",
+      "Autumn"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look at verse two.",
-      "Leaves turn brown.",
-      "Autumn."
+      "Read the first two verses again."
      ],
-     "explain": "In autumn, leaves turn brown and fall."
+     "explain": "The summer verse has swimming and hot sun. The autumn verse has brown leaves and cool wind."
     },
     {
      "type": "mcq",
@@ -1061,20 +1126,30 @@
      "explain": "In winter we wear warm jerseys."
     },
     {
-     "type": "mcq",
-     "q": "Which word rhymes with grow?",
-     "options": [
+     "type": "sort",
+     "q": "Match the rhyming words from the poem.",
+     "items": [
+      "grow",
+      "fall",
+      "high",
+      "cold"
+     ],
+     "bins": [
+      "sky",
       "low",
-      "sing",
-      "flowers"
+      "old",
+      "wall"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      3,
+      0,
+      2
+     ],
      "hints": [
-      "Look at the spring verse.",
-      "Grow ends with ow.",
-      "Low."
+      "Listen to the end of each line."
      ],
-     "explain": "Grow and low rhyme."
+     "explain": "Grow rhymes with low, fall with wall, high with sky and cold with old."
     },
     {
      "type": "mcq",
@@ -1161,20 +1236,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is what a good friend does?",
-     "options": [
-      "Shares with you",
-      "Laughs at you",
-      "Leaves you out"
+     "type": "sort",
+     "q": "Sort the words people say. Which include someone and which leave someone out?",
+     "items": [
+      "Join our game",
+      "Go away",
+      "You cannot play with us",
+      "There is space for you"
      ],
-     "answer": 0,
+     "bins": [
+      "Includes",
+      "Leaves out"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "How does a good friend make you feel?",
-      "Kind things.",
-      "Shares with you."
+      "Imagine hearing the words when you want to join a game."
      ],
-     "explain": "A good friend shares and is kind."
+     "explain": "An invitation lets someone know there is room for them."
     },
     {
      "type": "mcq",
@@ -1209,20 +1292,18 @@
      "explain": "Tell a teacher, parent or another grown-up you trust."
     },
     {
-     "type": "mcq",
-     "q": "You see a new child sitting alone. What could you do?",
-     "options": [
-      "Invite them to play",
-      "Ignore them",
-      "Laugh at them"
+     "type": "order",
+     "q": "Put the conversation in order. A new child is sitting alone.",
+     "items": [
+      "Would you like to join us?",
+      "Yes please. What are you playing?",
+      "We are playing a guessing game."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "How would you feel alone?",
-      "Be kind.",
-      "Invite them to play."
+      "Look for the invitation first. Then find the reply."
      ],
-     "explain": "Inviting them to play is kind."
+     "explain": "The invitation comes first. The new child asks about the game and a friend explains it."
     },
     {
      "type": "sort",
@@ -1302,20 +1383,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "In which month is it summer in South Africa?",
-     "options": [
-      "December",
+     "type": "sort",
+     "q": "Sort the months into summer and winter in South Africa.",
+     "items": [
+      "January",
+      "June",
       "July",
-      "June"
+      "December"
      ],
-     "answer": 0,
+     "bins": [
+      "Winter",
+      "Summer"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Summer is hot.",
-      "Think of Christmas holidays.",
-      "December."
+      "Think about the weather around the end of the school year."
      ],
-     "explain": "December is summer in South Africa."
+     "explain": "December and January are in summer. June and July are in winter."
     },
     {
      "type": "mcq",
@@ -1448,25 +1537,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What home does a bird build?",
-     "pics": [
-      "🪺",
-      "🐚",
-      "🕳️"
+     "type": "sort",
+     "q": "Match each animal to its home.",
+     "items": [
+      "Weaver bird",
+      "Bee",
+      "Bat"
      ],
-     "options": [
-      "A nest",
-      "A shell",
-      "A burrow"
+     "bins": [
+      "Hive",
+      "Cave",
+      "Nest"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Made of twigs and grass.",
-      "Eggs are laid in it.",
-      "A nest."
+      "One animal weaves grass. Another makes honey."
      ],
-     "explain": "Birds build nests."
+     "explain": "A weaver bird builds a nest. Bees live in a hive and a bat can shelter in a cave."
     },
     {
      "type": "mcq",
@@ -1490,20 +1581,28 @@
      "explain": "A tortoise carries its shell."
     },
     {
-     "type": "mcq",
-     "q": "Where does a meerkat live?",
-     "options": [
-      "In a burrow under the ground",
-      "In a nest",
-      "In the sea"
+     "type": "sort",
+     "q": "Sort the homes by where they are found.",
+     "items": [
+      "Meerkat burrow",
+      "Nest in a tree",
+      "Burrow in soil",
+      "Hive on a branch"
      ],
-     "answer": 0,
+     "bins": [
+      "Above ground",
+      "Underground"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Meerkats dig.",
-      "Their home is under the ground.",
-      "A burrow."
+      "Which homes are dug into soil?"
      ],
-     "explain": "Meerkats live in burrows."
+     "explain": "Meerkats live in burrows below ground. A branch holds the hive or nest above ground."
     },
     {
      "type": "sort",
@@ -1636,20 +1735,19 @@
      "explain": "Red man means wait."
     },
     {
-     "type": "mcq",
-     "q": "What must you wear in a car?",
-     "options": [
-      "A seatbelt",
-      "A hat",
-      "Gloves"
+     "type": "order",
+     "q": "Put the parts of a car journey in order.",
+     "items": [
+      "Sit in your seat",
+      "Fasten your seat belt",
+      "The car sets off",
+      "Arrive at the destination"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It keeps you in your seat.",
-      "Click it closed.",
-      "A seatbelt."
+      "Think about what happens before the car starts moving."
      ],
-     "explain": "Always wear a seatbelt."
+     "explain": "The seat belt is fastened before the trip begins."
     },
     {
      "type": "order",
@@ -1727,12 +1825,12 @@
     },
     {
      "h": "Block graph",
-     "say": "In a block graph, each block stands for one answer. Stack the blocks for each choice.",
-     "html": "<p style=\"font-size:2rem;margin:0\">🟦🟦🟦🟦<br>🟧🟧🟧<br>🟩🟩</p>"
+     "say": "In a block graph, each block stands for one answer. Use one row for each pet.",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>"
     },
     {
      "h": "Read it",
-     "say": "The tallest column is the most popular. Compare columns to see the difference.",
+     "say": "The longest row shows the most popular pet. Compare rows to see the difference.",
      "html": "<p>Dog 4 · Cat 3 · Fish 2</p>"
     }
    ],
@@ -1746,42 +1844,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "In the graph, which pet is most popular?",
-     "options": [
-      "Dog",
+     "type": "order",
+     "q": "Each block is one vote. Put the pets in order from fewest votes to most.",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>",
+     "items": [
+      "Fish",
       "Cat",
-      "Fish"
+      "Dog"
      ],
-     "answer": 0,
-     "fixed": true,
+     "orderLabel": "first to last",
      "hints": [
-      "Find the tallest column.",
-      "Dog has 4.",
-      "Dog."
+      "Count the blocks beside each pet."
      ],
-     "explain": "Dog has the most blocks (4)."
+     "explain": "Fish has two votes, cat has three and dog has four."
     },
     {
-     "type": "num",
-     "q": "How many children chose cat?",
-     "answer": "3",
-     "options": [
+     "type": "sort",
+     "q": "Match each pet to the number of votes in the graph.",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>",
+     "items": [
+      "Dog",
+      "Fish",
+      "Cat"
+     ],
+     "bins": [
       "3",
       "4",
-      "2",
-      "9"
+      "2"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Count the cat blocks.",
-      "|||.",
-      "3."
+      "Count each row once. Each block stands for one child."
      ],
-     "explain": "3 children chose cat."
+     "explain": "Four chose dog, two chose fish and three chose cat."
     },
     {
      "type": "num",
      "q": "How many children were asked altogether?",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>",
      "answer": "9",
      "options": [
       "9",
@@ -1790,7 +1894,7 @@
       "10"
      ],
      "hints": [
-      "Add all the columns.",
+      "Add all the rows.",
       "4 + 3 + 2.",
       "9."
      ],
@@ -1801,14 +1905,14 @@
     "q": "What helped you most?",
     "options": [
      "Tally first",
-     "Stacking blocks",
-     "Comparing columns",
+     "Counting blocks",
+     "Comparing rows",
      "Not sure"
     ]
    },
    "parent": "Make a block graph of family members' favourite fruits with blocks or paper squares.",
    "teacher": "Shows recording data with tallies and interpreting block graphs (Cambridge Primary Mathematics Stage 2: statistics).",
-   "done": "One block for each answer; the tallest column is the most popular."
+   "done": "Each block stands for one vote. The longest row shows the most popular pet."
   },
   {
    "curriculum": "Cambridge",
@@ -1849,21 +1953,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who are the characters?",
-     "options": [
-      "Tortoise and Hare",
-      "A boy and a dog",
-      "A teacher",
-      "The Sun"
+     "type": "sort",
+     "q": "Match each clue to the character in the story.",
+     "items": [
+      "Laughed at the other animal",
+      "Kept walking",
+      "Said nothing",
+      "Called the other animal slow"
      ],
-     "answer": 0,
+     "bins": [
+      "Tortoise",
+      "Hare"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Who is in the story?",
-      "Two animals.",
-      "Tortoise and Hare."
+      "Which animal spoke? Which kept going?"
      ],
-     "explain": "Tortoise and Hare are the characters."
+     "explain": "Hare laughed and spoke. Tortoise stayed quiet and kept walking."
     },
     {
      "type": "mcq",
@@ -1883,21 +1994,18 @@
      "explain": "Laughing at Tortoise is rude."
     },
     {
-     "type": "mcq",
-     "q": "Which clue shows Tortoise doesn't give up?",
-     "options": [
-      "He kept walking all day",
-      "He laughed",
-      "He ran fast",
-      "He went to sleep"
+     "type": "order",
+     "q": "Put the events in order. Start with Hare laughing.",
+     "items": [
+      "Hare laughed",
+      "Hare said “You’re so slow!”",
+      "Tortoise kept walking all day"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "What did Tortoise do?",
-      "He kept going.",
-      "Walking all day."
+      "Think about how Tortoise responded to the words."
      ],
-     "explain": "He kept walking all day, so he doesn't give up."
+     "explain": "Tortoise kept going after Hare laughed. That shows determination."
     }
    ],
    "reflect": {
@@ -1995,21 +2103,27 @@
      "explain": "Fish and whales live in water; camels and scorpions live in deserts."
     },
     {
-     "type": "mcq",
-     "q": "What three things does a habitat give an animal?",
-     "options": [
-      "Food, water and shelter",
-      "Toys, games and books",
-      "Money, cars and phones",
-      "Only sunshine"
+     "type": "sort",
+     "q": "Match each thing a habitat gives a bird to the need it meets.",
+     "items": [
+      "Seeds to eat",
+      "A place to hide",
+      "A pool to drink from"
      ],
-     "answer": 0,
+     "bins": [
+      "Shelter",
+      "Water",
+      "Food"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "What does an animal need to live?",
-      "Eat, drink and hide.",
-      "Food, water, shelter."
+      "Which one helps a thirsty bird?"
      ],
-     "explain": "A habitat provides food, water and shelter."
+     "explain": "Seeds provide food. A hiding place gives shelter and a pool provides water."
     }
    ],
    "reflect": {
@@ -2081,21 +2195,19 @@
      "explain": "Egg, caterpillar, pupa, butterfly."
     },
     {
-     "type": "mcq",
-     "q": "Why is it called a cycle?",
-     "options": [
-      "It starts again when the adult lays eggs",
-      "It has wheels",
-      "It's very fast",
-      "It only happens once"
+     "type": "order",
+     "q": "Start with an adult butterfly. Show how the cycle begins again.",
+     "items": [
+      "The adult lays an egg",
+      "A caterpillar hatches",
+      "A pupa forms",
+      "A new butterfly emerges"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Round and round.",
-      "The butterfly lays eggs.",
-      "It repeats."
+      "Think about what hatches from the egg."
      ],
-     "explain": "It repeats: adults lay eggs and the cycle starts again."
+     "explain": "A new butterfly can lay eggs and start the cycle again."
     },
     {
      "type": "mcq",
@@ -2199,19 +2311,28 @@
      "explain": "12 ends in 2, so it is even."
     },
     {
-     "type": "mcq",
-     "q": "Is 45 odd or even?",
-     "options": [
-      "Odd",
-      "Even"
+     "type": "sort",
+     "q": "Sort the numbers by the last digit. Which are odd and which are even?",
+     "items": [
+      "45",
+      "54",
+      "42",
+      "25"
      ],
-     "answer": 0,
+     "bins": [
+      "Even",
+      "Odd"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look at the last digit.",
-      "5.",
-      "Odd."
+      "Check whether the ones can all be paired."
      ],
-     "explain": "45 ends in 5, so it is odd."
+     "explain": "45 and 25 end in 5 and are odd. 54 and 42 are even."
     },
     {
      "type": "sort",
@@ -2308,38 +2429,44 @@
      "explain": "It has a capital letter and a full stop."
     },
     {
-     "type": "mcq",
-     "q": "Which word needs a capital letter?",
-     "options": [
+     "type": "sort",
+     "q": "Which words need capital letters even in the middle of a sentence? Sort them.",
+     "items": [
       "sipho",
-      "dog",
-      "ran",
-      "big"
+      "school",
+      "park",
+      "durban"
      ],
-     "answer": 0,
+     "bins": [
+      "Names",
+      "Common words"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Names need capitals.",
-      "Which one is a name?",
-      "Sipho."
+      "Look for a person’s name and a city’s name."
      ],
-     "explain": "Sipho is a name, so it needs a capital."
+     "explain": "Sipho and Durban are names. School and park are common words here."
     },
     {
-     "type": "mcq",
-     "q": "What goes at the end of 'What is your name'?",
-     "options": [
-      "?",
-      ".",
-      ",",
-      "!"
+     "type": "order",
+     "q": "Build a question that asks for someone’s name.",
+     "items": [
+      "What",
+      "is",
+      "your",
+      "name",
+      "?"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It is a question.",
-      "It asks something.",
-      "A question mark."
+      "Start with the capital letter. Put the mark last."
      ],
-     "explain": "Questions end with a question mark."
+     "explain": "What is your name? A question ends with a question mark."
     },
     {
      "type": "mcq",
@@ -2410,25 +2537,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which material is see-through?",
-     "pics": [
-      "🪟",
-      "🪵",
-      "🧱"
+     "type": "sort",
+     "q": "Sort the materials by whether you can see through them.",
+     "items": [
+      "Clear glass",
+      "Thick wood",
+      "Metal sheet",
+      "Clear plastic"
      ],
-     "options": [
-      "Glass",
-      "Wood",
-      "Brick"
+     "bins": [
+      "Blocks the view",
+      "See-through"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "You can see through a window.",
-      "Windows are made of…",
-      "Glass."
+      "Imagine using each one for a window."
      ],
-     "explain": "Glass is see-through."
+     "explain": "Clear glass and clear plastic let you see through them. Thick wood and metal block the view."
     },
     {
      "type": "mcq",
@@ -2452,21 +2582,28 @@
      "explain": "Plastic is waterproof."
     },
     {
-     "type": "mcq",
-     "q": "Which word describes a soft blanket?",
-     "options": [
+     "type": "sort",
+     "q": "Group the objects by how they feel when you press them.",
+     "items": [
+      "Stone",
+      "Fluffy blanket",
+      "Cotton wool",
+      "Brick"
+     ],
+     "bins": [
       "Soft",
-      "Hard",
-      "Shiny",
-      "See-through"
+      "Hard"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Touch a blanket.",
-      "It feels gentle.",
-      "Soft."
+      "Which ones squash easily under your fingers?"
      ],
-     "explain": "A blanket is soft."
+     "explain": "A blanket and cotton wool feel soft. A stone and a brick are hard."
     },
     {
      "type": "mcq",
@@ -2536,21 +2673,27 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "R5 + R5 + R2 = R?",
-     "answer": "12",
-     "options": [
-      "12",
-      "10",
-      "7",
-      "15"
+     "type": "sort",
+     "q": "Match the groups of coins to their totals.",
+     "items": [
+      "R5 + R5 + R2",
+      "R5 + R2 + R2",
+      "R5 + R5"
+     ],
+     "bins": [
+      "R9",
+      "R10",
+      "R12"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "5 + 5 = 10.",
-      "10 + 2.",
-      "12."
+      "Count the five-rand coins first and add the twos."
      ],
-     "explain": "R5 + R5 + R2 = R12."
+     "explain": "Two fives and a two make R12. One five and two twos make R9. Two fives make R10."
     },
     {
      "type": "num",
@@ -2570,21 +2713,19 @@
      "explain": "R10 − R7 = R3 change."
     },
     {
-     "type": "mcq",
-     "q": "Which is worth the most?",
-     "options": [
-      "R20 note",
-      "R5 coin",
-      "R2 coin",
-      "50c coin"
+     "type": "order",
+     "q": "Order the amounts. Start with the least money.",
+     "items": [
+      "R2",
+      "R5",
+      "R10",
+      "R20"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the number.",
-      "20 is biggest.",
-      "R20."
+      "Compare the number of rands in each amount."
      ],
-     "explain": "R20 is worth the most."
+     "explain": "R2 is less than R5. R10 is twice R5 and R20 is twice R10."
     }
    ],
    "reflect": {
@@ -2638,21 +2779,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who went with Zinhle?",
-     "options": [
+     "type": "sort",
+     "q": "Match each question about Zinhle’s trip to the answer in the story.",
+     "items": [
+      "Who went with her?",
+      "When did they go?",
+      "Where did they go?"
+     ],
+     "bins": [
+      "The beach",
       "Her granny",
-      "Her teacher",
-      "Her dog",
-      "Her friend"
+      "Saturday"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Who asks about a person.",
-      "Look at the first sentence.",
-      "Her granny."
+      "Who asks for a person. When asks for a time."
      ],
-     "explain": "She went with her granny."
+     "explain": "Zinhle went to the beach with her granny on Saturday."
     },
     {
      "type": "mcq",
@@ -2672,21 +2819,19 @@
      "explain": "They went on Saturday."
     },
     {
-     "type": "mcq",
-     "q": "What washed the sandcastle away?",
-     "options": [
-      "A wave",
-      "The wind",
-      "A dog",
-      "Granny"
+     "type": "order",
+     "q": "Retell the sandcastle story in order.",
+     "items": [
+      "Zinhle and Granny built a sandcastle",
+      "A wave washed it away",
+      "Zinhle laughed",
+      "She built another one"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "What happened to the castle?",
-      "Something from the sea.",
-      "A wave."
+      "What happened between building the two castles?"
      ],
-     "explain": "A wave washed it away."
+     "explain": "After the wave washed away the first sandcastle, Zinhle laughed and built another."
     }
    ],
    "reflect": {
@@ -2740,21 +2885,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which food gives protein for growing?",
-     "options": [
-      "Beans",
-      "Sweets",
-      "Chips",
-      "Cooldrink"
+     "type": "sort",
+     "q": "Sort the foods into the two groups from the lesson.",
+     "items": [
+      "Eggs",
+      "Bread",
+      "Pap",
+      "Beans"
      ],
-     "answer": 0,
+     "bins": [
+      "Starch",
+      "Protein"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It helps you grow.",
-      "Eggs, meat and…",
-      "Beans."
+      "Which foods did the lesson group with meat?"
      ],
-     "explain": "Beans are a good source of protein."
+     "explain": "Eggs and beans go in the protein group. Pap and bread go in the starch group."
     },
     {
      "type": "sort",
@@ -2868,21 +3020,28 @@
      "explain": "First, next, then, finally."
     },
     {
-     "type": "mcq",
-     "q": "Which sentence is in the past tense?",
-     "options": [
-      "We played soccer.",
-      "We play soccer.",
-      "We will play soccer.",
-      "Let's play soccer."
+     "type": "sort",
+     "q": "Sort the verbs. Which tell about a trip that is over and which tell about a trip to come?",
+     "items": [
+      "went",
+      "will see",
+      "will play",
+      "saw"
      ],
-     "answer": 0,
+     "bins": [
+      "Already happened",
+      "Still to come"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "It already happened.",
-      "Look for -ed.",
-      "Played."
+      "Look for will before the action."
      ],
-     "explain": "'We played soccer' happened already, so it is past tense."
+     "explain": "Went and saw tell about the past. Will see and will play tell about the future."
     },
     {
      "type": "mcq",
@@ -2930,7 +3089,7 @@
     {
      "h": "Tally marks",
      "say": "A tally mark is a short line for each thing you count. The fifth line crosses the first four, so you can count in fives.",
-     "html": "<p style=\"font-size:2rem;margin:0\">|||| ||</p><p>That is 5 + 2 = 7.</p>"
+     "html": "<svg role=\"img\" aria-label=\"Four upright marks crossed by a fifth, then two single marks\" viewBox=\"0 0 128 48\" width=\"160\"><path d=\"M8 6V42 M24 6V42 M40 6V42 M56 6V42 M2 38L62 10 M88 6V42 M104 6V42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/></svg><p>That is 5 + 2 = 7.</p>"
     },
     {
      "h": "A pictograph",
@@ -2944,7 +3103,7 @@
     }
    ],
    "example": {
-    "q": "How many is |||| |||?",
+    "q": "There is one crossed tally group and three single marks. How many marks are there?",
     "steps": [
      "The crossed group is 5.",
      "Then 3 more.",
@@ -2953,38 +3112,42 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "How many is |||| ||||?",
-     "answer": "10",
-     "options": [
+     "type": "sort",
+     "q": "Each full tally group is five. Match the groups to their totals.",
+     "items": [
+      "Two full groups",
+      "One full group",
+      "Three full groups"
+     ],
+     "bins": [
+      "15",
       "10",
-      "8",
-      "9",
       "5"
      ],
-     "hints": [
-      "Each crossed group is 5.",
-      "There are two groups.",
-      "5 + 5."
+     "answer": [
+      1,
+      2,
+      0
      ],
-     "explain": "Two groups of five make 10."
+     "hints": [
+      "Count in fives. Say one number for each full group."
+     ],
+     "explain": "One full group is five, two make ten and three make fifteen."
     },
     {
-     "type": "num",
-     "q": "How many is |||| |?",
-     "answer": "6",
-     "options": [
-      "6",
-      "5",
-      "4",
-      "7"
+     "type": "order",
+     "q": "Put the tally counts in order. Start with the fewest marks.",
+     "items": [
+      "Four single marks",
+      "One full group of five",
+      "One full group and one more",
+      "Two full groups of five"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "One group of 5.",
-      "Then one more.",
-      "5 + 1."
+      "A full group is worth five marks."
      ],
-     "explain": "5 + 1 = 6."
+     "explain": "The counts go from four to five to six to ten."
     },
     {
      "type": "mcq",
@@ -3072,36 +3235,41 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which coin is worth the most?",
-     "options": [
-      "R5",
+     "type": "order",
+     "q": "Put the coins in order. Start with the smallest value.",
+     "items": [
+      "R1",
       "R2",
-      "R1"
+      "R5"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the numbers.",
-      "Which number is biggest?",
-      "5."
+      "Look at the number on each coin."
      ],
-     "explain": "R5 is worth the most."
+     "explain": "One rand is less than two rand. Five rand is worth the most here."
     },
     {
-     "type": "mcq",
-     "q": "Two R1 coins make…",
-     "options": [
+     "type": "sort",
+     "q": "Match each price to the coins that pay for it.",
+     "items": [
       "R2",
       "R5",
       "R1"
      ],
-     "answer": 0,
-     "hints": [
-      "R1 and R1.",
-      "1 + 1.",
-      "R2."
+     "bins": [
+      "One R5 coin",
+      "One R1 coin",
+      "Two R1 coins"
      ],
-     "explain": "R1 + R1 = R2."
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Count the two one-rand coins together."
+     ],
+     "explain": "Two R1 coins pay R2. One R5 coin pays R5 and one R1 coin pays R1."
     },
     {
      "type": "mcq",
@@ -3171,46 +3339,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which face is happy?",
-     "pics": [
-      "😊",
-      "😢",
-      "😠"
+     "type": "sort",
+     "q": "Match the words that mean nearly the same thing.",
+     "items": [
+      "Glad",
+      "Afraid",
+      "Cross"
      ],
-     "options": [
-      "Happy",
-      "Sad",
-      "Angry"
+     "bins": [
+      "Scared",
+      "Angry",
+      "Happy"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Look for a smile.",
-      "Happy faces smile.",
-      "The first one."
+      "Think of another word for feeling glad."
      ],
-     "explain": "😊 is happy."
+     "explain": "Glad can mean happy. Afraid means scared and cross can mean angry."
     },
     {
-     "type": "mcq",
-     "q": "Thandi lost her toy and is crying. How does she feel?",
-     "pics": [
-      "😢",
-      "😊",
-      "😴"
+     "type": "order",
+     "q": "Listen to Thandi’s story. Put it in order.",
+     "items": [
+      "Thandi lost her toy",
+      "She told Gran she felt sad",
+      "Gran helped her look",
+      "They found the toy"
      ],
-     "options": [
-      "Sad",
-      "Happy",
-      "Sleepy"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "She is crying.",
-      "Crying can mean…",
-      "…sad."
+      "Why did Thandi ask Gran for help?"
      ],
-     "explain": "Thandi feels sad."
+     "explain": "Thandi said how she felt after losing her toy. Gran helped her look for it."
     },
     {
      "type": "mcq",
@@ -3285,25 +3449,18 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Apples 4, bananas 2, oranges 3. Which is least popular?",
-     "pics": [
-      "🍌",
-      "🍎",
-      "🍊"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Four chose apples, two chose bananas and three chose oranges. Order the fruit from fewest votes to most.",
+     "items": [
       "Bananas",
-      "Apples",
-      "Oranges"
+      "Oranges",
+      "Apples"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Find the smallest number.",
-      "2 is smallest.",
-      "Bananas."
+      "Start with the fruit that got two votes."
      ],
-     "explain": "Bananas have the fewest votes: 2."
+     "explain": "Bananas got two votes, oranges three and apples four."
     },
     {
      "type": "num",
@@ -3323,21 +3480,26 @@
      "explain": "4 + 2 + 3 = 9."
     },
     {
-     "type": "num",
-     "q": "How many more children chose apples than bananas?",
-     "answer": "2",
-     "options": [
-      "2",
-      "6",
-      "4",
-      "1"
+     "type": "sort",
+     "q": "Four chose apples, two chose bananas and three chose oranges. Match each pair to the difference in votes.",
+     "items": [
+      "Apples and bananas",
+      "Oranges and bananas",
+      "Apples and oranges"
+     ],
+     "bins": [
+      "1 vote",
+      "2 votes"
+     ],
+     "answer": [
+      1,
+      0,
+      0
      ],
      "hints": [
-      "Apples 4, bananas 2.",
-      "4 − 2.",
-      "2."
+      "Count from the smaller number up to the larger number."
      ],
-     "explain": "4 − 2 = 2."
+     "explain": "Four is two more than two. Three and two differ by one, as do four and three."
     },
     {
      "type": "num",
@@ -3408,21 +3570,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a describing word?",
-     "options": [
+     "type": "sort",
+     "q": "Sort the words into naming words and describing words.",
+     "items": [
       "soft",
-      "run",
-      "cat",
-      "and"
+      "blanket",
+      "puppy",
+      "tiny"
      ],
-     "answer": 0,
+     "bins": [
+      "Naming",
+      "Describing"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It tells you more about a thing.",
-      "How it feels.",
-      "Soft."
+      "Which words tell you what something is like?"
      ],
-     "explain": "'Soft' describes how something feels."
+     "explain": "Soft and tiny describe things. Blanket and puppy name things."
     },
     {
      "type": "mcq",
@@ -3446,21 +3615,19 @@
      "explain": "You hear the crunch as you bite."
     },
     {
-     "type": "mcq",
-     "q": "Which sentence paints the best picture?",
-     "options": [
-      "The tiny, shivering puppy hid under the bed.",
-      "The puppy hid.",
-      "There was a puppy.",
-      "Puppy."
+     "type": "order",
+     "q": "Build a sentence that tells us how the puppy feels. Start with The.",
+     "items": [
+      "The",
+      "tiny puppy",
+      "shivers",
+      "in the rain."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Which has describing words?",
-      "Tiny, shivering.",
-      "The first."
+      "Put the puppy before the action."
      ],
-     "explain": "'Tiny' and 'shivering' help us picture the puppy."
+     "explain": "The tiny puppy shivers in the rain. Tiny tells us its size and shivers helps us imagine the cold."
     },
     {
      "type": "mcq",
@@ -3552,38 +3719,43 @@
      "explain": "Radios were common long before phones."
     },
     {
-     "type": "mcq",
-     "q": "How can we find out about the past?",
-     "options": [
-      "Ask older people",
-      "Guess",
-      "Ignore it",
-      "Only watch cartoons"
+     "type": "order",
+     "q": "Put the steps for finding out about Gogo’s childhood in order.",
+     "items": [
+      "Choose a topic",
+      "Write a question about it",
+      "Ask Gogo the question",
+      "Listen to her answer"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Someone who was there.",
-      "Grandparents.",
-      "Ask them."
+      "What do you need before you can ask your question?"
      ],
-     "explain": "Asking older people helps us learn about the past."
+     "explain": "Choose what to learn about, prepare a question, ask and listen."
     },
     {
-     "type": "mcq",
-     "q": "Which is a good question for Gogo?",
-     "options": [
-      "'What games did you play as a child?'",
-      "'Why are you old?'",
-      "'Can I have sweets?'",
-      "'Where is the TV?'"
+     "type": "sort",
+     "q": "Sort the questions for Gogo. Do they ask about the past or about now?",
+     "items": [
+      "What did you play as a child?",
+      "What do you play today?",
+      "Where do you live now?",
+      "Where did you grow up?"
      ],
-     "answer": 0,
+     "bins": [
+      "Now",
+      "Past"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It is about the past.",
-      "And polite.",
-      "The first."
+      "Look for did or a word like today."
      ],
-     "explain": "It asks politely about her childhood."
+     "explain": "Did points to the past. Today and now ask about the present."
     },
     {
      "type": "mcq",
@@ -3654,25 +3826,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Sipho starts with…",
-     "pics": [
+     "type": "sort",
+     "q": "Match each name to its first letter.",
+     "items": [
+      "Sipho",
+      "Thabo",
+      "Lindi"
+     ],
+     "bins": [
+      "L",
       "S",
-      "M",
       "T"
      ],
-     "options": [
-      "S",
-      "M",
-      "T"
+     "answer": [
+      1,
+      2,
+      0
      ],
-     "answer": 0,
      "hints": [
-      "Say Sipho.",
-      "Sss.",
-      "S."
+      "Look at the first letter of each name."
      ],
-     "explain": "Sipho starts with S."
+     "explain": "Sipho starts with S, Thabo with T and Lindi with L."
     },
     {
      "type": "mcq",

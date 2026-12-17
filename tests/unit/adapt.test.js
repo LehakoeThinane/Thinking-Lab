@@ -59,6 +59,14 @@ describe("adaptation in a lesson", () => {
     click(`[data-o="${wrongIndex()}"]`); click("#qCheck");
     expect(app.main()).toContain("Take your time. Read the question again, then choose.");
   });
+  it("keeps shortened lessons balanced across all levels", () => {
+    app.run('S.lessonLen = "short"');
+    expect(app.run(`UNITS.filter(u => {
+      const qs = pickQuestions(u);
+      return qs.length !== Math.min(3, u.questions.length) ||
+        qs.filter(q => q.type === "mcq" || (q.type === "num" && q.options)).length * 2 > qs.length;
+    }).map(u => u.id)`)).toEqual([]);
+  });
   it("offers the full lesson when it was shortened", () => {
     app.run(`S.history = [1, 2, 3].map(i => row("2026-11-0" + i, "notyet", 0, { s: 1 })); var BIG = UNITS.find(u => u.questions.length > 3); unitIntro(BIG)`);
     expect(app.main()).toContain("This lesson is shorter today: 3 questions");

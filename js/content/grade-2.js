@@ -23,11 +23,11 @@ const UNITS_G2 = [
     ],
     example: { q: "There are 14 children on one bus and 23 children on another bus. How many children altogether?", steps: ["Altogether means add.", "Tens: 10 + 20 = 30. Ones: 4 + 3 = 7.", "30 + 7 = 37 children."] },
     questions: [
-      { type: "mcq", q: "How many tens are in 63?", options: ["6", "3", "63"], answer: 0, hints: ["The first digit shows the tens.", "63 is 60 and 3.", "60 is 6 tens."], explain: "63 has 6 tens and 3 ones." },
+      { type: "sort", q: "Group the numbers by how many tens they have.", items: ["63", "36", "39", "61"], bins: ["3 tens", "6 tens"], answer: [1, 0, 0, 1], hints: ["Look at the digit on the left."], explain: "63 and 61 have six tens. 36 and 39 have three tens." },
       { type: "num", q: "What is 41 plus 26?", answer: "67", options: ["67", "15", "57", "66"], hints: ["Add the tens: 40 + 20.", "Add the ones: 1 + 6.", "60 + 7."], explain: "41 + 26 = 67." },
       { type: "num", q: "What is 79 take away 35?", answer: "44", options: ["44", "114", "34", "45"], hints: ["Tens: 70 − 30.", "Ones: 9 − 5.", "40 + 4."], explain: "79 − 35 = 44." },
       { type: "num", q: "A farmer has 58 sheep. He sells 20. How many are left?", answer: "38", options: ["38", "78", "28", "40"], hints: ["Selling means fewer.", "Take away 2 tens.", "58 − 20 = 38."], explain: "58 − 20 = 38 sheep." },
-      { type: "mcq", q: "Which number has 8 tens and 2 ones?", options: ["82", "28", "10"], answer: 0, hints: ["Tens come first.", "8 tens is 80.", "80 and 2 is 82."], explain: "8 tens and 2 ones is 82." },
+      { type: "sort", q: "Match each number to its tens and ones.", items: ["82", "28", "80"], bins: ["8 tens and 0 ones", "8 tens and 2 ones", "2 tens and 8 ones"], answer: [1, 2, 0], hints: ["Check the ones digit after you count the tens."], explain: "82 has eight tens and two ones. Swapping the digits gives 28. Eight tens alone make 80." },
       { type: "order", q: "Put the numbers in order, smallest first.", items: ["39", "54", "61", "95"], orderLabel: "smallest to biggest", hints: ["Compare the tens.", "3 tens is the least.", "9 tens is the most."], explain: "39, 54, 61, 95." }
     ],
     reflect: { q: "What helped you most?", options: ["Splitting into tens and ones", "Counting on", "Thinking about the story", "Not sure"] },
@@ -45,9 +45,9 @@ const UNITS_G2 = [
     ],
     example: { q: "A spider has 8 legs. How many legs do 2 spiders have?", steps: ["2 groups of 8.", "8 + 8.", "2 × 8 = 16 legs."] },
     questions: [
-      { type: "mcq", q: "How many socks are in 4 pairs? A pair is 2.", html: PICS("🧦🧦 🧦🧦 🧦🧦 🧦🧦", "Four pairs of socks"), options: ["8", "6", "4"], answer: 0, hints: ["4 groups of 2.", "Count in 2s: 2, 4, 6, …", "2, 4, 6, 8."], explain: "4 × 2 = 8 socks." },
-      { type: "mcq", q: "What is 5 times 3?", options: ["15", "8", "53"], answer: 0, hints: ["3 groups of 5.", "Count in 5s three times.", "5, 10, 15."], explain: "5 × 3 = 15." },
-      { type: "mcq", q: "Which is the same as 10 plus 10 plus 10?", options: ["3 × 10", "10 × 10", "3 + 10"], answer: 0, hints: ["How many tens are added?", "There are 3 tens.", "3 groups of 10."], explain: "10 + 10 + 10 = 3 × 10 = 30." },
+      { type: "order", q: "Count the socks as you add one pair at a time. Start with one pair.", items: ["2", "4", "6", "8"], orderLabel: "first to last", hints: ["Each pair adds two socks."], explain: "Four pairs make eight socks. You counted in twos." },
+      { type: "sort", q: "Match each group of fives to its total.", items: ["5 + 5 + 5", "2 groups of 5", "5 + 5", "3 groups of 5"], bins: ["10", "15"], answer: [1, 0, 0, 1], hints: ["Count the fives in each group."], explain: "Two fives make ten and three fives make fifteen." },
+      { type: "sort", q: "Match the groups of ten to their totals.", items: ["10 + 10", "3 groups of 10", "10 + 10 + 10", "2 groups of 10"], bins: ["30", "20"], answer: [1, 0, 0, 1], hints: ["Say ten for each group and count on."], explain: "Two tens make twenty. Three tens make thirty." },
       { type: "num", q: "Each hand has 5 fingers. How many fingers on 6 hands?", answer: "30", options: ["30", "11", "25", "35"], hints: ["6 groups of 5.", "Count in 5s six times.", "5, 10, 15, 20, 25, 30."], explain: "6 × 5 = 30 fingers." },
       { type: "num", q: "Share 20 sweets equally into groups of 5. How many groups?", answer: "4", options: ["4", "5", "15", "25"], hints: ["How many 5s make 20?", "Count in 5s until 20.", "5, 10, 15, 20 is four 5s."], explain: "20 shared into groups of 5 makes 4 groups." }
     ],
@@ -68,9 +68,9 @@ const UNITS_G2 = [
     questions: [
       { type: "mcq", q: "What fraction is shaded?", html: fracBar(2, 1), options: ["One half", "One quarter", "One third"], answer: 0, hints: ["Count the equal parts.", "There are 2 parts.", "1 out of 2 is one half."], explain: "1 of 2 equal parts is one half." },
       { type: "mcq", q: "What fraction is shaded?", html: fracBar(3, 1), options: ["One third", "One half", "One quarter"], answer: 0, hints: ["Count the parts.", "There are 3 parts.", "1 out of 3 is one third."], explain: "1 of 3 equal parts is one third." },
-      { type: "mcq", q: "Half of 10 sweets is how many?", options: ["5", "2", "10"], answer: 0, hints: ["Share 10 between 2.", "Each gets the same.", "5 and 5."], explain: "Half of 10 is 5." },
-      { type: "mcq", q: "Which is bigger, one half or one quarter of the same cake?", options: ["One half", "One quarter"], fixed: true, answer: 0, hints: ["More pieces means smaller pieces.", "A quarter is 1 of 4 pieces.", "A half is 1 of 2 bigger pieces."], explain: "One half is bigger than one quarter." },
-      { type: "mcq", q: "A quarter of 8 apples is how many?", options: ["2", "4", "8"], answer: 0, hints: ["Share 8 into 4 equal groups.", "Each group gets the same.", "8 shared by 4 is 2."], explain: "A quarter of 8 is 2." }
+      { type: "sort", q: "Match each amount to half of it.", items: ["10 sweets", "6 sweets", "8 sweets"], bins: ["4 sweets", "5 sweets", "3 sweets"], answer: [1, 2, 0], hints: ["Share each amount equally between two children."], explain: "Two lots of five make ten. Half of six is three and half of eight is four." },
+      { type: "order", q: "Order the pieces of the same cake. Start with the smallest piece.", items: ["One quarter", "One third", "One half"], orderLabel: "first to last", hints: ["More equal pieces means each piece is smaller."], explain: "One of four equal pieces is smaller than one of three. One of two is the biggest here." },
+      { type: "sort", q: "Match each amount to one quarter of it.", items: ["8 apples", "4 apples", "12 apples"], bins: ["3 apples", "1 apple", "2 apples"], answer: [2, 1, 0], hints: ["Make four equal groups. Count just one group."], explain: "A quarter of eight is two. A quarter of four is one. A quarter of twelve is three." }
     ],
     reflect: { q: "What helped you with fractions?", options: ["The coloured bars", "Thinking about food", "Sharing into groups", "Not sure"] },
     parent: "Your child learned halves, quarters and thirds, and found half and a quarter of a group.",
@@ -89,8 +89,8 @@ const UNITS_G2 = [
     questions: [
       { type: "mcq", q: "What time does this clock show?", html: clockFace(7, 0), options: ["7 o'clock", "12 o'clock", "Half past 7"], answer: 0, hints: ["Where is the long hand?", "It is on 12, so it is o'clock.", "The short hand is on 7."], explain: "It is 7 o'clock." },
       { type: "mcq", q: "What time does this clock show?", html: clockFace(2, 30), options: ["Half past 2", "2 o'clock", "6 o'clock"], answer: 0, hints: ["The long hand is on 6.", "That means half past.", "The short hand is just past 2."], explain: "It is half past 2." },
-      { type: "mcq", q: "How many minutes are in one hour?", options: ["60", "30", "100"], answer: 0, hints: ["The long hand goes all the way round.", "Count in 5s around the clock.", "60 minutes."], explain: "There are 60 minutes in one hour." },
-      { type: "mcq", q: "It is 1 o'clock. What time will it be in one hour?", options: ["2 o'clock", "12 o'clock", "Half past 1"], answer: 0, hints: ["One hour later.", "The short hand moves to the next number.", "2 o'clock."], explain: "One hour after 1 o'clock is 2 o'clock." },
+      { type: "sort", q: "Match each length of time to its minutes.", items: ["One hour", "Half an hour", "Two half hours"], bins: ["30 minutes", "60 minutes"], answer: [1, 0, 1], hints: ["Two half hours make one whole hour."], explain: "Half an hour is 30 minutes. Two halves make 60 minutes or one hour." },
+      { type: "order", q: "Put the afternoon times in order. Start at one o’clock.", items: ["One o’clock", "Half past one", "Two o’clock", "Half past two"], orderLabel: "first to last", hints: ["Half past is halfway to the next hour."], explain: "Half past one comes between one and two. Half past two comes next." },
       { type: "order", q: "Put the day in order.", items: ["Wake up at 6 o'clock", "School at 8 o'clock", "Supper at 6 in the evening"], orderLabel: "earliest to latest", hints: ["What happens first in the morning?", "Then school.", "Supper is in the evening."], explain: "Wake up, school, then supper." }
     ],
     reflect: { q: "What helped you read the clock?", options: ["Looking at the long hand first", "Counting in 5s", "Thinking about my day", "Not sure"] },
@@ -109,10 +109,10 @@ const UNITS_G2 = [
     ],
     example: { q: "Read the word: s, oa, p. What is it?", steps: ["s says s.", "oa says the long o sound.", "s, oa, p makes soap."] },
     questions: [
-      { type: "mcq", q: "Which word has the ee sound?", pics: ["🐝", "🐱", "🌙"], options: ["bee", "cat", "moon"], answer: 0, hints: ["Look for two e letters.", "B, e, e.", "Bee."], explain: "Bee has the ee sound." },
+      { type: "sort", q: "Sort the words by the sound in the middle.", items: ["feet", "moon", "food", "tree"], bins: ["oo as in moon", "ee as in see"], answer: [1, 0, 0, 1], hints: ["Say each word slowly. Listen for the long vowel."], explain: "Feet and tree have the ee sound. Moon and food have the oo sound." },
       { type: "mcq", q: "Which word has the oo sound like moon?", pics: ["🥄", "🚤", "🐟"], options: ["spoon", "boat", "fish"], answer: 0, hints: ["Look for two o letters.", "Sp, oo, n.", "Spoon."], explain: "Spoon has the oo sound." },
       { type: "mcq", q: "Which letters make the sound in rain?", options: ["ai", "ee", "oa"], answer: 0, hints: ["Say rain slowly.", "r, ai, n.", "ai."], explain: "Rain has the ai sound." },
-      { type: "mcq", q: "Which word starts with sh?", pics: ["👟", "🐍", "🪑"], options: ["shoe", "snake", "chair"], answer: 0, hints: ["Sh is a quiet sound.", "Shhh.", "Shoe."], explain: "Shoe starts with sh." },
+      { type: "order", q: "Build the word shop. Start with the two letters that make one sound.", items: ["sh", "o", "p"], orderLabel: "first to last", hints: ["Say shop slowly. Keep the first two letters together."], explain: "The letters s and h make the first sound in shop." },
       { type: "sort", q: "Sort by sound.", items: ["green", "coat", "sheep", "road"], bins: ["ee words", "oa words"], answer: [0, 1, 0, 1], hints: ["Look for ee or oa.", "Green and sheep have ee.", "Coat and road have oa."], explain: "Green and sheep have ee. Coat and road have oa." }
     ],
     reflect: { q: "What helped you read the words?", options: ["Finding the letter pairs", "Saying each sound", "Using the picture", "Not sure"] },
@@ -130,10 +130,10 @@ const UNITS_G2 = [
     ],
     example: { q: "Which mark ends this sentence? What is your name", steps: ["It starts with what.", "It is asking something.", "It needs a question mark."] },
     questions: [
-      { type: "mcq", q: "Which mark ends this sentence? How old are you", options: ["Question mark", "Full stop", "Exclamation mark"], answer: 0, hints: ["Is it asking or telling?", "It starts with how.", "Questions end with a question mark."], explain: "How old are you? It is a question." },
+      { type: "sort", q: "Match each sentence to its end mark.", items: ["How old are you", "I am eight", "We live here", "Where do you live"], bins: ["Full stop", "Question mark"], answer: [1, 0, 0, 1], hints: ["Which sentences ask someone to answer?"], explain: "How old are you? and Where do you live? ask questions. The other two tell us something." },
       { type: "mcq", q: "Which mark ends this sentence? I have a red bike", options: ["Full stop", "Question mark", "Exclamation mark"], answer: 0, hints: ["Is it asking or telling?", "It tells us something.", "Telling sentences end with a full stop."], explain: "I have a red bike. It is a telling sentence." },
       { type: "mcq", q: "Which mark ends this sentence? Help, the house is on fire", options: ["Exclamation mark", "Question mark", "Full stop"], answer: 0, hints: ["This is very urgent.", "It shows strong feeling.", "An exclamation mark."], explain: "Help, the house is on fire! It shows danger." },
-      { type: "mcq", q: "Where do the commas go? I like apples pears and grapes.", options: ["After apples", "After like", "After grapes"], answer: 0, hints: ["Commas separate things in a list.", "The list is apples, pears and grapes.", "A comma goes after apples."], explain: "I like apples, pears and grapes." },
+      { type: "order", q: "Build the list sentence. Put apples first and bananas last.", items: ["I like", "apples", ",", "pears", "and bananas."], orderLabel: "first to last", hints: ["A comma separates the first two foods."], explain: "I like apples, pears and bananas. The comma comes after apples." },
       { type: "sort", q: "Sort the sentences.", items: ["Can you swim", "The sky is blue", "Where do you live", "We eat at six"], bins: ["Needs ?", "Needs ."], answer: [0, 1, 0, 1], hints: ["Which ones ask something?", "Can and where are asking words.", "The others tell."], explain: "Can you swim? Where do you live? The sky is blue. We eat at six." }
     ],
     reflect: { q: "What helped you choose?", options: ["Looking for asking words", "Reading it in a voice", "Thinking about feelings", "Not sure"] },
@@ -151,8 +151,8 @@ const UNITS_G2 = [
     ],
     example: { q: "Change to the past: Today I jump.", steps: ["Past means it already happened.", "Add e d to jump.", "Yesterday I jumped."] },
     questions: [
-      { type: "mcq", q: "Yesterday we … to the park.", options: ["walked", "walk", "will walk"], answer: 0, hints: ["Yesterday is in the past.", "Add e d.", "Walked."], explain: "Yesterday we walked to the park." },
-      { type: "mcq", q: "Tomorrow I … my granny.", options: ["will visit", "visited", "visits"], answer: 0, hints: ["Tomorrow is the future.", "Use will.", "Will visit."], explain: "Tomorrow I will visit my granny." },
+      { type: "sort", q: "Sort the actions by when they happen.", items: ["I walked", "I am walking", "We are playing", "We played"], bins: ["Happening now", "Already happened"], answer: [1, 0, 0, 1], hints: ["Look for am or are before an action ending in ing."], explain: "Walked and played tell about the past. Am walking and are playing mean now." },
+      { type: "order", q: "Build a sentence about tomorrow. Start with the time word.", items: ["Tomorrow", "I", "will visit", "my granny."], orderLabel: "first to last", hints: ["Put the person who is going to visit before the action."], explain: "Tomorrow I will visit my granny. Will visit tells us it is still to come." },
       { type: "mcq", q: "Which sentence is happening now?", options: ["She is reading.", "She read.", "She will read."], answer: 0, hints: ["Now means present.", "Is reading is happening now.", "She is reading."], explain: "She is reading. It is happening now." },
       { type: "mcq", q: "Which word shows the future?", options: ["will", "yesterday", "jumped"], answer: 0, hints: ["Future means later.", "Will tells us it has not happened yet.", "Will."], explain: "Will shows the future." },
       { type: "sort", q: "Sort into past and future.", items: ["I cooked", "I will cook", "We danced", "We will dance"], bins: ["Past", "Future"], answer: [0, 1, 0, 1], hints: ["Look for e d or will.", "Cooked and danced already happened.", "Will cook and will dance are later."], explain: "Cooked and danced are past. Will cook and will dance are future." }
@@ -173,9 +173,9 @@ const UNITS_G2 = [
     ],
     example: { q: "Which word rhymes with high?", steps: ["Say high.", "Look at the end of the next line.", "Sky rhymes with high."] },
     questions: [
-      { type: "mcq", q: "In which season do leaves turn brown and fall?", options: ["Autumn", "Spring", "Summer"], answer: 0, hints: ["Look at verse two.", "Leaves turn brown.", "Autumn."], explain: "In autumn, leaves turn brown and fall." },
+      { type: "sort", q: "Match the clues in the poem to summer or autumn.", items: ["Brown leaves", "Swimming", "Hot sun", "Cool wind"], bins: ["Summer", "Autumn"], answer: [1, 0, 0, 1], hints: ["Read the first two verses again."], explain: "The summer verse has swimming and hot sun. The autumn verse has brown leaves and cool wind." },
       { type: "mcq", q: "What do we wear in winter?", options: ["Warm jerseys", "Swimming costumes", "Sunglasses"], answer: 0, hints: ["Winter is cold.", "Look at verse three.", "Warm jerseys."], explain: "In winter we wear warm jerseys." },
-      { type: "mcq", q: "Which word rhymes with grow?", options: ["low", "sing", "flowers"], answer: 0, hints: ["Look at the spring verse.", "Grow ends with ow.", "Low."], explain: "Grow and low rhyme." },
+      { type: "sort", q: "Match the rhyming words from the poem.", items: ["grow", "fall", "high", "cold"], bins: ["sky", "low", "old", "wall"], answer: [1, 3, 0, 2], hints: ["Listen to the end of each line."], explain: "Grow rhymes with low, fall with wall, high with sky and cold with old." },
       { type: "mcq", q: "How many verses does the poem have?", options: ["4", "2", "8"], answer: 0, hints: ["One verse for each season.", "How many seasons are there?", "4."], explain: "The poem has 4 verses, one per season." },
       { type: "order", q: "Put the seasons in the order of the poem.", items: ["Summer", "Autumn", "Winter", "Spring"], orderLabel: "first verse to last verse", hints: ["The poem starts with the hot season.", "Then leaves fall.", "Spring is last."], explain: "Summer, autumn, winter, spring." }
     ],
@@ -195,10 +195,10 @@ const UNITS_G2 = [
     ],
     example: { q: "Every day, a boy takes Zola's lunch and laughs at her. What should Zola do?", steps: ["This keeps happening and it is on purpose.", "It is bullying.", "Zola should tell a grown-up she trusts."] },
     questions: [
-      { type: "mcq", q: "Which is what a good friend does?", options: ["Shares with you", "Laughs at you", "Leaves you out"], answer: 0, hints: ["How does a good friend make you feel?", "Kind things.", "Shares with you."], explain: "A good friend shares and is kind." },
+      { type: "sort", q: "Sort the words people say. Which include someone and which leave someone out?", items: ["Join our game", "Go away", "You cannot play with us", "There is space for you"], bins: ["Includes", "Leaves out"], answer: [0, 1, 1, 0], hints: ["Imagine hearing the words when you want to join a game."], explain: "An invitation lets someone know there is room for them." },
       { type: "mcq", q: "Someone is pushing a child at break every day. What is this?", options: ["Bullying", "A game", "Helping"], answer: 0, hints: ["It happens again and again.", "It hurts someone.", "Bullying."], explain: "Hurting someone again and again on purpose is bullying." },
       { type: "mcq", q: "Who can you tell about bullying?", options: ["A trusted grown-up", "Nobody", "Only the bully"], answer: 0, hints: ["Grown-ups can help stop it.", "Who keeps you safe?", "A trusted grown-up."], explain: "Tell a teacher, parent or another grown-up you trust." },
-      { type: "mcq", q: "You see a new child sitting alone. What could you do?", options: ["Invite them to play", "Ignore them", "Laugh at them"], answer: 0, hints: ["How would you feel alone?", "Be kind.", "Invite them to play."], explain: "Inviting them to play is kind." },
+      { type: "order", q: "Put the conversation in order. A new child is sitting alone.", items: ["Would you like to join us?", "Yes please. What are you playing?", "We are playing a guessing game."], orderLabel: "first to last", hints: ["Look for the invitation first. Then find the reply."], explain: "The invitation comes first. The new child asks about the game and a friend explains it." },
       { type: "sort", q: "Sort into kind and unkind.", items: ["Helping someone up", "Calling names", "Sharing a snack", "Taking someone's things"], bins: ["Kind", "Unkind"], answer: [0, 1, 0, 1], hints: ["How would the other person feel?", "Helping and sharing feel good.", "Calling names and taking things hurt."], explain: "Helping and sharing are kind." }
     ],
     reflect: { q: "How do you show you are a good friend?", options: ["I share", "I listen", "I help", "I include others"] },
@@ -216,7 +216,7 @@ const UNITS_G2 = [
     ],
     example: { q: "It is cold and the days are short. Which season is it?", steps: ["Cold weather.", "Short days and long nights.", "It is winter."] },
     questions: [
-      { type: "mcq", q: "In which month is it summer in South Africa?", options: ["December", "July", "June"], answer: 0, hints: ["Summer is hot.", "Think of Christmas holidays.", "December."], explain: "December is summer in South Africa." },
+      { type: "sort", q: "Sort the months into summer and winter in South Africa.", items: ["January", "June", "July", "December"], bins: ["Winter", "Summer"], answer: [1, 0, 0, 1], hints: ["Think about the weather around the end of the school year."], explain: "December and January are in summer. June and July are in winter." },
       { type: "mcq", q: "When do many trees lose their leaves?", options: ["Autumn", "Spring", "Summer"], answer: 0, hints: ["Leaves turn brown first.", "It is the season before winter.", "Autumn."], explain: "Many trees lose their leaves in autumn." },
       { type: "mcq", q: "When do flowers start to bloom?", pics: ["🌸", "❄️"], options: ["Spring", "Winter"], fixed: true, answer: 0, hints: ["After the cold.", "New life starts.", "Spring."], explain: "Flowers bloom in spring." },
       { type: "order", q: "Put the seasons in order, starting with summer.", items: ["Summer", "Autumn", "Winter", "Spring"], orderLabel: "first to last", hints: ["After summer it gets cooler.", "Then cold.", "Then flowers."], explain: "Summer, autumn, winter, spring." },
@@ -237,9 +237,9 @@ const UNITS_G2 = [
     ],
     example: { q: "A hermit crab lives in an empty shell and moves to a bigger one when it grows. Does it build, find or carry its home?", steps: ["It does not make the shell.", "It finds an empty shell, and takes it with it.", "It finds and carries its home."] },
     questions: [
-      { type: "mcq", q: "What home does a bird build?", pics: ["🪺", "🐚", "🕳️"], options: ["A nest", "A shell", "A burrow"], answer: 0, hints: ["Made of twigs and grass.", "Eggs are laid in it.", "A nest."], explain: "Birds build nests." },
+      { type: "sort", q: "Match each animal to its home.", items: ["Weaver bird", "Bee", "Bat"], bins: ["Hive", "Cave", "Nest"], answer: [2, 0, 1], hints: ["One animal weaves grass. Another makes honey."], explain: "A weaver bird builds a nest. Bees live in a hive and a bat can shelter in a cave." },
       { type: "mcq", q: "Which animal carries its home?", pics: ["🐢", "🐝", "🦇"], options: ["Tortoise", "Bee", "Bat"], answer: 0, hints: ["Its home is on its back.", "It has a hard shell.", "Tortoise."], explain: "A tortoise carries its shell." },
-      { type: "mcq", q: "Where does a meerkat live?", options: ["In a burrow under the ground", "In a nest", "In the sea"], answer: 0, hints: ["Meerkats dig.", "Their home is under the ground.", "A burrow."], explain: "Meerkats live in burrows." },
+      { type: "sort", q: "Sort the homes by where they are found.", items: ["Meerkat burrow", "Nest in a tree", "Burrow in soil", "Hive on a branch"], bins: ["Above ground", "Underground"], answer: [1, 0, 0, 1], hints: ["Which homes are dug into soil?"], explain: "Meerkats live in burrows below ground. A branch holds the hive or nest above ground." },
       { type: "sort", q: "Sort the animals.", items: ["Weaver bird", "Snail", "Bee", "Tortoise"], bins: ["Builds a home", "Carries a home"], answer: [0, 1, 0, 1], hints: ["Which ones make their homes?", "Weaver birds and bees build.", "Snails and tortoises carry shells."], explain: "Weaver birds and bees build. Snails and tortoises carry." },
       { type: "mcq", q: "Which animal lives in the sea?", pics: ["🐙", "🐒", "🐄"], options: ["Octopus", "Monkey", "Cow"], answer: 0, hints: ["It has eight arms.", "It swims.", "Octopus."], explain: "An octopus lives in the sea." }
     ],
@@ -260,7 +260,7 @@ const UNITS_G2 = [
     questions: [
       { type: "mcq", q: "What should you do first before crossing?", options: ["Stop at the side of the road", "Run across", "Close your eyes"], answer: 0, hints: ["Do not rush.", "First you stop.", "Stop at the side of the road."], explain: "Always stop at the side of the road first." },
       { type: "mcq", q: "The traffic light shows the red man. What do you do?", options: ["Wait", "Cross quickly", "Dance"], answer: 0, hints: ["Red means stop.", "Do not cross.", "Wait."], explain: "Red man means wait." },
-      { type: "mcq", q: "What must you wear in a car?", options: ["A seatbelt", "A hat", "Gloves"], answer: 0, hints: ["It keeps you in your seat.", "Click it closed.", "A seatbelt."], explain: "Always wear a seatbelt." },
+      { type: "order", q: "Put the parts of a car journey in order.", items: ["Sit in your seat", "Fasten your seat belt", "The car sets off", "Arrive at the destination"], orderLabel: "first to last", hints: ["Think about what happens before the car starts moving."], explain: "The seat belt is fastened before the trip begins." },
       { type: "order", q: "Put the steps in order.", items: ["Stop at the side", "Look right, left and right again", "Cross when it is clear"], orderLabel: "first to last", hints: ["What do you do first?", "Then you look.", "Then you cross."], explain: "Stop, look, then cross." },
       { type: "sort", q: "Sort into safe and not safe.", items: ["Crossing at the green man", "Playing ball in the road", "Wearing a seatbelt", "Crossing between parked cars"], bins: ["Safe", "Not safe"], answer: [0, 1, 0, 1], hints: ["Which could get you hurt?", "Playing in the road and crossing between cars are dangerous.", "The green man and seatbelts are safe."], explain: "Crossing at the green man and wearing a seatbelt are safe." }
     ],

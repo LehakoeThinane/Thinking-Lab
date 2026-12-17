@@ -39,38 +39,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is the smallest?",
-     "options": [
+     "type": "order",
+     "q": "Place the numbers from smallest to largest.",
+     "items": [
       "−7",
       "−1",
       "0",
       "3"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Picture the number line.",
-      "Negative numbers are left of zero.",
-      "−7 is furthest left."
+      "Start furthest left on a number line."
      ],
-     "explain": "−7 is the smallest."
+     "explain": "−7 is left of −1. Both are below zero."
     },
     {
-     "type": "num",
-     "q": "What is −6 + 10?",
-     "answer": "4",
-     "options": [
-      "4",
-      "−16",
-      "16",
-      "−4"
+     "type": "sort",
+     "q": "Match each move to its landing point.",
+     "items": [
+      "−6 + 10",
+      "−6 + 6",
+      "−6 + 2"
+     ],
+     "bins": [
+      "0",
+      "−4",
+      "4"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Start at −6.",
-      "Move 10 to the right.",
-      "You pass 0 after 6 steps, then 4 more."
+      "Start at −6 and move right."
      ],
-     "explain": "−6 + 10 = 4."
+     "explain": "Six steps reach zero. Four more reach 4."
     },
     {
      "type": "num",
@@ -192,55 +196,65 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "What is 6 squared?",
-     "answer": "36",
-     "options": [
+     "type": "sort",
+     "q": "Match each square to its value.",
+     "items": [
+      "6²",
+      "4²",
+      "5²"
+     ],
+     "bins": [
+      "25",
       "36",
-      "12",
-      "66",
-      "18"
+      "16"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Squared means times itself.",
-      "6 × 6.",
-      "36."
+      "Multiply each number by itself."
      ],
-     "explain": "6² = 6 × 6 = 36."
+     "explain": "6 × 6 is 36; 4 × 4 is 16 and 5 × 5 is 25."
     },
     {
-     "type": "num",
-     "q": "What is 4 cubed?",
-     "answer": "64",
-     "options": [
-      "64",
-      "12",
-      "16",
-      "43"
+     "type": "order",
+     "q": "Order the cubes from smallest to largest.",
+     "items": [
+      "2³",
+      "3³",
+      "4³",
+      "5³"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Cubed means three times.",
-      "4 × 4 × 4.",
-      "16 × 4."
+      "Use three equal factors."
      ],
-     "explain": "4³ = 64."
+     "explain": "The values are 8, 27, 64 and 125."
     },
     {
-     "type": "num",
-     "q": "What is the square root of 81?",
-     "answer": "9",
-     "options": [
+     "type": "sort",
+     "q": "Match each root to its value.",
+     "items": [
+      "√81",
+      "√49",
+      "√64"
+     ],
+     "bins": [
+      "7",
       "9",
-      "40,5",
-      "8",
-      "18"
+      "8"
+     ],
+     "answer": [
+      1,
+      0,
+      2
      ],
      "hints": [
-      "Which number times itself is 81?",
-      "Try 9 × 9.",
-      "9."
+      "Which number squared gives the number inside?"
      ],
-     "explain": "√81 = 9."
+     "explain": "9² is 81, 7² is 49 and 8² is 64."
     },
     {
      "type": "mcq",
@@ -327,55 +341,55 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Solve: x + 9 = 15",
-     "answer": "6",
-     "options": [
-      "6",
-      "24",
-      "15",
-      "9"
+     "type": "order",
+     "q": "Put the steps for finding x in order.",
+     "items": [
+      "x + 9 = 15",
+      "x = 15 − 9",
+      "x = 6"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Undo adding 9.",
-      "15 − 9.",
-      "6."
+      "Undo addition by subtracting 9."
      ],
-     "explain": "x = 15 − 9 = 6."
+     "explain": "Subtract 9 from both sides to leave x on its own."
     },
     {
-     "type": "num",
-     "q": "Solve: 4y = 32",
-     "answer": "8",
-     "options": [
-      "8",
-      "28",
-      "128",
-      "36"
+     "type": "sort",
+     "q": "Match each equation to the value of y.",
+     "items": [
+      "4y = 32",
+      "4y = 20",
+      "4y = 12"
      ],
-     "hints": [
-      "Undo times 4.",
-      "32 ÷ 4.",
-      "8."
-     ],
-     "explain": "y = 32 ÷ 4 = 8."
-    },
-    {
-     "type": "num",
-     "q": "Solve: m − 7 = 12",
-     "answer": "19",
-     "options": [
-      "19",
+     "bins": [
       "5",
-      "84",
-      "12"
+      "3",
+      "8"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Undo subtracting 7.",
-      "Add 7.",
-      "12 + 7."
+      "Divide both sides by four."
      ],
-     "explain": "m = 12 + 7 = 19."
+     "explain": "32 ÷ 4 is 8, 20 ÷ 4 is 5 and 12 ÷ 4 is 3."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps for finding m in order.",
+     "items": [
+      "m − 7 = 12",
+      "m = 12 + 7",
+      "m = 19"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Undo subtraction by adding 7."
+     ],
+     "explain": "Adding 7 to both sides gives m = 19."
     },
     {
      "type": "mcq",
@@ -464,21 +478,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Where is the story set?",
-     "options": [
-      "On the way to a bus rank",
-      "At a soccer match",
-      "In a classroom",
-      "On a farm"
+     "type": "sort",
+     "q": "Match the story details to their roles.",
+     "items": [
+      "Kaya",
+      "The way to the bus rank",
+      "Help or catch the bus"
      ],
-     "answer": 0,
+     "bins": [
+      "Setting",
+      "Dilemma",
+      "Character"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Where is Kaya running to?",
-      "She needs to catch a bus.",
-      "The bus rank."
+      "A setting tells you where the action happens."
      ],
-     "explain": "Kaya is rushing through town to the bus rank."
+     "explain": "Kaya faces a difficult choice on her way to the bus rank."
     },
     {
      "type": "mcq",
@@ -498,21 +518,26 @@
      "explain": "She must choose between helping and catching the bus."
     },
     {
-     "type": "mcq",
-     "q": "Her school bag bounced against her back like a drum. What is this?",
-     "options": [
-      "A simile",
-      "A metaphor",
-      "Personification",
-      "Hyperbole"
+     "type": "sort",
+     "q": "Match the comparisons to the words that signal them.",
+     "items": [
+      "Like a drum",
+      "As quick as a flash",
+      "Like a bell"
      ],
-     "answer": 0,
+     "bins": [
+      "Uses as",
+      "Uses like"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Look for like or as.",
-      "It uses like.",
-      "A simile."
+      "Look for the word that starts each comparison."
      ],
-     "explain": "It compares using like, so it is a simile."
+     "explain": "These similes use like or as to connect two things."
     },
     {
      "type": "mcq",
@@ -600,38 +625,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Her smile was as bright as the sun. What is this?",
-     "options": [
-      "Simile",
+     "type": "sort",
+     "q": "Sort the comparisons.",
+     "items": [
+      "As bright as the sun",
+      "Time is a thief",
+      "She ran like the wind"
+     ],
+     "bins": [
       "Metaphor",
-      "Alliteration",
-      "Hyperbole"
+      "Simile"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Look for like or as.",
-      "As bright as.",
-      "Simile."
+      "Look for like or as."
      ],
-     "explain": "It compares using as, so it is a simile."
+     "explain": "A simile uses like or as. A metaphor says one thing is another."
     },
     {
-     "type": "mcq",
-     "q": "The old car groaned up the hill. What is this?",
-     "options": [
-      "Personification",
-      "Simile",
-      "Hyperbole",
-      "Alliteration"
+     "type": "sort",
+     "q": "Sort the descriptions of objects.",
+     "items": [
+      "The old car groaned",
+      "The door is blue",
+      "The wind whispered",
+      "The gate is shut"
      ],
-     "answer": 0,
+     "bins": [
+      "Literal",
+      "Personification"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Can a car groan?",
-      "Groaning is a human action.",
-      "Personification."
+      "Which objects seem to act like people?"
      ],
-     "explain": "A car is given a human action: personification."
+     "explain": "Groaning and whispering give human qualities to the car and wind."
     },
     {
      "type": "mcq",
@@ -651,21 +688,27 @@
      "explain": "It says time is a thief, so it is a metaphor."
     },
     {
-     "type": "mcq",
-     "q": "Big brown bears bounce. What is this?",
-     "options": [
-      "Alliteration",
-      "Hyperbole",
-      "Metaphor",
-      "Simile"
+     "type": "sort",
+     "q": "Match the phrases to the sound they repeat at the start of words.",
+     "items": [
+      "Big brown bears",
+      "Soft summer sand",
+      "Tall tin towers"
      ],
-     "answer": 0,
+     "bins": [
+      "t sound",
+      "b sound",
+      "s sound"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Listen to the first sounds.",
-      "B, b, b, b.",
-      "Alliteration."
+      "Say the first sound of each word."
      ],
-     "explain": "The repeated b sound is alliteration."
+     "explain": "Alliteration repeats an opening sound."
     },
     {
      "type": "mcq",
@@ -736,55 +779,64 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is reported speech?",
-     "options": [
-      "Ama said that she was hungry.",
-      "Ama said, \"I am hungry.\"",
-      "\"I am hungry,\" said Ama.",
-      "Ama: I am hungry."
+     "type": "sort",
+     "q": "Sort the speech examples.",
+     "items": [
+      "Ama said she was hungry.",
+      "“I am hungry,” said Ama.",
+      "“I agree,” said Neo."
      ],
-     "answer": 0,
+     "bins": [
+      "Direct",
+      "Reported"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Reported speech has no speech marks.",
-      "It often uses that.",
-      "The first one."
+      "Quotation marks show the actual words."
      ],
-     "explain": "Ama said that she was hungry. is reported speech."
+     "explain": "Reported speech tells us what someone said in other words."
     },
     {
-     "type": "mcq",
-     "q": "Neo said, \"I am playing soccer.\" Report it.",
-     "options": [
-      "Neo said that he was playing soccer.",
-      "Neo said that I am playing soccer.",
-      "Neo said he is play soccer.",
-      "Neo said that he will play soccer."
+     "type": "order",
+     "q": "Build the reported sentence for Neo said, “I am playing soccer.”",
+     "items": [
+      "Neo said",
+      "that he",
+      "was playing",
+      "soccer."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "I becomes he.",
-      "Am playing moves back to was playing.",
-      "Neo said that he was playing soccer."
+      "Begin with the speaker."
      ],
-     "explain": "I → he, am → was."
+     "explain": "Neo said that he was playing soccer."
     },
     {
-     "type": "mcq",
-     "q": "In reported speech, will usually becomes …",
-     "options": [
+     "type": "sort",
+     "q": "Match each verb to its usual past form in a report.",
+     "items": [
+      "will",
+      "am",
+      "can"
+     ],
+     "bins": [
+      "could",
       "would",
-      "was",
-      "shall",
-      "will"
+      "was"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The tense moves back.",
-      "Will → …",
-      "Would."
+      "Imagine telling the story later."
      ],
-     "explain": "Will becomes would."
+     "explain": "Will can become would, am can become was and can can become could."
     },
     {
      "type": "mcq",
@@ -872,38 +924,51 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which animal is an invertebrate?",
-     "options": [
+     "type": "sort",
+     "q": "Sort animals by whether they have a backbone.",
+     "items": [
       "Spider",
       "Frog",
-      "Eagle",
-      "Shark"
+      "Snail",
+      "Dog"
      ],
-     "answer": 0,
+     "bins": [
+      "Vertebrate",
+      "Invertebrate"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Which has no backbone?",
-      "Frogs, eagles and sharks have backbones.",
-      "Spider."
+      "Feel the bones down the middle of your back."
      ],
-     "explain": "A spider has no backbone."
+     "explain": "Frogs and dogs have backbones. Spiders and snails do not."
     },
     {
-     "type": "mcq",
-     "q": "Which group has hair or fur and feeds its young on milk?",
-     "options": [
-      "Mammals",
-      "Birds",
-      "Reptiles",
-      "Amphibians"
+     "type": "sort",
+     "q": "Match each animal to its group.",
+     "items": [
+      "Cat",
+      "Eagle",
+      "Frog"
      ],
-     "answer": 0,
+     "bins": [
+      "Bird",
+      "Amphibian",
+      "Mammal"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Think of a dog or a human.",
-      "Milk comes from the mother.",
-      "Mammals."
+      "Look for fur, feathers or a tadpole stage."
      ],
-     "explain": "Mammals have hair and feed young on milk."
+     "explain": "Cats are mammals, eagles are birds and frogs are amphibians."
     },
     {
      "type": "mcq",
@@ -1017,38 +1082,41 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which method separates sand from water?",
-     "options": [
-      "Filtration",
-      "Evaporation",
-      "Chromatography",
-      "Magnetism"
+     "type": "order",
+     "q": "Put the steps for filtering sandy water in order.",
+     "items": [
+      "Fit filter paper in a funnel",
+      "Pour in the sandy water",
+      "Collect the water that drips through"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Sand does not dissolve.",
-      "It can be trapped.",
-      "Filtration."
+      "Set up the filter before pouring."
      ],
-     "explain": "Filtration traps the sand."
+     "explain": "The paper holds back grains of sand while water passes through."
     },
     {
-     "type": "mcq",
-     "q": "How do you get salt back from salt water?",
-     "options": [
+     "type": "sort",
+     "q": "Match the mixture to a way of getting the named part.",
+     "items": [
+      "Salt from salt water",
+      "Sand from water",
+      "Iron filings from sand"
+     ],
+     "bins": [
+      "Magnet",
       "Evaporation",
-      "Filtration",
-      "Sieving",
-      "Hand sorting"
+      "Filtration"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Salt is dissolved.",
-      "A filter will not trap it.",
-      "Heat to remove the water."
+      "Which solid has dissolved?"
      ],
-     "explain": "Evaporate the water and the salt is left."
+     "explain": "Water evaporates to leave salt. A filter catches sand and a magnet attracts iron."
     },
     {
      "type": "mcq",
@@ -1153,36 +1221,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How does heat travel through a metal rod?",
-     "options": [
+     "type": "sort",
+     "q": "Match each example to the main way heat travels.",
+     "items": [
+      "Along a metal rod",
+      "In rising warm air",
+      "Across space from the sun"
+     ],
+     "bins": [
+      "Radiation",
       "Conduction",
-      "Convection",
-      "Radiation"
+      "Convection"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It is a solid.",
-      "Heat passes particle to particle.",
-      "Conduction."
+      "Look for touching particles, moving air or waves."
      ],
-     "explain": "Heat moves through solids by conduction."
+     "explain": "Conduction moves heat along the rod. Convection carries it with air. Radiation crosses space."
     },
     {
-     "type": "mcq",
-     "q": "How does a heater warm a whole room?",
-     "options": [
-      "Convection",
-      "Conduction",
-      "Only radiation"
+     "type": "order",
+     "q": "Order one convection cycle starting at the heater.",
+     "items": [
+      "Air near the heater warms",
+      "The warmer air rises",
+      "Far from the heater the air cools",
+      "The cooler air sinks"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Warm air rises and moves.",
-      "It makes a current.",
-      "Convection."
+      "Warmer air is less dense."
      ],
-     "explain": "Warm air rises and circulates by convection."
+     "explain": "Rising warm air and sinking cool air form a moving current."
     },
     {
      "type": "mcq",
@@ -1201,21 +1275,28 @@
      "explain": "Radiation can travel through empty space."
     },
     {
-     "type": "mcq",
-     "q": "Which is the best insulator?",
-     "options": [
+     "type": "sort",
+     "q": "Sort the materials by how well they conduct heat.",
+     "items": [
       "Wool",
       "Copper",
       "Aluminium",
-      "Iron"
+      "Cork"
      ],
-     "answer": 0,
+     "bins": [
+      "Good conductor",
+      "Insulator"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Insulators slow heat down.",
-      "Metals conduct.",
-      "Wool."
+      "Compare metals with materials that trap air."
      ],
-     "explain": "Wool traps air and is a good insulator."
+     "explain": "Copper and aluminium conduct heat well. Wool and cork slow its transfer."
     },
     {
      "type": "mcq",
@@ -1286,38 +1367,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is positive peer pressure?",
-     "options": [
-      "Friends encourage you to join the choir",
-      "Friends dare you to steal",
-      "Friends tell you to skip school",
-      "Friends tease someone"
+     "type": "sort",
+     "q": "Sort these things friends might say.",
+     "items": [
+      "Join us if you like.",
+      "Do it or we will laugh.",
+      "It is fine to say no.",
+      "You must copy us."
      ],
-     "answer": 0,
+     "bins": [
+      "Pressure",
+      "Support"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Positive pressure helps you grow.",
-      "Which one is good for you?",
-      "Joining the choir."
+      "Can the other person choose freely?"
      ],
-     "explain": "Being encouraged to join the choir is positive."
+     "explain": "Support respects your choice. Threats and demands put pressure on you."
     },
     {
-     "type": "mcq",
-     "q": "Which is an assertive response?",
-     "options": [
-      "\"No thanks, I'm not into that.\"",
-      "Shouting at them",
-      "Doing it so they like you",
-      "Saying nothing and going along"
+     "type": "order",
+     "q": "Build a clear and polite refusal.",
+     "items": [
+      "No thanks.",
+      "I would rather",
+      "stay here."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Assertive is clear and respectful.",
-      "Not aggressive, not passive.",
-      "The first one."
+      "Start with the refusal."
      ],
-     "explain": "A clear, calm no is assertive."
+     "explain": "No thanks sets a limit. The rest explains your choice."
     },
     {
      "type": "mcq",
@@ -1448,38 +1533,51 @@
      "explain": "The Bill of Rights is Chapter 2."
     },
     {
-     "type": "mcq",
-     "q": "Which responsibility goes with the right to education?",
-     "options": [
-      "Attend school and respect others' learning",
-      "Stay home when you want",
-      "Disrupt class",
-      "Copy homework"
+     "type": "sort",
+     "q": "Match an action to the right it respects.",
+     "items": [
+      "Let others study",
+      "Ask before sharing a photo",
+      "Give everyone a fair turn"
      ],
-     "answer": 0,
+     "bins": [
+      "Privacy",
+      "Equality",
+      "Education"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "What helps everyone learn?",
-      "Being there and being respectful.",
-      "The first one."
+      "Think about what each action protects."
      ],
-     "explain": "Attending and respecting others' learning goes with the right to education."
+     "explain": "Study time supports learning. Permission protects privacy. Fair turns support equality."
     },
     {
-     "type": "mcq",
-     "q": "Which right protects people from unfair discrimination?",
-     "options": [
-      "Equality",
-      "Freedom of movement",
-      "Property",
-      "Language"
+     "type": "sort",
+     "q": "Sort examples by how learners are treated.",
+     "items": [
+      "Everyone may take a turn",
+      "Only boys may speak",
+      "Girls may not join",
+      "All may apply"
      ],
-     "answer": 0,
+     "bins": [
+      "Unfair exclusion",
+      "Equal opportunity"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Everyone treated fairly.",
-      "No one is less than another.",
-      "Equality."
+      "Look at who is allowed to take part."
      ],
-     "explain": "The right to equality protects against unfair discrimination."
+     "explain": "An equal opportunity gives everyone a chance."
     },
     {
      "type": "mcq",
@@ -1576,21 +1674,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which method helps memory most?",
-     "options": [
-      "Testing yourself",
-      "Re-reading many times",
-      "Highlighting everything",
-      "Studying with the TV on"
+     "type": "order",
+     "q": "Order the steps for testing yourself with a card.",
+     "items": [
+      "Read the question",
+      "Try to recall the answer",
+      "Turn the card over",
+      "Compare with your answer"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Which one makes your brain work hardest?",
-      "Trying to recall.",
-      "Testing yourself."
+      "Try to remember before looking."
      ],
-     "explain": "Active recall by testing yourself works best."
+     "explain": "Checking after you recall shows what you still need to practise."
     },
     {
      "type": "mcq",
@@ -1610,21 +1706,18 @@
      "explain": "Spaced practice over several days works better than cramming."
     },
     {
-     "type": "mcq",
-     "q": "What is a mind map?",
-     "options": [
-      "A diagram linking ideas to a main topic",
-      "A map of your town",
-      "A list of dates",
-      "A timetable"
+     "type": "order",
+     "q": "Build a mind map from the centre outwards.",
+     "items": [
+      "Write the central topic",
+      "Draw branches for main ideas",
+      "Add details to each branch"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It is visual.",
-      "The main idea is in the middle.",
-      "Ideas branch out."
+      "Begin with the broadest idea."
      ],
-     "explain": "A mind map links ideas around a central topic."
+     "explain": "Branches link details to ideas and ideas to the central topic."
     },
     {
      "type": "mcq",
@@ -1713,55 +1806,65 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Work out −6 + 10.",
-     "answer": "4",
-     "options": [
-      "4",
-      "−16",
-      "16",
-      "−4"
+     "type": "sort",
+     "q": "Match each sum to its value.",
+     "items": [
+      "−6 + 10",
+      "−6 + 3",
+      "−6 + 5"
+     ],
+     "bins": [
+      "−3",
+      "−1",
+      "4"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Start at −6.",
-      "Move 10 to the right.",
-      "4."
+      "Move right from −6."
      ],
-     "explain": "−6 + 10 = 4."
+     "explain": "Adding 10 passes zero. Adding 3 or 5 leaves a negative value."
     },
     {
-     "type": "num",
-     "q": "Work out 5 − (−2).",
-     "answer": "7",
-     "options": [
-      "7",
-      "3",
-      "−7",
-      "−3"
-     ],
-     "hints": [
-      "Subtracting a negative is adding.",
-      "5 + 2.",
-      "7."
-     ],
-     "explain": "5 − (−2) = 5 + 2 = 7."
-    },
-    {
-     "type": "num",
-     "q": "Work out −3 × −4.",
-     "answer": "12",
-     "options": [
-      "12",
-      "−12",
-      "−7",
+     "type": "order",
+     "q": "Put the calculation in order.",
+     "items": [
+      "5 − (−2)",
+      "5 + 2",
       "7"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Same signs give positive.",
-      "3 × 4 = 12.",
-      "Positive 12."
+      "Subtracting a negative means adding."
      ],
-     "explain": "Two negatives multiply to a positive: 12."
+     "explain": "Moving two steps right from 5 gives 7."
+    },
+    {
+     "type": "sort",
+     "q": "Sort products by their sign.",
+     "items": [
+      "−3 × −4",
+      "3 × −4",
+      "−3 × 4",
+      "3 × 4"
+     ],
+     "bins": [
+      "Negative",
+      "Positive"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Compare the signs of the factors."
+     ],
+     "explain": "Equal signs give a positive product. Different signs give a negative product."
     },
     {
      "type": "num",
@@ -1850,38 +1953,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which expression means 'five less than y'?",
-     "options": [
-      "y − 5",
-      "5 − y",
+     "type": "sort",
+     "q": "Match the words to the expression.",
+     "items": [
+      "Five less than y",
+      "Five times y",
+      "Five more than y"
+     ],
+     "bins": [
       "5y",
-      "y + 5"
+      "y + 5",
+      "y − 5"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Start with y.",
-      "Take 5 away.",
-      "y − 5."
+      "Less than means subtract here."
      ],
-     "explain": "Five less than y is y − 5."
+     "explain": "Start with y, then subtract, multiply or add as directed."
     },
     {
-     "type": "mcq",
-     "q": "Simplify 4a + 3a.",
-     "options": [
+     "type": "sort",
+     "q": "Match like terms to their sum.",
+     "items": [
+      "4a + 3a",
+      "4a + a",
+      "4a + 2a"
+     ],
+     "bins": [
+      "5a",
       "7a",
-      "12a",
-      "7a²",
-      "4a3a"
+      "6a"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Like terms.",
-      "4 + 3.",
-      "7a."
+      "Add the numbers in front of a."
      ],
-     "explain": "4a + 3a = 7a."
+     "explain": "Four plus three gives seven lots of a. A single a counts as one."
     },
     {
      "type": "mcq",
@@ -1901,21 +2016,18 @@
      "explain": "5x + 5y."
     },
     {
-     "type": "num",
-     "q": "Find 3n − 2 when n = 5.",
-     "answer": "13",
-     "options": [
-      "13",
-      "15",
-      "17",
-      "11"
+     "type": "order",
+     "q": "Find 3n − 2 when n = 5. Put the steps in order.",
+     "items": [
+      "3 × 5 − 2",
+      "15 − 2",
+      "13"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Replace n with 5.",
-      "3 × 5 − 2.",
-      "13."
+      "Replace n first."
      ],
-     "explain": "15 − 2 = 13."
+     "explain": "Multiply before subtracting."
     },
     {
      "type": "num",
@@ -1988,21 +2100,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Why does Ayanda check the street behind her?",
-     "options": [
-      "She doesn't want to be seen",
-      "She is lost",
-      "She is waiting for a taxi",
-      "She hears music"
+     "type": "sort",
+     "q": "Match each clue to the idea it supports.",
+     "items": [
+      "Checks behind her",
+      "Padlock like a loose tooth",
+      "Acts before deciding"
      ],
-     "answer": 0,
+     "bins": [
+      "Unsteady lock",
+      "Curiosity takes over",
+      "Worries about being seen"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "The street is empty.",
-      "Why would that matter?",
-      "She doesn't want to be seen."
+      "Link a movement or comparison to its likely meaning."
      ],
-     "explain": "Checking for watchers suggests she feels it might not be allowed."
+     "explain": "Looking back suggests caution. A loose tooth wobbles. Acting quickly suggests curiosity."
     },
     {
      "type": "mcq",
@@ -2039,38 +2157,40 @@
      "explain": "She acts on curiosity before thinking it through."
     },
     {
-     "type": "mcq",
-     "q": "Which is an inference rather than a fact from the text?",
-     "options": [
-      "Ayanda is curious about the gate",
-      "The gate was open",
-      "The padlock hung from the chain",
-      "The street was empty"
+     "type": "sort",
+     "q": "Sort details from the story and ideas a reader adds.",
+     "items": [
+      "Ayanda checks the street",
+      "Ayanda is curious",
+      "She wants to avoid being seen"
      ],
-     "answer": 0,
+     "bins": [
+      "Inference",
+      "Stated action"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Three are stated.",
-      "One is worked out from clues.",
-      "Her curiosity."
+      "Which detail could a camera record directly?"
      ],
-     "explain": "Her curiosity is inferred; the others are stated."
+     "explain": "Checking the street is visible. Her feelings and motives are inferred."
     },
     {
-     "type": "mcq",
-     "q": "What is the best way to support an inference?",
-     "options": [
-      "Quote the words that led to it",
-      "Say 'I just know'",
-      "Retell the whole story",
-      "Use a dictionary"
+     "type": "order",
+     "q": "Build a sentence that supports an inference.",
+     "items": [
+      "I think the lock is loose",
+      "because the writer compares it",
+      "to a loose tooth."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Use evidence.",
-      "From the text.",
-      "Quote it."
+      "Give the idea before the reason."
      ],
-     "explain": "Quoting the clue shows how you reached your inference."
+     "explain": "A detail from the text supports the interpretation."
     }
    ],
    "reflect": {
@@ -2142,55 +2262,56 @@
      "explain": "A new idea, time, place or speaker starts a new paragraph."
     },
     {
-     "type": "mcq",
-     "q": "What does a topic sentence do?",
-     "options": [
-      "Tells the reader what the paragraph is about",
-      "Ends the story",
-      "Asks a question",
-      "Lists every detail"
+     "type": "order",
+     "q": "Arrange this paragraph from its main idea to its conclusion.",
+     "items": [
+      "Litter can harm wildlife.",
+      "For example, birds may swallow plastic.",
+      "That is why we collect litter."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It introduces.",
-      "The main idea.",
-      "Usually first."
+      "Start with the broad claim."
      ],
-     "explain": "It states the paragraph's main idea."
+     "explain": "The example supports the topic sentence and leads to the closing line."
     },
     {
-     "type": "mcq",
-     "q": "Which connective shows contrast?",
-     "options": [
+     "type": "sort",
+     "q": "Sort the linking words by their purpose.",
+     "items": [
       "However",
-      "Firstly",
-      "As a result",
-      "Next"
+      "Therefore",
+      "In contrast",
+      "As a result"
      ],
-     "answer": 0,
+     "bins": [
+      "Result",
+      "Contrast"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Contrast means a difference.",
-      "Not order or cause.",
-      "However."
+      "Does the next idea differ or follow from the first?"
      ],
-     "explain": "'However' introduces a contrasting idea."
+     "explain": "However and in contrast signal a difference. Therefore and as a result introduce effects."
     },
     {
-     "type": "mcq",
-     "q": "Which connective shows cause and effect?",
-     "options": [
-      "As a result",
-      "However",
-      "Firstly",
-      "Meanwhile"
+     "type": "order",
+     "q": "Put the cause before its result.",
+     "items": [
+      "It rained all night.",
+      "As a result, the river rose.",
+      "By noon it had flooded the path."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Something happens because of something else.",
-      "Result.",
-      "As a result."
+      "Follow the time clues."
      ],
-     "explain": "'As a result' links a cause to its effect."
+     "explain": "Overnight rain raises the river before it reaches the path."
     },
     {
      "type": "mcq",
@@ -2262,38 +2383,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the job of a red blood cell?",
-     "options": [
-      "Carrying oxygen",
-      "Absorbing water",
-      "Carrying messages",
-      "Making food"
+     "type": "sort",
+     "q": "Match each cell to its job.",
+     "items": [
+      "Red blood cell",
+      "Root hair cell",
+      "Nerve cell"
      ],
-     "answer": 0,
+     "bins": [
+      "Carries messages",
+      "Carries oxygen",
+      "Absorbs water"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It is in the blood.",
-      "It contains haemoglobin.",
-      "Oxygen."
+      "Think about where the cell lives."
      ],
-     "explain": "Red blood cells carry oxygen."
+     "explain": "Blood transports oxygen, roots take up water and nerves carry signals."
     },
     {
-     "type": "mcq",
-     "q": "Why are nerve cells long?",
-     "options": [
-      "To carry messages over long distances in the body",
-      "To store fat",
-      "To absorb water",
-      "To make the body taller"
+     "type": "sort",
+     "q": "Match each feature to what it helps a cell do.",
+     "items": [
+      "Long nerve fibre",
+      "Large root hair surface",
+      "Haemoglobin in red cells"
      ],
-     "answer": 0,
+     "bins": [
+      "Bind oxygen",
+      "Send signals far",
+      "Take up more water"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "They connect parts of the body.",
-      "Messages travel along them.",
-      "Long distances."
+      "Compare length, surface area and the oxygen carrier."
      ],
-     "explain": "Their length lets them carry signals across the body."
+     "explain": "Long fibres carry signals over distance. More surface helps absorption. Haemoglobin carries oxygen."
     },
     {
      "type": "mcq",
@@ -2330,21 +2463,19 @@
      "explain": "A larger surface absorbs more water."
     },
     {
-     "type": "mcq",
-     "q": "Which is the correct order, from smallest?",
-     "options": [
-      "Cell, tissue, organ, organ system",
-      "Organ, cell, tissue, system",
-      "Tissue, cell, organ, system",
-      "System, organ, tissue, cell"
+     "type": "order",
+     "q": "Order the levels of organisation from smallest to largest.",
+     "items": [
+      "Cell",
+      "Tissue",
+      "Organ",
+      "Organ system"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Start with the smallest unit.",
-      "Cells form tissues.",
-      "Then organs, then systems."
+      "Similar cells work together."
      ],
-     "explain": "Cell → tissue → organ → organ system."
+     "explain": "Tissues form organs, which work together in systems."
     }
    ],
    "reflect": {
@@ -2399,38 +2530,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "In salty water, what is the solvent?",
-     "options": [
+     "type": "sort",
+     "q": "Match each part of salty water to its role.",
+     "items": [
       "Water",
       "Salt",
-      "Salty water",
-      "Air"
+      "Salty water"
      ],
-     "answer": 0,
+     "bins": [
+      "Solute",
+      "Solution",
+      "Solvent"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "The solvent does the dissolving.",
-      "The liquid.",
-      "Water."
+      "Which part does the dissolving?"
      ],
-     "explain": "Water is the solvent."
+     "explain": "Salt is the solute. Water is the solvent. Together they form the solution."
     },
     {
-     "type": "num",
-     "q": "5 g of sugar dissolves in 200 g of water. What is the mass of the solution, in grams?",
-     "answer": "205",
-     "options": [
-      "205",
-      "200",
-      "195",
-      "5"
+     "type": "sort",
+     "q": "Match each mass of sugar added to 200 g of water to the total mass.",
+     "items": [
+      "5 g",
+      "10 g",
+      "2 g"
+     ],
+     "bins": [
+      "210 g",
+      "202 g",
+      "205 g"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Mass is conserved.",
-      "5 + 200.",
-      "205."
+      "Add each mass to 200 g separately."
      ],
-     "explain": "5 + 200 = 205 g."
+     "explain": "Dissolving keeps the mass of both ingredients."
     },
     {
      "type": "mcq",
@@ -2467,21 +2610,28 @@
      "explain": "Stirring helps the particles spread out faster."
     },
     {
-     "type": "mcq",
-     "q": "A substance that does not dissolve is…",
-     "options": [
-      "insoluble",
-      "a solvent",
-      "a solution",
-      "soluble"
+     "type": "sort",
+     "q": "Sort the solids by whether they dissolve in water.",
+     "items": [
+      "Sugar",
+      "Sand",
+      "Salt",
+      "Small stones"
      ],
-     "answer": 0,
+     "bins": [
+      "Insoluble",
+      "Soluble"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Soluble means it dissolves.",
-      "The opposite…",
-      "…insoluble."
+      "Which solids would leave grains behind?"
      ],
-     "explain": "Insoluble substances don't dissolve."
+     "explain": "Sugar and salt dissolve. Sand and stones remain separate."
     }
    ],
    "reflect": {
@@ -2536,21 +2686,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a choice about voice?",
-     "options": [
-      "Speaking slowly and softly",
-      "Standing at the back",
-      "Crossing your arms",
-      "Wearing a hat"
+     "type": "sort",
+     "q": "Sort the actor’s choices.",
+     "items": [
+      "Whisper",
+      "Stand tall",
+      "Speak slowly",
+      "Fold arms"
      ],
-     "answer": 0,
+     "bins": [
+      "Body",
+      "Voice"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Voice is about how you speak.",
-      "Pace and volume.",
-      "Slowly and softly."
+      "Could you hear it with your eyes closed?"
      ],
-     "explain": "Pace and volume are voice choices."
+     "explain": "Pace and volume shape the voice. Posture and gesture use the body."
     },
     {
      "type": "sort",
@@ -2648,38 +2805,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the probability of rolling a 6 on a dice?",
-     "options": [
-      "1/6",
+     "type": "sort",
+     "q": "Match each event on a fair six-sided die to its probability.",
+     "items": [
+      "Roll a six",
+      "Roll an even number",
+      "Roll below three"
+     ],
+     "bins": [
       "1/2",
-      "6",
-      "1/3"
+      "1/3",
+      "1/6"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "One favourable outcome.",
-      "Six possible outcomes.",
-      "1/6."
+      "Count favourable faces out of six."
      ],
-     "explain": "1 favourable out of 6 outcomes: 1/6."
+     "explain": "One face shows six, three are even and two are below three."
     },
     {
-     "type": "mcq",
-     "q": "A bag has 3 red and 7 blue beads. What is P(red)?",
-     "options": [
-      "3/10",
-      "3/7",
-      "7/10",
-      "1/3"
+     "type": "order",
+     "q": "Order the chances from least to greatest for a bag of 3 red and 7 blue beads.",
+     "items": [
+      "Pick a green bead",
+      "Pick a red bead",
+      "Pick a blue bead",
+      "Pick red or blue"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Total beads: 10.",
-      "Red: 3.",
-      "3/10."
+      "Compare how many beads fit each event."
      ],
-     "explain": "3 red out of 10 beads: 3/10."
+     "explain": "The chances out of ten are 0, 3, 7 and 10."
     },
     {
      "type": "mcq",
@@ -2750,21 +2911,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A diary entry is usually written in the…",
-     "options": [
-      "first person",
-      "third person",
-      "second person",
-      "passive voice"
+     "type": "sort",
+     "q": "Sort the lines by point of view.",
+     "items": [
+      "I walked on stage.",
+      "She walked on stage.",
+      "My hands shook.",
+      "His hands shook."
      ],
-     "answer": 0,
+     "bins": [
+      "Third person",
+      "First person"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "You write about yourself.",
-      "I, me, my.",
-      "First person."
+      "Look for I and my."
      ],
-     "explain": "Diaries use the first person: I."
+     "explain": "I and my tell the story from the writer’s own point of view."
     },
     {
      "type": "mcq",
@@ -2784,21 +2952,19 @@
      "explain": "'Ten feet tall' shows pride and confidence."
     },
     {
-     "type": "mcq",
-     "q": "What goes at the top of a diary entry?",
-     "options": [
-      "The date",
-      "A subject line",
-      "Yours faithfully",
-      "A bibliography"
+     "type": "order",
+     "q": "Put this diary entry in order with the date first.",
+     "items": [
+      "12 March",
+      "Dear Diary,",
+      "Today I spoke in class.",
+      "Goodnight!"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Diaries track days.",
-      "When did it happen?",
-      "The date."
+      "Place the greeting before the news."
      ],
-     "explain": "A diary entry starts with the date."
+     "explain": "The date comes above the greeting, then the experience and the sign-off."
     }
    ],
    "reflect": {
@@ -2878,21 +3044,28 @@
      "explain": "Listening and honesty are healthy; mocking and pressure are unhealthy."
     },
     {
-     "type": "mcq",
-     "q": "What is a boundary?",
-     "options": [
-      "A limit about what you are okay with",
-      "A fence",
-      "A school rule",
-      "A kind of game"
+     "type": "sort",
+     "q": "Sort examples of setting and respecting a boundary.",
+     "items": [
+      "Please ask before borrowing.",
+      "I will ask first.",
+      "I need quiet time.",
+      "I will give you space."
      ],
-     "answer": 0,
+     "bins": [
+      "Respecting",
+      "Setting"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "It's about what you accept.",
-      "A personal limit.",
-      "A limit."
+      "Who says what they need and who responds?"
      ],
-     "explain": "A boundary is a limit about what you are comfortable with."
+     "explain": "Stating a limit sets a boundary. Listening and adjusting respects it."
     },
     {
      "type": "mcq",
@@ -2980,21 +3153,28 @@
      "explain": "Use 'Yours faithfully' when you begin with 'Dear Sir/Madam'."
     },
     {
-     "type": "mcq",
-     "q": "Which sentence uses a formal register?",
-     "options": [
-      "I would appreciate a full refund.",
-      "Give me my money back now!",
-      "This is so lame.",
-      "Can't believe you did this."
+     "type": "sort",
+     "q": "Sort these requests by tone.",
+     "items": [
+      "Please arrange a refund.",
+      "Give me my cash back!",
+      "I would appreciate a reply.",
+      "Hey, get back to me!"
      ],
-     "answer": 0,
+     "bins": [
+      "Casual",
+      "Formal"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Polite and calm.",
-      "No slang or contractions.",
-      "I would appreciate…"
+      "Look for polite phrasing suitable for a business."
      ],
-     "explain": "'I would appreciate a full refund' is polite and formal."
+     "explain": "Formal requests use respectful wording and avoid slang."
     },
     {
      "type": "order",
@@ -3064,38 +3244,41 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A triangle has base 8 cm and height 5 cm. What is its area in cm²?",
-     "answer": "20",
-     "options": [
-      "20",
-      "40",
-      "13",
-      "26"
+     "type": "order",
+     "q": "Order the calculation for a triangle with base 8 cm and height 5 cm.",
+     "items": [
+      "8 × 5 ÷ 2",
+      "40 ÷ 2",
+      "20 cm²"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "½ × 8 × 5.",
-      "8 × 5 = 40.",
-      "Half of 40."
+      "Multiply the base and height first."
      ],
-     "explain": "½ × 8 × 5 = 20 cm²."
+     "explain": "The triangle covers half the corresponding rectangle."
     },
     {
-     "type": "num",
-     "q": "A rectangle is 12 cm by 4 cm. What is the area of a triangle that is half of it, in cm²?",
-     "answer": "24",
-     "options": [
-      "24",
-      "48",
-      "16",
-      "32"
+     "type": "sort",
+     "q": "Match each rectangle to the area of half of it.",
+     "items": [
+      "12 cm × 4 cm",
+      "6 cm × 4 cm",
+      "8 cm × 4 cm"
+     ],
+     "bins": [
+      "12 cm²",
+      "16 cm²",
+      "24 cm²"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Rectangle area = 12 × 4.",
-      "That's 48.",
-      "Half of 48."
+      "Multiply the dimensions and halve the result."
      ],
-     "explain": "12 × 4 = 48; half is 24 cm²."
+     "explain": "Half of 48 is 24. Half of 24 is 12 and half of 32 is 16."
     },
     {
      "type": "mcq",
@@ -3209,21 +3392,18 @@
      "explain": "Pylons and bicycle frames are frames; eggs and cans are shells."
     },
     {
-     "type": "mcq",
-     "q": "Why does adding a diagonal strengthen a square frame?",
-     "options": [
-      "It makes triangles, which keep their shape",
-      "It makes the frame heavier",
-      "It makes the frame taller",
-      "It uses less material"
+     "type": "order",
+     "q": "Order the changes when a square frame gains a diagonal brace.",
+     "items": [
+      "Start with a square frame",
+      "Join two opposite corners",
+      "Count the two triangles formed"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the shapes it makes.",
-      "Triangles are rigid.",
-      "Triangulation."
+      "A diagonal crosses the frame."
      ],
-     "explain": "The diagonal makes two triangles, and triangles don't change shape."
+     "explain": "The brace makes two triangles that resist a change of shape."
     },
     {
      "type": "mcq",
@@ -3437,25 +3617,18 @@
      "explain": "Have the right money ready to pay."
     },
     {
-     "type": "mcq",
-     "q": "How do you tell the driver you want to get off?",
-     "pics": [
-      "🗣️",
-      "🤫",
-      "😴"
+     "type": "order",
+     "q": "Build a polite request for the next stop.",
+     "items": [
+      "Driver,",
+      "short left,",
+      "please."
      ],
-     "options": [
-      "Say 'Short left, please'",
-      "Say nothing",
-      "Fall asleep"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The driver must hear you.",
-      "Use the taxi words.",
-      "Short left."
+      "Address the driver first."
      ],
-     "explain": "Say 'Short left, please' before your stop."
+     "explain": "Driver, short left, please asks to get off at the next stop."
     },
     {
      "type": "mcq",
@@ -3548,21 +3721,27 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Bread costs R18 and milk costs R20. What is the total, in rand?",
-     "answer": "38",
-     "options": [
-      "38",
-      "28",
-      "48",
-      "2"
+     "type": "sort",
+     "q": "Match each shopping basket to its total.",
+     "items": [
+      "R18 + R20",
+      "R10 + R20",
+      "R18 + R10"
+     ],
+     "bins": [
+      "R30",
+      "R28",
+      "R38"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Add the prices.",
-      "18 + 20.",
-      "38."
+      "Add the two prices in each basket."
      ],
-     "explain": "R18 + R20 = R38."
+     "explain": "Bread at R18 and milk at R20 cost R38 together."
     },
     {
      "type": "mcq",
@@ -3580,21 +3759,27 @@
      "explain": "R38 is less than R50, so yes."
     },
     {
-     "type": "num",
-     "q": "You pay R50 for things that cost R38. How much change do you get, in rand?",
-     "answer": "12",
-     "options": [
-      "12",
-      "22",
-      "38",
-      "88"
+     "type": "sort",
+     "q": "Match the cost to the change from R50.",
+     "items": [
+      "Spend R38",
+      "Spend R40",
+      "Spend R25"
+     ],
+     "bins": [
+      "R10",
+      "R25",
+      "R12"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Change = money paid − cost.",
-      "50 − 38.",
-      "12."
+      "Take the cost away from R50."
      ],
-     "explain": "R50 − R38 = R12."
+     "explain": "R50 less R38 leaves R12. R40 leaves R10 and R25 leaves R25."
     },
     {
      "type": "mcq",
@@ -3692,25 +3877,27 @@
      "explain": "Look at your supervisor and listen to every word."
     },
     {
-     "type": "mcq",
-     "q": "You do not understand the instruction. What do you do?",
-     "pics": [
-      "🙋",
-      "🤷",
-      "😴"
+     "type": "sort",
+     "q": "Match each situation to what you could say.",
+     "items": [
+      "I missed a step.",
+      "I need a tool.",
+      "I finished."
      ],
-     "options": [
-      "Ask a question",
-      "Guess",
-      "Go to sleep"
+     "bins": [
+      "What is next?",
+      "Please repeat that.",
+      "May I use the brush?"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It is good to ask.",
-      "Don't guess.",
-      "Ask."
+      "Think about what you need now."
      ],
-     "explain": "Ask, so you do the job right."
+     "explain": "Ask for the missing step, the tool or the next task."
     },
     {
      "type": "order",
@@ -3802,41 +3989,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A customer walks in. What do you do first?",
-     "pics": [
-      "😊",
-      "🙈",
-      "📱"
+     "type": "order",
+     "q": "Put this customer visit in order.",
+     "items": [
+      "Welcome the customer",
+      "Ask what they need",
+      "Find the item they request",
+      "Say goodbye"
      ],
-     "options": [
-      "Smile and greet them",
-      "Hide",
-      "Look at your phone"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Make them feel welcome.",
-      "Look and smile.",
-      "Greet them."
+      "Start when the customer arrives."
      ],
-     "explain": "Smile and greet the customer."
+     "explain": "The request comes before you find the item."
     },
     {
-     "type": "mcq",
-     "q": "Which greeting is best at nine o'clock in the morning?",
-     "options": [
-      "'Good morning, how can I help you?'",
-      "'Good night!'",
-      "'What do you want?'"
+     "type": "sort",
+     "q": "Match each time to a greeting.",
+     "items": [
+      "09:00",
+      "15:00",
+      "19:00"
      ],
-     "answer": 0,
+     "bins": [
+      "Good afternoon",
+      "Good evening",
+      "Good morning"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It is morning.",
-      "Be polite.",
-      "Good morning."
+      "Noon separates morning and afternoon."
      ],
-     "explain": "'Good morning, how can I help you?' is polite and right for the time."
+     "explain": "Nine is in the morning, three is in the afternoon and seven at night is evening."
     },
     {
      "type": "mcq",
@@ -3949,46 +4137,50 @@
      "explain": "Green means safe."
     },
     {
-     "type": "mcq",
-     "q": "A sign shows a mask. What must you do?",
-     "pics": [
-      "😷",
-      "🍔",
-      "🎧"
+     "type": "sort",
+     "q": "Match each picture on a workplace sign to the item it shows.",
+     "items": [
+      "Mask over a face",
+      "Gloves on hands",
+      "Boots on feet"
      ],
-     "options": [
-      "Wear a mask",
-      "Eat lunch",
-      "Listen to music"
+     "bins": [
+      "Foot protection",
+      "Face covering",
+      "Hand protection"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The sign shows what to wear.",
-      "A mask.",
-      "Wear it."
+      "Look at the part of the body shown."
      ],
-     "explain": "Wear a mask where the sign says so."
+     "explain": "Masks cover the face, gloves cover hands and boots cover feet."
     },
     {
-     "type": "mcq",
-     "q": "You see water spilled on the floor. What do you do?",
-     "pics": [
-      "🗣️",
-      "🏃",
-      "🙈"
+     "type": "sort",
+     "q": "Match each message to what was spotted.",
+     "items": [
+      "Water on the floor",
+      "A broken tile",
+      "A blocked doorway"
      ],
-     "options": [
-      "Tell your supervisor",
-      "Run through it",
-      "Ignore it"
+     "bins": [
+      "The exit is blocked.",
+      "There is a spill.",
+      "The tile is cracked."
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Someone could slip.",
-      "Don't ignore it.",
-      "Tell someone."
+      "Name the problem in each message."
      ],
-     "explain": "Tell your supervisor so nobody slips."
+     "explain": "A clear report says what happened and where."
     },
     {
      "type": "mcq",
@@ -4102,21 +4294,19 @@
      "explain": "Gloves protect your hands from the spray."
     },
     {
-     "type": "mcq",
-     "q": "Why do we clean from top to bottom?",
-     "options": [
-      "Dirt falls down, so we clean the floor last",
-      "It is faster to climb",
-      "The floor is always clean",
-      "It doesn't matter"
+     "type": "order",
+     "q": "Clean the shelves from top to bottom and finish with the floor.",
+     "items": [
+      "High shelf",
+      "Middle shelf",
+      "Low shelf",
+      "Floor"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Where does dirt go?",
-      "It falls down.",
-      "Floor last."
+      "Start at the highest spot."
      ],
-     "explain": "Dirt falls, so the floor is cleaned last."
+     "explain": "Dust can fall onto lower surfaces as you clean."
     }
    ],
    "reflect": {
@@ -4171,25 +4361,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "You are stuck on a task. What do you do?",
-     "pics": [
-      "🙋",
-      "😤",
-      "🚪"
+     "type": "order",
+     "q": "Put the steps for getting help in order.",
+     "items": [
+      "Notice where you are stuck",
+      "Ask about that step",
+      "Listen to the reply",
+      "Try the step again"
      ],
-     "options": [
-      "Ask for help",
-      "Get angry",
-      "Leave"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Asking is smart.",
-      "Find someone.",
-      "Ask for help."
+      "Ask before you try again."
      ],
-     "explain": "Ask for help."
+     "explain": "Naming the difficult step makes it easier to ask for useful help."
     },
     {
      "type": "mcq",
@@ -4213,20 +4397,18 @@
      "explain": "Ask your supervisor or a colleague."
     },
     {
-     "type": "mcq",
-     "q": "Which is the best way to ask?",
-     "options": [
-      "'Excuse me, can you help me, please?'",
-      "'Do this for me!'",
-      "Shout 'help' loudly"
+     "type": "order",
+     "q": "Build a polite request for help.",
+     "items": [
+      "Excuse me,",
+      "could you show me",
+      "how to do this step?"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Be polite.",
-      "Say please.",
-      "The first one."
+      "Start by getting the person’s attention."
      ],
-     "explain": "A polite, clear question works best."
+     "explain": "A clear question tells someone what help you need."
     }
    ],
    "reflect": {
@@ -4281,38 +4463,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What time does 7:30 show?",
-     "options": [
+     "type": "sort",
+     "q": "Match the clocks to the times in words.",
+     "items": [
+      "07:30",
+      "07:15",
+      "08:00"
+     ],
+     "bins": [
+      "Eight o’clock",
       "Half past seven",
-      "Seven o'clock",
-      "Three o'clock",
-      "Half past three"
+      "Quarter past seven"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The first number is the hour: 7.",
-      "30 minutes is half an hour.",
-      "Half past seven."
+      "Thirty minutes is half an hour."
      ],
-     "explain": "7:30 is half past seven."
+     "explain": "Fifteen minutes is a quarter hour and thirty is half."
     },
     {
-     "type": "mcq",
-     "q": "Work starts at 8:00. The trip takes 30 minutes. When should you leave?",
-     "options": [
-      "By 7:30",
-      "At 8:00",
-      "At 8:30",
-      "At 9:00"
+     "type": "sort",
+     "q": "Match each start time to when you must leave for a 30-minute trip.",
+     "items": [
+      "08:00",
+      "09:00",
+      "07:00"
      ],
-     "answer": 0,
+     "bins": [
+      "06:30",
+      "07:30",
+      "08:30"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Leave before work starts.",
-      "30 minutes before 8:00.",
-      "7:30."
+      "Count back half an hour."
      ],
-     "explain": "30 minutes before 8:00 is 7:30."
+     "explain": "Leaving at half past the previous hour allows 30 minutes for travel."
     },
     {
      "type": "mcq",
@@ -4403,21 +4597,27 @@
      "explain": "Gold and salt were the main goods traded across the Sahara."
     },
     {
-     "type": "mcq",
-     "q": "Who was Mansa Musa?",
-     "options": [
-      "A famous ruler of Mali",
-      "A European explorer",
-      "A camel trader from Egypt",
-      "A ship's captain"
+     "type": "sort",
+     "q": "Match the details from the lesson.",
+     "items": [
+      "Mansa Musa",
+      "Timbuktu",
+      "Gold and salt"
      ],
-     "answer": 0,
+     "bins": [
+      "Trade goods",
+      "Ruler",
+      "Centre of learning"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Mansa means king.",
-      "He travelled to Mecca.",
-      "A ruler of Mali."
+      "Find the person, the place and the goods."
      ],
-     "explain": "Mansa Musa was a ruler of Mali, famous for his wealth."
+     "explain": "Mansa Musa ruled Mali. Timbuktu was a centre of learning and merchants traded gold and salt."
     },
     {
      "type": "mcq",
@@ -4522,21 +4722,27 @@
      "explain": "Most earthquakes happen when pressure between moving plates is suddenly released."
     },
     {
-     "type": "mcq",
-     "q": "What is magma called when it reaches the surface?",
-     "options": [
-      "Lava",
+     "type": "sort",
+     "q": "Match the rock to its name.",
+     "items": [
+      "Molten rock underground",
+      "Molten rock at the surface",
+      "A cloud of fine rock fragments"
+     ],
+     "bins": [
       "Ash",
-      "Steam",
-      "Sand"
+      "Magma",
+      "Lava"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It flows out of a volcano.",
-      "It is very hot liquid rock.",
-      "Lava."
+      "The name changes when molten rock reaches the surface."
      ],
-     "explain": "Magma that reaches the surface is called lava."
+     "explain": "Magma reaches the surface as lava. Fine fragments form ash."
     },
     {
      "type": "mcq",
@@ -4624,38 +4830,41 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Share R60 in the ratio 1 : 2. How much is the larger share, in rand?",
-     "answer": "40",
-     "options": [
-      "40",
-      "20",
-      "30",
-      "120"
+     "type": "order",
+     "q": "Share R60 in the ratio 1 to 2. Order the steps to find the larger share.",
+     "items": [
+      "Add 1 + 2 to get 3 parts",
+      "Divide R60 by 3 to get R20",
+      "Double R20 to get R40"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "1 + 2 = 3 parts.",
-      "60 ÷ 3 = 20.",
-      "2 × 20."
+      "Find the value of one part first."
      ],
-     "explain": "One part is R20, so the larger share is R40."
+     "explain": "The larger share has two of the three parts."
     },
     {
-     "type": "mcq",
-     "q": "Simplify the ratio 12 : 8.",
-     "options": [
-      "3 : 2",
-      "6 : 4",
+     "type": "sort",
+     "q": "Match each ratio to its simplest form.",
+     "items": [
       "12 : 8",
+      "8 : 12",
+      "12 : 4"
+     ],
+     "bins": [
+      "3 : 1",
+      "3 : 2",
       "2 : 3"
      ],
-     "answer": 0,
-     "hints": [
-      "Divide both by the same number.",
-      "Both divide by 4.",
-      "3 : 2."
+     "answer": [
+      1,
+      2,
+      0
      ],
-     "explain": "12 : 8 divided by 4 is 3 : 2."
+     "hints": [
+      "Divide both sides by four."
+     ],
+     "explain": "Keep the two numbers in the same order as you divide."
     },
     {
      "type": "num",
@@ -4744,21 +4953,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Zola gives away her last biscuit. What does this action show?",
-     "options": [
-      "She is generous",
-      "She is greedy",
-      "She is angry",
-      "She is lazy"
+     "type": "sort",
+     "q": "Match each action to the trait it suggests.",
+     "items": [
+      "Shares her last biscuit",
+      "Waits calmly in a long queue",
+      "Returns a lost wallet untouched"
      ],
-     "answer": 0,
+     "bins": [
+      "Patience",
+      "Honesty",
+      "Generosity"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It was her last one.",
-      "She gave it to someone else.",
-      "Generous."
+      "What does each choice tell us about the person?"
      ],
-     "explain": "Giving away her last biscuit shows generosity."
+     "explain": "Sharing suggests generosity, waiting suggests patience and returning the wallet suggests honesty."
     },
     {
      "type": "mcq",
@@ -4778,21 +4993,28 @@
      "explain": "She plays down her kindness so the new girl doesn't feel guilty."
     },
     {
-     "type": "mcq",
-     "q": "Which is an example of 'showing' rather than 'telling'?",
-     "options": [
-      "His hands shook as he opened the letter.",
+     "type": "sort",
+     "q": "Sort the lines by how they describe feelings.",
+     "items": [
+      "His hands shook.",
       "He was nervous.",
-      "He felt scared.",
-      "He was a nervous person."
+      "She was delighted.",
+      "She grinned from ear to ear."
      ],
-     "answer": 0,
+     "bins": [
+      "Tells",
+      "Shows"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Which one describes an action?",
-      "We work out the feeling ourselves.",
-      "Shaking hands."
+      "Which lines name a feeling directly?"
      ],
-     "explain": "Shaking hands show nervousness without naming it."
+     "explain": "Actions show feelings. Naming the emotion tells the reader."
     }
    ],
    "reflect": {
@@ -4847,21 +5069,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "In the bean plant investigation, what is the dependent variable?",
-     "options": [
+     "type": "sort",
+     "q": "A class varies light and measures plant height with equal water. Match the variables.",
+     "items": [
+      "Hours of light",
       "Plant height",
-      "Amount of sunlight",
-      "Type of soil",
-      "Size of pot"
+      "Amount of water"
      ],
-     "answer": 0,
+     "bins": [
+      "Measured",
+      "Kept the same",
+      "Changed on purpose"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "What do you measure?",
-      "You measure growth.",
-      "Height."
+      "Find what the class measures at the end."
      ],
-     "explain": "You measure plant height, so it is the dependent variable."
+     "explain": "The class changes the light, measures height and keeps water constant."
     },
     {
      "type": "mcq",

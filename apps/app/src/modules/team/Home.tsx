@@ -1,6 +1,6 @@
 import { AREAS, levelFromName, levelWhenAdded, subjectLevel, type Area } from "@tl/content";
 import { type Account, type AvatarLook, type Learner } from "@tl/data";
-import { Button, Card, More } from "@tl/ui";
+import { SymbolIcon, Button, Card, More } from "@tl/ui";
 import { lazy, Suspense, useState } from "react";
 import { useServices } from "../../platform";
 import { AvatarPicture } from "../avatar";
@@ -50,7 +50,7 @@ export function TeamHome({ me, onOpen, onHandOver }: { me: Account; onOpen: (lea
     </section>
     {professional ? <SafeguardingPanel me={me} /> : null}
     {!rows ? <p>Loading…</p> : rows.length === 0 ? <Card><p className="tl-muted">{me.role === "guardian" ? "No children yet. Add your child below to get started." : "No families have shared a learner with you yet."}</p></Card> :
-      <ul className="tl-cards" style={{ listStyle: "none", padding: 0, margin: 0 }}>
+      <ul className="team-roster">
         {rows.map(({ L, unread, curriculum, avatar, needsLevel }) => (
           <li key={L.id}><Card as="article">
             <div className="tl-row" style={{ gap: 14, flexWrap: "nowrap" }}>
@@ -60,29 +60,31 @@ export function TeamHome({ me, onOpen, onHandOver }: { me: Account; onOpen: (lea
                 <p className="tl-muted">{curriculumOf(L, curriculum)}, {levelWhenAdded(L.level)}</p>
               </div>
             </div>
-            {needsLevel ? <p><span className="tl-badge"><span aria-hidden="true">🎚️</span>Levels to choose: open, then Levels</span></p> : null}
-            {unread ? <p><span className="tl-badge"><span aria-hidden="true">💬</span>{unread} new message{unread > 1 ? "s" : ""}</span></p> : null}
-            <div className="tl-row">
-              <Button variant="primary" onClick={() => onHandOver(L)}><span aria-hidden="true">👋</span>Hand over to {L.nickname}</Button>
+            <div className="team-updates">
+            {needsLevel ? <p><span className="tl-badge"><SymbolIcon name="levels" />Levels to choose: open, then Levels</span></p> : null}
+            {unread ? <p><span className="tl-badge"><SymbolIcon name="message" />{unread} new message{unread > 1 ? "s" : ""}</span></p> : null}
+            </div>
+            <div className="tl-row team-actions">
+              <Button variant="primary" onClick={() => onHandOver(L)}><SymbolIcon name="arrow" />Hand over to {L.nickname}</Button>
               <Button onClick={() => onOpen(L.id)} aria-label={`Open ${L.nickname}${news(unread)}`}>Open</Button>
             </div>
           </Card></li>))}
       </ul>}
     {professional ? <section className="tl-stack"><h2>Tools</h2>
       <div className="tl-cards">
-        <ToolTile icon="🗂️" tone="" title="Support tracker" text="Every learner's school profile, riskiest first." onClick={() => setTracking(true)} />
-        <ToolTile icon="📝" tone="tl-tile-icon--sun" title="Review the adaptation rules" text="Tell us how the app should adapt." onClick={() => setReviewing(true)} />
+        <ToolTile icon="folder" tone="" title="Support tracker" text="See which learners need follow-up first." onClick={() => setTracking(true)} />
+        <ToolTile icon="notes" tone="tl-tile-icon--sun" title="Review the adaptation rules" text="Tell us how the app should adapt." onClick={() => setReviewing(true)} />
       </div>
     </section> : null}
     {me.role === "guardian" && rows ? <Suspense fallback={null}><AddChild me={me} first={rows.length === 0} onAdded={reload} /></Suspense> : null}
   </>);
 }
 
-function ToolTile({ icon, tone, title, text, onClick }: { icon: string; tone: string; title: string; text: string; onClick: () => void }) {
+function ToolTile({ icon, tone, title, text, onClick }: { icon: "folder" | "notes"; tone: string; title: string; text: string; onClick: () => void }) {
   return (
     <Card as="div">
       <div className="tl-row" style={{ gap: 14, flexWrap: "nowrap" }}>
-        <span className={`tl-tile-icon ${tone}`} aria-hidden="true">{icon}</span>
+        <span className={`tl-tile-icon ${tone}`} aria-hidden="true"><SymbolIcon name={icon} /></span>
         <div className="tl-stack" style={{ gap: 4 }}><Button variant="quiet" onClick={onClick} style={{ padding: 0, minHeight: 0, textDecoration: "none", fontSize: "1.1rem", fontWeight: 700 }}>{title}</Button><span className="tl-muted">{text}</span></div>
       </div>
     </Card>

@@ -16,6 +16,10 @@ const cite = (s: Source) => ("draft" in s ? "draft" : `V0.5, section ${s.section
 function AboutDomain({ d, w, say, onClose }: { d: LearningDomain; w: Words; say: (t: string) => void; onClose: () => void }) {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => { heading.current?.focus(); }, []);
+  const close = () => {
+    onClose();
+    document.getElementById(`info-${d.id}`)?.focus();
+  };
   const read = `${d.description.value} ${d.primaryFocus.value}.`;
   return (
     <section className="ex-about" aria-labelledby={`ex-about-${d.id}`}>
@@ -24,7 +28,7 @@ function AboutDomain({ d, w, say, onClose }: { d: LearningDomain; w: Words; say:
       <p><b>{d.primaryFocus.value}.</b> <span className="tl-muted">({cite(d.primaryFocus.source)})</span></p>
       <ul>{d.purpose.value.map(p => <li key={p}>{p}</li>)}</ul>
       <p className="tl-muted">({cite(d.purpose.source)}) {w.source}</p>
-      <div className="row"><button className="btn" onClick={() => say(read)}>{w.readAloud}</button><button className="btn quiet" onClick={onClose}>{w.close}</button></div>
+      <div className="row"><button className="btn" onClick={() => say(read)}>{w.readAloud}</button><button className="btn quiet" onClick={close}>{w.close}</button></div>
     </section>);
 }
 
@@ -40,7 +44,7 @@ function useStartAtTop(heading: RefObject<HTMLHeadingElement | null>) {
 }
 
 function InfoButton({ d, w, open, onClick }: { d: LearningDomain; w: Words; open: boolean; onClick: () => void }) {
-  return <button type="button" className="tl-more-btn ex-info" aria-label={w.more(d.shortLabel)} aria-expanded={open} onClick={onClick}><span className="tl-more-i" aria-hidden="true">i</span></button>;
+  return <button type="button" className="tl-more-btn ex-info" id={`info-${d.id}`} aria-label={w.more(d.shortLabel)} aria-expanded={open} onClick={onClick}><span className="tl-more-i" aria-hidden="true">i</span></button>;
 }
 
 /** chosen: the learner's Explore look from My way ("auto" matches their age group). */

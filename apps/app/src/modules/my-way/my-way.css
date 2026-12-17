@@ -1,0 +1,19 @@
+.my-way {display:grid;gap:1.25rem;max-width:52rem;width:100%;margin:auto;min-width:0}
+.my-way header {justify-content:space-between}
+.my-way :is(h1,h2,p) {margin:0}
+.my-way :is(h1,h2) {scroll-margin-block-start:5rem}
+.my-way h2 {display:flex;align-items:center;gap:.6rem;padding-bottom:.7rem;border-bottom:1px solid var(--line)}
+.my-way .tl-symbol {color:var(--ok);flex:none}
+.my-way nav,.my-options {display:flex;flex-wrap:wrap;gap:.5rem}
+.my-way nav .btn {gap:.5rem;flex:auto}
+.my-way section {background:var(--surface);padding:clamp(.9rem,3vw,1.65rem);border-radius:var(--radius);border:1px solid var(--line);min-width:0}
+.my-way .consent {margin:0;min-height:var(--target);display:flex;align-items:center;gap:.8rem;border:none;background:transparent;padding:.25rem 0}
+.my-way .consent input {width:1.45rem;height:1.45rem;flex:none;accent-color:var(--ok)}
+.my-way fieldset {min-inline-size:0}
+.my-way legend {margin-block:.5rem}
+.my-options .btn {flex:1 1 auto;font-size:1rem;border-radius:.9rem}
+.my-options .btn[aria-pressed="true"] {background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.my-options .btn[aria-pressed="true"] .lbl {text-decoration:underline;text-underline-offset:.22em}
+.captions.signed-caption {pointer-events:auto;flex-wrap:wrap;max-height:55dvh;overflow:auto}
+.signed-caption [role=status] {flex:1 1 12rem;overflow-wrap:anywhere}
+.signed-caption video {width:min(100%,20rem);max-height:32dvh;object-fit:contain}

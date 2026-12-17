@@ -1,7 +1,7 @@
 import { fromAttempt, type Row } from "@tl/adaptation";
 import { CATALOGUE } from "@tl/content";
 import { canSeeHealth, type Account, type Learner } from "@tl/data";
-import { More } from "@tl/ui";
+import { SymbolIcon, More } from "@tl/ui";
 import { CHART_KINDS, domainMonths, DOMAINS, monthName, shortDate, timeline, weeklyCounts, weekTotal, type Week } from "@tl/reports";
 import type { CSSProperties } from "react";
 import { useServices } from "../../platform";
@@ -36,8 +36,8 @@ export function Progress({ me, learner }: { me: Account; learner: Learner }) {
           ? <td key={x.month}><span className="dev-bar" style={{ "--p": `${Math.round(x.alone / x.total * 100)}%` } as CSSProperties} aria-hidden="true" />{x.alone} of {x.total} on their own</td>
           : <td key={x.month} className="muted">–</td>)}</tr>)}</tbody></table></div> : <p className="tl-muted">No sessions yet.</p>}
       <h3>Timeline</h3>
-      {events.length ? <ol className="timeline">{events.map((e, i) => <li key={i}><span className="tl-date">{shortDate(e.date)}</span><span className="em" aria-hidden="true">{e.icon}</span><span>{e.text}</span></li>)}</ol> : <p className="tl-muted">Nothing yet.</p>}
-      {health ? <div className="note"><More label="About this">Health entries (💊) show here because you may see {name}'s health records. They never appear in reports.</More></div> : null}
+      {events.length ? <ol className="timeline">{events.map((e, i) => <li key={i}><span className="tl-date">{shortDate(e.date)}</span><SymbolIcon name={e.icon === "💊" ? "health" : e.icon === "⚙️" ? "adapt" : e.icon === "📝" ? "notes" : e.icon === "◐" ? "goal" : "book"} /><span>{e.text}</span></li>)}</ol> : <p className="tl-muted">Nothing yet.</p>}
+      {health ? <div className="note"><More label="About this">Health entries show here because you may see {name}'s health records. They never appear in reports.</More></div> : null}
     </div>
   );
 }

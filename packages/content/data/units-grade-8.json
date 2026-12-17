@@ -39,55 +39,74 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which are like terms?",
-     "options": [
-      "7y and −2y",
-      "7y and 7x",
-      "y and y²",
-      "3 and 3a"
+     "type": "sort",
+     "q": "Group like terms.",
+     "items": [
+      "7y",
+      "−2y",
+      "7x",
+      "3x"
      ],
-     "answer": 0,
+     "bins": [
+      "y",
+      "x"
+     ],
+     "answer": [
+      0,
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "Same letter, same exponent.",
-      "y and y² are different.",
-      "7y and −2y."
+      "Match the variable, regardless of its coefficient."
      ],
-     "explain": "7y and −2y have the same variable and exponent."
+     "explain": "7y → y. −2y → y. 7x → x. 3x → x."
     },
     {
-     "type": "mcq",
-     "q": "Simplify: 6m + 2n − 4m",
-     "options": [
-      "2m + 2n",
-      "4mn",
-      "10m + 2n",
-      "2m − 2n"
+     "type": "sort",
+     "q": "Match each sum to its simplified form.",
+     "items": [
+      "3n − n",
+      "6n − 4n",
+      "6m − 4m",
+      "m + m"
      ],
-     "answer": 0,
+     "bins": [
+      "2m",
+      "2n"
+     ],
+     "answer": [
+      1,
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Combine the m terms.",
-      "6m − 4m.",
-      "The n term stays."
+      "Combine the coefficients of like terms."
      ],
-     "explain": "6m − 4m = 2m, so 2m + 2n."
+     "explain": "3n − n → 2n. 6n − 4n → 2n. 6m − 4m → 2m. m + m → 2m."
     },
     {
-     "type": "mcq",
-     "q": "Expand: 5(2a − 3)",
-     "options": [
+     "type": "sort",
+     "q": "Expand each bracket.",
+     "items": [
+      "−5(3 − 2a)",
+      "5(2a − 3)",
+      "5(2a + 3)"
+     ],
+     "bins": [
       "10a − 15",
-      "10a − 3",
-      "7a − 8",
       "10a + 15"
      ],
-     "answer": 0,
-     "hints": [
-      "Multiply each term by 5.",
-      "5 × 2a and 5 × −3.",
-      "10a − 15."
+     "answer": [
+      0,
+      0,
+      1
      ],
-     "explain": "5 × 2a = 10a and 5 × (−3) = −15."
+     "hints": [
+      "Multiply both terms by the outside factor."
+     ],
+     "explain": "−5(3 − 2a) → 10a − 15. 5(2a − 3) → 10a − 15. 5(2a + 3) → 10a + 15."
     },
     {
      "type": "mcq",
@@ -210,53 +229,63 @@
      "explain": "The hypotenuse is opposite the right angle."
     },
     {
-     "type": "mcq",
-     "q": "Is a triangle with sides 6, 8 and 10 right-angled?",
-     "options": [
-      "Yes",
-      "No"
+     "type": "sort",
+     "q": "Check these side lengths.",
+     "items": [
+      "6, 8, 10",
+      "5, 12, 13",
+      "3, 4, 6"
      ],
-     "fixed": true,
-     "answer": 0,
+     "bins": [
+      "Right triangle",
+      "Other triangle"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Check: 6² + 8² = ?",
-      "36 + 64 = 100.",
-      "10² = 100."
+      "Square the two shorter sides and add."
      ],
-     "explain": "6² + 8² = 100 = 10², so yes."
+     "explain": "6, 8, 10 → Right triangle. 5, 12, 13 → Right triangle. 3, 4, 6 → Other triangle."
     },
     {
-     "type": "num",
-     "q": "The hypotenuse is 10 and one side is 6. Find the other side.",
-     "answer": "8",
-     "options": [
-      "8",
-      "4",
-      "16",
-      "64"
+     "type": "order",
+     "q": "Find the missing leg when the hypotenuse is 10.",
+     "items": [
+      "Square 10",
+      "Square 6 and subtract it from 100",
+      "Take the square root of 64"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "a² = c² − b².",
-      "100 − 36 = 64.",
-      "√64."
+      "Start with the square of the longest side."
      ],
-     "explain": "a² = 100 − 36 = 64, so a = 8."
+     "explain": "The missing length is √(100 − 36) or 8."
     },
     {
-     "type": "mcq",
-     "q": "Is a triangle with sides 4, 5 and 6 right-angled?",
-     "options": [
-      "No",
-      "Yes"
+     "type": "sort",
+     "q": "Match each pair of legs to its hypotenuse.",
+     "items": [
+      "5 and 12",
+      "3 and 4",
+      "9 and 12"
      ],
-     "fixed": true,
-     "answer": 0,
+     "bins": [
+      "5",
+      "15",
+      "13"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Check: 4² + 5² = ?",
-      "16 + 25 = 41.",
-      "6² = 36. They are not equal."
+      "Find the square root of the sum of squares."
      ],
-     "explain": "41 ≠ 36, so it is not right-angled."
+     "explain": "5 and 12 → 13. 3 and 4 → 5. 9 and 12 → 15."
     }
    ],
    "reflect": {
@@ -310,36 +339,31 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "R500 at 10% simple interest for 2 years. How much interest?",
-     "answer": "R100",
-     "options": [
-      "R100",
-      "R50",
-      "R105",
-      "R600"
+     "type": "order",
+     "q": "Order the simple interest earned on R500 at 10% per year, least first.",
+     "items": [
+      "6 months",
+      "1 year",
+      "2 years",
+      "3 years"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "10% of R500 is R50.",
-      "For 2 years.",
-      "2 × R50."
+      "Each full year adds R50."
      ],
-     "explain": "R50 × 2 = R100."
+     "explain": "The interest amounts are R25, R50, R100 and R150."
     },
     {
-     "type": "num",
-     "q": "R1 000 at 10% compound interest. How much after 2 years?",
-     "answer": "R1 210",
-     "options": [
-      "R1 210",
-      "R1 200",
+     "type": "order",
+     "q": "Track R1 000 at 10% compound growth from deposit to year two.",
+     "items": [
+      "R1 000",
       "R1 100",
-      "R1 020"
+      "R1 210"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Year 1: R1 000 + R100.",
-      "Year 2: 10% of R1 100 is R110.",
-      "R1 100 + R110."
+      "Multiply each balance by 1.1."
      ],
      "explain": "R1 000 → R1 100 → R1 210."
     },
@@ -361,21 +385,26 @@
      "explain": "Each year's interest is added to the amount, so you earn interest on interest."
     },
     {
-     "type": "mcq",
-     "q": "A TV costs R4 000 cash, or R250 a month for 24 months. How much more does credit cost?",
-     "options": [
-      "R2 000",
-      "R250",
-      "R6 000",
-      "R1 000"
+     "type": "sort",
+     "q": "Compare each payment plan with R4 000 cash.",
+     "items": [
+      "10 × R400",
+      "20 × R220",
+      "24 × R250"
      ],
-     "answer": 0,
+     "bins": [
+      "Costs more",
+      "Same total"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Total credit cost: 24 × R250.",
-      "That is R6 000.",
-      "R6 000 − R4 000."
+      "Multiply before comparing totals."
      ],
-     "explain": "R6 000 − R4 000 = R2 000 extra."
+     "explain": "10 × R400 → Same total. 20 × R220 → Costs more. 24 × R250 → Costs more."
     },
     {
      "type": "num",
@@ -447,21 +476,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which sense does the vetkoek dance in oil mostly appeal to?",
-     "options": [
+     "type": "sort",
+     "q": "Match the poem’s details to senses.",
+     "items": [
+      "blue and grey and green",
+      "the smell runs",
+      "taxis hoot"
+     ],
+     "bins": [
+      "Hearing",
       "Sight",
-      "Touch",
-      "Taste only",
-      "None"
+      "Smell"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "We picture the vetkoek moving.",
-      "Dancing is something we see.",
-      "Sight."
+      "Imagine noticing each detail."
      ],
-     "explain": "We picture the vetkoek moving in the oil."
+     "explain": "blue and grey and green → Sight. the smell runs → Smell. taxis hoot → Hearing."
     },
     {
      "type": "mcq",
@@ -498,38 +533,40 @@
      "explain": "Like a river, the children flow together towards school."
     },
     {
-     "type": "mcq",
-     "q": "Which words rhyme in stanza 1?",
-     "options": [
-      "eyes and goodbyes",
-      "taxis and yard",
-      "sun and hard",
-      "rooster and street"
+     "type": "sort",
+     "q": "Group the rhyme pairs.",
+     "items": [
+      "yard",
+      "eyes",
+      "rise"
      ],
-     "answer": 0,
+     "bins": [
+      "goodbyes",
+      "hard"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Look at the line endings.",
-      "Eyes …",
-      "Goodbyes."
+      "Listen for the final sound."
      ],
-     "explain": "Eyes and goodbyes rhyme; yard and hard rhyme."
+     "explain": "yard → hard. eyes → goodbyes. rise → goodbyes."
     },
     {
-     "type": "mcq",
-     "q": "What does in blue and grey and green describe?",
-     "options": [
-      "The school uniforms",
-      "The sky",
-      "The vetkoek",
-      "The taxis"
+     "type": "order",
+     "q": "Follow the poem from its opening to the walk to school.",
+     "items": [
+      "The sun rubs its eyes",
+      "Mama Thandi lights her stove",
+      "Children flow like a river"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Who is flowing to school?",
-      "What do learners wear?",
-      "School uniforms."
+      "Use one image from each stanza."
      ],
-     "explain": "The colours describe different school uniforms."
+     "explain": "The sun rubs its eyes → Mama Thandi lights her stove → Children flow like a river."
     }
    ],
    "reflect": {
@@ -583,55 +620,54 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which sentence is in the passive voice?",
-     "options": [
-      "The window was broken by the ball.",
+     "type": "sort",
+     "q": "Sort the sentences by voice.",
+     "items": [
+      "We swept up.",
       "The ball broke the window.",
-      "The boy kicked the ball.",
-      "The ball flies."
+      "The glass was broken."
      ],
-     "answer": 0,
+     "bins": [
+      "Active",
+      "Passive"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look for was or were plus a past participle.",
-      "The action is done to the subject.",
-      "The window was broken."
+      "Does the subject perform the action?"
      ],
-     "explain": "The window was broken by the ball. is passive."
+     "explain": "We swept up. → Active. The ball broke the window. → Active. The glass was broken. → Passive."
     },
     {
-     "type": "mcq",
-     "q": "Change to passive: The chef cooks the meal.",
-     "options": [
-      "The meal is cooked by the chef.",
-      "The meal was cooked by the chef.",
-      "The chef is cooked by the meal.",
-      "The meal cooks the chef."
+     "type": "order",
+     "q": "Build the passive version of “The chef cooks the meal.”",
+     "items": [
+      "The meal",
+      "is cooked",
+      "by the chef."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Cooks is present tense.",
-      "Use is cooked.",
-      "The meal is cooked by the chef."
+      "Start with what is cooked."
      ],
-     "explain": "Present tense active → is cooked."
+     "explain": "The meal → is cooked → by the chef.."
     },
     {
-     "type": "mcq",
-     "q": "Change to active: The song was sung by the choir.",
-     "options": [
-      "The choir sang the song.",
-      "The choir sings the song.",
-      "The song sang the choir.",
-      "The choir was singing."
+     "type": "order",
+     "q": "Build the active version of “The song was sung by the choir.”",
+     "items": [
+      "The choir",
+      "sang",
+      "the song."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Who did the action?",
-      "The choir.",
-      "Was sung is past, so sang."
+      "Put the singers first."
      ],
-     "explain": "The choir sang the song."
+     "explain": "The choir → sang → the song.."
     },
     {
      "type": "mcq",
@@ -719,38 +755,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Join millions of happy customers! Which technique is this?",
-     "options": [
+     "type": "sort",
+     "q": "Match the sales pitch to its technique.",
+     "items": [
+      "Why wait?",
+      "Everyone has one!",
+      "Join millions today!"
+     ],
+     "bins": [
       "Bandwagon",
-      "Statistics",
-      "Rhetorical question",
-      "Fact"
+      "Question"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "It says everyone is doing it.",
-      "Join the crowd.",
-      "Bandwagon."
+      "Look for pressure to follow a crowd."
      ],
-     "explain": "It suggests everyone is buying it: bandwagon."
+     "explain": "Why wait? → Question. Everyone has one! → Bandwagon. Join millions today! → Bandwagon."
     },
     {
-     "type": "mcq",
-     "q": "Which is a fact?",
-     "options": [
-      "The stadium has 94 000 seats.",
-      "This is the best stadium in Africa.",
-      "Everyone loves this stadium.",
-      "The stadium is beautiful."
+     "type": "sort",
+     "q": "Sort the stadium claims.",
+     "items": [
+      "It seats 94 000.",
+      "It looks amazing.",
+      "It opened in May."
      ],
-     "answer": 0,
+     "bins": [
+      "Checkable",
+      "Opinion"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "A fact can be checked.",
-      "Numbers can be counted.",
-      "94 000 seats."
+      "Could records settle the claim?"
      ],
-     "explain": "The number of seats can be checked."
+     "explain": "It seats 94 000. → Checkable. It looks amazing. → Opinion. It opened in May. → Checkable."
     },
     {
      "type": "mcq",
@@ -864,38 +910,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What do plants need for photosynthesis?",
-     "options": [
-      "Carbon dioxide, water and light",
-      "Oxygen and glucose",
-      "Soil and darkness",
-      "Only water"
+     "type": "sort",
+     "q": "Sort inputs and products of photosynthesis.",
+     "items": [
+      "Glucose",
+      "Carbon dioxide",
+      "Oxygen",
+      "Water"
      ],
-     "answer": 0,
+     "bins": [
+      "Input",
+      "Product"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Look at the left side of the equation.",
-      "Plus an energy source.",
-      "CO₂, water and light."
+      "Plants use light to make sugar."
      ],
-     "explain": "Carbon dioxide, water and light energy."
+     "explain": "Glucose → Product. Carbon dioxide → Input. Oxygen → Product. Water → Input."
     },
     {
-     "type": "mcq",
-     "q": "What gas do plants release during photosynthesis?",
-     "options": [
-      "Oxygen",
-      "Carbon dioxide",
-      "Nitrogen",
-      "Methane"
+     "type": "order",
+     "q": "Trace oxygen from a leaf cell into the air.",
+     "items": [
+      "Oxygen forms in a chloroplast",
+      "It diffuses into leaf air spaces",
+      "It escapes through a stoma"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The gas we breathe in.",
-      "Look at the products.",
-      "Oxygen."
+      "Start where photosynthesis happens."
      ],
-     "explain": "Plants release oxygen."
+     "explain": "Oxygen forms in a chloroplast → It diffuses into leaf air spaces → It escapes through a stoma."
     },
     {
      "type": "mcq",
@@ -1009,38 +1059,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is in the nucleus of an atom?",
-     "options": [
-      "Protons and neutrons",
-      "Only electrons",
-      "Water",
-      "Nothing"
+     "type": "sort",
+     "q": "Locate each particle.",
+     "items": [
+      "Electron",
+      "Neutron",
+      "Proton"
      ],
-     "answer": 0,
+     "bins": [
+      "Nucleus",
+      "Outside nucleus"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "The centre of the atom.",
-      "Electrons move around outside.",
-      "Protons and neutrons."
+      "Which particles make up the dense centre?"
      ],
-     "explain": "The nucleus contains protons and neutrons."
+     "explain": "Electron → Outside nucleus. Neutron → Nucleus. Proton → Nucleus."
     },
     {
-     "type": "mcq",
-     "q": "Which is an element?",
-     "options": [
-      "Iron (Fe)",
-      "Water (H₂O)",
+     "type": "sort",
+     "q": "Classify each substance.",
+     "items": [
+      "Iron",
+      "Water",
       "Salt (NaCl)",
-      "Carbon dioxide (CO₂)"
+      "Oxygen"
      ],
-     "answer": 0,
+     "bins": [
+      "Element",
+      "Compound"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "One kind of atom.",
-      "Only one symbol.",
-      "Fe."
+      "Count different kinds of atoms."
      ],
-     "explain": "Iron is made of only iron atoms."
+     "explain": "Iron → Element. Water → Compound. Salt (NaCl) → Compound. Oxygen → Element."
     },
     {
      "type": "mcq",
@@ -1154,38 +1216,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does a switch do?",
-     "options": [
-      "Opens or closes the circuit",
-      "Stores energy",
-      "Makes light",
-      "Measures current"
+     "type": "sort",
+     "q": "Match the switch state to the lamp in a working circuit.",
+     "items": [
+      "Gap in the path",
+      "Open switch",
+      "Closed switch"
      ],
-     "answer": 0,
+     "bins": [
+      "Off",
+      "On"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It breaks or completes the loop.",
-      "On and off.",
-      "Opens or closes."
+      "Current needs a complete path."
      ],
-     "explain": "A switch opens or closes the circuit."
+     "explain": "Gap in the path → Off. Open switch → Off. Closed switch → On."
     },
     {
-     "type": "mcq",
-     "q": "Which material is a good conductor?",
-     "options": [
-      "Copper",
+     "type": "sort",
+     "q": "Group the materials.",
+     "items": [
       "Plastic",
+      "Aluminium",
       "Rubber",
-      "Wood"
+      "Copper"
      ],
-     "answer": 0,
+     "bins": [
+      "Conductor",
+      "Insulator"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Wires are made of it.",
-      "It is a metal.",
-      "Copper."
+      "Which materials are metals?"
      ],
-     "explain": "Copper conducts electricity well."
+     "explain": "Plastic → Insulator. Aluminium → Conductor. Rubber → Insulator. Copper → Conductor."
     },
     {
      "type": "mcq",
@@ -1205,21 +1279,18 @@
      "explain": "Other branches remain complete, so the bulbs stay on."
     },
     {
-     "type": "mcq",
-     "q": "What happens when you add more bulbs in series?",
-     "options": [
-      "Each bulb gets dimmer",
-      "Each bulb gets brighter",
-      "Nothing changes",
-      "The cell lasts forever"
+     "type": "order",
+     "q": "Order by brightness of each identical series bulb, brightest first, using the same battery.",
+     "items": [
+      "One bulb",
+      "Two bulbs",
+      "Three bulbs"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The energy is shared along one path.",
-      "More resistance.",
-      "Dimmer."
+      "More bulbs in series increase resistance."
      ],
-     "explain": "Bulbs in series share the energy, so each is dimmer."
+     "explain": "One bulb → Two bulbs → Three bulbs."
     },
     {
      "type": "mcq",
@@ -1290,38 +1361,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which career is in the health field?",
-     "options": [
-      "Nurse",
+     "type": "sort",
+     "q": "Match each role to a field.",
+     "items": [
+      "Physiotherapist",
       "Accountant",
-      "Electrician",
-      "Graphic designer"
+      "Nurse"
      ],
-     "answer": 0,
+     "bins": [
+      "Health",
+      "Finance"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Who looks after sick people?",
-      "Hospitals and clinics.",
-      "Nurse."
+      "Think about the main service provided."
      ],
-     "explain": "Nursing is in the health field."
+     "explain": "Physiotherapist → Health. Accountant → Finance. Nurse → Health."
     },
     {
-     "type": "mcq",
-     "q": "Someone who loves organising data and numbers might enjoy …",
-     "options": [
-      "Accounting or data analysis",
-      "Acting",
-      "Farming only",
-      "Hairdressing"
+     "type": "sort",
+     "q": "Match each interest to a task.",
+     "items": [
+      "Organising numbers",
+      "Repairing pipes",
+      "Comparing trends"
      ],
-     "answer": 0,
+     "bins": [
+      "Analyse data",
+      "Plumbing"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Data and numbers.",
-      "Business or IT.",
-      "Accounting or data analysis."
+      "Picture the daily work."
      ],
-     "explain": "Accounting and data analysis work with numbers and data."
+     "explain": "Organising numbers → Analyse data. Repairing pipes → Plumbing. Comparing trends → Analyse data."
     },
     {
      "type": "mcq",
@@ -1435,38 +1516,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the first step in making a safe decision?",
-     "options": [
-      "Stop and think",
-      "Do what friends do",
-      "Decide quickly",
-      "Ignore it"
+     "type": "order",
+     "q": "Plan a decision from first thought to review.",
+     "items": [
+      "Pause and name the problem",
+      "Compare possible consequences",
+      "Choose a safe option",
+      "Review what happened"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Slow down first.",
-      "Before choosing.",
-      "Stop."
+      "Think before acting."
      ],
-     "explain": "Stopping gives you time to think."
+     "explain": "Pause and name the problem → Compare possible consequences → Choose a safe option → Review what happened."
     },
     {
-     "type": "mcq",
-     "q": "Someone you met online asks to meet you alone. What is safest?",
-     "options": [
-      "Tell a trusted adult and do not go alone",
+     "type": "sort",
+     "q": "Group responses to a stranger asking to meet secretly.",
+     "items": [
+      "Tell a trusted adult",
       "Go alone",
-      "Keep it secret",
-      "Send your address"
+      "Share my address",
+      "Ask a caregiver for support"
      ],
-     "answer": 0,
+     "bins": [
+      "Get help",
+      "Risky"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "You do not really know this person.",
-      "Secrets keep you unsafe.",
-      "Tell an adult."
+      "Look for actions that involve trusted support."
      ],
-     "explain": "Tell a trusted adult. Never meet an online stranger alone."
+     "explain": "Tell a trusted adult → Get help. Go alone → Risky. Share my address → Risky. Ask a caregiver for support → Get help."
     },
     {
      "type": "mcq",
@@ -1589,38 +1675,48 @@
      "explain": "South Africa has 12 official languages, including South African Sign Language."
     },
     {
-     "type": "mcq",
-     "q": "Which is a stereotype?",
-     "options": [
-      "All old people are bad with phones",
-      "My gogo likes gardening",
-      "Thabo plays soccer",
-      "Some people speak isiZulu"
+     "type": "sort",
+     "q": "Sort statements about people.",
+     "items": [
+      "My aunt likes calls.",
+      "All older people dislike phones.",
+      "All teens love sport."
      ],
-     "answer": 0,
+     "bins": [
+      "Stereotype",
+      "Individual"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "A fixed idea about a whole group.",
-      "All …",
-      "The first one."
+      "Look for sweeping claims."
      ],
-     "explain": "It judges a whole group."
+     "explain": "My aunt likes calls. → Individual. All older people dislike phones. → Stereotype. All teens love sport. → Stereotype."
     },
     {
-     "type": "mcq",
-     "q": "What is discrimination?",
-     "options": [
-      "Treating someone unfairly because of their group",
-      "Being kind to everyone",
-      "Having an opinion",
-      "Speaking two languages"
+     "type": "sort",
+     "q": "Group actions by how they affect participation.",
+     "items": [
+      "Offer captions",
+      "Invite each person to speak",
+      "Exclude a child for their accent"
      ],
-     "answer": 0,
+     "bins": [
+      "Include",
+      "Exclude"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It is an action.",
-      "Unfair treatment.",
-      "The first one."
+      "Who has a chance to join?"
      ],
-     "explain": "Discrimination is unfair treatment because of who someone is."
+     "explain": "Offer captions → Include. Invite each person to speak → Include. Exclude a child for their accent → Exclude."
     },
     {
      "type": "mcq",
@@ -1718,55 +1814,54 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Solve 2x + 5 = 17.",
-     "answer": "6",
-     "options": [
+     "type": "sort",
+     "q": "Match each equation to x.",
+     "items": [
+      "3x = 12",
+      "x − 2 = 4",
+      "2x + 4 = 16"
+     ],
+     "bins": [
       "6",
-      "11",
-      "12",
-      "8.5"
+      "4"
+     ],
+     "answer": [
+      1,
+      0,
+      0
      ],
      "hints": [
-      "Subtract 5.",
-      "2x = 12.",
-      "x = 6."
+      "Undo addition before dividing."
      ],
-     "explain": "2x = 12, so x = 6."
+     "explain": "3x = 12 → 4. x − 2 = 4 → 6. 2x + 4 = 16 → 6."
     },
     {
-     "type": "num",
-     "q": "Solve 4(x − 1) = 20.",
-     "answer": "6",
-     "options": [
-      "6",
-      "5",
-      "4",
-      "21"
+     "type": "order",
+     "q": "Solve 3x − 6 = 12 in steps.",
+     "items": [
+      "Add 6 to both sides",
+      "Divide 18 by 3",
+      "Check that 3 × 6 − 6 gives 12"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Expand: 4x − 4 = 20.",
-      "4x = 24.",
-      "x = 6."
+      "Undo subtraction first."
      ],
-     "explain": "4x = 24, so x = 6."
+     "explain": "Add 6 to both sides → Divide 18 by 3 → Check that 3 × 6 − 6 gives 12."
     },
     {
-     "type": "num",
-     "q": "Solve 7x + 2 = 3x + 18.",
-     "answer": "4",
-     "options": [
-      "4",
-      "5",
-      "2",
-      "20"
+     "type": "order",
+     "q": "Order by the value of x, smallest first.",
+     "items": [
+      "x + 1 = 3",
+      "2x = 8",
+      "x − 1 = 6"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Subtract 3x: 4x + 2 = 18.",
-      "4x = 16.",
-      "x = 4."
+      "Solve each equation."
      ],
-     "explain": "4x = 16, so x = 4."
+     "explain": "The solutions are 2, 4 and 7."
     },
     {
      "type": "num",
@@ -1855,55 +1950,55 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Find 30% of 80.",
-     "answer": "24",
-     "options": [
-      "24",
-      "30",
-      "50",
-      "2.4"
+     "type": "order",
+     "q": "Order the discounts on R120 from smallest to largest.",
+     "items": [
+      "5% off",
+      "10% off",
+      "20% off"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "0.3 × 80.",
-      "Or 10% is 8.",
-      "3 × 8."
+      "One tenth is R12."
      ],
-     "explain": "0.3 × 80 = 24."
+     "explain": "The discounts are R6, R12 and R24."
     },
     {
-     "type": "mcq",
-     "q": "Which multiplier increases an amount by 5%?",
-     "options": [
+     "type": "sort",
+     "q": "Match the change to its multiplier.",
+     "items": [
+      "5% rise",
+      "5% fall",
+      "50% rise"
+     ],
+     "bins": [
       "1.05",
       "0.95",
-      "1.5",
-      "5"
+      "1.5"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      2
+     ],
      "hints": [
-      "100% + 5% = 105%.",
-      "As a decimal…",
-      "1.05."
+      "Start at 1 for the original amount."
      ],
-     "explain": "105% = 1.05."
+     "explain": "5% rise → 1.05. 5% fall → 0.95. 50% rise → 1.5."
     },
     {
-     "type": "num",
-     "q": "A $200 bike is reduced by 25%. What is the new price, in dollars?",
-     "answer": "150",
-     "options": [
-      "150",
-      "175",
-      "50",
-      "225"
+     "type": "order",
+     "q": "Recover the original price after a 20% cut to R120.",
+     "items": [
+      "Find the percentage left",
+      "Divide R120 by 80 to find 1%",
+      "Multiply by 100"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Multiplier 0.75.",
-      "200 × 0.75.",
-      "150."
+      "The new price represents 80%."
      ],
-     "explain": "200 × 0.75 = $150."
+     "explain": "The original price was R150."
     },
     {
      "type": "num",
@@ -1993,38 +2088,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Why does Uncle Sizwe count the boats?",
-     "options": [
-      "He is worried that one might not return",
-      "He is selling them",
-      "He is bored",
-      "He is learning to count"
+     "type": "sort",
+     "q": "Match behaviour to the likely feeling.",
+     "items": [
+      "Scans for a missing boat",
+      "Shoulders relax",
+      "Checks again and again"
      ],
-     "answer": 0,
+     "bins": [
+      "Worry",
+      "Relief"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Watch his reaction.",
-      "Relief when the last one arrives.",
-      "Worry."
+      "Notice whether the tension is growing or easing."
      ],
-     "explain": "He is anxious until every boat is safely back."
+     "explain": "Scans for a missing boat → Worry. Shoulders relax → Relief. Checks again and again → Worry."
     },
     {
-     "type": "mcq",
-     "q": "What does 'the way other men count money' suggest?",
-     "options": [
-      "The boats are as precious to him as money",
-      "He is greedy",
-      "He is a banker",
-      "The boats are cheap"
+     "type": "sort",
+     "q": "Separate observation from inference.",
+     "items": [
+      "He looks towards the water.",
+      "He counts the boats.",
+      "He treasures the boats."
      ],
-     "answer": 0,
+     "bins": [
+      "Action",
+      "Inference"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "People count money carefully.",
-      "It matters to them.",
-      "Precious."
+      "Could a camera show this directly?"
      ],
-     "explain": "The comparison shows how much the boats matter."
+     "explain": "He looks towards the water. → Action. He counts the boats. → Action. He treasures the boats. → Inference."
     },
     {
      "type": "mcq",
@@ -2044,21 +2149,18 @@
      "explain": "The loud laugh releases his built-up worry."
     },
     {
-     "type": "mcq",
-     "q": "What mood does the setting create at the start?",
-     "options": [
-      "Quiet and tense",
-      "Loud and joyful",
-      "Frightening and violent",
-      "Bored"
+     "type": "order",
+     "q": "Order the sounds from quietest to loudest.",
+     "items": [
+      "A faint whisper",
+      "An ordinary conversation",
+      "A shout"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Dawn, boats low in the water.",
-      "Waiting.",
-      "Quiet tension."
+      "Imagine the change in volume."
      ],
-     "explain": "The quiet harbour and waiting create tension."
+     "explain": "A faint whisper → An ordinary conversation → A shout."
     },
     {
      "type": "mcq",
@@ -2131,55 +2233,72 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is an argument FOR a ban?",
-     "options": [
-      "Volunteers removed over 3 000 bags from the river",
-      "Paper bags cost shops more",
-      "Families reuse bags as bin liners",
-      "Bags are light"
+     "type": "sort",
+     "q": "Sort the evidence by topic.",
+     "items": [
+      "Litter collected",
+      "Plastic waste",
+      "Cost per bag"
      ],
-     "answer": 0,
+     "bins": [
+      "Environment",
+      "Expense"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Which shows harm from bags?",
-      "The river.",
-      "3 000 bags."
+      "Look for money or waste."
      ],
-     "explain": "The river pollution supports a ban."
+     "explain": "Litter collected → Environment. Plastic waste → Environment. Cost per bag → Expense."
     },
     {
-     "type": "mcq",
-     "q": "Which is an argument AGAINST a ban?",
-     "options": [
-      "Paper bags cost small shops five times as much",
-      "Bags pollute rivers",
-      "Bags are used for minutes",
-      "Bags are thrown away"
+     "type": "sort",
+     "q": "Group claims about paper bags.",
+     "items": [
+      "Higher shop costs",
+      "Tear when wet",
+      "Less plastic litter"
      ],
-     "answer": 0,
+     "bins": [
+      "Drawback",
+      "Benefit"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Who would be harmed by a ban?",
-      "Small shops.",
-      "Cost."
+      "Consider the effect on shoppers and streets."
      ],
-     "explain": "The cost to small shops argues against a ban."
+     "explain": "Higher shop costs → Drawback. Tear when wet → Drawback. Less plastic litter → Benefit."
     },
     {
-     "type": "mcq",
-     "q": "Which word signals the move to the other side?",
-     "options": [
+     "type": "sort",
+     "q": "Match the linking words.",
+     "items": [
+      "Furthermore",
       "However",
-      "Plastic",
-      "Volunteers",
-      "Exactly"
+      "Also",
+      "Yet"
      ],
-     "answer": 0,
+     "bins": [
+      "Contrast",
+      "Addition"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Look at the start of paragraph 2.",
-      "A contrast word.",
-      "However."
+      "Does the argument change direction?"
      ],
-     "explain": "'However' introduces the opposing view."
+     "explain": "Furthermore → Addition. However → Contrast. Also → Addition. Yet → Contrast."
     },
     {
      "type": "mcq",
@@ -2268,38 +2387,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Where does food go after the mouth?",
-     "options": [
-      "The oesophagus",
-      "The large intestine",
-      "The lungs",
-      "The heart"
-     ],
-     "answer": 0,
-     "hints": [
-      "The tube you swallow into.",
-      "It leads to the stomach.",
-      "Oesophagus."
-     ],
-     "explain": "Food is swallowed down the oesophagus."
-    },
-    {
-     "type": "mcq",
-     "q": "Where are most nutrients absorbed into the blood?",
-     "options": [
-      "Small intestine",
-      "Stomach",
+     "type": "order",
+     "q": "Trace food through the digestive tract.",
+     "items": [
       "Mouth",
+      "Oesophagus",
+      "Stomach",
+      "Small intestine",
       "Large intestine"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It is long and folded.",
-      "Close to the blood.",
-      "Small intestine."
+      "Start where chewing happens."
      ],
-     "explain": "Most absorption happens in the small intestine."
+     "explain": "Mouth → Oesophagus → Stomach → Small intestine → Large intestine."
+    },
+    {
+     "type": "sort",
+     "q": "Match each structure to its role.",
+     "items": [
+      "Digestive enzymes",
+      "Villi",
+      "Teeth"
+     ],
+     "bins": [
+      "Absorption",
+      "Breakdown"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Villi increase surface area."
+     ],
+     "explain": "Digestive enzymes → Breakdown. Villi → Absorption. Teeth → Breakdown."
     },
     {
      "type": "mcq",
@@ -2319,21 +2442,18 @@
      "explain": "Enzymes break large molecules into smaller ones."
     },
     {
-     "type": "mcq",
-     "q": "What is the main job of the large intestine?",
-     "options": [
-      "Absorbing water",
-      "Chewing",
-      "Making acid",
-      "Absorbing oxygen"
+     "type": "order",
+     "q": "Order these stages after food leaves the stomach.",
+     "items": [
+      "Most nutrients enter the blood in the small intestine",
+      "The large intestine absorbs more water",
+      "Faeces leave the body"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Near the end of the gut.",
-      "It takes back something important.",
-      "Water."
+      "Follow the gut towards its end."
      ],
-     "explain": "The large intestine absorbs water."
+     "explain": "Most nutrients enter the blood in the small intestine → The large intestine absorbs more water → Faeces leave the body."
     },
     {
      "type": "mcq",
@@ -2405,55 +2525,63 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "The angle of incidence is 50°. What is the angle of reflection, in degrees?",
-     "answer": "50",
-     "options": [
-      "50",
-      "40",
-      "100",
-      "130"
+     "type": "sort",
+     "q": "Match incidence and reflection angles at a mirror.",
+     "items": [
+      "70° in",
+      "20° in",
+      "50° in"
+     ],
+     "bins": [
+      "20° out",
+      "50° out",
+      "70° out"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "They are equal.",
-      "The law of reflection.",
-      "50."
+      "Measure both angles from the normal."
      ],
-     "explain": "The angles are equal: 50°."
+     "explain": "70° in → 70° out. 20° in → 20° out. 50° in → 50° out."
     },
     {
-     "type": "mcq",
-     "q": "What is the normal?",
-     "options": [
-      "A line at right angles to the surface",
-      "The mirror itself",
-      "The reflected ray",
-      "A type of light"
+     "type": "order",
+     "q": "Order by angle to the normal, smallest first.",
+     "items": [
+      "Along the normal",
+      "At 45° to the normal",
+      "Almost parallel to the mirror"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Angles are measured from it.",
-      "It is perpendicular.",
-      "At 90°."
+      "The normal meets the mirror at 90°."
      ],
-     "explain": "The normal is perpendicular to the surface."
+     "explain": "Along the normal → At 45° to the normal → Almost parallel to the mirror."
     },
     {
-     "type": "mcq",
-     "q": "Why does a straw look bent in water?",
-     "options": [
-      "Light refracts as it passes from water into air",
-      "The straw really bends",
-      "Water is a mirror",
-      "Light stops in water"
+     "type": "sort",
+     "q": "Group the light effects.",
+     "items": [
+      "Light bouncing off a wall",
+      "Bent-looking straw in water",
+      "Mirror image"
      ],
-     "answer": 0,
+     "bins": [
+      "Reflection",
+      "Refraction"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Light changes material.",
-      "It changes speed.",
-      "Refraction."
+      "Does light bounce back or bend as it enters another material?"
      ],
-     "explain": "Light changes direction as it leaves the water."
+     "explain": "Light bouncing off a wall → Reflection. Bent-looking straw in water → Refraction. Mirror image → Reflection."
     },
     {
      "type": "mcq",
@@ -2541,38 +2669,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Simplify 2⁵ × 2³.",
-     "options": [
+     "type": "sort",
+     "q": "Match powers after multiplying.",
+     "items": [
+      "2² × 2²",
+      "2⁷ × 2",
+      "2³ × 2⁵"
+     ],
+     "bins": [
       "2⁸",
-      "2¹⁵",
-      "4⁸",
-      "2²"
+      "2⁴"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Add the exponents.",
-      "5 + 3.",
-      "2⁸."
+      "Add exponents with equal bases."
      ],
-     "explain": "2⁵ × 2³ = 2⁸."
+     "explain": "2² × 2² → 2⁴. 2⁷ × 2 → 2⁸. 2³ × 2⁵ → 2⁸."
     },
     {
-     "type": "mcq",
-     "q": "Simplify y⁹ ÷ y⁶.",
-     "options": [
+     "type": "sort",
+     "q": "Match powers after dividing, for nonzero y.",
+     "items": [
+      "y⁵ ÷ y²",
+      "y⁶ ÷ y³",
+      "y⁴ ÷ y²"
+     ],
+     "bins": [
       "y³",
-      "y¹⁵",
-      "y⁵⁴",
-      "1"
+      "y²"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Subtract the exponents.",
-      "9 − 6.",
-      "y³."
+      "Subtract the lower exponent from the upper one."
      ],
-     "explain": "y⁹ ÷ y⁶ = y³."
+     "explain": "y⁵ ÷ y² → y³. y⁶ ÷ y³ → y³. y⁴ ÷ y² → y²."
     },
     {
      "type": "num",
@@ -2660,38 +2798,41 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is the best headline?",
-     "options": [
-      "Floods Close Five Schools",
-      "Something happened with some water and schools",
-      "I think the weather was bad",
-      "Once upon a time"
+     "type": "order",
+     "q": "Arrange the report from top to bottom.",
+     "items": [
+      "Headline",
+      "Opening summary",
+      "Supporting details"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Short and specific.",
-      "No 'I'.",
-      "Floods Close Five Schools."
+      "Start with the title."
      ],
-     "explain": "It's short, specific and in headline style."
+     "explain": "Headline → Opening summary → Supporting details."
     },
     {
-     "type": "mcq",
-     "q": "What does the lead paragraph answer?",
-     "options": [
-      "The 5 Ws",
-      "Only the date",
-      "The writer's opinion",
-      "A riddle"
+     "type": "sort",
+     "q": "Match details to the reporter’s questions.",
+     "items": [
+      "Five schools",
+      "Durban",
+      "Monday"
      ],
-     "answer": 0,
+     "bins": [
+      "What closed?",
+      "When?",
+      "Where?"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "Who, what, when, where, why.",
-      "Five questions.",
-      "The 5 Ws."
+      "Find the time and place first."
      ],
-     "explain": "The lead answers who, what, when, where and why."
+     "explain": "Five schools → What closed?. Durban → Where?. Monday → When?."
     },
     {
      "type": "mcq",
@@ -2788,21 +2929,26 @@
      "explain": "Walking and talking help; skipping meals and sleep make stress worse."
     },
     {
-     "type": "mcq",
-     "q": "Which is a physical sign of stress?",
-     "options": [
-      "A fast heartbeat",
-      "Feeling calm",
-      "Sleeping well",
-      "Laughing"
+     "type": "sort",
+     "q": "Group possible signs of stress.",
+     "items": [
+      "Fast heartbeat",
+      "Racing thoughts",
+      "Tense shoulders"
      ],
-     "answer": 0,
+     "bins": [
+      "Body",
+      "Thoughts"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Something your body does.",
-      "Your heart races.",
-      "Fast heartbeat."
+      "Which signs are physical?"
      ],
-     "explain": "A fast heartbeat is a physical sign of stress."
+     "explain": "Fast heartbeat → Body. Racing thoughts → Thoughts. Tense shoulders → Body."
     },
     {
      "type": "mcq",
@@ -2873,38 +3019,40 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which sentence is in the passive voice?",
-     "options": [
-      "The match was won by our team.",
-      "Our team won the match.",
-      "Our team is winning.",
-      "We will win."
+     "type": "order",
+     "q": "Build a passive sentence about our team winning.",
+     "items": [
+      "The match",
+      "was won",
+      "by our team."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look for 'was' plus a past participle.",
-      "Look for 'by'.",
-      "Was won by."
+      "Start with the match."
      ],
-     "explain": "'The match was won by our team' is passive."
+     "explain": "The match → was won → by our team.."
     },
     {
-     "type": "mcq",
-     "q": "Change to passive: The chef cooked the meal.",
-     "options": [
-      "The meal was cooked by the chef.",
-      "The chef was cooked by the meal.",
-      "The meal cooks the chef.",
-      "The chef is cooking the meal."
+     "type": "sort",
+     "q": "Match the verb to its passive tense.",
+     "items": [
+      "is cooked",
+      "were cooked",
+      "was cooked"
      ],
-     "answer": 0,
+     "bins": [
+      "Past",
+      "Present"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "The meal becomes the subject.",
-      "Use 'was cooked'.",
-      "Add 'by the chef'."
+      "Check the helping verb."
      ],
-     "explain": "The meal was cooked by the chef."
+     "explain": "is cooked → Present. were cooked → Past. was cooked → Past."
     },
     {
      "type": "mcq",
@@ -2992,38 +3140,34 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Find the mean of 2, 4, 6, 8.",
-     "answer": "5",
-     "options": [
-      "5",
-      "4",
-      "20",
-      "6"
+     "type": "order",
+     "q": "Find the mean of 3, 5 and 7.",
+     "items": [
+      "Add the values",
+      "Divide 15 by the number of values",
+      "Record 5"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Add them: 20.",
-      "There are 4 values.",
-      "20 ÷ 4."
+      "The mean shares the total equally."
      ],
-     "explain": "20 ÷ 4 = 5."
+     "explain": "Add the values → Divide 15 by the number of values → Record 5."
     },
     {
-     "type": "num",
-     "q": "Find the median of 3, 9, 5, 1, 7.",
-     "answer": "5",
-     "options": [
+     "type": "order",
+     "q": "Put the values in ascending order to find the median.",
+     "items": [
+      "2",
+      "4",
       "5",
-      "9",
-      "3",
-      "7"
+      "8",
+      "12"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Put them in order: 1, 3, 5, 7, 9.",
-      "Find the middle.",
-      "5."
+      "Find the middle after sorting."
      ],
-     "explain": "In order, 1, 3, 5, 7, 9: the middle value is 5."
+     "explain": "The median is 5."
     },
     {
      "type": "num",
@@ -3111,38 +3255,49 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What class of lever is a see-saw?",
-     "options": [
-      "First class",
-      "Second class",
-      "Third class"
+     "type": "sort",
+     "q": "Group levers by the middle part.",
+     "items": [
+      "Scissors",
+      "Wheelbarrow",
+      "Seesaw"
      ],
-     "answer": 0,
-     "fixed": true,
+     "bins": [
+      "Pivot",
+      "Load"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Where is the fulcrum?",
-      "In the middle.",
-      "First class."
+      "Look for the point that turns."
      ],
-     "explain": "The fulcrum is in the middle, so it is a first-class lever."
+     "explain": "Scissors → Pivot. Wheelbarrow → Load. Seesaw → Pivot."
     },
     {
-     "type": "mcq",
-     "q": "In a wheelbarrow, what is in the middle?",
-     "options": [
-      "The load",
-      "The fulcrum",
-      "The effort"
+     "type": "sort",
+     "q": "Match the parts of a loaded wheelbarrow.",
+     "items": [
+      "Wheel axle",
+      "Cargo",
+      "Lift at handles"
      ],
-     "answer": 0,
-     "fixed": true,
+     "bins": [
+      "Pivot",
+      "Load",
+      "Effort"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
      "hints": [
-      "The wheel is the fulcrum, at one end.",
-      "You lift at the other end.",
-      "The load is in the middle."
+      "Identify what is being moved."
      ],
-     "explain": "The load is between the wheel (fulcrum) and your hands (effort)."
+     "explain": "Wheel axle → Pivot. Cargo → Load. Lift at handles → Effort."
     },
     {
      "type": "num",
@@ -3213,21 +3368,26 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Income R500; expenses R350. What is the surplus in rand?",
-     "answer": "150",
-     "options": [
-      "150",
-      "850",
-      "350",
-      "50"
+     "type": "sort",
+     "q": "Match each budget to its balance.",
+     "items": [
+      "R500 in, R350 out",
+      "R400 in, R550 out",
+      "R300 in, R150 out"
+     ],
+     "bins": [
+      "Surplus",
+      "Deficit"
+     ],
+     "answer": [
+      0,
+      1,
+      0
      ],
      "hints": [
-      "Income − expenses.",
-      "500 − 350.",
-      "150."
+      "Subtract spending from income."
      ],
-     "explain": "R500 − R350 = R150 surplus."
+     "explain": "R500 in, R350 out → Surplus. R400 in, R550 out → Deficit. R300 in, R150 out → Surplus."
     },
     {
      "type": "sort",
@@ -3324,21 +3484,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Where was gold discovered in 1886?",
-     "options": [
-      "The Witwatersrand",
-      "Kimberley",
-      "Cape Town",
-      "Durban"
+     "type": "sort",
+     "q": "Match the mining centres to minerals.",
+     "items": [
+      "Johannesburg",
+      "Witwatersrand",
+      "Kimberley"
      ],
-     "answer": 0,
+     "bins": [
+      "Diamonds",
+      "Gold"
+     ],
+     "answer": [
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "It is where Johannesburg is today.",
-      "Its name means 'ridge of white waters'.",
-      "Witwatersrand."
+      "Think of the discovery on the Rand."
      ],
-     "explain": "Gold was discovered on the Witwatersrand in 1886."
+     "explain": "Johannesburg → Gold. Witwatersrand → Gold. Kimberley → Diamonds."
     },
     {
      "type": "mcq",
@@ -3452,38 +3617,41 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "How many degrees of longitude make one hour of time difference?",
-     "answer": "15",
-     "options": [
-      "15",
-      "24",
-      "360",
-      "10"
+     "type": "order",
+     "q": "Order these cities from earliest to latest local clock time at noon UTC.",
+     "items": [
+      "Accra (UTC+0)",
+      "Harare (UTC+2)",
+      "Nairobi (UTC+3)"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "The Earth turns 360° in 24 hours.",
-      "360 ÷ 24.",
-      "15."
+      "Add the offset to noon."
      ],
-     "explain": "360° ÷ 24 hours = 15° per hour."
+     "explain": "Accra (UTC+0) → Harare (UTC+2) → Nairobi (UTC+3)."
     },
     {
-     "type": "mcq",
-     "q": "It is 14:00 in South Africa (GMT+2). What time is it in London (GMT+0)?",
-     "options": [
+     "type": "sort",
+     "q": "Match each time in UTC to Johannesburg time.",
+     "items": [
+      "11:00 UTC",
+      "09:00 UTC",
+      "10:00 UTC"
+     ],
+     "bins": [
       "12:00",
-      "16:00",
-      "14:00",
-      "10:00"
+      "13:00",
+      "11:00"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The difference is 2 hours.",
-      "London is west, so subtract.",
-      "14 − 2."
+      "Add two hours."
      ],
-     "explain": "London is 2 hours behind: 14:00 − 2 hours = 12:00."
+     "explain": "11:00 UTC → 13:00. 09:00 UTC → 11:00. 10:00 UTC → 12:00."
     },
     {
      "type": "mcq",
@@ -3572,38 +3740,40 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Solve 3x − 4 = 11. What is x?",
-     "answer": "5",
-     "options": [
+     "type": "sort",
+     "q": "Match each equation to n.",
+     "items": [
+      "3n = 15",
+      "2n − 1 = 9",
+      "n + 2 = 8"
+     ],
+     "bins": [
       "5",
-      "3",
-      "7",
-      "15"
+      "6"
+     ],
+     "answer": [
+      0,
+      0,
+      1
      ],
      "hints": [
-      "Add 4 to both sides.",
-      "3x = 15.",
-      "Divide by 3."
+      "Substitute the proposed value."
      ],
-     "explain": "3x = 15, so x = 5."
+     "explain": "3n = 15 → 5. 2n − 1 = 9 → 5. n + 2 = 8 → 6."
     },
     {
-     "type": "num",
-     "q": "Solve 2(x + 1) = 14. What is x?",
-     "answer": "6",
-     "options": [
-      "6",
-      "7",
-      "13",
-      "5"
+     "type": "order",
+     "q": "Solve 2(n + 1) = 14 by dividing first.",
+     "items": [
+      "Divide both sides by 2",
+      "Subtract 1 from 7",
+      "Check 2 × (6 + 1)"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Divide both sides by 2.",
-      "x + 1 = 7.",
-      "Subtract 1."
+      "Undo the outside operation first."
      ],
-     "explain": "x + 1 = 7, so x = 6."
+     "explain": "Divide both sides by 2 → Subtract 1 from 7 → Check 2 × (6 + 1)."
     },
     {
      "type": "mcq",
@@ -3692,38 +3862,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "'Who else will, if not us?' is an example of…",
-     "options": [
-      "a rhetorical question",
-      "a statistic",
-      "a simile",
-      "an expert opinion"
+     "type": "sort",
+     "q": "Sort the speech devices.",
+     "items": [
+      "Who wants polluted water?",
+      "We can act together.",
+      "Why wait any longer?"
      ],
-     "answer": 0,
+     "bins": [
+      "Rhetorical question",
+      "Inclusive language"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Does it expect an answer?",
-      "It makes the audience think.",
-      "Rhetorical question."
+      "Look for questions intended to persuade."
      ],
-     "explain": "It is a question asked for effect, not for an answer."
+     "explain": "Who wants polluted water? → Rhetorical question. We can act together. → Inclusive language. Why wait any longer? → Rhetorical question."
     },
     {
-     "type": "mcq",
-     "q": "Which appeal uses facts and evidence?",
-     "options": [
+     "type": "sort",
+     "q": "Match each appeal.",
+     "items": [
+      "Personal story of loss",
+      "Survey figures",
+      "Cost calculation"
+     ],
+     "bins": [
       "Logos",
-      "Pathos",
-      "Ethos",
-      "Rhyme"
+      "Pathos"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Logic.",
-      "It starts with the same letters.",
-      "Logos."
+      "Separate reasoning from emotion."
      ],
-     "explain": "Logos appeals to logic and evidence."
+     "explain": "Personal story of loss → Pathos. Survey figures → Logos. Cost calculation → Logos."
     },
     {
      "type": "mcq",
@@ -3838,21 +4018,26 @@
      "explain": "Melting and dissolving are physical; burning and baking are chemical."
     },
     {
-     "type": "mcq",
-     "q": "Which is evidence of a chemical change?",
-     "options": [
-      "Bubbles of a new gas form",
-      "The substance changes shape",
-      "Water evaporates",
-      "Sugar dissolves"
+     "type": "sort",
+     "q": "Classify each change.",
+     "items": [
+      "Iron rusting",
+      "Ice melting",
+      "Paper tearing"
      ],
-     "answer": 0,
+     "bins": [
+      "Physical",
+      "Chemical"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Look for a new substance.",
-      "A new gas is new.",
-      "Gas bubbles."
+      "Look for a new substance."
      ],
-     "explain": "Producing a new gas is evidence of a chemical change."
+     "explain": "Iron rusting → Chemical. Ice melting → Physical. Paper tearing → Physical."
     },
     {
      "type": "mcq",
