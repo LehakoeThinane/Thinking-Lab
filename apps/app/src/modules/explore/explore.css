@@ -1,0 +1,104 @@
+/* Domain pictures share the courtyard palette. Calm and high contrast use simple symbols. */
+.ex { position: relative; overflow: hidden; }
+.ex > :not(.ex-art) { position: relative; }
+.ex-d1 { --dom: var(--dom-1); --dom-soft: var(--dom-1-soft); }
+.ex-d2 { --dom: var(--dom-2); --dom-soft: var(--dom-2-soft); }
+.ex-d3 { --dom: var(--dom-3); --dom-soft: var(--dom-3-soft); }
+.ex-d4 { --dom: var(--dom-4); --dom-soft: var(--dom-4-soft); }
+
+/* Domains: the icon (in the domain's colour) and the name, always together. */
+.ex-domains, .ex-others, .ex-tiles, .ex-jump ul { list-style: none; margin: 0; padding: 0; }
+.ex-domains { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); } /* two a row at most, so names stay whole */
+.ex-others { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.ex-domain { display: flex; align-items: center; gap: 6px; background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 6px 8px 6px 6px; }
+.ex-open { flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px; border: 0; background: transparent; color: var(--ink); font: inherit; text-align: start; cursor: pointer; border-radius: calc(var(--radius) - 6px); }
+.ex-open:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.ex-label { min-width: 0; overflow-wrap: break-word; font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; line-height: 1.25; }
+.ex-icon { flex: none; display: inline-grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--dom); color: var(--dom-on); }
+.ex-icon svg { width: 60%; height: 60%; }
+.ex-info { flex: none; }
+.ex-head { display: flex; align-items: center; gap: 14px; background: var(--dom-soft); border-radius: var(--radius); padding: 14px; }
+.ex-head .ex-icon { width: 3.5rem; height: 3.5rem; }
+.ex-head h1 { min-width: 0; overflow-wrap: break-word; }
+/* Phones: the icon and the "i" button share the top row and the domain name has the full width below, starting at the
+   icon's left edge, so lines break only between words. The name may get a little smaller on very narrow screens, just
+   enough for its longest word ("Communication", "Metacognition") to fit; elsewhere it follows the learner's text size. */
+@media (max-width: 480px) {
+  .ex-head { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "icon . info" "name name name"; row-gap: 10px; container-type: inline-size; }
+  .ex-head .ex-icon { grid-area: icon; width: 2.75rem; height: 2.75rem; }
+  .ex-head .ex-info { grid-area: info; }
+  .ex-head h1, .ex-adventure .ex-head h1, .ex-modern .ex-head h1 { grid-area: name; font-size: 1.6rem; font-size: min(1.6rem, 11cqi); overflow-wrap: normal; hyphens: manual; }
+}
+/* Tablets and desktop: icon, name and "i" stay on one line. The name may get a little smaller only when its longest
+   word would not fit beside the icon (for example with the Biggest text size on a tablet); otherwise it is unchanged. */
+@media (min-width: 481px) {
+  .ex .ex-head { container-type: inline-size; }
+  .ex .ex-head h1 { --ex-h1: 1.9rem; font-size: min(var(--ex-h1), calc((100cqi - 7rem - 28px) / 8.3)); overflow-wrap: normal; }
+  .ex-adventure .ex-head h1 { --ex-h1: 2.1rem; }
+  .ex-modern .ex-head h1 { --ex-h1: 2.2rem; }
+}
+.ex-about { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 10px; }
+.ex-about h2:focus { outline: none; }
+.ex-about ul { margin: 0; padding-inline-start: 1.2em; }
+.ex-jump { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.ex-jump ul { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.ex-jump a { color: var(--brand); min-height: 44px; display: inline-flex; align-items: center; }
+.ex-subject { display: grid; gap: 10px; }
+.ex-subject > .btn { justify-self: start; }
+.ex-tile { width: 100%; height: 100%; }
+:root[data-contrast="high"] .ex-domain, :root[data-contrast="high"] .ex-about { border-color: var(--ink); }
+
+/* Decorative pictures: in the top corner beside the title (never behind the text people read), never focusable or
+   clickable, gone in calm mode. Only on the Explore screen: a domain page has its coloured heading instead. */
+.ex-art { position: absolute; inset: 0 0 auto auto; width: min(38%, 360px); height: 6.5rem; pointer-events: none; opacity: 0.5; }
+.ex-art svg { width: 100%; height: 100%; }
+.ex-art-sun { fill: var(--sun); } .ex-art-hill { fill: var(--leaf); opacity: 0.35; }
+.ex-art-path { fill: none; stroke: var(--brand); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 10; }
+.ex-art-sign { fill: var(--gold-soft); stroke: var(--soil); stroke-width: 3; }
+.ex-art-star { fill: var(--sun); }
+.ex-art-shape { fill: var(--brand-soft); } .ex-art-dot { fill: var(--accent-soft); }
+:root[data-calm] .ex-art { display: none; }
+
+/* Use the whole object as part of the labelled domain button. */
+.ex-icon img { width:100%; height:100%; object-fit:contain; }
+:root:not([data-calm],[data-contrast]) .ex .ex-icon { background:transparent; }
+:root:not([data-calm],[data-contrast]) .ex-icon svg,
+:root:is([data-calm],[data-contrast]) .ex-icon img { display:none; }
+.ex-playful .ex-open { min-height:96px; }
+.ex-playful .ex-tile { border-radius:24px; }
+.ex-modern .ex-label { font-family:var(--font-body); }
+.ex .ex-info { min-width:var(--target,44px); min-height:var(--target,44px); justify-content:center; }
+.ex-domain:has(.ex-open:hover) { background:var(--brand-soft); border-color:var(--brand); }
+
+/* Mature (19 to 25): spacious and understated, a simple list with small icons, no decorative picture. */
+.ex-mature .ex-domains { grid-template-columns: 1fr; gap: 0; }
+.ex-mature .ex-domains .ex-domain { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding-block: 10px; }
+.ex-mature .ex-icon { width: 2.25rem; height: 2.25rem; }
+.ex-mature .ex-label { font-weight: 500; }
+.ex-mature h1 { font-weight: 500; }
+:root[data-contrast="high"] .ex-mature .ex-domains .ex-domain { border-bottom-color: var(--ink); }
+
+/* A full name remains readable on narrow devices and at the largest text setting. */
+.ex .ex-domain { container:excard / inline-size; }
+.ex .ex-domains { grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); }
+.ex .ex-domains .ex-icon { width:6rem; height:6rem; }
+.ex .ex-domains .ex-label { font-size:1.3rem; }
+.ex.ex-mature .ex-domains { grid-template-columns:1fr; }
+.ex.ex-mature .ex-domains .ex-icon { width:4rem; height:4rem; }
+.ex.ex-playful .ex-domains .ex-icon { width:7rem; height:7rem; }
+.ex .ex-label { overflow-wrap:anywhere; }
+.ex .ex-others { grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); }
+@container excard (max-width:22rem) {
+  .ex .ex-domains .ex-open { gap:.65rem; }
+  .ex.ex .ex-domains .ex-icon { width:3.4rem; height:3.4rem; }
+  .ex .ex-domains .ex-label { font-size:1.05rem; }
+}
+@container excard (max-width:16rem) {
+  .ex .ex-open { flex-direction:column; align-items:flex-start; gap:.4rem; }
+}
+:root[data-calm] .ex.ex .ex-domains .ex-icon { width:2.5rem; height:2.5rem; }
+
+/* A new Explore screen starts at the top with focus on its heading (Explore.tsx). The heading needs no focus ring: it
+   isn't something to press. If a heading or subject is ever scrolled to, it stops below the floating Talk board. */
+.ex h1[tabindex="-1"]:focus { outline: none; }
+.ex h1, .ex-head, .ex-subject { scroll-margin-top: 5.5rem; }

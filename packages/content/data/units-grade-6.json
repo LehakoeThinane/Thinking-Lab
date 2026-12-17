@@ -1,0 +1,4430 @@
+{
+ "level": "grade-6",
+ "units": [
+  {
+   "id": "m6-percent",
+   "grade": 6,
+   "subject": "Mathematics",
+   "title": "Fractions, decimals and percentages",
+   "topic": "Equivalent forms and percentages",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 6 Mathematics: Common fractions, decimal fractions and percentages (tenths and hundredths, equivalent forms, percentages of whole numbers)",
+   "intention": "Today I am practising showing the same amount as a fraction, a decimal and a percentage.",
+   "prompt": "Can you show it another way?",
+   "lesson": [
+    {
+     "h": "Tenths and hundredths",
+     "say": "Three tenths is written 0,3. Twenty-seven hundredths is written 0,27. In South Africa we write a decimal comma.",
+     "html": "<p><b>3/10 = 0,3</b> and <b>27/100 = 0,27</b>. In South Africa we write a decimal <b>comma</b>.</p><svg width=\"100%\" style=\"max-width:200px\" viewBox=\"0 0 202 202\" role=\"img\" aria-label=\"27 out of 100 squares shaded\"><rect x=\"1\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"1\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"21\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"41\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"61\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"81\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"101\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"121\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"141\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"161\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"1\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"21\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"41\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"61\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"81\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"101\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"121\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"141\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"161\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/><rect x=\"181\" y=\"181\" width=\"18\" height=\"18\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.3\"/></svg><p>27 out of 100 squares are shaded: 27/100 = 0,27.</p>"
+    },
+    {
+     "h": "Percent means out of 100",
+     "say": "Percent means out of 100. So 27 hundredths is 0,27, which is 27 percent.",
+     "html": "<p><b>Percent (%)</b> means <b>out of 100</b>. So 27/100 = 0,27 = 27%.</p><p>Useful ones to know: 1/2 = 50%, 1/4 = 25%, 3/4 = 75%, 1/10 = 10%, 1/5 = 20%.</p>"
+    },
+    {
+     "h": "Finding a percentage of a number",
+     "say": "To find 25 percent of 80, find a quarter of 80, which is 20. Ten percent means divide by 10.",
+     "html": "<p>Change the percentage into a fraction you know: <b>25% of 80</b> = 1/4 of 80 = <b>20</b>.</p><p><b>10%</b> means 1/10, so divide by 10: 10% of 350 = 35. Then 20% = 2 × 10%, 30% = 3 × 10%, and so on.</p>"
+    }
+   ],
+   "example": {
+    "q": "Find 30% of R250.",
+    "steps": [
+     "30% = 30/100 = 3/10.",
+     "1/10 of R250 = R250 ÷ 10 = R25.",
+     "3/10 = 3 × R25 = R75. So 30% of R250 is R75."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the decimals from least to greatest.",
+     "items": [
+      "0,07",
+      "0,17",
+      "0,7",
+      "0,77"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Write all four amounts in hundredths."
+     ],
+     "explain": "These represent 7, 17, 70 and 77 hundredths."
+    },
+    {
+     "type": "sort",
+     "q": "Match the decimals to their percentages.",
+     "items": [
+      "0,45",
+      "0,05",
+      "0,5"
+     ],
+     "bins": [
+      "5%",
+      "50%",
+      "45%"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "A percentage tells you how many hundredths."
+     ],
+     "explain": "The decimals represent 45, 5 and 50 hundredths respectively."
+    },
+    {
+     "type": "sort",
+     "q": "Match each fraction to a percentage.",
+     "items": [
+      "3/4",
+      "1/5",
+      "2/5"
+     ],
+     "bins": [
+      "40%",
+      "75%",
+      "20%"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find an equivalent fraction with denominator 100."
+     ],
+     "explain": "Three quarters is 75%. One fifth is 20% and two fifths is 40%."
+    },
+    {
+     "type": "num",
+     "q": "What is 10% of 360?",
+     "answer": "36",
+     "options": [
+      "36",
+      "3,6",
+      "350",
+      "46"
+     ],
+     "hints": [
+      "10% is the same as 1/10.",
+      "Divide by 10.",
+      "360 ÷ 10 = ?"
+     ],
+     "explain": "10% of 360 = 360 ÷ 10 = 36."
+    },
+    {
+     "type": "num",
+     "q": "What is 25% of R120?",
+     "unitLabel": "in rand",
+     "answer": "30",
+     "accept": [
+      "R30",
+      "30,00"
+     ],
+     "options": [
+      "R30",
+      "R25",
+      "R95",
+      "R60"
+     ],
+     "hints": [
+      "25% is the same as 1/4.",
+      "Find a quarter of 120.",
+      "120 ÷ 4 = ?"
+     ],
+     "explain": "25% of R120 = R120 ÷ 4 = R30."
+    },
+    {
+     "type": "order",
+     "q": "Put these in order from smallest to biggest.",
+     "items": [
+      "1/2",
+      "0,6",
+      "65%"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "Change them all into the same form.",
+      "1/2 = 0,5 and 65% = 0,65.",
+      "Compare 0,5, 0,6 and 0,65."
+     ],
+     "explain": "1/2 = 0,5, then 0,6, then 65% = 0,65."
+    },
+    {
+     "type": "mcq",
+     "q": "A shop takes 20% off a T-shirt that costs R80. How much money do you save?",
+     "options": [
+      "R16",
+      "R20",
+      "R60",
+      "R64"
+     ],
+     "answer": 0,
+     "hints": [
+      "20% is 2 × 10%.",
+      "10% of R80 = R8.",
+      "2 × R8 = ?"
+     ],
+     "explain": "10% of R80 is R8, so 20% is R16. The T-shirt now costs R64."
+    }
+   ],
+   "reflect": {
+    "q": "Which way of thinking helped you?",
+    "options": [
+     "Changing to hundredths",
+     "Using 10%",
+     "Using fractions I know",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child changed between fractions, decimals and percentages, and worked out percentages of amounts of money.",
+   "teacher": "Shows whether the learner converts flexibly between forms and uses benchmark percentages (10%, 25%, 50%) as strategies.",
+   "done": "Percentages are used in sales, marks, data and the news."
+  },
+  {
+   "id": "e6-advert",
+   "grade": 6,
+   "subject": "English Home Language",
+   "title": "Persuasive text: advertisements",
+   "topic": "Advertisements, fact and opinion",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 6 English Home Language, Term 1: Persuasive text (advertisement), reading and viewing critically; language structures: degrees of comparison, imperatives",
+   "intention": "Today I am practising noticing how advertisements try to persuade me.",
+   "prompt": "How is this advertisement trying to make you feel?",
+   "passage": "<div class=\"passage-text ad\"><p class=\"ad-big\">NEW! Sunrise Oat Rusks</p>\n<p><b>The best start to every school day!</b></p>\n<p>Packed with crunchy oats and golden honey.</p>\n<p>9 out of 10 children say they love the crunch!*</p>\n<p>Only R34,99 for a box of 12.</p>\n<p><b>Hurry! This special price ends on Friday.</b></p>\n<p>Be a Sunrise champion. Start your day the Sunrise way!</p>\n<p class=\"muted\" style=\"font-size:0.8rem\">*Based on a taste test with 20 children. Sunrise Oat Rusks is a made-up product for this lesson.</p></div>",
+   "lesson": [
+    {
+     "h": "Advertisements persuade",
+     "say": "An advertisement tries to persuade you to buy or do something. Advertisers choose words and pictures very carefully.",
+     "html": "<p>An <b>advertisement</b> tries to <b>persuade</b> you to buy something or do something. Advertisers use:</p><ul class=\"plain\"><li><b>powerful words</b>: best, new, champion</li><li><b>claims</b> that sound like facts: \"9 out of 10…\"</li><li><b>urgency</b>: Hurry! Offer ends Friday!</li><li><b>commands</b> (imperative verbs): <i>Start</i> your day…</li></ul>"
+    },
+    {
+     "h": "Read the advertisement",
+     "say": "Read the advertisement for Sunrise Oat Rusks. It is a made-up product.",
+     "html": "<div class=\"passage-text ad\"><p class=\"ad-big\">NEW! Sunrise Oat Rusks</p>\n<p><b>The best start to every school day!</b></p>\n<p>Packed with crunchy oats and golden honey.</p>\n<p>9 out of 10 children say they love the crunch!*</p>\n<p>Only R34,99 for a box of 12.</p>\n<p><b>Hurry! This special price ends on Friday.</b></p>\n<p>Be a Sunrise champion. Start your day the Sunrise way!</p>\n<p class=\"muted\" style=\"font-size:0.8rem\">*Based on a taste test with 20 children. Sunrise Oat Rusks is a made-up product for this lesson.</p></div>"
+    },
+    {
+     "h": "Fact or opinion?",
+     "say": "A fact can be checked and proved. An opinion is what someone thinks or feels. Words like best and good often show an opinion.",
+     "html": "<p>A <b>fact</b> can be checked: <i>A box has 12 rusks.</i></p><p>An <b>opinion</b> is what someone thinks or feels: <i>The best start to every school day.</i></p><p><b>Degrees of comparison:</b> good → better → <b>best</b>. Adverts often use the highest degree (the superlative) to make a product sound special.</p>"
+    }
+   ],
+   "example": {
+    "q": "Is \"Packed with crunchy oats and golden honey\" a fact or an opinion?",
+    "steps": [
+     "Ask: could we check it?",
+     "We could read the ingredients to check for oats and honey, so that part is a fact.",
+     "\"Crunchy\" and \"golden\" are describing words chosen to make it sound tasty. So it mixes fact with persuasive language."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the main purpose of this advertisement?",
+     "options": [
+      "To persuade people to buy the rusks",
+      "To teach people how to bake",
+      "To tell a story about a champion",
+      "To give a weather report"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about why companies make adverts.",
+      "What does the advert want you to do?",
+      "It wants you to spend money on something."
+     ],
+     "explain": "The advert wants people to buy Sunrise Oat Rusks."
+    },
+    {
+     "type": "sort",
+     "q": "Match the advertising clues to what they suggest.",
+     "items": [
+      "School days",
+      "Hurry!",
+      "Price in rand"
+     ],
+     "bins": [
+      "Cost",
+      "Audience",
+      "Urgency"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which clue tells you who might buy the rusks?"
+     ],
+     "explain": "School days suggests families with learners. Hurry creates urgency and the price gives the cost."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these into facts and opinions.",
+     "items": [
+      "Only R34,99 for a box of 12",
+      "The best start to every school day",
+      "This special price ends on Friday",
+      "Be a Sunrise champion"
+     ],
+     "bins": [
+      "Fact",
+      "Opinion"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "A fact can be checked.",
+      "Could you check the price and the date?",
+      "\"Best\" and \"champion\" are what the advertiser wants you to believe."
+     ],
+     "explain": "The price and the end date can be checked, so they are facts. \"Best start\" and \"champion\" are opinions."
+    },
+    {
+     "type": "sort",
+     "q": "Sort phrases by the technique used.",
+     "items": [
+      "Hurry!",
+      "Best start",
+      "Ends on Friday",
+      "Feel like a champion"
+     ],
+     "bins": [
+      "Praise",
+      "Time pressure"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which phrases suggest there is little time left?"
+     ],
+     "explain": "A deadline and a call to hurry create urgency. The other phrases praise the product or buyer."
+    },
+    {
+     "type": "mcq",
+     "q": "\"9 out of 10 children say they love the crunch!\" Read the small print. Why should a reader be careful?",
+     "options": [
+      "Only 20 children were asked",
+      "It is a lie",
+      "Children don't like rusks",
+      "There is no price"
+     ],
+     "answer": 0,
+     "hints": [
+      "Find the * mark and read the small print.",
+      "How many children were in the taste test?",
+      "Is 20 children a lot of people?"
+     ],
+     "explain": "Only 20 children were asked. A claim about a small group may not be true for everyone."
+    },
+    {
+     "type": "mcq",
+     "q": "Choose the correct word: \"Sunrise rusks are good, but these are even ___.\"",
+     "options": [
+      "better",
+      "best",
+      "gooder",
+      "more good"
+     ],
+     "answer": 0,
+     "hints": [
+      "The sentence compares two things.",
+      "good → ? → best",
+      "When comparing two things, use the comparative."
+     ],
+     "explain": "good, better, best. When comparing two things we use \"better\"."
+    }
+   ],
+   "reflect": {
+    "q": "What will you look for in the next advert you see?",
+    "options": [
+     "Facts I can check",
+     "Words that make me hurry",
+     "The small print",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read an advertisement critically, told facts from opinions, and noticed how adverts try to persuade.",
+   "teacher": "Shows critical reading: identifying purpose and audience, distinguishing fact from opinion, spotting urgency and questioning statistical claims; also degrees of comparison.",
+   "done": "Thinking critically about adverts helps you make your own decisions."
+  },
+  {
+   "id": "n6-photosynthesis",
+   "grade": 6,
+   "subject": "Natural Sciences and Technology",
+   "title": "How plants make food",
+   "topic": "Photosynthesis",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 6 Natural Sciences and Technology, Term 1, Life and Living: Photosynthesis (plants make their own food)",
+   "intention": "Today I am practising explaining how plants make their own food.",
+   "prompt": "What would happen if you changed one thing?",
+   "lesson": [
+    {
+     "h": "Plants make their own food",
+     "say": "Green plants make their own food in their leaves. This is called photosynthesis.",
+     "html": "<p>Green plants make their own food in their <b>leaves</b>. This process is called <b>photosynthesis</b>. Leaves are green because they contain <b>chlorophyll</b>, which traps light.</p>"
+    },
+    {
+     "h": "What goes in and what comes out",
+     "say": "Plants use sunlight, water from the soil and carbon dioxide from the air. They make sugar, which they store as starch, and they give off oxygen.",
+     "html": "<p><b>Needs:</b> sunlight (energy), water (taken up by the roots) and carbon dioxide (taken in from the air).</p><p><b>Makes:</b> sugar (glucose), which the plant uses for energy or stores as <b>starch</b>, and <b>oxygen</b>, which goes into the air.</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">sunlight + water + carbon dioxide</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">sugar (starch) + oxygen</span></div>"
+    },
+    {
+     "h": "Why it matters to us",
+     "say": "Nearly all food chains start with photosynthesis, and the oxygen we breathe comes from plants and algae.",
+     "html": "<p>Almost every food chain starts with a plant making food. The <b>oxygen</b> we breathe comes from plants and algae. Without photosynthesis, animals and people could not live.</p>"
+    }
+   ],
+   "example": {
+    "q": "A plant's leaves are covered with foil for two days. What will happen in those leaves?",
+    "steps": [
+     "Photosynthesis needs light.",
+     "The foil blocks the light, so those leaves cannot make food.",
+     "So the covered leaves will make little or no starch, and may turn pale."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these: what a plant needs, and what it makes, in photosynthesis.",
+     "items": [
+      "sunlight",
+      "oxygen",
+      "water",
+      "starch",
+      "carbon dioxide"
+     ],
+     "bins": [
+      "Needs",
+      "Makes"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "The plant takes some things in and gives others out.",
+      "Which gas do we breathe in, which plants give out?",
+      "Plants store the food they make as starch."
+     ],
+     "explain": "Plants need sunlight, water and carbon dioxide. They make starch and oxygen."
+    },
+    {
+     "type": "mcq",
+     "q": "In which part of the plant does most photosynthesis happen?",
+     "options": [
+      "The leaves",
+      "The roots",
+      "The flowers",
+      "The bark"
+     ],
+     "answer": 0,
+     "hints": [
+      "It needs light and chlorophyll.",
+      "Which part is green and spread out to catch sunlight?",
+      "The flat green parts."
+     ],
+     "explain": "Most photosynthesis happens in the green leaves."
+    },
+    {
+     "type": "order",
+     "q": "Trace water from the ground to a leaf.",
+     "items": [
+      "Soil",
+      "Roots",
+      "Stem",
+      "Leaf"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Where does water enter the plant?"
+     ],
+     "explain": "Roots take in water and the stem carries it towards the leaves."
+    },
+    {
+     "type": "mcq",
+     "q": "Which gas do plants give off that we need to breathe?",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Smoke",
+      "Steam"
+     ],
+     "answer": 0,
+     "hints": [
+      "We breathe this gas in.",
+      "Plants take in carbon dioxide and give out ...",
+      "It starts with O."
+     ],
+     "explain": "Plants give off oxygen during photosynthesis."
+    },
+    {
+     "type": "order",
+     "q": "Plan a fair comparison of plants in light and darkness.",
+     "items": [
+      "Choose two similar plants",
+      "Put one in light and one in darkness",
+      "Wait the same length of time",
+      "Compare the leaves"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Choose the plants before changing the light."
+     ],
+     "explain": "Changing the light while keeping other conditions alike makes the comparison fair."
+    },
+    {
+     "type": "mcq",
+     "q": "Why do almost all food chains depend on photosynthesis?",
+     "options": [
+      "Plants make the food that the first consumers eat",
+      "Animals make their own food",
+      "Rocks give animals energy",
+      "The moon feeds plants"
+     ],
+     "answer": 0,
+     "hints": [
+      "What starts every food chain?",
+      "How do producers get their food?",
+      "Herbivores eat what plants have made."
+     ],
+     "explain": "Producers make food by photosynthesis, and that food passes along every food chain."
+    }
+   ],
+   "reflect": {
+    "q": "How would you explain photosynthesis to a friend?",
+    "options": [
+     "With the inputs and outputs",
+     "With the cupboard experiment",
+     "With a food chain",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt how plants make food using sunlight, water and carbon dioxide, and why this matters for all life.",
+   "teacher": "Shows understanding of the inputs and outputs of photosynthesis, the plant structures involved, prediction from a controlled change, and links to food chains.",
+   "done": "The food you eat today started with sunlight landing on a leaf."
+  },
+  {
+   "id": "l6-peer",
+   "grade": 6,
+   "subject": "Life Skills",
+   "title": "Peer pressure",
+   "topic": "Personal and Social Well-being: peer pressure",
+   "domain": "Creativity and Metacognition",
+   "category": "Flexible Thinking",
+   "caps": "CAPS Grade 6 Life Skills, Term 1, Personal and Social Well-being: Peer pressure (examples, and appropriate responses)",
+   "intention": "Today I am practising recognising peer pressure and choosing how to respond.",
+   "prompt": "What else could you say or do?",
+   "lesson": [
+    {
+     "h": "What is peer pressure?",
+     "say": "Peer pressure is when people your age try to make you do something. It can be positive or negative.",
+     "html": "<p><b>Peer pressure</b> is when people your own age try to get you to do something.</p><p><b>Positive</b> peer pressure: friends encourage you to join a club or study for a test.</p><p><b>Negative</b> peer pressure: friends push you to do something unkind, unsafe or against the rules.</p>"
+    },
+    {
+     "h": "Ways to respond",
+     "say": "You can say no clearly, suggest something else, walk away, or talk to a trusted adult.",
+     "html": "<ul class=\"plain\"><li><b>Say no clearly</b>: \"No, I don't want to.\"</li><li><b>Suggest something else</b>: \"Let's play soccer instead.\"</li><li><b>Walk away</b></li><li><b>Stick with friends</b> who respect your choices</li><li><b>Talk to a trusted adult</b></li></ul>"
+    },
+    {
+     "h": "You can choose",
+     "say": "Real friends respect your choices. Saying no to something wrong is a strength, not a weakness.",
+     "html": "<p>Real friends <b>respect</b> your choices. Saying no to something wrong takes courage. It is a strength, not a weakness.</p>"
+    }
+   ],
+   "example": {
+    "q": "Some learners dare Kagiso to climb onto the school roof. What could he do?",
+    "steps": [
+     "Recognise it: this is negative peer pressure, and it is unsafe.",
+     "Say no clearly: \"No, that's dangerous.\"",
+     "Suggest something else or walk away, and tell a teacher if they keep pushing."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these: positive or negative peer pressure.",
+     "items": [
+      "Friends invite you to join the chess club",
+      "Friends tell you to tease a new learner",
+      "A friend says, \"Let's study together\"",
+      "Friends dare you to take sweets from a shop"
+     ],
+     "bins": [
+      "Positive",
+      "Negative"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Positive pressure helps you grow.",
+      "Negative pressure is unkind, unsafe or against the rules.",
+      "Teasing and taking things are negative."
+     ],
+     "explain": "Joining a club and studying are positive. Teasing and stealing are negative."
+    },
+    {
+     "type": "order",
+     "q": "Build a reply to a request to copy. Refuse first and offer an alternative last.",
+     "items": [
+      "No.",
+      "I want to do",
+      "my own work.",
+      "Let’s study together instead."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Which part gives another way to help?"
+     ],
+     "explain": "The reply sets a boundary and offers a way to learn together."
+    },
+    {
+     "type": "mcq",
+     "q": "Why might it be hard to say no to friends?",
+     "options": [
+      "You want to fit in",
+      "Saying no is against the rules",
+      "Friends are always right",
+      "It is never hard"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about how it feels to be left out.",
+      "People want to belong.",
+      "Wanting to fit in is a normal feeling."
+     ],
+     "explain": "Wanting to fit in can make saying no feel hard. Knowing this helps you prepare."
+    },
+    {
+     "type": "sort",
+     "q": "Sort replies by whether they respect a friend’s choice.",
+     "items": [
+      "That’s your decision.",
+      "Everyone else agreed.",
+      "I won’t ask again.",
+      "Do it or leave."
+     ],
+     "bins": [
+      "Pressure",
+      "Respect"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which replies let the friend decide freely?"
+     ],
+     "explain": "Respect accepts the choice. Threats and appeals to the crowd put pressure on someone."
+    },
+    {
+     "type": "mcq",
+     "q": "If someone keeps pressuring you to do something unsafe, what should you do?",
+     "options": [
+      "Tell a trusted adult",
+      "Keep it a secret",
+      "Do it once so they stop",
+      "Pressure someone else"
+     ],
+     "answer": 0,
+     "hints": [
+      "Unsafe situations need help from a grown-up.",
+      "Secrets about unsafe things should be shared.",
+      "Who can help keep you safe?"
+     ],
+     "explain": "A trusted adult can help keep you safe. Telling is not \"snitching\" when safety is involved."
+    }
+   ],
+   "reflect": {
+    "q": "Which response would you feel most confident using?",
+    "options": [
+     "Saying no clearly",
+     "Suggesting something else",
+     "Walking away",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored positive and negative peer pressure using made-up scenarios, and practised ways to respond.",
+   "teacher": "Scenario-based. Shows recognition of positive and negative pressure and a range of assertive responses. No personal experiences are requested or recorded.",
+   "done": "You can choose what is right for you, even when it is hard."
+  },
+  {
+   "id": "m6-primes",
+   "grade": 6,
+   "subject": "Mathematics",
+   "title": "Prime numbers and prime factors",
+   "topic": "Properties of whole numbers",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 6 Mathematics: Whole numbers, properties of numbers (prime numbers to at least 100; prime factors of numbers to at least 100)",
+   "intention": "Today I am practising recognising prime numbers and breaking numbers into prime factors.",
+   "prompt": "How did you check?",
+   "lesson": [
+    {
+     "h": "Prime numbers",
+     "say": "A prime number has exactly two factors: 1 and itself. 7 is prime. 9 is not, because 3 is also a factor.",
+     "html": "<p>A <b>prime number</b> has exactly <b>two</b> factors: 1 and itself. 7 is prime.</p><p>A <b>composite</b> number has more than two factors. 9 is composite, because 1, 3 and 9 are factors.</p><p><b>1 is not prime</b>, because it has only one factor. The primes below 30 are: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.</p>"
+    },
+    {
+     "h": "Prime factors",
+     "say": "Every composite number can be written as prime numbers multiplied together. 12 is 2 times 2 times 3.",
+     "html": "<p>Every composite number can be written as primes multiplied together. Use a <b>factor tree</b>:</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">12</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2 × 6</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2 × 2 × 3</span></div><p>So the prime factors of 12 are <b>2 × 2 × 3</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Write 30 as a product of prime factors.",
+    "steps": [
+     "30 is even, so start with 2: 30 = 2 × 15.",
+     "15 is not prime: 15 = 3 × 5.",
+     "2, 3 and 5 are all prime, so 30 = 2 × 3 × 5."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these into prime and composite numbers.",
+     "items": [
+      "7",
+      "9",
+      "11",
+      "15",
+      "2",
+      "21"
+     ],
+     "bins": [
+      "Prime",
+      "Composite"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "A prime has only the factors 1 and itself.",
+      "Check: can 9, 15 or 21 be divided by 3?",
+      "9 = 3 × 3, 15 = 3 × 5, 21 = 3 × 7."
+     ],
+     "explain": "7, 11 and 2 are prime. 9, 15 and 21 are composite."
+    },
+    {
+     "type": "sort",
+     "q": "Group the numbers by their number of positive factors.",
+     "items": [
+      "1",
+      "7",
+      "11",
+      "9"
+     ],
+     "bins": [
+      "One",
+      "Two",
+      "More than two"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      2
+     ],
+     "hints": [
+      "List every number that divides each exactly."
+     ],
+     "explain": "One has only itself. Seven and eleven each have two factors. Nine has three."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the only even prime number?",
+     "options": [
+      "2",
+      "4",
+      "0",
+      "10"
+     ],
+     "answer": 0,
+     "hints": [
+      "Every even number can be divided by 2.",
+      "So any even number bigger than 2 has 2 as an extra factor.",
+      "Which even number has only 1 and itself as factors?"
+     ],
+     "explain": "2 is the only even prime. Every other even number has 2 as a factor."
+    },
+    {
+     "type": "sort",
+     "q": "Match each number to its prime factors multiplied together.",
+     "items": [
+      "20",
+      "18",
+      "12"
+     ],
+     "bins": [
+      "2 × 2 × 3",
+      "2 × 2 × 5",
+      "2 × 3 × 3"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Multiply the first two factors and then the third."
+     ],
+     "explain": "Four fives make 20, six threes make 18 and four threes make 12."
+    },
+    {
+     "type": "num",
+     "q": "How many prime numbers are there between 20 and 30?",
+     "answer": "2",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "hints": [
+      "Check 21 to 29 one at a time.",
+      "Even numbers and multiples of 3 or 5 are out.",
+      "23 and 29 are left."
+     ],
+     "explain": "23 and 29 are the only primes between 20 and 30."
+    },
+    {
+     "type": "mcq",
+     "q": "Which number has the prime factors 2 × 3 × 3?",
+     "options": [
+      "18",
+      "15",
+      "12",
+      "27"
+     ],
+     "answer": 0,
+     "hints": [
+      "Multiply the factors.",
+      "2 × 3 = 6.",
+      "6 × 3 = ?"
+     ],
+     "explain": "2 × 3 × 3 = 18."
+    }
+   ],
+   "reflect": {
+    "q": "How did you test if a number is prime?",
+    "options": [
+     "Tried dividing by small numbers",
+     "Used a factor tree",
+     "Remembered the list",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt what prime numbers are and how to break numbers into prime factors.",
+   "teacher": "Shows understanding of prime and composite, the status of 1 and 2, and prime factorisation using factor trees.",
+   "done": "Prime numbers are the building blocks of all whole numbers."
+  },
+  {
+   "id": "m6-order",
+   "grade": 6,
+   "subject": "Mathematics",
+   "title": "Order of operations",
+   "topic": "Calculations with brackets",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 6 Mathematics: Whole numbers, calculations with multiple operations (including brackets)",
+   "intention": "Today I am practising doing calculations in the right order.",
+   "prompt": "What did you do first, and why?",
+   "lesson": [
+    {
+     "h": "The order matters",
+     "say": "3 plus 4 times 2 is 11, not 14. We multiply before we add.",
+     "html": "<p>Look at <b>3 + 4 × 2</b>. If we add first, we get 14. If we multiply first, we get 11. Mathematicians agree on one order, so everyone gets the same answer: <b>11</b>.</p>"
+    },
+    {
+     "h": "The rules",
+     "say": "First do brackets. Then multiply and divide from left to right. Then add and subtract from left to right.",
+     "html": "<ol class=\"steps\"><li><b>Brackets</b> first</li><li>Then <b>× and ÷</b>, from left to right</li><li>Then <b>+ and −</b>, from left to right</li></ol><p>(3 + 4) × 2 = 7 × 2 = <b>14</b>. The brackets change the answer.</p>"
+    }
+   ],
+   "example": {
+    "q": "Work out 20 − (6 + 2) × 2.",
+    "steps": [
+     "Brackets first: 6 + 2 = 8. Now we have 20 − 8 × 2.",
+     "Multiply next: 8 × 2 = 16. Now we have 20 − 16.",
+     "Subtract last: 20 − 16 = 4."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each calculation to its result.",
+     "items": [
+      "5 + 3 × 4",
+      "(5 + 3) × 4",
+      "5 × 4 + 3"
+     ],
+     "bins": [
+      "23",
+      "17",
+      "32"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Work inside brackets first. Otherwise multiply before adding."
+     ],
+     "explain": "The first result is 5 plus 12. The second is 8 times 4. The third is 20 plus 3."
+    },
+    {
+     "type": "num",
+     "q": "(5 + 3) × 4 = ?",
+     "answer": "32",
+     "options": [
+      "32",
+      "17",
+      "20",
+      "35"
+     ],
+     "hints": [
+      "Brackets come first.",
+      "5 + 3 = 8.",
+      "8 × 4 = ?"
+     ],
+     "explain": "(5 + 3) = 8, and 8 × 4 = 32."
+    },
+    {
+     "type": "order",
+     "q": "Order the working for 36 ÷ (4 + 2).",
+     "items": [
+      "Start with 36 ÷ (4 + 2)",
+      "Replace the brackets with 6",
+      "Divide 36 by 6",
+      "Write the result 6"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Which operation is inside the brackets?"
+     ],
+     "explain": "Four plus two gives the divisor six. Thirty-six divided by six is six."
+    },
+    {
+     "type": "order",
+     "q": "Put the working in order for 50 − 4 × 6 + 2.",
+     "items": [
+      "Multiply 4 by 6",
+      "Subtract 24 from 50",
+      "Add 2 to 26",
+      "Write 28"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "After multiplication work from left to right."
+     ],
+     "explain": "The product is 24. Subtracting gives 26 and adding two gives 28."
+    },
+    {
+     "type": "mcq",
+     "q": "Where do the brackets go to make 2 + 6 × 5 = 40?",
+     "options": [
+      "(2 + 6) × 5",
+      "2 + (6 × 5)",
+      "2 + 6 × (5)",
+      "No brackets are needed"
+     ],
+     "answer": 0,
+     "hints": [
+      "Without brackets, the answer is 2 + 30 = 32.",
+      "To get 40, you need 8 × 5.",
+      "Which brackets make 2 + 6 happen first?"
+     ],
+     "explain": "(2 + 6) × 5 = 8 × 5 = 40."
+    },
+    {
+     "type": "mcq",
+     "q": "Thembi buys 3 pens at R12 each and pays with R50. Which calculation gives her change?",
+     "options": [
+      "50 − 3 × 12",
+      "(50 − 3) × 12",
+      "50 − 3 + 12",
+      "3 × (50 − 12)"
+     ],
+     "answer": 0,
+     "hints": [
+      "First find the total cost of the pens.",
+      "3 × 12 = 36.",
+      "Then take that away from R50."
+     ],
+     "explain": "50 − 3 × 12 = 50 − 36 = R14 change."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you keep the right order?",
+    "options": [
+     "Doing brackets first",
+     "Writing each step",
+     "Saying the rule aloud",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised doing calculations in the correct order, including with brackets.",
+   "teacher": "Shows application of the order of operations, left-to-right convention, use of brackets to change meaning, and translating a word problem.",
+   "done": "Doing steps in the right order is how calculators and computers work too."
+  },
+  {
+   "id": "e6-drama",
+   "grade": 6,
+   "subject": "English Home Language",
+   "title": "Drama: The Missing Lunchbox",
+   "topic": "Drama, play scripts and stage directions",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 6 English Home Language, Term 1: Drama (reading and viewing); features of a play script",
+   "intention": "Today I am practising reading a play script and understanding how it is performed.",
+   "prompt": "How would you say that line?",
+   "passage": "<div class=\"passage-text\"><p><b>The Missing Lunchbox</b> <span class=\"muted\">(a short 2to.iQ play)</span></p>\n<p><i>Characters: THANDO, a Grade 6 learner. NADIA, his friend. MR KHUMALO, their teacher.</i></p>\n<p><i>(A classroom at break time. THANDO is searching under the desks.)</i></p>\n<p><b>THANDO:</b> <i>(worried)</i> It was right here. My blue lunchbox has disappeared!</p>\n<p><b>NADIA:</b> Calm down. Think. Where did you last have it?</p>\n<p><b>THANDO:</b> <i>(scratching his head)</i> At the science lab… I put it down to look at the plants.</p>\n<p><b>MR KHUMALO:</b> <i>(entering, holding up a blue lunchbox)</i> Is anyone missing something? I found this next to the bean jars.</p>\n<p><b>THANDO:</b> <i>(relieved, grinning)</i> Yes! Thank you, sir.</p>\n<p><b>NADIA:</b> <i>(laughing)</i> Next time, maybe write your name on it!</p>\n<p><i>(They all laugh. The bell rings.)</i></p></div>",
+   "lesson": [
+    {
+     "h": "Features of a play script",
+     "say": "A play script lists the characters, uses stage directions in brackets, and writes the name of each speaker before their words, without quotation marks.",
+     "html": "<ul class=\"plain\"><li><b>Characters</b> are listed at the start</li><li><b>Stage directions</b>, in brackets and italics, tell actors where to be, what to do and how to speak</li><li>Each <b>speaker's name</b> comes before their words</li><li>No quotation marks are needed for <b>dialogue</b></li></ul>"
+    },
+    {
+     "h": "Read the play",
+     "say": "Read the short play. Try reading it aloud with different voices.",
+     "html": "<div class=\"passage-text\"><p><b>The Missing Lunchbox</b> <span class=\"muted\">(a short 2to.iQ play)</span></p>\n<p><i>Characters: THANDO, a Grade 6 learner. NADIA, his friend. MR KHUMALO, their teacher.</i></p>\n<p><i>(A classroom at break time. THANDO is searching under the desks.)</i></p>\n<p><b>THANDO:</b> <i>(worried)</i> It was right here. My blue lunchbox has disappeared!</p>\n<p><b>NADIA:</b> Calm down. Think. Where did you last have it?</p>\n<p><b>THANDO:</b> <i>(scratching his head)</i> At the science lab… I put it down to look at the plants.</p>\n<p><b>MR KHUMALO:</b> <i>(entering, holding up a blue lunchbox)</i> Is anyone missing something? I found this next to the bean jars.</p>\n<p><b>THANDO:</b> <i>(relieved, grinning)</i> Yes! Thank you, sir.</p>\n<p><b>NADIA:</b> <i>(laughing)</i> Next time, maybe write your name on it!</p>\n<p><i>(They all laugh. The bell rings.)</i></p></div>"
+    }
+   ],
+   "example": {
+    "q": "What does \"(scratching his head)\" tell the actor?",
+    "steps": [
+     "It is in brackets and italics, so it is a stage direction.",
+     "It is not spoken.",
+     "It tells Thando's actor what to do, to show he is trying to remember."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each clue to the part of the play it describes.",
+     "items": [
+      "Classroom",
+      "Break time",
+      "Missing lunchbox"
+     ],
+     "bins": [
+      "Problem",
+      "Place",
+      "Time"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Read the first stage direction and Thando’s first line."
+     ],
+     "explain": "The scene is in a classroom at break time. Thando cannot find his lunchbox."
+    },
+    {
+     "type": "sort",
+     "q": "Group the extracts into spoken lines and stage directions.",
+     "items": [
+      "Scratching his head",
+      "Calm down.",
+      "Is anyone missing something?",
+      "Entering with a lunchbox"
+     ],
+     "bins": [
+      "Dialogue",
+      "Stage direction"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which parts tell an actor what to do?"
+     ],
+     "explain": "The movements are stage directions. The request and question are spoken."
+    },
+    {
+     "type": "mcq",
+     "q": "How should Thando say \"Yes! Thank you, sir.\"?",
+     "options": [
+      "Relieved and happy",
+      "Angry",
+      "Bored",
+      "Sad"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at the stage direction just before it.",
+      "It says how he feels.",
+      "\"Relieved, grinning.\""
+     ],
+     "explain": "The stage direction says he is relieved and grinning."
+    },
+    {
+     "type": "order",
+     "q": "Retell the scene in the order the audience sees it.",
+     "items": [
+      "Thando searches under desks",
+      "Nadia asks him to think back",
+      "Thando remembers the science lab",
+      "Mr Khumalo enters with the lunchbox"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Use the order of speakers in the script."
+     ],
+     "explain": "Nadia’s question prompts the memory before the teacher appears."
+    },
+    {
+     "type": "mcq",
+     "q": "Why are there no quotation marks in a play script?",
+     "options": [
+      "The speaker's name already shows who is talking",
+      "Quotation marks are not allowed in English",
+      "The writer forgot",
+      "Plays have no dialogue"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at how each line starts.",
+      "THANDO: …, NADIA: …",
+      "The name tells us who speaks."
+     ],
+     "explain": "Each speaker's name comes before their words, so quotation marks are not needed."
+    }
+   ],
+   "reflect": {
+    "q": "How did you understand the play best?",
+    "options": [
+     "Reading the stage directions",
+     "Imagining the actors",
+     "Reading it aloud",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read a short play and learnt how scripts and stage directions work.",
+   "teacher": "Shows knowledge of drama conventions, inference about tone from stage directions, and identification of conflict and resolution.",
+   "done": "A play script is a plan for a performance."
+  },
+  {
+   "id": "e6-metaphor",
+   "grade": 6,
+   "subject": "English Home Language",
+   "title": "Poetry: The City at Night",
+   "topic": "Metaphor and personification",
+   "domain": "Communication and Expression",
+   "category": "Creativity",
+   "caps": "CAPS Grade 6 English Home Language, Term 1: Poetry (reading and viewing); figurative language: metaphor and personification",
+   "intention": "Today I am practising understanding metaphors and personification in a poem.",
+   "prompt": "What is the poet really describing?",
+   "passage": "<div class=\"passage-text\"><p><b>The City at Night</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>The city is a sleeping giant,<br>Its streetlights blink their tired eyes.<br>The wind whispers down the empty roads,<br>And the moon keeps watch across the skies.</p>\n<p>The taxis rest their weary wheels,<br>The tall towers stand guard in rows,<br>And morning is a golden blanket<br>That wakes the city as it grows.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the poem",
+     "say": "Read the poem about a city at night.",
+     "html": "<div class=\"passage-text\"><p><b>The City at Night</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>The city is a sleeping giant,<br>Its streetlights blink their tired eyes.<br>The wind whispers down the empty roads,<br>And the moon keeps watch across the skies.</p>\n<p>The taxis rest their weary wheels,<br>The tall towers stand guard in rows,<br>And morning is a golden blanket<br>That wakes the city as it grows.</p></div>"
+    },
+    {
+     "h": "Metaphor and personification",
+     "say": "A metaphor says one thing is another. Personification gives human actions or feelings to something that is not human.",
+     "html": "<p>A <b>metaphor</b> says one thing <b>is</b> another, without \"like\" or \"as\": <i>The city <b>is</b> a sleeping giant.</i></p><p><b>Personification</b> gives human actions or feelings to something that is not human: <i>The wind <b>whispers</b>.</i></p><p>A simile says something is <i>like</i> something else. A metaphor says it <i>is</i> that thing.</p>"
+    }
+   ],
+   "example": {
+    "q": "Is \"Its streetlights blink their tired eyes\" a metaphor, personification, or both?",
+    "steps": [
+     "Streetlights are compared to eyes, without \"like\" or \"as\". That is a metaphor.",
+     "\"Tired\" and \"blink\" are human things. That is personification.",
+     "So it is both."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each image in the poem to what it describes.",
+     "items": [
+      "Sleeping giant",
+      "Golden blanket",
+      "Tired eyes"
+     ],
+     "bins": [
+      "Streetlights",
+      "City",
+      "Morning"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Look for the noun beside each image."
+     ],
+     "explain": "The city is a giant, morning is a blanket and the streetlights blink their eyes."
+    },
+    {
+     "type": "sort",
+     "q": "Which things are given these human actions in the poem?",
+     "items": [
+      "Whispers",
+      "Keeps watch",
+      "Stand guard"
+     ],
+     "bins": [
+      "Towers",
+      "Wind",
+      "Moon"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find the subject of each action."
+     ],
+     "explain": "The wind whispers, the moon watches and the towers stand guard."
+    },
+    {
+     "type": "mcq",
+     "q": "What does \"morning is a golden blanket\" suggest?",
+     "options": [
+      "Warm sunlight spreading over the city",
+      "Someone bought a gold blanket",
+      "It is cold in the morning",
+      "The city is asleep forever"
+     ],
+     "answer": 0,
+     "hints": [
+      "What colour is early sunlight?",
+      "A blanket covers and warms.",
+      "Think of sunlight covering the buildings."
+     ],
+     "explain": "Golden sunlight spreads over the city like a warm blanket."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these lines: metaphor or personification?",
+     "items": [
+      "The city is a sleeping giant",
+      "The moon keeps watch",
+      "Morning is a golden blanket",
+      "The taxis rest their weary wheels"
+     ],
+     "bins": [
+      "Metaphor",
+      "Personification"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "A metaphor says something IS something else.",
+      "Personification gives human actions to things.",
+      "Can a moon keep watch? Can taxis feel weary?"
+     ],
+     "explain": "The giant and the blanket are metaphors. The moon keeping watch and weary taxis are personification."
+    },
+    {
+     "type": "mcq",
+     "q": "What mood does the poem create?",
+     "options": [
+      "Calm and peaceful",
+      "Angry and loud",
+      "Scary and dangerous",
+      "Rushed and busy"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about the words: sleeping, tired, whispers, rest.",
+      "Is the city busy or quiet at night?",
+      "The night city is resting."
+     ],
+     "explain": "Words like sleeping, whispers and rest create a calm, peaceful mood."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Picturing the city",
+     "Asking \"is it really…?\"",
+     "Comparing with similes",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read a poem about a city at night and learnt about metaphors and personification.",
+   "teacher": "Shows distinction between simile, metaphor and personification, interpretation of imagery and recognition of mood.",
+   "done": "Poets use figurative language to help us see ordinary things in new ways."
+  },
+  {
+   "id": "n6-nutrients",
+   "grade": 6,
+   "subject": "Natural Sciences and Technology",
+   "title": "Nutrients in food",
+   "topic": "Life and Living",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 6 Natural Sciences and Technology, Term 1, Life and Living: Nutrients in food; nutrition (check against the Grade 6 ATP)",
+   "intention": "Today I am practising explaining what different nutrients do for the body.",
+   "prompt": "What job does that food do in your body?",
+   "lesson": [
+    {
+     "h": "Five kinds of nutrients",
+     "say": "Carbohydrates give energy. Proteins help the body grow and repair. Fats store energy. Vitamins and minerals keep the body healthy.",
+     "html": "<table class=\"hist\"><thead><tr><th>Nutrient</th><th>What it does</th><th>Found in</th></tr></thead><tbody>\n          <tr><td>Carbohydrates</td><td>Give energy</td><td>pap, bread, rice, potatoes</td></tr>\n          <tr><td>Proteins</td><td>Help the body grow and repair</td><td>beans, eggs, fish, meat, milk</td></tr>\n          <tr><td>Fats</td><td>Store energy and keep us warm</td><td>cooking oil, butter, nuts</td></tr>\n          <tr><td>Vitamins and minerals</td><td>Keep the body healthy</td><td>fruit, vegetables, milk</td></tr></tbody></table><p>We also need <b>water</b> and <b>fibre</b>, which helps digestion.</p>"
+    },
+    {
+     "h": "A balanced diet",
+     "say": "A balanced diet has the right amounts of each nutrient. No single food gives us everything.",
+     "html": "<p>A <b>balanced diet</b> includes a variety of foods, so we get all the nutrients we need. No single food gives us everything. Too much fat or sugar is unhealthy.</p>"
+    }
+   ],
+   "example": {
+    "q": "A meal of pap, chicken and spinach. Which nutrients does it give?",
+    "steps": [
+     "Pap gives carbohydrates for energy.",
+     "Chicken gives protein for growth and repair.",
+     "Spinach gives vitamins, minerals and fibre. So this meal is quite balanced."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these foods by their main nutrient.",
+     "items": [
+      "rice",
+      "eggs",
+      "oranges",
+      "bread",
+      "beans",
+      "carrots"
+     ],
+     "bins": [
+      "Carbohydrates",
+      "Proteins",
+      "Vitamins and minerals"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      2
+     ],
+     "hints": [
+      "Starchy foods give carbohydrates.",
+      "Beans and eggs help muscles grow.",
+      "Fruit and vegetables give vitamins."
+     ],
+     "explain": "Rice and bread are carbohydrates, eggs and beans are proteins, oranges and carrots give vitamins and minerals."
+    },
+    {
+     "type": "sort",
+     "q": "Match each nutrient group to its role in this lesson.",
+     "items": [
+      "Protein",
+      "Carbohydrates",
+      "Vitamins and minerals"
+     ],
+     "bins": [
+      "Supply energy",
+      "Support growth and repair",
+      "Help body processes"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
+     "hints": [
+      "Think about the role linked to repairing tissue."
+     ],
+     "explain": "Protein supports growth and repair. Carbohydrates supply energy. Vitamins and minerals help body processes."
+    },
+    {
+     "type": "mcq",
+     "q": "An athlete eats pasta before a race. Why?",
+     "options": [
+      "For carbohydrates, which give energy",
+      "For vitamins, which stop colds",
+      "For fat, which keeps them warm",
+      "For water"
+     ],
+     "answer": 0,
+     "hints": [
+      "What does a runner need most during a race?",
+      "Pasta is a starchy food.",
+      "Starchy foods give energy."
+     ],
+     "explain": "Pasta is rich in carbohydrates, which give the body energy."
+    },
+    {
+     "type": "sort",
+     "q": "Group the lunch ingredients using the food groups in the lesson.",
+     "items": [
+      "Bread",
+      "Egg",
+      "Apple",
+      "Rice"
+     ],
+     "bins": [
+      "Starchy foods",
+      "Protein foods",
+      "Fruit"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which foods belong with pasta?"
+     ],
+     "explain": "Bread and rice are starchy foods. Egg is a protein food and apple is a fruit."
+    },
+    {
+     "type": "mcq",
+     "q": "Why can't we live on one food only?",
+     "options": [
+      "No single food has all the nutrients we need",
+      "We would get bored",
+      "It costs too much",
+      "Foods go off"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at the nutrient table.",
+      "Does any one food give everything?",
+      "We need variety."
+     ],
+     "explain": "Different foods give different nutrients, so we need a variety."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The nutrient table",
+     "Thinking about my own meals",
+     "The athlete example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt what different nutrients do and how to choose a balanced meal.",
+   "teacher": "Shows classification of foods by main nutrient, functions of nutrients, and evaluation of a balanced meal. No personal eating information is recorded.",
+   "done": "Eating a variety of foods helps your body and brain work well."
+  },
+  {
+   "id": "n6-mixtures",
+   "grade": 6,
+   "subject": "Natural Sciences and Technology",
+   "title": "Mixtures and solutions",
+   "topic": "Matter and Materials",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 6 Natural Sciences and Technology, Term 2, Matter and Materials: Mixtures; solutions as special mixtures; dissolving (check against the Grade 6 ATP)",
+   "intention": "Today I am practising investigating mixtures and how to separate them.",
+   "prompt": "How could you test that?",
+   "lesson": [
+    {
+     "h": "Mixtures",
+     "say": "A mixture is two or more materials mixed together. Usually you can separate them again.",
+     "html": "<p>A <b>mixture</b> is two or more materials mixed together, like sand and stones, or beans and rice. Usually the materials can be <b>separated</b> again.</p>"
+    },
+    {
+     "h": "Solutions",
+     "say": "When salt is stirred into water, it dissolves. Salt water is a solution. The salt is the solute and the water is the solvent.",
+     "html": "<p>When salt is stirred into water, it <b>dissolves</b> and seems to disappear. Salt water is a <b>solution</b>.</p><ul class=\"plain\"><li><b>Solute</b>: what dissolves (salt, sugar)</li><li><b>Solvent</b>: what it dissolves in (water)</li><li><b>Soluble</b>: can dissolve (sugar). <b>Insoluble</b>: cannot dissolve (sand)</li></ul>"
+    },
+    {
+     "h": "Separating mixtures",
+     "say": "We can separate mixtures by sieving, filtering, using a magnet, or evaporating the water.",
+     "html": "<ul class=\"plain\"><li><b>Sieving</b>: big pieces from small ones (stones from sand)</li><li><b>Filtering</b>: an insoluble solid from a liquid (sand from water)</li><li><b>Magnet</b>: iron from other materials</li><li><b>Evaporation</b>: heating to remove the water and leave the dissolved solid (salt from salt water)</li></ul>"
+    }
+   ],
+   "example": {
+    "q": "How could you get the salt back from salt water?",
+    "steps": [
+     "Salt is dissolved, so a sieve or filter will not catch it.",
+     "If the water evaporates, the salt is left behind.",
+     "Leave the salt water in a shallow dish in the sun, or heat it gently, and salt crystals remain."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these: soluble or insoluble in water?",
+     "items": [
+      "sugar",
+      "sand",
+      "salt",
+      "stones",
+      "instant coffee",
+      "cooking oil"
+     ],
+     "bins": [
+      "Soluble",
+      "Insoluble"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Soluble things seem to disappear when stirred into water.",
+      "Sand and stones sink to the bottom.",
+      "Oil floats on top and does not mix."
+     ],
+     "explain": "Sugar, salt and instant coffee dissolve. Sand, stones and oil do not."
+    },
+    {
+     "type": "sort",
+     "q": "Match each term to its role when salt dissolves in water.",
+     "items": [
+      "Salt",
+      "Water",
+      "Salt water"
+     ],
+     "bins": [
+      "Solvent",
+      "Solution",
+      "Solute"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Identify the substance being dissolved first."
+     ],
+     "explain": "Salt is the solute and water is the solvent. Together they form a solution."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the best way to separate sand from water?",
+     "options": [
+      "Filtering",
+      "Using a magnet",
+      "Stirring",
+      "Adding more water"
+     ],
+     "answer": 0,
+     "hints": [
+      "Sand does not dissolve.",
+      "You need something that lets water through but catches sand.",
+      "Like filter paper or a cloth."
+     ],
+     "explain": "Filtering catches the insoluble sand and lets the water through."
+    },
+    {
+     "type": "mcq",
+     "q": "Iron filings are mixed with sand. How can you separate them?",
+     "options": [
+      "Use a magnet",
+      "Add water and stir",
+      "Evaporate it",
+      "Shake it"
+     ],
+     "answer": 0,
+     "hints": [
+      "Iron has a special property.",
+      "What attracts iron?",
+      "Sand is not magnetic."
+     ],
+     "explain": "A magnet attracts the iron filings and leaves the sand behind."
+    },
+    {
+     "type": "sort",
+     "q": "Plan a test of how temperature affects dissolving. Sort the variables.",
+     "items": [
+      "Water temperature",
+      "Amount of water",
+      "Amount of salt",
+      "Stirring speed"
+     ],
+     "bins": [
+      "Keep the same",
+      "Change"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "hints": [
+      "Which single factor is the question about?"
+     ],
+     "explain": "Vary temperature while keeping the quantities and stirring speed the same."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you choose a method?",
+    "options": [
+     "Asking if it dissolves",
+     "Thinking about the size of the pieces",
+     "Kitchen experience",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt about mixtures and solutions and chose ways to separate them.",
+   "teacher": "Shows use of solute, solvent and solubility vocabulary, selection of separation methods by property, and fair-test design.",
+   "done": "Scientists separate mixtures every day, from cleaning water to making medicines."
+  },
+  {
+   "id": "l6-potential",
+   "grade": 6,
+   "subject": "Life Skills",
+   "title": "My abilities, interests and potential",
+   "topic": "Personal and Social Well-being: abilities, interests and potential",
+   "domain": "Creativity and Metacognition",
+   "category": "Reflection",
+   "caps": "CAPS Grade 6 Life Skills, Term 1, Personal and Social Well-being: Abilities, interests and potential (how they link; an action plan)",
+   "intention": "Today I am practising linking what I enjoy and what I can do to a plan for growing.",
+   "prompt": "What is one small step you could take?",
+   "lesson": [
+    {
+     "h": "Three ideas",
+     "say": "An ability is something you can do. An interest is something you enjoy. Your potential is what you could become with effort and support.",
+     "html": "<ul class=\"plain\"><li><b>Ability</b>: something you can do, like drawing or solving puzzles</li><li><b>Interest</b>: something you enjoy, like animals or music</li><li><b>Potential</b>: what you could become with effort and support</li></ul><p>When abilities and interests meet, potential can grow. Someone who enjoys animals and is good at science might become a vet or a game ranger.</p>"
+    },
+    {
+     "h": "An action plan",
+     "say": "An action plan sets a goal and small steps to reach it, with a time and a way to check progress.",
+     "html": "<p>An <b>action plan</b> turns potential into steps:</p><ol class=\"steps\"><li>A clear <b>goal</b>: \"Read one chapter book a month\"</li><li>Small <b>steps</b>: join the library, read 10 minutes a day</li><li>A <b>time</b>: by the end of the term</li><li>A way to <b>check</b>: keep a reading list</li></ol>"
+    }
+   ],
+   "example": {
+    "q": "Kabelo loves soccer and is a fast runner. What could his action plan look like?",
+    "steps": [
+     "Goal: join the school team this year.",
+     "Steps: practise passing three times a week, ask the coach for tips, go to trials.",
+     "Check: keep a practice diary and review it each month."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these: abilities or interests?",
+     "items": [
+      "I can swim well",
+      "I enjoy space and stars",
+      "I can speak two languages",
+      "I love cooking shows"
+     ],
+     "bins": [
+      "Ability",
+      "Interest"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "An ability is something you CAN do.",
+      "An interest is something you ENJOY.",
+      "Look for \"can\" and \"enjoy\" or \"love\"."
+     ],
+     "explain": "Swimming well and speaking two languages are abilities. Enjoying space and cooking shows are interests."
+    },
+    {
+     "type": "mcq",
+     "q": "What is \"potential\"?",
+     "options": [
+      "What you could become with effort and support",
+      "What you are already perfect at",
+      "Something you are born with that never changes",
+      "Your marks"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is about the future.",
+      "It can grow.",
+      "Effort and support help it grow."
+     ],
+     "explain": "Potential is what you could become with effort and support."
+    },
+    {
+     "type": "sort",
+     "q": "Match the parts of a goal to their jobs.",
+     "items": [
+      "Practise reading",
+      "Ten minutes each day",
+      "Review on Friday"
+     ],
+     "bins": [
+      "Review date",
+      "Activity",
+      "Amount and frequency"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which part says how often?"
+     ],
+     "explain": "The activity is reading. Ten minutes daily is measurable and Friday is the review day."
+    },
+    {
+     "type": "order",
+     "q": "Put the parts of an action plan in order.",
+     "items": [
+      "Choose a clear goal",
+      "List small steps",
+      "Set a time",
+      "Check your progress"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with what you want to achieve.",
+      "Then plan how.",
+      "Checking comes last."
+     ],
+     "explain": "Goal, steps, time, then check progress."
+    },
+    {
+     "type": "mcq",
+     "q": "Pick an interest you would like to grow. There is no wrong answer.",
+     "options": [
+      "Science and nature",
+      "Art and design",
+      "Sport and movement",
+      "Music or languages"
+     ],
+     "answer": -1,
+     "open": true,
+     "hints": [
+      "Think about what you enjoy.",
+      "What do you do in your free time?",
+      "Any choice is right."
+     ],
+     "explain": "That's a great area to grow in. You could make a small action plan for it."
+    }
+   ],
+   "reflect": {
+    "q": "How did it feel to plan ahead?",
+    "options": [
+     "Exciting",
+     "A bit hard",
+     "Useful",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored their abilities, interests and potential and learnt how to make an action plan.",
+   "teacher": "Shows distinction between ability, interest and potential, and knowledge of the parts of an action plan. The final choice is the learner's own and is not marked.",
+   "done": "Small steps, taken often, build big things."
+  },
+  {
+   "id": "l6-mediation",
+   "grade": 6,
+   "subject": "Life Skills",
+   "title": "Solving conflict through mediation",
+   "topic": "Personal and Social Well-being: problem-solving in conflict situations",
+   "domain": "Creativity and Metacognition",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 6 Life Skills, Term 1, Personal and Social Well-being: Problem-solving in conflict situations (mediation and peacekeeping skills)",
+   "intention": "Today I am practising how a mediator helps people solve a conflict fairly.",
+   "prompt": "Is that solution fair to both people?",
+   "lesson": [
+    {
+     "h": "What is mediation?",
+     "say": "Mediation is when a calm, fair person helps two people solve their conflict. The mediator does not take sides.",
+     "html": "<p><b>Mediation</b> is when a calm, fair person, the <b>mediator</b>, helps two people solve a conflict. The mediator does <b>not take sides</b> and does not decide for them.</p>"
+    },
+    {
+     "h": "The steps",
+     "say": "Agree to the rules. Each person tells their side without interrupting. The mediator repeats what they heard. Together they brainstorm solutions and agree on a fair one.",
+     "html": "<ol class=\"steps\"><li>Agree to the rules: no interrupting, no name-calling, tell the truth</li><li>Each person tells their side</li><li>The mediator repeats what they heard, to check</li><li>Brainstorm possible solutions together</li><li>Agree on a solution that is fair to both</li></ol><p>Peacekeeping skills: <b>respect</b>, <b>listening</b>, <b>co-operation</b> and <b>taking responsibility</b>. If anyone is unsafe, get an adult straight away.</p>"
+    }
+   ],
+   "example": {
+    "q": "Lerato and Musa both claim the class computer at break. How would a mediator help?",
+    "steps": [
+     "Set the rules, then let Lerato and then Musa explain without interrupting.",
+     "Repeat back: \"You both want the computer at break.\"",
+     "Brainstorm: share time, take turns on different days, or work together. They agree on Lerato Monday, Musa Tuesday."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What does a good mediator do?",
+     "options": [
+      "Listens to both sides without taking sides",
+      "Decides who is right",
+      "Takes their friend's side",
+      "Tells them both to go away"
+     ],
+     "answer": 0,
+     "hints": [
+      "A mediator is fair.",
+      "They help people solve it themselves.",
+      "They don't pick a winner."
+     ],
+     "explain": "A mediator listens to both sides fairly and helps them find their own solution."
+    },
+    {
+     "type": "order",
+     "q": "Put the mediation steps in order.",
+     "items": [
+      "Agree to the rules",
+      "Each person tells their side",
+      "Brainstorm solutions",
+      "Agree on a fair solution"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Rules come first so everyone feels safe.",
+      "Then each person speaks.",
+      "Ideas come before the final agreement."
+     ],
+     "explain": "Rules, each side, brainstorm, then agree."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these: peacekeeping skills or not?",
+     "items": [
+      "Listening carefully",
+      "Interrupting",
+      "Taking responsibility",
+      "Blaming",
+      "Co-operating",
+      "Name-calling"
+     ],
+     "bins": [
+      "Peacekeeping skill",
+      "Not helpful"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Peacekeeping skills help people agree.",
+      "Which ones make people feel respected?",
+      "Interrupting, blaming and name-calling make conflict worse."
+     ],
+     "explain": "Listening, taking responsibility and co-operating are peacekeeping skills."
+    },
+    {
+     "type": "order",
+     "q": "Order a listening check. Start with one person explaining what happened.",
+     "items": [
+      "One person speaks",
+      "The mediator repeats the main point",
+      "The speaker corrects a detail",
+      "The mediator checks the revised version"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "When can the speaker spot a misunderstanding?"
+     ],
+     "explain": "Repeating the point gives the speaker a chance to clarify it."
+    },
+    {
+     "type": "mcq",
+     "q": "During a mediation, one learner threatens to hurt the other. What should the mediator do?",
+     "options": [
+      "Stop and get an adult straight away",
+      "Carry on as if nothing happened",
+      "Choose a side",
+      "Leave them alone"
+     ],
+     "answer": 0,
+     "hints": [
+      "Is anyone unsafe?",
+      "Some problems need adult help.",
+      "Safety comes first."
+     ],
+     "explain": "Safety comes first. The mediator should stop and get an adult straight away."
+    }
+   ],
+   "reflect": {
+    "q": "Which peacekeeping skill is your strongest?",
+    "options": [
+     "Listening",
+     "Staying fair",
+     "Finding solutions",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt how mediation helps people solve conflicts fairly.",
+   "teacher": "Scenario-based. Shows understanding of the mediator's neutral role, the mediation process, peacekeeping skills and when to escalate to an adult.",
+   "done": "Fair solutions help everyone feel respected."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp6-coordinates",
+   "grade": 6,
+   "title": "Coordinates in four quadrants",
+   "topic": "Geometry: coordinates",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 6: Geometry and measure: read and plot coordinates in all four quadrants",
+   "intention": "Today I am reading and plotting coordinates, including negative ones.",
+   "prompt": "How does a map app know exactly where you are?",
+   "lesson": [
+    {
+     "h": "Axes",
+     "say": "Coordinates use two axes: the x-axis across and the y-axis up. They cross at the origin, (0, 0).",
+     "html": "<p>(x, y): along first, then up</p>"
+    },
+    {
+     "h": "Negative numbers",
+     "say": "Left of the origin, x is negative. Below the origin, y is negative. This makes four quadrants.",
+     "html": "<p>(−3, 2): 3 left, 2 up</p>"
+    },
+    {
+     "h": "Plotting",
+     "say": "Start at the origin. Move along by x, then up or down by y.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Start at (0, 0)</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Move along x</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Move up/down y</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Plot (2, −4).",
+    "steps": [
+     "Start at the origin.",
+     "Move 2 right.",
+     "Move 4 down."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each point to a move from the origin.",
+     "items": [
+      "(−3, 1)",
+      "(3, −1)",
+      "(−3, −1)"
+     ],
+     "bins": [
+      "3 left and 1 down",
+      "3 left and 1 up",
+      "3 right and 1 down"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Read the horizontal coordinate first."
+     ],
+     "explain": "Negative x goes left and negative y goes down. Positive x goes right and positive y goes up."
+    },
+    {
+     "type": "order",
+     "q": "Plot (2; 3) by moving horizontally first. Order the steps.",
+     "items": [
+      "Start at the origin",
+      "Move two units right",
+      "Move three units up",
+      "Mark the endpoint"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Use the first coordinate for the first move."
+     ],
+     "explain": "The x-coordinate gives the horizontal move and the y-coordinate gives the vertical move."
+    },
+    {
+     "type": "mcq",
+     "q": "The point (−2, −5) is…",
+     "options": [
+      "left and down from the origin",
+      "right and up",
+      "left and up",
+      "right and down"
+     ],
+     "answer": 0,
+     "hints": [
+      "Negative x is left.",
+      "Negative y is down.",
+      "Left and down."
+     ],
+     "explain": "Both negative: left and down."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Along then up",
+     "Negative directions",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Play battleships on a grid that includes negative coordinates.",
+   "teacher": "Shows reading and plotting coordinates in all four quadrants (Cambridge Primary Mathematics Stage 6).",
+   "done": "x first (along), then y (up or down); negatives go left or down."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "English",
+   "domain": "Communication and Expression",
+   "id": "camp6-inference",
+   "grade": 6,
+   "title": "Reading between the lines",
+   "topic": "Reading: inference",
+   "category": "Flexible Thinking",
+   "caps": "Cambridge Primary English (0058), Stage 6: Reading: infer characters' feelings, thoughts and motives from evidence in the text",
+   "intention": "Today I am working out what the writer suggests but doesn't say.",
+   "prompt": "How can you tell a friend is upset without them saying so?",
+   "lesson": [
+    {
+     "h": "Inference",
+     "say": "Inference means using clues to work out something the writer doesn't say directly.",
+     "html": "<p>Clues + what I know = inference</p>"
+    },
+    {
+     "h": "Read",
+     "say": "Read this. Musa stared at his report and folded it smaller and smaller until it fit in his fist. At supper he said he wasn't hungry.",
+     "html": "<div class=\"passage-text\"><p><b>The report</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Musa stared at his report. He folded it smaller and smaller until it fit inside his fist. At supper, he said he wasn't hungry.</p></div>"
+    },
+    {
+     "h": "Use evidence",
+     "say": "Musa may be worried or ashamed about his report. Folding it small suggests he wants to hide it.",
+     "html": "<p>Point → evidence → explanation</p>"
+    }
+   ],
+   "example": {
+    "q": "What does 'said he wasn't hungry' suggest?",
+    "steps": [
+     "He usually eats supper.",
+     "Worry can take away appetite.",
+     "He is probably upset about the report."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort what the story says and what a reader might infer.",
+     "items": [
+      "Musa folded his report.",
+      "He may feel worried.",
+      "He said he was not hungry.",
+      "He may want to hide his marks."
+     ],
+     "bins": [
+      "Inference",
+      "Stated detail"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Could you point to the exact action in the story?"
+     ],
+     "explain": "The folding and the words at supper are details. The possible feelings and motives are inferences."
+    },
+    {
+     "type": "mcq",
+     "q": "Which clue suggests he wants to hide the report?",
+     "options": [
+      "He folded it until it fit in his fist",
+      "He stared at it",
+      "He ate supper",
+      "He laughed"
+     ],
+     "answer": 0,
+     "hints": [
+      "What did he do to the paper?",
+      "Made it very small.",
+      "Folded into his fist."
+     ],
+     "explain": "Folding it small enough to hide in his fist suggests hiding it."
+    },
+    {
+     "type": "order",
+     "q": "Order the reasoning from observation to inference.",
+     "items": [
+      "Notice Musa folding the report",
+      "Notice it fits inside his fist",
+      "Link the small size to hiding something",
+      "Suggest he may want to hide it"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the action the writer describes."
+     ],
+     "explain": "The conclusion is a possibility supported by details about the report."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Finding clues",
+     "Point, evidence, explanation",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "While reading together, ask: how do you think this character feels, and what tells you?",
+   "teacher": "Shows inferring feelings and motives with supporting evidence (Cambridge Primary English Stage 6: reading).",
+   "done": "Use clues from the text to work out what isn't said."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp6-changes",
+   "grade": 6,
+   "title": "Reversible and irreversible changes",
+   "topic": "Chemistry: changes to materials",
+   "caps": "Cambridge Primary Science (0097), Stage 6: Chemistry: distinguish reversible changes (melting, dissolving) from irreversible changes (burning, cooking)",
+   "intention": "Today I am sorting changes into reversible and irreversible.",
+   "prompt": "Can you turn toast back into bread?",
+   "lesson": [
+    {
+     "h": "Reversible",
+     "say": "A reversible change can be undone. Ice melts to water and can freeze again. Salt dissolves in water and can be got back by evaporating the water.",
+     "html": "<p>Melting · freezing · dissolving</p>"
+    },
+    {
+     "h": "Irreversible",
+     "say": "An irreversible change makes something new and can't be undone. Burning, cooking and rusting are irreversible.",
+     "html": "<p>Burning · cooking · rusting</p>"
+    },
+    {
+     "h": "How to tell",
+     "say": "Ask: can I get the original material back? If not, the change is irreversible.",
+     "html": "<p>Can I get it back?</p>"
+    }
+   ],
+   "example": {
+    "q": "Is making toast reversible?",
+    "steps": [
+     "Heat changes the bread.",
+     "Toast can't become bread again.",
+     "Irreversible."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these changes.",
+     "items": [
+      "Melting chocolate",
+      "Burning paper",
+      "Freezing juice",
+      "Frying an egg"
+     ],
+     "bins": [
+      "Reversible",
+      "Irreversible"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Can you get it back?",
+      "Chocolate and juice can change back.",
+      "Burning and frying can't."
+     ],
+     "explain": "Melting and freezing are reversible; burning and frying are irreversible."
+    },
+    {
+     "type": "order",
+     "q": "Order what happens as salt water evaporates.",
+     "items": [
+      "Salt is dissolved in water",
+      "Some water becomes vapour",
+      "The remaining solution gets more concentrated",
+      "Salt crystals remain after the water is gone"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Which part of the solution leaves as vapour?"
+     ],
+     "explain": "Water evaporates and salt stays behind. The salt can be recovered."
+    },
+    {
+     "type": "mcq",
+     "q": "Rusting is irreversible because…",
+     "options": [
+      "a new material forms",
+      "it is cold",
+      "it is slow",
+      "iron is heavy"
+     ],
+     "answer": 0,
+     "hints": [
+      "Rust isn't iron any more.",
+      "It's something new.",
+      "A new material."
+     ],
+     "explain": "Rusting forms a new material, so it can't easily be reversed."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Can I get it back?",
+     "Sorting",
+     "The toast example",
+     "Not sure"
+    ]
+   },
+   "parent": "Spot reversible and irreversible changes while cooking: melting butter vs frying an egg.",
+   "teacher": "Shows classifying reversible and irreversible changes and recovering a dissolved solid by evaporation (Cambridge Primary Science Stage 6).",
+   "done": "If you can get it back, it's reversible; if something new forms, it's irreversible."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp6-ratio",
+   "grade": 6,
+   "title": "Ratio and proportion",
+   "topic": "Number: ratio",
+   "category": "Problem Solving",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 6: Number (simple ratio and direct proportion)",
+   "intention": "Today I am using ratios to share and scale.",
+   "prompt": "How would you mix juice so it tastes the same in a bigger jug?",
+   "lesson": [
+    {
+     "h": "What a ratio is",
+     "say": "A ratio compares amounts. If a juice uses 1 cup of concentrate to 4 cups of water, the ratio is 1 to 4.",
+     "html": "<p>concentrate : water = <b>1 : 4</b></p>"
+    },
+    {
+     "h": "Scaling up",
+     "say": "To make more, multiply both parts by the same number. 1 to 4 becomes 3 to 12 for three times as much.",
+     "html": "<p>1 : 4 → × 3 → <b>3 : 12</b></p>"
+    },
+    {
+     "h": "Sharing in a ratio",
+     "say": "To share 20 sweets in the ratio 2 to 3, add the parts: 5. Each part is 20 divided by 5, which is 4. So 8 and 12.",
+     "html": "<p>2 + 3 = 5 parts → 20 ÷ 5 = 4 → <b>8 and 12</b></p>"
+    }
+   ],
+   "example": {
+    "q": "A recipe uses 2 eggs for 6 pancakes. How many eggs for 18 pancakes?",
+    "steps": [
+     "18 is 3 times 6.",
+     "Multiply the eggs by 3.",
+     "2 × 3 = 6 eggs."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group the equivalent ratios.",
+     "items": [
+      "2 to 8",
+      "3 to 6",
+      "4 to 8",
+      "3 to 12"
+     ],
+     "bins": [
+      "1 to 2",
+      "1 to 4"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Divide both parts by the first number."
+     ],
+     "explain": "Two to eight and three to twelve reduce to one to four. The other two reduce to one to two."
+    },
+    {
+     "type": "num",
+     "q": "Share 30 marbles in the ratio 1 : 2. How many are in the bigger share?",
+     "answer": "20",
+     "options": [
+      "20",
+      "10",
+      "15",
+      "60"
+     ],
+     "hints": [
+      "1 + 2 = 3 parts.",
+      "30 ÷ 3 = 10.",
+      "2 × 10."
+     ],
+     "explain": "Shares are 10 and 20."
+    },
+    {
+     "type": "sort",
+     "q": "Two pens cost four dollars. Match each quantity to its cost at that rate.",
+     "items": [
+      "5 pens",
+      "2 pens",
+      "3 pens"
+     ],
+     "bins": [
+      "6 dollars",
+      "10 dollars",
+      "4 dollars"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find the cost of one pen first."
+     ],
+     "explain": "At two dollars each, five pens cost ten dollars, two cost four and three cost six."
+    },
+    {
+     "type": "mcq",
+     "q": "Which ratio is the same as 2 : 3?",
+     "options": [
+      "4 : 6",
+      "3 : 2",
+      "2 : 5",
+      "4 : 5"
+     ],
+     "answer": 0,
+     "hints": [
+      "Multiply both parts by the same number.",
+      "× 2.",
+      "4 : 6."
+     ],
+     "explain": "2 : 3 × 2 = 4 : 6."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Adding the parts",
+     "Finding one part first",
+     "Scaling both sides",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child used ratios to share amounts and scale recipes.",
+   "teacher": "Shows using ratio notation, scaling ratios, sharing in a given ratio and solving direct proportion problems.",
+   "done": "Scale both parts equally. To share, add the parts and find one part first."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "camp6-formal",
+   "grade": 6,
+   "title": "Formal and informal language",
+   "topic": "Writing: register",
+   "category": "Communication",
+   "caps": "Cambridge Primary English (0058), Stage 6: Writing (choosing formal or informal language for audience and purpose)",
+   "intention": "Today I am choosing formal or informal language.",
+   "prompt": "Would you talk to your principal the way you talk to your friends?",
+   "lesson": [
+    {
+     "h": "Informal language",
+     "say": "Informal language is relaxed, for friends and family. It can use short forms like can't and everyday words.",
+     "html": "<p>'Hey! Can't wait to see you on Saturday!'</p>"
+    },
+    {
+     "h": "Formal language",
+     "say": "Formal language is polite and careful, for people we don't know well or for official purposes. It avoids slang and uses full forms.",
+     "html": "<p>'Dear Mrs Mokoena, I am writing to ask whether…'</p>"
+    },
+    {
+     "h": "Choosing",
+     "say": "Ask: who is reading, and why? A letter to a newspaper needs formal language; a text to your cousin can be informal.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Who is reading?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Why?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Formal or informal?</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Make this formal: 'Hey, can we get more books for the library?'",
+    "steps": [
+     "Use a polite greeting.",
+     "Avoid 'hey' and short forms.",
+     "'Dear Principal, I would like to ask whether the library could have more books.'"
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group the phrases by the tone of the letter.",
+     "items": [
+      "Dear Principal",
+      "Hey there!",
+      "Cheers!",
+      "Yours sincerely"
+     ],
+     "bins": [
+      "Informal",
+      "Formal"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Imagine writing to the school principal about a request."
+     ],
+     "explain": "Dear Principal and Yours sincerely suit a formal letter. The other phrases are casual."
+    },
+    {
+     "type": "mcq",
+     "q": "Which situation needs formal language?",
+     "options": [
+      "A letter to the mayor",
+      "A message to your brother",
+      "A chat with friends",
+      "A birthday card to your best friend"
+     ],
+     "answer": 0,
+     "hints": [
+      "Someone you don't know well.",
+      "Official.",
+      "The mayor."
+     ],
+     "explain": "Writing to the mayor needs formal language."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word is informal?",
+     "options": [
+      "awesome",
+      "sincerely",
+      "request",
+      "therefore"
+     ],
+     "answer": 0,
+     "hints": [
+      "Everyday or slang?",
+      "Friends say it.",
+      "Awesome."
+     ],
+     "explain": "'Awesome' is informal."
+    },
+    {
+     "type": "sort",
+     "q": "Match each contraction to its full form.",
+     "items": [
+      "can’t",
+      "we’re",
+      "they’ll"
+     ],
+     "bins": [
+      "they will",
+      "cannot",
+      "we are"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Read each contraction aloud slowly."
+     ],
+     "explain": "Can’t means cannot, we’re means we are and they’ll means they will."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Thinking about the reader",
+     "Spotting slang and short forms",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised choosing formal or informal language.",
+   "teacher": "Shows adapting register to audience and purpose, using formal vocabulary and full forms where appropriate.",
+   "done": "Think about who is reading: formal for official, informal for friends."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp6-circuits",
+   "grade": 6,
+   "title": "Circuits, conductors and insulators",
+   "topic": "Physics: electricity",
+   "caps": "Cambridge Primary Science (0097), Stage 6: Physics (simple circuits; conductors and insulators; switches)",
+   "intention": "Today I am building circuits and testing materials.",
+   "prompt": "Why are electrical wires covered in plastic?",
+   "lesson": [
+    {
+     "h": "A complete circuit",
+     "say": "A bulb lights when there is a complete loop. The loop goes from the cell, through the wires and bulb, and back to the cell. A gap stops the current.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cell</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wire</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Bulb</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wire</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">back to cell</span></div>"
+    },
+    {
+     "h": "Switches",
+     "say": "A switch makes or breaks the circuit. When it is open, there is a gap and the bulb goes off.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Switch closed: bulb on</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Switch open: bulb off</span></div>"
+    },
+    {
+     "h": "Conductors and insulators",
+     "say": "Conductors let electricity flow, like metals. Insulators don't, like plastic, rubber and wood. Wires are metal inside and plastic outside, to keep us safe.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Conductors: copper, steel</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Insulators: plastic, rubber, wood</span></div>"
+    }
+   ],
+   "example": {
+    "q": "A bulb doesn't light. One wire isn't touching the cell. Why?",
+    "steps": [
+     "The circuit has a gap.",
+     "Electricity can't flow around a broken loop.",
+     "Connect the wire to complete the circuit."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What does a bulb need to light up?",
+     "options": [
+      "A complete circuit",
+      "A gap in the circuit",
+      "Only one wire",
+      "Water"
+     ],
+     "answer": 0,
+     "hints": [
+      "Electricity flows in a loop.",
+      "No gaps.",
+      "Complete."
+     ],
+     "explain": "The circuit must be a complete loop."
+    },
+    {
+     "type": "sort",
+     "q": "Classify the materials used in a simple circuit.",
+     "items": [
+      "Copper",
+      "Plastic",
+      "Rubber",
+      "Aluminium"
+     ],
+     "bins": [
+      "Insulator",
+      "Conductor"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which materials are metals?"
+     ],
+     "explain": "Copper and aluminium conduct electricity. Plastic and rubber are insulators."
+    },
+    {
+     "type": "mcq",
+     "q": "Why are wires covered in plastic?",
+     "options": [
+      "Plastic is an insulator, so it keeps us safe",
+      "Plastic makes the bulb brighter",
+      "Plastic is a conductor",
+      "For decoration only"
+     ],
+     "answer": 0,
+     "hints": [
+      "Plastic doesn't let electricity through.",
+      "It protects us.",
+      "Insulator."
+     ],
+     "explain": "The plastic insulates, so we don't get a shock."
+    },
+    {
+     "type": "order",
+     "q": "Follow the change in a working lamp circuit when its switch opens.",
+     "items": [
+      "The switch opens",
+      "A gap breaks the loop",
+      "Current stops flowing",
+      "The lamp goes out"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What happens to the path for current?"
+     ],
+     "explain": "An open switch breaks the path, so current stops and the lamp goes out."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Tracing the loop",
+     "Testing materials",
+     "How switches work",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child built circuits in theory and sorted conductors from insulators.",
+   "teacher": "Shows identifying complete circuits, explaining switches and classifying conductors and insulators.",
+   "done": "A complete loop lights the bulb. Metals conduct; plastic insulates."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m6-decimals",
+   "grade": 6,
+   "title": "Decimal fractions",
+   "topic": "Number: decimal fractions",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 6 Mathematics: Number: decimal fractions to two decimal places: place value, ordering and rounding",
+   "intention": "Today I am reading, ordering and rounding decimals.",
+   "prompt": "Why does a price say R12.99?",
+   "lesson": [
+    {
+     "h": "Place value",
+     "say": "After the decimal comma come tenths, then hundredths. In 3,45 the 4 is 4 tenths and the 5 is 5 hundredths.",
+     "html": "<p>3,45 = 3 + 4 tenths + 5 hundredths</p>"
+    },
+    {
+     "h": "Ordering",
+     "say": "Compare the whole numbers first, then the tenths, then the hundredths. 0,7 is bigger than 0,65 because 7 tenths is more than 6 tenths.",
+     "html": "<p>0,7 &gt; 0,65</p>"
+    },
+    {
+     "h": "Rounding",
+     "say": "To round to one decimal place, look at the hundredths digit. 5 or more rounds up. 2,47 becomes 2,5.",
+     "html": "<p>2,47 → 2,5</p>"
+    }
+   ],
+   "example": {
+    "q": "Round 6,83 to one decimal place.",
+    "steps": [
+     "Look at the hundredths: 3.",
+     "3 is less than 5, so round down.",
+     "6,8."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each decimal to the place occupied by 7.",
+     "items": [
+      "5,72",
+      "7,25",
+      "2,57"
+     ],
+     "bins": [
+      "Hundredths",
+      "Tenths",
+      "Ones"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find the decimal comma and count places from there."
+     ],
+     "explain": "The first place after the comma is tenths and the second is hundredths. Ones are just before the comma."
+    },
+    {
+     "type": "order",
+     "q": "Order the numbers from smallest to largest.",
+     "items": [
+      "0,07",
+      "0,7",
+      "0,75",
+      "0,8"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Write them all to two decimal places."
+     ],
+     "explain": "Seven hundredths is less than seventy, seventy-five and eighty hundredths."
+    },
+    {
+     "type": "num",
+     "q": "Round 4,36 to one decimal place.",
+     "answer": "4,4",
+     "options": [
+      "4,4",
+      "4,3",
+      "4",
+      "4,36"
+     ],
+     "hints": [
+      "Look at the hundredths: 6.",
+      "6 is 5 or more: round up.",
+      "4,4."
+     ],
+     "explain": "4,36 rounds up to 4,4."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Place value",
+     "Comparing tenths first",
+     "Rounding",
+     "Not sure"
+    ]
+   },
+   "parent": "Look at prices in a shop together and say which is more.",
+   "teacher": "Shows place value, ordering and rounding of decimals to two places (CAPS Grade 6 Mathematics: decimal fractions).",
+   "done": "Tenths, then hundredths; compare left to right; 5 or more rounds up."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e6-comparison",
+   "grade": 6,
+   "title": "Degrees of comparison",
+   "topic": "Language structures: degrees of comparison",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 6 English Home Language: Language structures: degrees of comparison of adjectives (positive, comparative, superlative)",
+   "intention": "Today I am comparing with adjectives.",
+   "prompt": "Who is the tallest person in your family?",
+   "lesson": [
+    {
+     "h": "Three degrees",
+     "say": "Positive describes one thing: tall. Comparative compares two: taller. Superlative compares three or more: tallest.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">tall</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">taller</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">tallest</span></div>"
+    },
+    {
+     "h": "Long adjectives",
+     "say": "Longer adjectives use more and most: beautiful, more beautiful, most beautiful.",
+     "html": "<p>more beautiful · most beautiful</p>"
+    },
+    {
+     "h": "Irregular",
+     "say": "Some are special: good, better, best; bad, worse, worst.",
+     "html": "<p>good → better → best</p>"
+    }
+   ],
+   "example": {
+    "q": "Compare two buildings: one is ___ (high) than the other.",
+    "steps": [
+     "Two things: comparative.",
+     "Add -er.",
+     "Higher."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the forms of fast. Start with the base form and end with the superlative.",
+     "items": [
+      "fast",
+      "faster",
+      "fastest"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Think about describing one runner, comparing two and choosing the quickest of all."
+     ],
+     "explain": "Faster compares two. Fastest picks out the one with the greatest speed."
+    },
+    {
+     "type": "mcq",
+     "q": "This book is ___ than that one.",
+     "options": [
+      "more interesting",
+      "interestinger",
+      "most interesting",
+      "interesting"
+     ],
+     "answer": 0,
+     "hints": [
+      "Two books: comparative.",
+      "Long adjective: use more.",
+      "More interesting."
+     ],
+     "explain": "Long adjectives use 'more' for the comparative."
+    },
+    {
+     "type": "sort",
+     "q": "Match the forms of good to their jobs.",
+     "items": [
+      "best",
+      "good",
+      "better"
+     ],
+     "bins": [
+      "Base form",
+      "Comparative",
+      "Superlative"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which word compares two things?"
+     ],
+     "explain": "Good is the base, better compares and best is the superlative."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The three degrees",
+     "More and most",
+     "Irregular adjectives",
+     "Not sure"
+    ]
+   },
+   "parent": "Compare things at home: which is heavier, which is the heaviest?",
+   "teacher": "Shows forming comparative and superlative adjectives, including irregular forms (CAPS Grade 6 English).",
+   "done": "Two things: -er or more. Three or more: -est or most."
+  },
+  {
+   "subject": "Life Skills",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "id": "l6-food-labels",
+   "grade": 6,
+   "title": "Reading food labels",
+   "topic": "Health: nutrition and food labels",
+   "caps": "CAPS Grade 6 Life Skills: Personal and social well-being: nutrition: reading food labels to make healthy choices",
+   "intention": "Today I am using a food label to compare foods.",
+   "prompt": "How much sugar is in a cooldrink?",
+   "lesson": [
+    {
+     "h": "The label",
+     "say": "Food labels list ingredients and nutrition information per 100 grams or per serving.",
+     "html": "<p>Energy · sugar · fat · salt (sodium)</p>"
+    },
+    {
+     "h": "Ingredients",
+     "say": "Ingredients are listed from most to least. If sugar is first, the food has a lot of sugar.",
+     "html": "<p>First ingredient = largest amount</p>"
+    },
+    {
+     "h": "Compare per 100 g",
+     "say": "To compare two foods fairly, compare their values per 100 grams.",
+     "html": "<p>Cereal A: 30 g sugar per 100 g · Cereal B: 8 g</p>"
+    }
+   ],
+   "example": {
+    "q": "Which cereal is healthier for sugar: A (30 g/100 g) or B (8 g/100 g)?",
+    "steps": [
+     "Compare per 100 g.",
+     "B has much less sugar.",
+     "B is the healthier choice."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the ingredients on a label from greatest mass to least.",
+     "items": [
+      "Oats 60 g",
+      "Raisins 25 g",
+      "Seeds 10 g",
+      "Cinnamon 5 g"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the ingredient that weighs most."
+     ],
+     "explain": "The ingredients appear in descending order by mass."
+    },
+    {
+     "type": "order",
+     "q": "Three labels show sugar per 100 g. Order them from least to most sugar.",
+     "items": [
+      "Cereal B 3 g",
+      "Cereal A 6 g",
+      "Cereal C 11 g"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The amounts all refer to the same mass of cereal."
+     ],
+     "explain": "Comparing the same amount of each cereal gives three, six and eleven grams in order."
+    },
+    {
+     "type": "mcq",
+     "q": "A juice lists 'sugar' as its first ingredient. This means…",
+     "options": [
+      "it contains a lot of sugar",
+      "it has no sugar",
+      "it is sugar-free",
+      "it is only water"
+     ],
+     "answer": 0,
+     "hints": [
+      "First means most.",
+      "Sugar is the biggest part.",
+      "A lot of sugar."
+     ],
+     "explain": "First on the list means it has the most of that ingredient."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Reading the list",
+     "Comparing per 100 g",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Compare food labels on two cereals or drinks at home together.",
+   "teacher": "Shows interpreting food labels to compare products and make healthy choices (CAPS Grade 6 Life Skills: nutrition).",
+   "done": "Read the ingredients order and compare per 100 g."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e6-summary",
+   "grade": 6,
+   "title": "Writing a summary",
+   "topic": "Reading: summarising",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 6 English Home Language: Reading and writing: summarise a text by selecting main ideas, in your own words, within a word limit",
+   "intention": "Today I am picking out the main ideas of a text and summarising them.",
+   "prompt": "How would you tell a friend about a long film in one minute?",
+   "lesson": [
+    {
+     "h": "Main ideas",
+     "say": "A summary keeps only the main ideas. Leave out examples, details and repeated points.",
+     "html": "<div class=\"passage-text\"><p><b>Honeybees</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Honeybees live in large groups called colonies. Each colony has one queen, who lays all the eggs. Worker bees, which are all female, collect nectar, make honey and look after the young. Bees also pollinate plants, which helps farmers grow fruit and vegetables.</p></div>"
+    },
+    {
+     "h": "Own words",
+     "say": "Write the ideas in your own words, in full sentences, without copying.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Read</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Underline main ideas</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rewrite in own words</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Count words</span></div>"
+    },
+    {
+     "h": "Word limit",
+     "say": "Stay within the word limit. Count your words at the end.",
+     "html": "<p>Example summary (25 words): Honeybees live in colonies with one egg-laying queen. Female workers collect nectar, make honey and raise young. Bees also pollinate crops.</p>"
+    }
+   ],
+   "example": {
+    "q": "Which sentence about honeybees is a detail, not a main idea?",
+    "steps": [
+     "Main ideas: colonies, the queen, workers' jobs, pollination.",
+     "'Worker bees are all female' adds detail.",
+     "It could be left out of a short summary."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the planning notes for a summary about how bees help plants.",
+     "items": [
+      "Bees carry pollen.",
+      "The garden gate is blue.",
+      "Pollination helps seeds form.",
+      "The path is narrow."
+     ],
+     "bins": [
+      "Side detail",
+      "Main idea"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which notes explain how bees help plants?"
+     ],
+     "explain": "The pollen and seed facts explain the topic. The gate and path do not."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a main idea of the honeybee text?",
+     "options": [
+      "Bees pollinate plants, which helps farmers",
+      "Bees are small",
+      "Honey is sticky",
+      "Bees are yellow and black"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which one is in the text?",
+      "It explains why bees matter.",
+      "Pollination."
+     ],
+     "explain": "Pollination is one of the text's main ideas."
+    },
+    {
+     "type": "order",
+     "q": "Order the steps for writing a summary in your own words.",
+     "items": [
+      "Read the whole text",
+      "Select its main ideas",
+      "Rewrite those ideas briefly",
+      "Check the draft against the text"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "You need a draft before checking it."
+     ],
+     "explain": "Choose important ideas, restate them and check that their meaning is still accurate."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Underlining main ideas",
+     "Rewriting",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised summarising a text. Ask them to summarise a news story in three sentences.",
+   "teacher": "Shows selecting main ideas and rewriting them concisely in own words within a word limit (CAPS Grade 6 English Home Language: summary).",
+   "done": "Keep the main ideas, use your own words, and stay within the limit."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m6-angles",
+   "grade": 6,
+   "title": "Angles",
+   "topic": "Space and shape: angles",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 6 Mathematics: Space and shape: recognise, describe and compare angles (acute, right, obtuse, straight and reflex)",
+   "intention": "Today I am naming angles by comparing them with a right angle.",
+   "prompt": "Where can you see a square corner?",
+   "lesson": [
+    {
+     "h": "The right angle",
+     "say": "A right angle is a square corner, like the corner of a page. It measures 90 degrees.",
+     "html": "<p>Right angle = 90°</p>"
+    },
+    {
+     "h": "Smaller and bigger",
+     "say": "An acute angle is smaller than a right angle. An obtuse angle is bigger than a right angle but smaller than a straight line.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Acute: less than 90°</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Right: 90°</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Obtuse: 90° to 180°</span></div>"
+    },
+    {
+     "h": "Straight and reflex",
+     "say": "A straight angle is 180 degrees, a straight line. A reflex angle is bigger than 180 degrees.",
+     "html": "<p>Straight = 180° · Reflex: more than 180°</p>"
+    }
+   ],
+   "example": {
+    "q": "An angle measures 120°. What kind is it?",
+    "steps": [
+     "It is more than 90°.",
+     "It is less than 180°.",
+     "It is obtuse."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What kind of angle is 45°?",
+     "options": [
+      "Acute",
+      "Right",
+      "Obtuse",
+      "Reflex"
+     ],
+     "answer": 0,
+     "hints": [
+      "Compare with 90°.",
+      "It is smaller.",
+      "Acute."
+     ],
+     "explain": "45° is less than 90°, so it is acute."
+    },
+    {
+     "type": "sort",
+     "q": "Match each angle to its type.",
+     "items": [
+      "200°",
+      "90°",
+      "120°"
+     ],
+     "bins": [
+      "Right",
+      "Obtuse",
+      "Reflex"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Compare each angle with a right angle and a straight angle."
+     ],
+     "explain": "A right angle is 90°. An angle of 120° is obtuse and 200° is reflex."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these angles.",
+     "items": [
+      "30°",
+      "150°",
+      "80°",
+      "100°"
+     ],
+     "bins": [
+      "Acute",
+      "Obtuse"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Acute is less than 90°.",
+      "Obtuse is between 90° and 180°.",
+      "30° and 80° are acute."
+     ],
+     "explain": "30° and 80° are acute; 150° and 100° are obtuse."
+    },
+    {
+     "type": "num",
+     "q": "How many degrees is a straight angle?",
+     "answer": "180",
+     "options": [
+      "180",
+      "90",
+      "360",
+      "100"
+     ],
+     "hints": [
+      "Two right angles make a straight line.",
+      "90 + 90.",
+      "180."
+     ],
+     "explain": "A straight angle is 180°."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Comparing with 90°",
+     "The angle chain",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child named angles as acute, right, obtuse, straight or reflex. Spot angles in doors opening at different widths.",
+   "teacher": "Shows classifying angles by comparison with right and straight angles (CAPS Grade 6 Mathematics: space and shape).",
+   "done": "Compare with 90° and 180° to name an angle."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "ss6-mapungubwe",
+   "grade": 6,
+   "title": "Mapungubwe: an ancient African kingdom",
+   "topic": "History: An ancient African society: Mapungubwe",
+   "caps": "CAPS Grade 6 Social Sciences (History): An ancient African society: Mapungubwe, including trade, wealth and the golden rhinoceros",
+   "intention": "Today I am using evidence to explain why Mapungubwe was a wealthy kingdom.",
+   "prompt": "How do we know about people who lived long ago without writing?",
+   "lesson": [
+    {
+     "h": "Where and when",
+     "say": "Mapungubwe was a kingdom near where the Limpopo and Shashe rivers meet, about 800 years ago. Today it is a World Heritage Site.",
+     "html": "<p>About 1220 to 1290 CE, in today's Limpopo province.</p>"
+    },
+    {
+     "h": "Rich from trade",
+     "say": "Mapungubwe's people traded gold and ivory with traders from the east coast. In return they got glass beads and cloth, some from as far away as India and China.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Gold and ivory</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">East coast traders</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Glass beads and cloth</span></div>"
+    },
+    {
+     "h": "Evidence",
+     "say": "Archaeologists found a small golden rhinoceros, glass beads and the remains of the king's home on top of a hill. These objects are evidence that tells us about the kingdom.",
+     "html": "<p>Objects people left behind are <b>evidence</b> of how they lived.</p>"
+    }
+   ],
+   "example": {
+    "q": "Glass beads from India were found at Mapungubwe. What does that tell us?",
+    "steps": [
+     "The beads weren't made there.",
+     "They must have come from far away.",
+     "So Mapungubwe traded with distant places."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What did Mapungubwe trade to get glass beads and cloth?",
+     "options": [
+      "Gold and ivory",
+      "Cars and phones",
+      "Paper money",
+      "Coal"
+     ],
+     "answer": 0,
+     "hints": [
+      "They were valuable natural goods.",
+      "One comes from elephants.",
+      "Gold and ivory."
+     ],
+     "explain": "Mapungubwe traded gold and ivory."
+    },
+    {
+     "type": "sort",
+     "q": "Sort observations about the golden rhino and conclusions drawn from it.",
+     "items": [
+      "It is made with gold.",
+      "Its makers had metalworking skills.",
+      "It has a rhino shape.",
+      "The community had access to gold."
+     ],
+     "bins": [
+      "Evidence",
+      "Inference"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which details can you observe on the object itself?"
+     ],
+     "explain": "The material and shape are evidence. Skills and access to resources are conclusions drawn from that evidence."
+    },
+    {
+     "type": "mcq",
+     "q": "Where was Mapungubwe?",
+     "options": [
+      "Near where the Limpopo and Shashe rivers meet",
+      "In Cape Town",
+      "In Egypt",
+      "On an island"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is in the far north of South Africa.",
+      "Two rivers meet there.",
+      "Limpopo and Shashe."
+     ],
+     "explain": "Mapungubwe was near the meeting of the Limpopo and Shashe rivers."
+    },
+    {
+     "type": "sort",
+     "q": "Which are evidence found at Mapungubwe, and which are not?",
+     "items": [
+      "Golden rhinoceros",
+      "Glass beads",
+      "A video recording",
+      "A printed newspaper"
+     ],
+     "bins": [
+      "Found there",
+      "Not from that time"
+     ],
+     "answer": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "hints": [
+      "There was no electricity 800 years ago.",
+      "There was no printing either.",
+      "The rhino and beads were found."
+     ],
+     "explain": "The golden rhino and glass beads were found; videos and newspapers didn't exist then."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Thinking about evidence",
+     "The trade chain",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned about Mapungubwe, a wealthy African kingdom, and how objects tell us about the past.",
+   "teacher": "Shows using archaeological evidence to explain Mapungubwe's trade and wealth (CAPS Grade 6 History: Mapungubwe).",
+   "done": "Mapungubwe grew rich from trade; objects like the golden rhino are our evidence."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "id": "ss6-lat-long",
+   "grade": 6,
+   "title": "Latitude and longitude",
+   "topic": "Geography: Map skills: latitude and longitude",
+   "caps": "CAPS Grade 6 Social Sciences (Geography): Map skills: lines of latitude and longitude, the equator and the prime meridian",
+   "intention": "Today I am using latitude and longitude to describe where places are on Earth.",
+   "prompt": "How could a pilot know exactly where they are over the ocean?",
+   "lesson": [
+    {
+     "h": "Lines around the Earth",
+     "say": "Lines of latitude run across the globe, east to west. The equator is latitude 0 degrees. Places are north or south of it.",
+     "html": "<p><b>Latitude</b>: across, measured north or south of the equator.</p>"
+    },
+    {
+     "h": "Lines from pole to pole",
+     "say": "Lines of longitude run from the North Pole to the South Pole. The prime meridian, through Greenwich in England, is longitude 0 degrees. Places are east or west of it.",
+     "html": "<p><b>Longitude</b>: pole to pole, measured east or west of the prime meridian.</p>"
+    },
+    {
+     "h": "South Africa's position",
+     "say": "South Africa is south of the equator and east of the prime meridian. Johannesburg is at about 26 degrees south, 28 degrees east.",
+     "html": "<p>Johannesburg ≈ 26° S, 28° E</p>"
+    }
+   ],
+   "example": {
+    "q": "Is Cape Town north or south of the equator?",
+    "steps": [
+     "South Africa is in the southern part of the globe.",
+     "The equator runs through central Africa.",
+     "Cape Town is south of the equator."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the map lines to their descriptions.",
+     "items": [
+      "Equator",
+      "Prime meridian",
+      "Parallel south of the Equator"
+     ],
+     "bins": [
+      "Zero longitude",
+      "Southern latitude",
+      "Zero latitude"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which line divides north from south?"
+     ],
+     "explain": "The Equator marks zero latitude. The prime meridian marks zero longitude. A parallel to the south has southern latitude."
+    },
+    {
+     "type": "mcq",
+     "q": "Lines of longitude run…",
+     "options": [
+      "from pole to pole",
+      "around the middle only",
+      "only across Africa",
+      "along coastlines"
+     ],
+     "answer": 0,
+     "hints": [
+      "They meet at the poles.",
+      "North Pole to South Pole.",
+      "Pole to pole."
+     ],
+     "explain": "Lines of longitude run from the North Pole to the South Pole."
+    },
+    {
+     "type": "mcq",
+     "q": "Johannesburg is about 26° S, 28° E. What does the S mean?",
+     "options": [
+      "South of the equator",
+      "South of the prime meridian",
+      "Summer",
+      "Small"
+     ],
+     "answer": 0,
+     "hints": [
+      "S goes with latitude.",
+      "Latitude is measured from the equator.",
+      "South of the equator."
+     ],
+     "explain": "S means south of the equator."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these: latitude or longitude?",
+     "items": [
+      "The equator",
+      "The prime meridian",
+      "Measured north or south",
+      "Measured east or west"
+     ],
+     "bins": [
+      "Latitude",
+      "Longitude"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "The equator is latitude 0°.",
+      "The prime meridian is longitude 0°.",
+      "Latitude is north-south."
+     ],
+     "explain": "The equator and north-south belong to latitude; the prime meridian and east-west belong to longitude."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Across and pole to pole",
+     "The Johannesburg example",
+     "The sorting",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned to describe places using latitude and longitude. Look up your town's coordinates together.",
+   "teacher": "Shows distinguishing latitude and longitude and reading coordinates relative to the equator and prime meridian (CAPS Grade 6 Geography).",
+   "done": "Latitude is north or south of the equator; longitude is east or west of the prime meridian."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "pyp6-averages",
+   "grade": 6,
+   "title": "Averages",
+   "topic": "Data handling",
+   "category": "Inquiry and Exploration",
+   "caps": "IB PYP Mathematics: data handling (mean, median, mode and range)",
+   "intention": "Today I am finding averages to describe data.",
+   "prompt": "How would you describe the 'typical' learner in your class?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Averages help us describe and compare groups of data. Key concept: Perspective. Today we are thinkers.",
+     "html": "<p><b>Central idea:</b> Averages help us describe and compare groups of data.</p><p>Key concept: <b>Perspective</b> · Learner profile: <b>Thinkers</b></p>"
+    },
+    {
+     "h": "Three averages",
+     "say": "The mean adds all the values and divides by how many. The median is the middle value when they are in order. The mode is the most common value.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mean: add ÷ count</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Median: middle</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mode: most common</span></div>"
+    },
+    {
+     "h": "Range",
+     "say": "The range shows how spread out the data is: the highest minus the lowest.",
+     "html": "<p>Range = highest − lowest</p>"
+    }
+   ],
+   "example": {
+    "q": "Find the mean of 4, 6, 8.",
+    "steps": [
+     "Add: 4 + 6 + 8 = 18.",
+     "There are 3 values.",
+     "18 ÷ 3 = 6."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the steps for finding the mean of 2, 4, 6 and 8 in order.",
+     "items": [
+      "Add the four values",
+      "Write the total of 20",
+      "Divide 20 by four",
+      "Record the mean of five"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Find the total before sharing it equally."
+     ],
+     "explain": "The total is 20. Dividing by four gives a mean of five."
+    },
+    {
+     "type": "order",
+     "q": "Find the median of 9, 3 and 5 by ordering them from smallest to largest.",
+     "items": [
+      "3",
+      "5",
+      "9"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the smallest value first. Look for the middle position."
+     ],
+     "explain": "Five sits between three and nine, so the median is five."
+    },
+    {
+     "type": "num",
+     "q": "Find the mode of 2, 3, 3, 7, 3, 5.",
+     "answer": "3",
+     "options": [
+      "3",
+      "2",
+      "7",
+      "5"
+     ],
+     "hints": [
+      "Most common.",
+      "3 appears three times.",
+      "3."
+     ],
+     "explain": "3 appears most often."
+    },
+    {
+     "type": "num",
+     "q": "Find the range of 12, 4, 9, 15.",
+     "answer": "11",
+     "options": [
+      "11",
+      "15",
+      "4",
+      "40"
+     ],
+     "hints": [
+      "Highest − lowest.",
+      "15 − 4.",
+      "11."
+     ],
+     "explain": "15 − 4 = 11."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Putting data in order",
+     "Knowing which average is which",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found the mean, median, mode and range of data.",
+   "teacher": "Shows calculating and interpreting mean, median, mode and range (thinker).",
+   "done": "Mean, median and mode describe the centre; range describes the spread."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Language",
+   "domain": "Communication and Expression",
+   "id": "pyp6-perspectives",
+   "grade": 6,
+   "title": "One event, two perspectives",
+   "topic": "Reading and writing: perspective",
+   "category": "Flexible Thinking",
+   "caps": "IB PYP Language: reading and writing (perspective and point of view; writing as a character)",
+   "intention": "Today I am retelling an event from a different perspective.",
+   "prompt": "Have you ever disagreed with a friend about what happened?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: The same event can be seen in different ways, depending on who tells it. Key concept: Perspective. Today we are open-minded.",
+     "html": "<p><b>Central idea:</b> The same event can be seen in different ways, depending on who tells it.</p><p>Key concept: <b>Perspective</b> · Learner profile: <b>Open-minded</b></p>"
+    },
+    {
+     "h": "Two tellings",
+     "say": "Zola says: I kicked the ball and accidentally broke the window. I felt terrible. Mr Pillay says: A ball came crashing through my window while I was reading. I got such a fright!",
+     "html": "<p><b>Zola:</b> I felt terrible.</p><p><b>Mr Pillay:</b> I got such a fright!</p>"
+    },
+    {
+     "h": "Why they differ",
+     "say": "Each person knows different things and feels differently. Zola knows it was an accident. Mr Pillay only sees a broken window.",
+     "html": "<p>Different knowledge → different <b>perspective</b></p>"
+    }
+   ],
+   "example": {
+    "q": "How might the window repairer tell the story?",
+    "steps": [
+     "Think about what they see and care about.",
+     "A job to do; glass to measure.",
+     "'I was called to fix a window broken by a soccer ball. It took an hour.'"
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each detail to the person who reports it.",
+     "items": [
+      "Kicked the ball",
+      "Was reading",
+      "Felt frightened",
+      "Felt sorry"
+     ],
+     "bins": [
+      "Mr Pillay",
+      "Zola"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which person was inside when the window broke?"
+     ],
+     "explain": "Zola kicked the ball and felt sorry. Mr Pillay was reading and got a fright."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does Mr Pillay get a fright?",
+     "options": [
+      "He didn't know a ball was coming",
+      "He dislikes soccer",
+      "He saw Zola kick it",
+      "He was expecting it"
+     ],
+     "answer": 0,
+     "hints": [
+      "He was reading.",
+      "It was sudden.",
+      "A surprise."
+     ],
+     "explain": "He didn't expect it, so it frightened him."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the observations by viewpoint.",
+     "items": [
+      "I knew it was an accident.",
+      "I heard the window break while reading.",
+      "I did not mean to break it."
+     ],
+     "bins": [
+      "Zola",
+      "Mr Pillay"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Who knows the kicker’s intention directly?"
+     ],
+     "explain": "Zola knows the kick was accidental. Mr Pillay experiences the unexpected noise."
+    },
+    {
+     "type": "mcq",
+     "q": "Which shows being open-minded?",
+     "options": [
+      "Listening to both sides before deciding",
+      "Only believing your friend",
+      "Refusing to listen",
+      "Deciding straight away"
+     ],
+     "answer": 0,
+     "hints": [
+      "Open-minded means considering others.",
+      "Both sides.",
+      "Listen first."
+     ],
+     "explain": "Hearing both perspectives is open-minded."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Comparing the two tellings",
+     "Thinking about what each person knows",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child retold an event from different people's points of view.",
+   "teacher": "Shows recognising how perspective shapes a recount and writing from another character's point of view (open-minded).",
+   "done": "Who tells the story changes what we know and feel."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Science",
+   "id": "pyp6-water",
+   "grade": 6,
+   "title": "Water: who gets it?",
+   "topic": "Sharing the planet",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "IB PYP Science and social studies, transdisciplinary theme 'Sharing the planet': access to clean water; the water cycle; conservation and fairness",
+   "intention": "Today I am inquiring into how we share water fairly.",
+   "prompt": "How much water do you think your family uses each day?",
+   "lesson": [
+    {
+     "h": "Theme: Sharing the planet",
+     "say": "Our theme is Sharing the planet. Central idea: Water is a shared resource, and how we use it affects other people and living things. Key concept: Responsibility. Today we are caring.",
+     "html": "<p><b>Central idea:</b> Water is a shared resource, and how we use it affects other people and living things.</p><p>Key concept: <b>Responsibility</b> · Learner profile: <b>Caring</b></p>"
+    },
+    {
+     "h": "The water cycle",
+     "say": "The sun heats water, which evaporates. It cools into clouds, falls as rain, and flows back to rivers and the sea. The same water goes round and round.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Evaporation</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Condensation</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rain</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rivers and sea</span></div>"
+    },
+    {
+     "h": "Not everyone has enough",
+     "say": "Some communities have taps at home; others walk far to fetch water. During droughts, everyone must save water so there is enough to share.",
+     "html": "<p>Save water: short showers, fix leaks, collect rainwater.</p>"
+    }
+   ],
+   "example": {
+    "q": "A leaking tap wastes 20 litres a day. How much is that in a week?",
+    "steps": [
+     "7 days in a week.",
+     "20 × 7.",
+     "140 litres wasted."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What happens during evaporation?",
+     "options": [
+      "Water is heated and turns into vapour",
+      "Rain falls",
+      "Water freezes",
+      "Clouds disappear"
+     ],
+     "answer": 0,
+     "hints": [
+      "The sun heats water.",
+      "It rises.",
+      "Vapour."
+     ],
+     "explain": "Heated water evaporates into vapour."
+    },
+    {
+     "type": "order",
+     "q": "A tap loses 15 litres each hour. Order the totals after one, two, three and four hours.",
+     "items": [
+      "15 litres",
+      "30 litres",
+      "45 litres",
+      "60 litres"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Add the same amount for each hour."
+     ],
+     "explain": "Four lots of fifteen litres make sixty litres."
+    },
+    {
+     "type": "sort",
+     "q": "Group the actions by their effect on water use.",
+     "items": [
+      "Repair a leaking tap",
+      "Leave a tap dripping",
+      "Turn off an unused tap",
+      "Let water overflow"
+     ],
+     "bins": [
+      "Saves water",
+      "Wastes water"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Check whether water is running without a purpose."
+     ],
+     "explain": "Repairs and turning taps off reduce losses. Drips and overflow waste water."
+    },
+    {
+     "type": "mcq",
+     "q": "Why should we save water even if we have plenty at home?",
+     "options": [
+      "Water is shared, so our use affects others",
+      "Water is free",
+      "Saving is boring",
+      "It doesn't matter"
+     ],
+     "answer": 0,
+     "hints": [
+      "Rivers and dams are shared.",
+      "Other people need it.",
+      "Shared."
+     ],
+     "explain": "Water comes from shared sources, so our choices affect others."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Following the water cycle",
+     "Calculating water waste",
+     "Thinking about others",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child inquired into how water is shared and how to save it.",
+   "teacher": "Sharing the planet: shows describing the water cycle, calculating waste and reasoning about fair access (caring).",
+   "done": "Water is shared. Our choices affect other people and living things."
+  }
+ ],
+ "words": {
+  "m6-percent": {
+   "words": [
+    [
+     "💯",
+     "Percent",
+     "out of 100"
+    ],
+    [
+     "🔸",
+     "Decimal comma",
+     "the comma that separates wholes from parts"
+    ],
+    [
+     "🏷️",
+     "Discount",
+     "money taken off the price"
+    ]
+   ]
+  },
+  "e6-advert": {
+   "words": [
+    [
+     "🗣️",
+     "Persuade",
+     "try to make someone do or believe something"
+    ],
+    [
+     "✅",
+     "Fact",
+     "something that can be checked"
+    ],
+    [
+     "💭",
+     "Opinion",
+     "what someone thinks or feels"
+    ],
+    [
+     "⏰",
+     "Urgency",
+     "a feeling that you must hurry"
+    ]
+   ],
+   "phrases": [
+    [
+     "Be a Sunrise champion",
+     "the advert wants you to feel like a winner if you buy it"
+    ],
+    [
+     "Start your day the Sunrise way",
+     "eat these rusks for breakfast"
+    ]
+   ]
+  },
+  "n6-photosynthesis": {
+   "words": [
+    [
+     "☀️",
+     "Photosynthesis",
+     "how plants make food using sunlight"
+    ],
+    [
+     "🍃",
+     "Chlorophyll",
+     "the green colour in leaves that traps light"
+    ],
+    [
+     "💨",
+     "Carbon dioxide",
+     "a gas in the air that plants take in"
+    ],
+    [
+     "🫧",
+     "Oxygen",
+     "the gas plants give out, which we breathe"
+    ]
+   ]
+  },
+  "l6-peer": {
+   "words": [
+    [
+     "👥",
+     "Peer",
+     "someone your own age"
+    ],
+    [
+     "🧲",
+     "Pressure",
+     "a push to do something"
+    ],
+    [
+     "🗣️",
+     "Assertive",
+     "saying what you mean in a clear, respectful way"
+    ]
+   ]
+  },
+  "m6-primes": {
+   "words": [
+    [
+     "🔑",
+     "Prime number",
+     "a number with exactly two factors, 1 and itself"
+    ],
+    [
+     "🧱",
+     "Composite number",
+     "a number with more than two factors"
+    ],
+    [
+     "✖️",
+     "Product",
+     "the answer when you multiply"
+    ]
+   ]
+  },
+  "m6-order": {
+   "words": [
+    [
+     "( )",
+     "Brackets",
+     "do the part inside them first"
+    ],
+    [
+     "➕",
+     "Operation",
+     "add, subtract, multiply or divide"
+    ],
+    [
+     "📋",
+     "Order",
+     "which step comes first, next and last"
+    ]
+   ]
+  },
+  "e6-drama": {
+   "words": [
+    [
+     "🎭",
+     "Script",
+     "the written words of a play"
+    ],
+    [
+     "🎬",
+     "Stage directions",
+     "instructions for the actors, in brackets"
+    ],
+    [
+     "💬",
+     "Dialogue",
+     "the words the characters say"
+    ]
+   ],
+   "phrases": [
+    [
+     "scratching his head",
+     "a sign that he is trying hard to remember"
+    ]
+   ]
+  },
+  "e6-metaphor": {
+   "words": [
+    [
+     "🔗",
+     "Metaphor",
+     "saying one thing is another thing"
+    ],
+    [
+     "🧍",
+     "Personification",
+     "giving human actions to things that are not human"
+    ],
+    [
+     "😴",
+     "Weary",
+     "very tired"
+    ]
+   ],
+   "phrases": [
+    [
+     "the city is a sleeping giant",
+     "the big city is quiet at night"
+    ],
+    [
+     "streetlights blink their tired eyes",
+     "the streetlights flicker"
+    ],
+    [
+     "the wind whispers",
+     "the wind makes a soft sound"
+    ],
+    [
+     "the moon keeps watch",
+     "the moon shines all night"
+    ],
+    [
+     "the taxis rest their weary wheels",
+     "the taxis are parked and not driving"
+    ],
+    [
+     "morning is a golden blanket",
+     "the morning sunlight spreads over the city"
+    ]
+   ]
+  },
+  "n6-nutrients": {
+   "words": [
+    [
+     "🥗",
+     "Nutrient",
+     "something in food that the body needs"
+    ],
+    [
+     "🍞",
+     "Carbohydrates",
+     "give energy"
+    ],
+    [
+     "🥚",
+     "Proteins",
+     "help the body grow and repair"
+    ],
+    [
+     "🍽️",
+     "Balanced diet",
+     "a mix of foods that gives all the nutrients"
+    ]
+   ]
+  },
+  "n6-mixtures": {
+   "words": [
+    [
+     "🥣",
+     "Mixture",
+     "two or more things mixed together"
+    ],
+    [
+     "🧂",
+     "Dissolve",
+     "mix into a liquid so you cannot see it any more"
+    ],
+    [
+     "🥤",
+     "Solution",
+     "a mixture where something has dissolved"
+    ],
+    [
+     "☕",
+     "Filter",
+     "something that lets liquid through and catches solids"
+    ]
+   ]
+  },
+  "l6-potential": {
+   "words": [
+    [
+     "🛠️",
+     "Ability",
+     "something you can do"
+    ],
+    [
+     "❤️",
+     "Interest",
+     "something you enjoy"
+    ],
+    [
+     "🌱",
+     "Potential",
+     "what you could become with effort and support"
+    ],
+    [
+     "🗺️",
+     "Action plan",
+     "a goal with small steps to reach it"
+    ]
+   ]
+  },
+  "l6-mediation": {
+   "words": [
+    [
+     "🧑‍⚖️",
+     "Mediator",
+     "a fair person who helps others solve a conflict"
+    ],
+    [
+     "⚖️",
+     "Neutral",
+     "not taking sides"
+    ],
+    [
+     "🤝",
+     "Agree",
+     "both people say yes to the same solution"
+    ]
+   ]
+  },
+  "camp6-coordinates": {
+   "words": [
+    [
+     "📍",
+     "Coordinates",
+     "two numbers that give a point's position"
+    ],
+    [
+     "➕",
+     "Axis",
+     "a number line on a graph"
+    ],
+    [
+     "🎯",
+     "Origin",
+     "the point (0, 0) where the axes cross"
+    ]
+   ]
+  },
+  "camp6-inference": {
+   "words": [
+    [
+     "🕵️",
+     "Infer",
+     "work something out from clues"
+    ],
+    [
+     "🧾",
+     "Evidence",
+     "words in the text that support an idea"
+    ],
+    [
+     "🤔",
+     "Motive",
+     "the reason someone does something"
+    ]
+   ]
+  },
+  "camp6-changes": {
+   "words": [
+    [
+     "🔁",
+     "Reversible",
+     "can be changed back"
+    ],
+    [
+     "🔥",
+     "Irreversible",
+     "can't be changed back"
+    ],
+    [
+     "☀️",
+     "Evaporate",
+     "turn from liquid into gas"
+    ]
+   ]
+  },
+  "camp6-ratio": {
+   "words": [
+    [
+     "⚖️",
+     "Ratio",
+     "compares amounts, like 2 to 3"
+    ],
+    [
+     "📈",
+     "Proportion",
+     "when amounts grow by the same scale"
+    ],
+    [
+     "🤝",
+     "Share in a ratio",
+     "divide an amount into the given parts"
+    ]
+   ]
+  },
+  "camp6-formal": {
+   "words": [
+    [
+     "🎩",
+     "Formal",
+     "serious, polite language for people you don't know well"
+    ],
+    [
+     "👕",
+     "Informal",
+     "relaxed language for friends and family"
+    ],
+    [
+     "💬",
+     "Slang",
+     "very informal words used by a group"
+    ]
+   ]
+  },
+  "camp6-circuits": {
+   "words": [
+    [
+     "🔁",
+     "Circuit",
+     "a complete loop for electricity"
+    ],
+    [
+     "🔘",
+     "Switch",
+     "opens or closes a gap in a circuit"
+    ],
+    [
+     "⚡",
+     "Conductor",
+     "lets electricity through"
+    ],
+    [
+     "🚫",
+     "Insulator",
+     "does not let electricity through"
+    ]
+   ]
+  },
+  "m6-decimals": {
+   "words": [
+    [
+     "🔟",
+     "Tenth",
+     "one of ten equal parts"
+    ],
+    [
+     "💯",
+     "Hundredth",
+     "one of a hundred equal parts"
+    ],
+    [
+     "🎯",
+     "Round",
+     "change to a simpler, nearby number"
+    ]
+   ]
+  },
+  "e6-comparison": {
+   "words": [
+    [
+     "⚖️",
+     "Comparative",
+     "compares two things: taller"
+    ],
+    [
+     "🏆",
+     "Superlative",
+     "compares three or more: tallest"
+    ],
+    [
+     "✨",
+     "Irregular",
+     "doesn't follow the usual rule"
+    ]
+   ]
+  },
+  "l6-food-labels": {
+   "words": [
+    [
+     "🏷️",
+     "Food label",
+     "information printed on food packaging"
+    ],
+    [
+     "📋",
+     "Ingredients",
+     "what the food is made of"
+    ],
+    [
+     "🍬",
+     "Sugar",
+     "a sweet substance; too much is unhealthy"
+    ]
+   ]
+  },
+  "e6-summary": {
+   "words": [
+    [
+     "🗜️",
+     "Summary",
+     "a short version with only the main ideas"
+    ],
+    [
+     "⭐",
+     "Main idea",
+     "the most important point"
+    ],
+    [
+     "🔢",
+     "Word limit",
+     "the most words you may use"
+    ]
+   ]
+  },
+  "m6-angles": {
+   "words": [
+    [
+     "📐",
+     "Right angle",
+     "a square corner of 90 degrees"
+    ],
+    [
+     "🔪",
+     "Acute",
+     "smaller than a right angle"
+    ],
+    [
+     "🪭",
+     "Obtuse",
+     "bigger than a right angle but less than a straight line"
+    ]
+   ]
+  },
+  "ss6-mapungubwe": {
+   "words": [
+    [
+     "👑",
+     "Kingdom",
+     "a land ruled by a king or queen"
+    ],
+    [
+     "🔍",
+     "Evidence",
+     "things that show us what really happened"
+    ],
+    [
+     "🏺",
+     "Archaeologist",
+     "a person who digs up old objects to learn about the past"
+    ]
+   ]
+  },
+  "ss6-lat-long": {
+   "words": [
+    [
+     "🌐",
+     "Equator",
+     "the line around the middle of the Earth, 0° latitude"
+    ],
+    [
+     "↔️",
+     "Latitude",
+     "how far north or south of the equator a place is"
+    ],
+    [
+     "↕️",
+     "Longitude",
+     "how far east or west of the prime meridian a place is"
+    ]
+   ]
+  },
+  "pyp6-averages": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "➗",
+     "Mean",
+     "the total divided by how many there are"
+    ],
+    [
+     "🎯",
+     "Median",
+     "the middle value when they are in order"
+    ],
+    [
+     "🔝",
+     "Mode",
+     "the value that appears most often"
+    ],
+    [
+     "↔️",
+     "Range",
+     "the biggest minus the smallest"
+    ]
+   ]
+  },
+  "pyp6-perspectives": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "👀",
+     "Perspective",
+     "how one person sees something"
+    ],
+    [
+     "🗣️",
+     "Narrator",
+     "the person telling the story"
+    ]
+   ]
+  },
+  "pyp6-water": {
+   "words": [
+    [
+     "🌍",
+     "Theme",
+     "the big topic we explore across subjects"
+    ],
+    [
+     "🔄",
+     "Water cycle",
+     "water moving between sea, sky and land"
+    ],
+    [
+     "☁️",
+     "Evaporation",
+     "water turning into vapour"
+    ],
+    [
+     "🚰",
+     "Access",
+     "being able to get and use something"
+    ]
+   ]
+  }
+ }
+}

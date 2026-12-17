@@ -1,0 +1,4613 @@
+{
+ "level": "grade-5",
+ "units": [
+  {
+   "id": "m5-fractions",
+   "grade": 5,
+   "subject": "Mathematics",
+   "title": "Comparing and adding fractions",
+   "topic": "Common fractions",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 5 Mathematics: Common fractions (compare and order to twelfths, add and subtract with the same denominator, mixed numbers, fractions of whole numbers)",
+   "intention": "Today I am practising comparing and adding fractions.",
+   "prompt": "How did you decide which is bigger?",
+   "lesson": [
+    {
+     "h": "What a fraction tells you",
+     "say": "In three eighths, the bottom number says the whole is cut into 8 equal parts. The top number says we have 3 of them.",
+     "html": "<p>In the fraction <b>3/8</b>, the <b>denominator</b> (8) says the whole is cut into 8 equal parts. The <b>numerator</b> (3) says how many parts we have.</p><svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"3 out of 8 equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"38.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"76\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"113.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"188.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"226\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"263.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg>"
+    },
+    {
+     "h": "Comparing fractions",
+     "say": "With the same denominator, compare the numerators. With the same numerator, the smaller denominator gives bigger parts.",
+     "html": "<p><b>Same denominator:</b> compare the numerators. 5/8 is more than 3/8.</p><svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"5 eighths\"><rect x=\"1\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"38.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"76\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"113.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"188.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"226\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"263.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"3 eighths\"><rect x=\"1\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"38.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"76\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"113.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"188.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"226\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"263.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><p><b>Same numerator:</b> the smaller denominator gives <b>bigger</b> parts. 1/3 is more than 1/6.</p><svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"1 third\"><rect x=\"1\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"101\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"201\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"1 sixth\"><rect x=\"1\" y=\"2\" width=\"48\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"51\" y=\"2\" width=\"48\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"101\" y=\"2\" width=\"48\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"48\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"201\" y=\"2\" width=\"48\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"251\" y=\"2\" width=\"48\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg>"
+    },
+    {
+     "h": "Adding and finding a fraction of a number",
+     "say": "To add fractions with the same denominator, add the numerators. To find three quarters of 20, divide by 4 then multiply by 3.",
+     "html": "<p><b>Adding:</b> when the denominators are the same, add the numerators and keep the denominator: 2/7 + 3/7 = 5/7.</p><p><b>Fraction of a number:</b> divide by the denominator, then multiply by the numerator. 3/4 of 20 = (20 ÷ 4) × 3 = 15.</p><p><b>Mixed numbers:</b> 7/4 is one whole (4/4) and 3/4 more, so 7/4 = 1¾.</p>"
+    }
+   ],
+   "example": {
+    "q": "Work out 2/5 of 30.",
+    "steps": [
+     "Divide by the denominator: 30 ÷ 5 = 6. So 1/5 of 30 is 6.",
+     "Multiply by the numerator: 6 × 2 = 12.",
+     "So 2/5 of 30 is 12."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which fraction is bigger?",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"5 ninths\"><rect x=\"1\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"34.333333333333336\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"67.66666666666667\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"101\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"134.33333333333334\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"167.66666666666669\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"201\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"234.33333333333334\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"267.6666666666667\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"2 ninths\"><rect x=\"1\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"34.333333333333336\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"67.66666666666667\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"101\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"134.33333333333334\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"167.66666666666669\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"201\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"234.33333333333334\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"267.6666666666667\" y=\"2\" width=\"31.333333333333336\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg>",
+     "options": [
+      "5/9",
+      "2/9"
+     ],
+     "fixed": true,
+     "answer": 0,
+     "hints": [
+      "Both fractions have the same denominator.",
+      "Compare the numerators.",
+      "5 parts are more than 2 parts of the same size."
+     ],
+     "explain": "The parts are the same size, and 5 parts are more than 2."
+    },
+    {
+     "type": "order",
+     "q": "Order these unit fractions from smallest to largest.",
+     "items": [
+      "1/10",
+      "1/5",
+      "1/4",
+      "1/2"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Compare slices of the same whole."
+     ],
+     "explain": "Ten equal slices are smaller than five equal slices of the same whole. A half is largest here."
+    },
+    {
+     "type": "sort",
+     "q": "Group the sums by their totals.",
+     "items": [
+      "3/8 + 4/8",
+      "2/8 + 3/8",
+      "4/8 + 1/8",
+      "6/8 + 1/8"
+     ],
+     "bins": [
+      "5/8",
+      "7/8"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Count the eighths in each sum."
+     ],
+     "explain": "The denominators stay the same. Three plus four and six plus one both make seven."
+    },
+    {
+     "type": "order",
+     "q": "Put these fractions in order from smallest to biggest.",
+     "items": [
+      "1/12",
+      "1/5",
+      "1/2"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "All of these have 1 as the numerator.",
+      "The bigger the denominator, the smaller each part.",
+      "Twelfths are the smallest parts and halves are the biggest."
+     ],
+     "explain": "1/12 is smaller than 1/5, and 1/5 is smaller than 1/2."
+    },
+    {
+     "type": "num",
+     "q": "What is 3/4 of 24?",
+     "answer": "18",
+     "options": [
+      "18",
+      "6",
+      "8",
+      "72"
+     ],
+     "hints": [
+      "First find 1/4 of 24.",
+      "24 ÷ 4 = 6.",
+      "Now take 3 of those parts: 6 × 3."
+     ],
+     "explain": "24 ÷ 4 = 6, and 6 × 3 = 18."
+    },
+    {
+     "type": "mcq",
+     "q": "Sipho ate 2/6 of a pizza and Lerato ate 3/6. How much did they eat altogether?",
+     "options": [
+      "5/6",
+      "5/12",
+      "1/6",
+      "6/6"
+     ],
+     "answer": 0,
+     "hints": [
+      "The pizza slices are the same size.",
+      "Add the numerators and keep the denominator.",
+      "2 + 3 = 5 sixths."
+     ],
+     "explain": "2/6 + 3/6 = 5/6. One slice is left."
+    },
+    {
+     "type": "sort",
+     "q": "Match each fraction to its mixed number.",
+     "items": [
+      "5/4",
+      "7/4",
+      "6/4"
+     ],
+     "bins": [
+      "1½",
+      "1¼",
+      "1¾"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Take away four quarters to make one whole."
+     ],
+     "explain": "Five quarters leaves one quarter after the whole. Seven leaves three quarters and six leaves half."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The fraction bars",
+     "Thinking about pizza slices",
+     "Dividing then multiplying",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child compared, ordered and added fractions, and found fractions of whole numbers.",
+   "teacher": "Shows whether the learner reasons about part size when comparing, adds like fractions correctly and uses the divide-then-multiply strategy.",
+   "done": "Fractions help us share fairly, cook, measure and tell the time."
+  },
+  {
+   "id": "e5-info",
+   "grade": 5,
+   "subject": "English Home Language",
+   "title": "Information text: African penguins",
+   "topic": "Information text, verbs and tense",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 5 English Home Language, Term 1: Information text with visuals (reading and viewing); language structures: verbs and tense",
+   "intention": "Today I am practising finding information in a text and using verbs correctly.",
+   "prompt": "Where in the text did you find that?",
+   "passage": "<div class=\"passage-text\"><p><b>African Penguins</b></p>\n<p><b>Where they live.</b> African penguins live along the coasts of South Africa and Namibia. One of the best places to see them is Boulders Beach, near Simon's Town in the Western Cape.</p>\n<p><b>What they look like.</b> An African penguin is about 60 centimetres tall. It has a black back, a white front and a black stripe across its chest. Above each eye there is a patch of pink skin. The pink patches help the penguin to lose heat when it is hot.</p>\n<p><b>What they eat.</b> African penguins are strong, fast swimmers. They dive into the sea to catch small fish, such as sardines and anchovies.</p>\n<p><b>A loud call.</b> African penguins make a loud call that sounds like a donkey braying.</p>\n<p><b>Why they need help.</b> There are far fewer African penguins today than there were a hundred years ago. Many people are working to protect them and the fish they eat.</p>\n<div class=\"factbox\"><b>Fact box</b><br>Height: about 60 cm<br>Food: small fish<br>Home: the coasts of South Africa and Namibia</div></div>",
+   "lesson": [
+    {
+     "h": "Information texts",
+     "say": "An information text gives facts about a topic. It uses headings so you can find information quickly, and it is usually written in the present tense.",
+     "html": "<p>An <b>information text</b> gives facts about a topic. It often has:</p><ul class=\"plain\"><li><b>headings</b> that help you find information quickly</li><li><b>visuals</b> or a fact box</li><li>verbs in the <b>present tense</b>: penguins <i>live</i>, they <i>eat</i></li></ul>"
+    },
+    {
+     "h": "Read the text",
+     "say": "Read the text about African penguins.",
+     "html": "<div class=\"passage-text\"><p><b>African Penguins</b></p>\n<p><b>Where they live.</b> African penguins live along the coasts of South Africa and Namibia. One of the best places to see them is Boulders Beach, near Simon's Town in the Western Cape.</p>\n<p><b>What they look like.</b> An African penguin is about 60 centimetres tall. It has a black back, a white front and a black stripe across its chest. Above each eye there is a patch of pink skin. The pink patches help the penguin to lose heat when it is hot.</p>\n<p><b>What they eat.</b> African penguins are strong, fast swimmers. They dive into the sea to catch small fish, such as sardines and anchovies.</p>\n<p><b>A loud call.</b> African penguins make a loud call that sounds like a donkey braying.</p>\n<p><b>Why they need help.</b> There are far fewer African penguins today than there were a hundred years ago. Many people are working to protect them and the fish they eat.</p>\n<div class=\"factbox\"><b>Fact box</b><br>Height: about 60 cm<br>Food: small fish<br>Home: the coasts of South Africa and Namibia</div></div>"
+    },
+    {
+     "h": "Verbs and tense",
+     "say": "A verb is a doing or being word. Present tense tells what happens now or usually. Past tense tells what already happened.",
+     "html": "<p>A <b>verb</b> is a doing or being word: <i>swim, eat, is</i>.</p><p><b>Present tense</b> tells what happens now or usually: <i>Penguins <b>swim</b> fast.</i></p><p><b>Past tense</b> tells what already happened: <i>The penguin <b>swam</b> to the rocks.</i> Many past tense verbs end in -ed (<i>dived, called</i>), but some change (<i>swim → swam, eat → ate</i>).</p>"
+    }
+   ],
+   "example": {
+    "q": "Change to the past tense: \"The penguin catches a fish.\"",
+    "steps": [
+     "Find the verb: \"catches\".",
+     "The past tense of \"catch\" is \"caught\". It does not end in -ed.",
+     "\"The penguin caught a fish.\""
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each detail to its heading in the penguin text.",
+     "items": [
+      "Boulders Beach",
+      "Pink skin above the eyes",
+      "Black stripe on the chest",
+      "Coast of Namibia"
+     ],
+     "bins": [
+      "Appearance",
+      "Habitat"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which details describe places?"
+     ],
+     "explain": "The beach and coast are places. The skin patches and stripe describe the penguin."
+    },
+    {
+     "type": "mcq",
+     "q": "Why do African penguins have pink patches above their eyes?",
+     "options": [
+      "To help them lose heat",
+      "To help them see",
+      "To scare other animals",
+      "Because they eat pink fish"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look under the heading \"What they look like\".",
+      "Read the sentence after the one about pink skin.",
+      "It is about staying cool."
+     ],
+     "explain": "The pink patches help the penguin lose heat when it is hot."
+    },
+    {
+     "type": "mcq",
+     "q": "Which heading would help you find what penguins eat?",
+     "options": [
+      "What they eat",
+      "A loud call",
+      "Where they live",
+      "Why they need help"
+     ],
+     "answer": 0,
+     "hints": [
+      "Headings tell you what each part is about.",
+      "You want information about food.",
+      "Look for the heading with \"eat\" in it."
+     ],
+     "explain": "The heading \"What they eat\" tells you that part is about food."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the main idea of the whole text?",
+     "options": [
+      "Facts about African penguins and why they need help",
+      "How to catch sardines",
+      "A story about a lost penguin",
+      "How to visit Simon's Town"
+     ],
+     "answer": 0,
+     "hints": [
+      "The main idea is what the whole text is about, not one detail.",
+      "Look at the title and all the headings.",
+      "Every part is about the same animal."
+     ],
+     "explain": "The whole text gives facts about African penguins and explains why they need help."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the verbs into present tense and past tense.",
+     "items": [
+      "swim",
+      "dived",
+      "eat",
+      "called",
+      "live",
+      "caught"
+     ],
+     "bins": [
+      "Present tense",
+      "Past tense"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Past tense tells what already happened.",
+      "Many past tense verbs end in -ed.",
+      "\"Caught\" is the past tense of \"catch\"."
+     ],
+     "explain": "swim, eat and live are present tense. dived, called and caught are past tense."
+    },
+    {
+     "type": "sort",
+     "q": "Match the verbs to their past forms.",
+     "items": [
+      "swim",
+      "eat",
+      "live"
+     ],
+     "bins": [
+      "ate",
+      "lived",
+      "swam"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Try putting yesterday before each action."
+     ],
+     "explain": "Swim becomes swam, eat becomes ate and live becomes lived."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you find information?",
+    "options": [
+     "The headings",
+     "The fact box",
+     "Reading it twice",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read an information text about African penguins, found facts using headings, and practised verbs in the present and past tense.",
+   "teacher": "Shows use of text features (headings, fact box) to locate information, identification of the main idea, and control of verb tense, including irregular verbs.",
+   "done": "Information texts help us learn about the world and find facts quickly."
+  },
+  {
+   "id": "n5-foodchains",
+   "grade": 5,
+   "subject": "Natural Sciences and Technology",
+   "title": "Food chains",
+   "topic": "Life and Living",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 5 Natural Sciences and Technology, Term 1, Life and Living: Food chains (producers, consumers, herbivores, carnivores, omnivores)",
+   "intention": "Today I am practising showing how energy moves through living things.",
+   "prompt": "What would happen if one part was missing?",
+   "lesson": [
+    {
+     "h": "Producers and consumers",
+     "say": "Plants are producers. They make their own food using energy from the sun. Animals are consumers. They get energy by eating plants or other animals.",
+     "html": "<p><b>Producers</b> make their own food. Green plants are producers: they use energy from the <b>sun</b>.</p><p><b>Consumers</b> get energy by eating. <b>Herbivores</b> eat plants. <b>Carnivores</b> eat animals. <b>Omnivores</b> eat plants and animals.</p>"
+    },
+    {
+     "h": "Reading a food chain",
+     "say": "A food chain shows who eats what. The arrow points from the food to the animal that eats it. It shows the direction energy moves.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">grass</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">grasshopper</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">lizard</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">hawk</span></div><p>The <b>arrow</b> means \"<b>is eaten by</b>\". It points the way <b>energy</b> moves. Every food chain starts with a producer.</p>"
+    },
+    {
+     "h": "Chains are connected",
+     "say": "If one living thing in a food chain disappears, the others are affected. Living things depend on each other.",
+     "html": "<p>Living things <b>depend on each other</b>. If grasshoppers disappeared, lizards would have less food, and hawks might have fewer lizards to eat. Grass might grow taller with nothing eating it.</p>"
+    }
+   ],
+   "example": {
+    "q": "Build a food chain from: lion, grass, zebra.",
+    "steps": [
+     "Find the producer first: grass makes its own food.",
+     "Who eats grass? The zebra, a herbivore.",
+     "Who eats the zebra? The lion, a carnivore. So: grass → zebra → lion."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put this food chain in order, starting with the producer.",
+     "items": [
+      "grass",
+      "springbok",
+      "cheetah"
+     ],
+     "orderLabel": "producer first",
+     "hints": [
+      "Which one makes its own food?",
+      "Which one eats plants?",
+      "The cheetah hunts the springbok."
+     ],
+     "explain": "grass → springbok → cheetah."
+    },
+    {
+     "type": "mcq",
+     "q": "In a food chain, what does the arrow mean?",
+     "options": [
+      "\"is eaten by\"",
+      "\"is bigger than\"",
+      "\"lives next to\"",
+      "\"is faster than\""
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at grass → grasshopper.",
+      "Does the grass eat the grasshopper, or the other way round?",
+      "The arrow points to the eater."
+     ],
+     "explain": "The arrow means \"is eaten by\" and shows the direction energy moves."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the animals: herbivore, carnivore or omnivore.",
+     "items": [
+      "cow",
+      "lion",
+      "baboon",
+      "zebra",
+      "eagle",
+      "human"
+     ],
+     "bins": [
+      "Herbivore",
+      "Carnivore",
+      "Omnivore"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      2
+     ],
+     "hints": [
+      "Herbivores eat only plants. Carnivores eat only animals.",
+      "Omnivores eat both plants and animals.",
+      "Baboons eat fruit, roots and insects. Humans eat plants and meat."
+     ],
+     "explain": "Cows and zebras are herbivores, lions and eagles are carnivores, baboons and humans are omnivores."
+    },
+    {
+     "type": "order",
+     "q": "Trace energy from its original source to a bird that eats insects.",
+     "items": [
+      "Sun",
+      "Grass",
+      "Grasshopper",
+      "Insect-eating bird"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the source of light."
+     ],
+     "explain": "Grass uses sunlight to make food. The grasshopper eats the grass and the bird eats the grasshopper."
+    },
+    {
+     "type": "mcq",
+     "q": "In grass → grasshopper → lizard → hawk, what might happen if all the grasshoppers died?",
+     "options": [
+      "Lizards would have less food",
+      "Hawks would have more food",
+      "Nothing would change",
+      "The grass would die"
+     ],
+     "answer": 0,
+     "hints": [
+      "Who eats grasshoppers?",
+      "What happens when an animal loses its food?",
+      "Then think one step further along the chain."
+     ],
+     "explain": "Lizards would lose their food. Fewer lizards could then mean less food for hawks too."
+    },
+    {
+     "type": "mcq",
+     "q": "Which living thing is a producer?",
+     "options": [
+      "An aloe plant",
+      "A mouse",
+      "A spider",
+      "A snake"
+     ],
+     "answer": 0,
+     "hints": [
+      "Producers make their own food.",
+      "Which one uses sunlight?",
+      "It is green."
+     ],
+     "explain": "The aloe is a plant, so it makes its own food. It is a producer."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you understand food chains?",
+    "options": [
+     "Starting with the plant",
+     "Following the arrows",
+     "Thinking about real animals",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child built food chains, sorted animals by what they eat, and thought about what happens when one part of a chain is missing.",
+   "teacher": "Shows understanding of producers and consumers, the direction of energy flow, classification by diet and early systems thinking (knock-on effects).",
+   "done": "Every living thing is part of a bigger system."
+  },
+  {
+   "id": "l5-emotions",
+   "grade": 5,
+   "subject": "Life Skills",
+   "title": "Coping with emotions",
+   "topic": "Personal and Social Well-being: coping with emotions",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "caps": "CAPS Grade 5 Life Skills, Term 1, Personal and Social Well-being: Coping with emotions (anger, disappointment, sadness; empathy and compassion)",
+   "intention": "Today I am practising naming feelings and finding healthy ways to cope.",
+   "prompt": "What could help in that moment?",
+   "lesson": [
+    {
+     "h": "All feelings are normal",
+     "say": "Everyone feels angry, disappointed or sad sometimes. Feelings are normal. What matters is what we do with them.",
+     "html": "<p>Everyone feels <b>angry</b>, <b>disappointed</b> or <b>sad</b> sometimes. Feelings are normal and they pass. What matters is <b>what we do</b> with them.</p>"
+    },
+    {
+     "h": "Healthy ways to cope",
+     "say": "Healthy ways to cope include breathing slowly, taking a break, moving your body, and talking to someone you trust.",
+     "html": "<ul class=\"plain\"><li>Breathe in slowly, then out slowly</li><li>Take a short break somewhere calm</li><li>Move your body: walk, stretch, jump</li><li>Draw or write about it</li><li><b>Talk to someone you trust</b></li></ul><p>If you ever feel unsafe, or a feeling is too big to manage, tell a grown-up you trust.</p>"
+    },
+    {
+     "h": "Empathy",
+     "say": "Empathy means trying to understand how someone else feels. Compassion means wanting to help.",
+     "html": "<p><b>Empathy</b> means trying to understand how someone else feels. <b>Compassion</b> means wanting to help them feel better.</p>"
+    }
+   ],
+   "example": {
+    "q": "Lebo's drawing was torn by accident. She feels angry. What could she do?",
+    "steps": [
+     "First, name the feeling: \"I feel angry.\"",
+     "Then calm her body: breathe slowly or step away for a moment.",
+     "Then talk about it, or decide whether to fix or redo the drawing."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Sam was not chosen for the team. How might he feel?",
+     "options": [
+      "Disappointed",
+      "Excited",
+      "Bored",
+      "Sleepy"
+     ],
+     "answer": 0,
+     "hints": [
+      "He hoped for something that did not happen.",
+      "This feeling comes when hopes are not met.",
+      "It starts with \"dis…\"."
+     ],
+     "explain": "Not being chosen when you hoped to be can make you feel disappointed."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these ways of coping with anger.",
+     "items": [
+      "Breathe slowly",
+      "Hit someone",
+      "Take a break",
+      "Break something",
+      "Talk to a trusted adult",
+      "Shout insults"
+     ],
+     "bins": [
+      "Helpful",
+      "Not helpful"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Helpful ways keep you and others safe.",
+      "Would it hurt someone or something?",
+      "Calming down and talking are helpful."
+     ],
+     "explain": "Breathing, taking a break and talking are helpful. Hurting, breaking and insulting are not."
+    },
+    {
+     "type": "sort",
+     "q": "Match each reply to what it offers a friend whose pet died.",
+     "items": [
+      "I can sit with you.",
+      "Would you like to tell me about your pet?",
+      "That sounds painful."
+     ],
+     "bins": [
+      "Invites sharing",
+      "Names the hurt",
+      "Offers company"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which reply gives the friend a chance to tell their story?"
+     ],
+     "explain": "Sitting together offers company. A question invites sharing and naming the hurt recognises the feeling."
+    },
+    {
+     "type": "order",
+     "q": "Follow Sam’s plan after missing out on the team.",
+     "items": [
+      "Notice the disappointment",
+      "Pause before replying",
+      "Ask the coach what to practise",
+      "Try the coach’s suggestion"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Which step needs advice from the coach first?"
+     ],
+     "explain": "Sam takes time to notice a feeling before asking for advice and acting on it."
+    },
+    {
+     "type": "mcq",
+     "q": "Which person is the BEST to talk to when a feeling is too big?",
+     "options": [
+      "A grown-up you trust",
+      "A stranger online",
+      "Nobody",
+      "Someone who teases you"
+     ],
+     "answer": 0,
+     "hints": [
+      "You want someone safe who can help.",
+      "Think of a parent, teacher or carer.",
+      "Someone you trust."
+     ],
+     "explain": "A trusted grown-up can listen and help you stay safe."
+    }
+   ],
+   "reflect": {
+    "q": "Which way of coping would you try?",
+    "options": [
+     "Breathing slowly",
+     "Taking a break",
+     "Talking to someone",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised naming feelings, choosing healthy ways to cope, and showing empathy. Nothing personal about their own feelings was recorded.",
+   "teacher": "Uses scenarios only. Shows recognition of emotions, sorting of coping strategies, and empathic responses. No personal disclosures are requested or recorded.",
+   "done": "Every feeling is allowed. You get to choose what you do with it."
+  },
+  {
+   "id": "m5-bignumbers",
+   "grade": 5,
+   "subject": "Mathematics",
+   "title": "Big numbers and rounding",
+   "topic": "Whole numbers to 6 digits",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 5 Mathematics: Whole numbers (place value to 6 digits; ordering and comparing; rounding to the nearest 5, 10, 100 and 1 000)",
+   "intention": "Today I am practising reading big numbers and rounding them.",
+   "prompt": "Which place did you look at first?",
+   "lesson": [
+    {
+     "h": "Six-digit numbers",
+     "say": "In 482 615, the 4 is worth 400 thousand and the 8 is worth 80 thousand.",
+     "html": "<table class=\"hist\"><thead><tr><th>HTh</th><th>TTh</th><th>Th</th><th>H</th><th>T</th><th>U</th></tr></thead><tbody><tr><td>4</td><td>8</td><td>2</td><td>6</td><td>1</td><td>5</td></tr></tbody></table><p><b>482 615</b> = 400 000 + 80 000 + 2 000 + 600 + 10 + 5. We read it as \"four hundred and eighty-two thousand, six hundred and fifteen\".</p>"
+    },
+    {
+     "h": "Rounding to the nearest 5",
+     "say": "Numbers rounded to the nearest 5 end in 0 or 5. 73 rounds to 75, and 71 rounds to 70.",
+     "html": "<p>Rounded to the nearest 5, a number ends in <b>0 or 5</b>. 73 is closer to 75 than to 70, so it rounds to <b>75</b>. 71 rounds to <b>70</b>.</p><p>For 10, 100 and 1 000, use the same rule as before: look at the digit to the right. 5 or more rounds up.</p>"
+    }
+   ],
+   "example": {
+    "q": "Round 248 637 to the nearest 1 000.",
+    "steps": [
+     "The thousands digit is 8, so the answer is 248 000 or 249 000.",
+     "Look at the hundreds digit: it is 6.",
+     "6 is 5 or more, so round up: 249 000."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is the value of the 8 in 482 615?",
+     "options": [
+      "80 000",
+      "8 000",
+      "800 000",
+      "800"
+     ],
+     "answer": 0,
+     "hints": [
+      "Use the place value table.",
+      "The 8 is the second digit from the left.",
+      "It is in the ten thousands place."
+     ],
+     "explain": "The 8 is in the ten thousands place, so it is worth 80 000."
+    },
+    {
+     "type": "sort",
+     "q": "Match each number to its expanded form.",
+     "items": [
+      "340 507",
+      "304 507",
+      "340 057"
+     ],
+     "bins": [
+      "300 000 + 40 000 + 50 + 7",
+      "300 000 + 40 000 + 500 + 7",
+      "300 000 + 4 000 + 500 + 7"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Check whether the 4 stands for thousands or tens of thousands."
+     ],
+     "explain": "The 4 in 304 507 is worth 4 000. In the others it is worth 40 000. Compare the position of the 5 next."
+    },
+    {
+     "type": "sort",
+     "q": "Group these numbers by the nearest multiple of five.",
+     "items": [
+      "73",
+      "71",
+      "69",
+      "76"
+     ],
+     "bins": [
+      "70",
+      "75"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Count the steps to 70 and to 75."
+     ],
+     "explain": "73 and 76 are closer to 75. Both 71 and 69 are one step from 70."
+    },
+    {
+     "type": "num",
+     "q": "Round 248 637 to the nearest 100.",
+     "answer": "248 600",
+     "options": [
+      "248 600",
+      "248 700",
+      "249 000",
+      "248 640"
+     ],
+     "hints": [
+      "The hundreds digit is 6.",
+      "Look at the tens digit.",
+      "The tens digit is 3, which is less than 5."
+     ],
+     "explain": "The tens digit is 3, so round down to 248 600."
+    },
+    {
+     "type": "order",
+     "q": "Put these in order from smallest to biggest.",
+     "items": [
+      "45 120",
+      "405 120",
+      "450 012"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "First count the digits. Fewer digits means a smaller number.",
+      "45 120 has only 5 digits.",
+      "Then compare 405 120 and 450 012 by the ten thousands digit."
+     ],
+     "explain": "45 120 is smallest. Then 405 120, then 450 012."
+    },
+    {
+     "type": "mcq",
+     "q": "A stadium has 58 386 seats. To the nearest 1 000, about how many seats is that?",
+     "options": [
+      "58 000",
+      "59 000",
+      "58 400",
+      "60 000"
+     ],
+     "answer": 0,
+     "hints": [
+      "Will it be 58 000 or 59 000?",
+      "Look at the hundreds digit.",
+      "It is 3, which is less than 5."
+     ],
+     "explain": "The hundreds digit is 3, so round down to 58 000."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you with big numbers?",
+    "options": [
+     "The place value table",
+     "Reading the number aloud",
+     "Comparing digit by digit",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read and compared six-digit numbers and rounded them in different ways.",
+   "teacher": "Shows place value to 6 digits, expanded notation, rounding to 5, 10, 100 and 1 000, and ordering by digit count and place.",
+   "done": "Big numbers are used for populations, distances and money."
+  },
+  {
+   "id": "m5-factors",
+   "grade": 5,
+   "subject": "Mathematics",
+   "title": "Multiples and factors",
+   "topic": "Multiples and factors to 100",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 5 Mathematics: Whole numbers, properties of numbers (multiples and factors of 2-digit numbers to at least 100)",
+   "intention": "Today I am practising finding multiples and factors.",
+   "prompt": "Did you check in pairs?",
+   "lesson": [
+    {
+     "h": "Multiples",
+     "say": "Multiples of 4 are the numbers in the 4 times table: 4, 8, 12, 16 and so on.",
+     "html": "<p>The <b>multiples</b> of 4 are the answers in the 4 times table:</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">4</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">8</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">12</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">16</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">20</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">…</span></div><p>A <b>common multiple</b> is in both lists. 12 is a common multiple of 3 and 4.</p>"
+    },
+    {
+     "h": "Factors",
+     "say": "Factors are numbers that divide exactly into a number. The factors of 12 are 1, 2, 3, 4, 6 and 12.",
+     "html": "<p><b>Factors</b> divide into a number exactly, with nothing left over. Find them in <b>pairs</b>:</p><p>12 = 1 × 12 = 2 × 6 = 3 × 4, so the factors of 12 are <b>1, 2, 3, 4, 6 and 12</b>.</p><p>The <b>highest common factor</b> of two numbers is the biggest factor they share.</p>"
+    }
+   ],
+   "example": {
+    "q": "Find all the factors of 18.",
+    "steps": [
+     "Start with 1: 1 × 18.",
+     "Try 2: 2 × 9. Try 3: 3 × 6. 4 and 5 do not divide 18 exactly.",
+     "The next would be 6, which we already have. So the factors are 1, 2, 3, 6, 9 and 18."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which number is a multiple of 6?",
+     "options": [
+      "42",
+      "26",
+      "33",
+      "16"
+     ],
+     "answer": 0,
+     "hints": [
+      "Count in 6s.",
+      "6, 12, 18, 24, 30, 36, …",
+      "6 × 7 = ?"
+     ],
+     "explain": "6 × 7 = 42, so 42 is a multiple of 6."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these numbers: factors of 20, or not?",
+     "items": [
+      "4",
+      "6",
+      "5",
+      "8",
+      "10",
+      "3"
+     ],
+     "bins": [
+      "Factor of 20",
+      "Not a factor of 20"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "A factor divides 20 exactly.",
+      "Find the pairs: 1 × 20, 2 × 10, 4 × 5.",
+      "6, 8 and 3 leave something over."
+     ],
+     "explain": "4, 5 and 10 are factors of 20. 6, 8 and 3 are not."
+    },
+    {
+     "type": "order",
+     "q": "Order the factors of 16 from smallest to largest.",
+     "items": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Pair numbers that multiply to sixteen."
+     ],
+     "explain": "One times sixteen, two times eight and four times four give five distinct factors."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the biggest number that is a factor of both 12 and 18?",
+     "options": [
+      "6",
+      "3",
+      "2",
+      "36"
+     ],
+     "answer": 0,
+     "hints": [
+      "List the factors of 12 and of 18.",
+      "12: 1, 2, 3, 4, 6, 12. 18: 1, 2, 3, 6, 9, 18.",
+      "Which is the biggest one in both lists?"
+     ],
+     "explain": "6 is the highest common factor of 12 and 18."
+    },
+    {
+     "type": "mcq",
+     "q": "Chairs are put out in rows of 7. Which number of chairs makes full rows with none left over?",
+     "options": [
+      "63",
+      "45",
+      "50",
+      "60"
+     ],
+     "answer": 0,
+     "hints": [
+      "You need a multiple of 7.",
+      "7, 14, 21, 28, 35, 42, 49, 56, 63, …",
+      "7 × 9 = ?"
+     ],
+     "explain": "63 = 7 × 9, so 63 chairs make 9 full rows."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the multiples of three. Which are also multiples of four?",
+     "items": [
+      "12",
+      "9",
+      "15",
+      "24"
+     ],
+     "bins": [
+      "Three and four",
+      "Three but not four"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Check whether four divides each without a remainder."
+     ],
+     "explain": "12 and 24 divide by both three and four. Nine and fifteen do not divide by four."
+    }
+   ],
+   "reflect": {
+    "q": "How did you find factors?",
+    "options": [
+     "In pairs",
+     "Using times tables",
+     "Dividing",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found multiples and factors, including ones that two numbers share.",
+   "teacher": "Shows systematic search for factor pairs, recall of multiplication facts, and common multiples and factors.",
+   "done": "Factors help with sharing, grouping and simplifying fractions."
+  },
+  {
+   "id": "e5-news",
+   "grade": 5,
+   "subject": "English Home Language",
+   "title": "Newspaper report: Beach clean-up",
+   "topic": "Newspaper article, the 5 Ws",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 5 English Home Language, Term 1: Newspaper or magazine article (reading and viewing); direct speech",
+   "intention": "Today I am practising finding the key facts in a news report.",
+   "prompt": "Which W did you find first?",
+   "passage": "<div class=\"passage-text\"><p class=\"muted\" style=\"font-size:0.85rem\">A made-up news report for this lesson</p>\n<p class=\"ad-big\">Learners collect 300 kg of litter from beach</p>\n<p><i>By a Seaview Times reporter</i></p>\n<p>Grade 5 learners from Seaview Primary School collected 300 kilograms of litter from the beach near their school last Saturday morning.</p>\n<p>The 64 learners spent three hours picking up plastic bottles, bottle tops and fishing line. They wanted to protect the birds and fish that live along the coast.</p>\n<p>\"We found a seagull tangled in fishing line, and a lifeguard helped to free it,\" said learner Amahle Dube. \"That is when we knew our work really mattered.\"</p>\n<p>The school plans to clean the beach again next term.</p></div>",
+   "lesson": [
+    {
+     "h": "How a news report works",
+     "say": "A news report has a headline, a byline, and a first paragraph that answers who, what, where, when and why.",
+     "html": "<ul class=\"plain\"><li><b>Headline</b>: a short, catchy title</li><li><b>Byline</b>: who wrote it</li><li><b>Lead paragraph</b>: answers <b>who, what, where, when</b> and often <b>why</b></li><li><b>Quotes</b>: the exact words someone said, inside quotation marks</li><li>Written in the <b>past tense</b>, because it already happened</li></ul>"
+    },
+    {
+     "h": "Read the report",
+     "say": "Read the report about the beach clean-up. It is a made-up report for this lesson.",
+     "html": "<div class=\"passage-text\"><p class=\"muted\" style=\"font-size:0.85rem\">A made-up news report for this lesson</p>\n<p class=\"ad-big\">Learners collect 300 kg of litter from beach</p>\n<p><i>By a Seaview Times reporter</i></p>\n<p>Grade 5 learners from Seaview Primary School collected 300 kilograms of litter from the beach near their school last Saturday morning.</p>\n<p>The 64 learners spent three hours picking up plastic bottles, bottle tops and fishing line. They wanted to protect the birds and fish that live along the coast.</p>\n<p>\"We found a seagull tangled in fishing line, and a lifeguard helped to free it,\" said learner Amahle Dube. \"That is when we knew our work really mattered.\"</p>\n<p>The school plans to clean the beach again next term.</p></div>"
+    }
+   ],
+   "example": {
+    "q": "When did the clean-up happen?",
+    "steps": [
+     "\"When\" asks about time.",
+     "Look in the lead paragraph.",
+     "It happened \"last Saturday morning\"."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match facts from the report to the questions they answer.",
+     "items": [
+      "Seaview Primary learners",
+      "Last Saturday morning",
+      "Beach near the school"
+     ],
+     "bins": [
+      "When?",
+      "Where?",
+      "Who?"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for the people, time and place in the opening paragraph."
+     ],
+     "explain": "The learners collected litter on Saturday morning at the beach near their school."
+    },
+    {
+     "type": "mcq",
+     "q": "Why did the learners clean the beach?",
+     "options": [
+      "To protect the birds and fish",
+      "To win a prize",
+      "Because it was a school rule",
+      "To find shells"
+     ],
+     "answer": 0,
+     "hints": [
+      "\"Why\" is in the second paragraph.",
+      "Find the sentence that starts \"They wanted…\"",
+      "It is about animals along the coast."
+     ],
+     "explain": "They wanted to protect the birds and fish along the coast."
+    },
+    {
+     "type": "sort",
+     "q": "Match each part of a news report to its job.",
+     "items": [
+      "Headline",
+      "Byline",
+      "Quotation"
+     ],
+     "bins": [
+      "Names the writer",
+      "Gives exact words",
+      "Announces the news"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Look at the line beginning with By."
+     ],
+     "explain": "The headline announces the news. A byline names the writer and a quotation gives exact words."
+    },
+    {
+     "type": "mcq",
+     "q": "Which sentence is a direct quote?",
+     "options": [
+      "\"We found a seagull tangled in fishing line,\" said Amahle.",
+      "The school plans to clean the beach again.",
+      "The learners spent three hours.",
+      "They collected 300 kg of litter."
+     ],
+     "answer": 0,
+     "hints": [
+      "A quote shows someone's exact words.",
+      "Look for quotation marks.",
+      "Look for \"said\"."
+     ],
+     "explain": "The quote has quotation marks and \"said\", showing Amahle's exact words."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the facts from the report.",
+     "items": [
+      "300 kilograms",
+      "Seaview Primary School",
+      "last Saturday",
+      "the beach near the school"
+     ],
+     "bins": [
+      "What or who",
+      "When",
+      "Where"
+     ],
+     "answer": [
+      0,
+      0,
+      1,
+      2
+     ],
+     "hints": [
+      "\"When\" is a time.",
+      "\"Where\" is a place.",
+      "The amount and the school answer \"what\" and \"who\"."
+     ],
+     "explain": "The amount and the school are what and who, last Saturday is when, and the beach is where."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you find the facts?",
+    "options": [
+     "Thinking of the 5 Ws",
+     "Reading the first paragraph carefully",
+     "Looking for quotation marks",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read a news report and found who, what, where, when and why, and a direct quote.",
+   "teacher": "Shows knowledge of news text features, retrieval of the 5 Ws, purpose of headlines and recognition of direct speech.",
+   "done": "News reports give the most important facts first."
+  },
+  {
+   "id": "e5-similes",
+   "grade": 5,
+   "subject": "English Home Language",
+   "title": "Poetry: My Gogo",
+   "topic": "Poetry and similes",
+   "domain": "Communication and Expression",
+   "category": "Creativity",
+   "caps": "CAPS Grade 5 English Home Language, Term 1: Poetry (reading and viewing); figurative language: similes",
+   "intention": "Today I am practising noticing and making similes.",
+   "prompt": "What picture did that simile give you?",
+   "passage": "<div class=\"passage-text\"><p><b>My Gogo</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>My gogo's hands are as soft as bread dough,<br>They move like a breeze when she plaits my hair slow.<br>Her laugh is like thunder that rolls round the room,<br>Her voice is as warm as the sun after gloom.</p>\n<p>Her stories are as long as the road to the sea,<br>And her hugs are like blankets wrapped warmly round me.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the poem",
+     "say": "Read the poem about a grandmother, called Gogo.",
+     "html": "<div class=\"passage-text\"><p><b>My Gogo</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>My gogo's hands are as soft as bread dough,<br>They move like a breeze when she plaits my hair slow.<br>Her laugh is like thunder that rolls round the room,<br>Her voice is as warm as the sun after gloom.</p>\n<p>Her stories are as long as the road to the sea,<br>And her hugs are like blankets wrapped warmly round me.</p></div>"
+    },
+    {
+     "h": "Similes",
+     "say": "A simile compares two different things using like or as. Her hugs are like blankets.",
+     "html": "<p>A <b>simile</b> compares two different things using <b>like</b> or <b>as … as</b>.</p><ul class=\"plain\"><li>Her hugs are <b>like</b> blankets.</li><li>Her hands are <b>as</b> soft <b>as</b> bread dough.</li></ul><p>Similes help the reader <b>picture</b> something and feel how the poet feels.</p>"
+    }
+   ],
+   "example": {
+    "q": "In \"Her laugh is like thunder\", what is being compared?",
+    "steps": [
+     "Find the word \"like\".",
+     "On one side is \"her laugh\". On the other side is \"thunder\".",
+     "Her laugh is compared to thunder, because it is loud and fills the room."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which line contains a simile?",
+     "options": [
+      "Her voice is as warm as the sun after gloom",
+      "My gogo plaits my hair",
+      "She tells stories",
+      "The room is big"
+     ],
+     "answer": 0,
+     "hints": [
+      "A simile uses \"like\" or \"as … as\".",
+      "Look for \"as warm as\".",
+      "It compares her voice to something else."
+     ],
+     "explain": "\"As warm as the sun\" compares her voice to the sun."
+    },
+    {
+     "type": "sort",
+     "q": "Match each comparison to the quality it suggests.",
+     "items": [
+      "Soft as dough",
+      "Quick as lightning",
+      "Warm as sunshine"
+     ],
+     "bins": [
+      "Speed",
+      "Warmth",
+      "Softness"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Look at the describing word before as."
+     ],
+     "explain": "Dough suggests softness, lightning suggests speed and sunshine suggests warmth."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does the poet compare Gogo's hugs to blankets?",
+     "options": [
+      "Her hugs feel warm and safe",
+      "She owns many blankets",
+      "She is always cold",
+      "She sleeps a lot"
+     ],
+     "answer": 0,
+     "hints": [
+      "How does a blanket make you feel?",
+      "Think warm and cosy.",
+      "Hugs can make us feel the same."
+     ],
+     "explain": "Blankets are warm and comforting, and so are her hugs."
+    },
+    {
+     "type": "order",
+     "q": "Build a simile about speed. Start with The runner.",
+     "items": [
+      "The runner",
+      "was as",
+      "fast as",
+      "a cheetah."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the quality between the two uses of as."
+     ],
+     "explain": "The runner was as fast as a cheetah. The comparison highlights speed."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these sentences: simile or not a simile?",
+     "items": [
+      "He is as tall as a tree",
+      "The tree is tall",
+      "She sings like a bird",
+      "The bird sings"
+     ],
+     "bins": [
+      "Simile",
+      "Not a simile"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "A simile compares two different things.",
+      "Look for \"like\" or \"as … as\".",
+      "\"The tree is tall\" only describes."
+     ],
+     "explain": "\"As tall as a tree\" and \"like a bird\" are similes. The others only describe."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you understand the similes?",
+    "options": [
+     "Picturing them",
+     "Finding \"like\" or \"as\"",
+     "Thinking about my own family",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read a poem about a grandmother and learnt how similes help us picture things.",
+   "teacher": "Shows recognition and interpretation of similes, inference about tone, and generating an apt comparison.",
+   "done": "Similes make writing come alive."
+  },
+  {
+   "id": "n5-lifecycles",
+   "grade": 5,
+   "subject": "Natural Sciences and Technology",
+   "title": "Life cycles",
+   "topic": "Life and Living",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 5 Natural Sciences and Technology, Term 1, Life and Living: Life cycles (check against the Grade 5 ATP)",
+   "intention": "Today I am practising putting the stages of a life cycle in order.",
+   "prompt": "Why do you think it is called a cycle?",
+   "lesson": [
+    {
+     "h": "What is a life cycle?",
+     "say": "A life cycle shows the stages a living thing goes through, from the start of its life until it makes young of its own.",
+     "html": "<p>A <b>life cycle</b> shows the stages a living thing goes through, from the start of its life until it reproduces. Then the cycle starts again, which is why it is called a <b>cycle</b>.</p>"
+    },
+    {
+     "h": "Frogs and butterflies",
+     "say": "A frog goes from egg to tadpole to froglet to adult frog. A butterfly goes from egg to caterpillar to pupa to adult butterfly.",
+     "html": "<p><b>Frog:</b></p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">egg</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">tadpole</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">froglet</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">adult frog</span></div><p><b>Butterfly:</b></p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">egg</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">caterpillar (larva)</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">pupa</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">adult butterfly</span></div><p>Inside the pupa, the caterpillar's body changes completely. Big changes like this are called <b>metamorphosis</b>.</p>"
+    },
+    {
+     "h": "Plants have life cycles too",
+     "say": "A plant grows from a seed into a seedling, then an adult plant, which makes flowers and new seeds.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">seed</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">seedling</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">adult plant</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">flower</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">new seeds</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Where does a tadpole fit in a frog's life cycle?",
+    "steps": [
+     "A frog's life cycle starts with an egg in water.",
+     "A tadpole hatches from the egg and lives in water, breathing with gills.",
+     "So the tadpole comes after the egg and before the froglet."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put a frog's life cycle in order.",
+     "items": [
+      "egg",
+      "tadpole",
+      "froglet",
+      "adult frog"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with what the mother frog lays.",
+      "The tadpole lives in water and has a tail.",
+      "A froglet has legs and a short tail."
+     ],
+     "explain": "egg → tadpole → froglet → adult frog."
+    },
+    {
+     "type": "order",
+     "q": "Put a butterfly's life cycle in order.",
+     "items": [
+      "egg",
+      "caterpillar",
+      "pupa",
+      "adult butterfly"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Butterflies lay eggs on leaves.",
+      "What hatches out and eats leaves?",
+      "The pupa comes just before the adult."
+     ],
+     "explain": "egg → caterpillar → pupa → adult butterfly."
+    },
+    {
+     "type": "mcq",
+     "q": "What happens inside a pupa?",
+     "options": [
+      "The caterpillar's body changes into a butterfly",
+      "The egg hatches",
+      "The butterfly lays eggs",
+      "The caterpillar sleeps for ever"
+     ],
+     "answer": 0,
+     "hints": [
+      "The pupa comes between caterpillar and butterfly.",
+      "Something big changes in there.",
+      "This change is called metamorphosis."
+     ],
+     "explain": "Inside the pupa, the caterpillar's body changes completely into a butterfly."
+    },
+    {
+     "type": "mcq",
+     "q": "Why is it called a life CYCLE?",
+     "options": [
+      "The adult makes young, and the stages begin again",
+      "It goes very fast",
+      "Animals ride bicycles",
+      "It happens only once"
+     ],
+     "answer": 0,
+     "hints": [
+      "What does an adult frog do?",
+      "It lays eggs.",
+      "The eggs start the stages again."
+     ],
+     "explain": "Adults make young, so the stages repeat in a circle: a cycle."
+    },
+    {
+     "type": "sort",
+     "q": "Match each stage to the next one in its own life cycle.",
+     "items": [
+      "Tadpole",
+      "Caterpillar",
+      "Seed"
+     ],
+     "bins": [
+      "Seedling",
+      "Froglet",
+      "Pupa"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Identify the animal or plant before looking for the next stage."
+     ],
+     "explain": "A tadpole becomes a froglet, a caterpillar becomes a pupa and a seed grows into a seedling."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you remember the order?",
+    "options": [
+     "The arrows",
+     "Thinking of real animals",
+     "The word \"cycle\"",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child put the stages of frog, butterfly and plant life cycles in order.",
+   "teacher": "Shows sequencing of developmental stages, understanding of metamorphosis, and of why the pattern is cyclical.",
+   "done": "Every living thing has a life cycle."
+  },
+  {
+   "id": "n5-metals",
+   "grade": 5,
+   "subject": "Natural Sciences and Technology",
+   "title": "Metals and non-metals",
+   "topic": "Matter and Materials",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 5 Natural Sciences and Technology, Term 2, Matter and Materials: Metals and non-metals, uses of metals (check against the Grade 5 ATP)",
+   "intention": "Today I am practising choosing the right material for a job.",
+   "prompt": "Why is that material a good choice?",
+   "lesson": [
+    {
+     "h": "Properties of metals",
+     "say": "Metals are usually shiny, strong and hard. They let heat and electricity pass through them, and they can be bent or hammered into shape.",
+     "html": "<p>Most <b>metals</b> (iron, copper, aluminium, gold) are:</p><ul class=\"plain\"><li><b>shiny</b> when polished</li><li><b>strong</b> and hard</li><li><b>conductors</b>: they let heat and electricity pass through</li><li>able to be <b>bent and hammered</b> into shapes</li></ul>"
+    },
+    {
+     "h": "Non-metals and choosing materials",
+     "say": "Non-metals such as wood, plastic, glass and rubber usually do not let heat or electricity through. That makes them good insulators.",
+     "html": "<p><b>Non-metals</b> such as wood, plastic, glass and rubber usually do <b>not</b> let heat or electricity through. They are <b>insulators</b>.</p><p>A pot is made of metal so heat reaches the food, but its <b>handle</b> is plastic or wood so you don't burn your hand.</p>"
+    }
+   ],
+   "example": {
+    "q": "Why are electric wires made of copper covered in plastic?",
+    "steps": [
+     "Copper is a metal, so electricity passes through it easily.",
+     "Plastic is an insulator, so electricity does not pass through it.",
+     "The copper carries the electricity, and the plastic keeps people safe from shocks."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these materials into metals and non-metals.",
+     "items": [
+      "iron",
+      "wood",
+      "copper",
+      "plastic",
+      "aluminium",
+      "glass"
+     ],
+     "bins": [
+      "Metal",
+      "Non-metal"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Metals are usually shiny and conduct heat.",
+      "Iron, copper and aluminium are used in pots, wires and cans.",
+      "Wood, plastic and glass do not conduct heat well."
+     ],
+     "explain": "Iron, copper and aluminium are metals. Wood, plastic and glass are non-metals."
+    },
+    {
+     "type": "sort",
+     "q": "Match each material to the part of the pot where it suits the job.",
+     "items": [
+      "Copper",
+      "Wood",
+      "Aluminium",
+      "Heat-resistant plastic"
+     ],
+     "bins": [
+      "Insulating grip",
+      "Heat-conducting base"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which materials let heat travel through them easily?"
+     ],
+     "explain": "Copper and aluminium conduct heat well. Wood and suitable plastics slow heat transfer."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does a pot have a wooden or plastic handle?",
+     "options": [
+      "They are insulators, so the handle stays cool",
+      "They are shinier",
+      "They conduct heat well",
+      "They are heavier"
+     ],
+     "answer": 0,
+     "hints": [
+      "You hold the handle.",
+      "You don't want to burn your hand.",
+      "Which materials do not let heat through?"
+     ],
+     "explain": "Wood and plastic are insulators, so the handle does not get too hot."
+    },
+    {
+     "type": "mcq",
+     "q": "Which material would you use for the outside of an electric plug?",
+     "options": [
+      "Plastic",
+      "Copper",
+      "Iron",
+      "Aluminium foil"
+     ],
+     "answer": 0,
+     "hints": [
+      "You touch the outside of a plug.",
+      "It must not let electricity through to your hand.",
+      "Choose an insulator."
+     ],
+     "explain": "Plastic is an insulator, so it keeps you safe from electric shocks."
+    },
+    {
+     "type": "sort",
+     "q": "Match the property to the way a material can be shaped or used.",
+     "items": [
+      "Ductile",
+      "Malleable",
+      "Conducts heat"
+     ],
+     "bins": [
+      "Pressed into sheets",
+      "Transfers heat",
+      "Drawn into wire"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about how the shape of a wire differs from a sheet."
+     ],
+     "explain": "Ductile materials stretch into wires. Malleable materials form sheets. Conductors transfer heat."
+    }
+   ],
+   "reflect": {
+    "q": "How did you choose the right material?",
+    "options": [
+     "Thinking about heat",
+     "Thinking about safety",
+     "Things I see at home",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt the properties of metals and non-metals and how we choose materials for a job.",
+   "teacher": "Shows classification by properties, understanding of conductors and insulators, and reasoning about material choice for function and safety.",
+   "done": "Engineers choose materials by what they need to do."
+  },
+  {
+   "id": "l5-feedback",
+   "grade": 5,
+   "subject": "Life Skills",
+   "title": "Giving and receiving feedback",
+   "topic": "Personal and Social Well-being: giving and receiving feedback",
+   "domain": "Creativity and Metacognition",
+   "category": "Reflection",
+   "caps": "CAPS Grade 5 Life Skills, Term 1, Personal and Social Well-being: Giving and receiving feedback (positive and negative, from peers and adults)",
+   "intention": "Today I am practising giving kind, helpful feedback and receiving it well.",
+   "prompt": "Would that feedback help someone improve?",
+   "lesson": [
+    {
+     "h": "Helpful feedback",
+     "say": "Good feedback is kind, specific and helpful. Try two stars and a wish: two things that went well and one thing to improve.",
+     "html": "<p>Good feedback is <b>kind</b>, <b>specific</b> and <b>helpful</b>. Try <b>two stars and a wish</b>:</p><ul class=\"plain\"><li>★ Something that went well</li><li>★ Another thing that went well</li><li>✦ A wish: one thing that could be better</li></ul><p>\"Your drawing is nice\" is kind but not specific. \"The colours in your sky really show it is sunset\" is kind <b>and</b> specific.</p>"
+    },
+    {
+     "h": "Receiving feedback",
+     "say": "When you get feedback, listen without interrupting, say thank you, and think about what you could use.",
+     "html": "<ul class=\"plain\"><li>Listen without interrupting</li><li>Say thank you</li><li>Ask a question if something is not clear</li><li>Decide what you will use to improve</li></ul><p>Feedback is about the <b>work</b>, not about who you are as a person.</p>"
+    }
+   ],
+   "example": {
+    "q": "Give Zola two stars and a wish about her poster.",
+    "steps": [
+     "Star: \"Your heading is big and easy to read.\"",
+     "Star: \"Your pictures match the facts.\"",
+     "Wish: \"I wish the writing at the bottom was a bit bigger.\""
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which feedback is the most helpful?",
+     "options": [
+      "\"Your story's beginning hooked me. Maybe add more about how the boy felt.\"",
+      "\"It's fine.\"",
+      "\"Boring.\"",
+      "\"Mine is better.\""
+     ],
+     "answer": 0,
+     "hints": [
+      "Helpful feedback is specific.",
+      "It says what went well and what to improve.",
+      "Which answer gives a clear idea for next time?"
+     ],
+     "explain": "It names something specific that worked and gives a clear idea to improve."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these: specific feedback or vague feedback?",
+     "items": [
+      "\"Your handwriting is neat and easy to read\"",
+      "\"Nice\"",
+      "\"Your diagram labels are clear\"",
+      "\"Good job\""
+     ],
+     "bins": [
+      "Specific",
+      "Vague"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Specific feedback says exactly what.",
+      "\"Nice\" and \"Good job\" don't say what was good.",
+      "Which ones name a detail?"
+     ],
+     "explain": "Comments about the handwriting and labels are specific. \"Nice\" and \"Good job\" are vague."
+    },
+    {
+     "type": "order",
+     "q": "Use the teacher’s suggestion to show your working. Put the steps in order.",
+     "items": [
+      "Read the comment",
+      "Find the missing step",
+      "Write that calculation",
+      "Check the revised answer"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Find the gap before filling it."
+     ],
+     "explain": "Feedback guides a change that you can check afterwards."
+    },
+    {
+     "type": "mcq",
+     "q": "What should feedback be about?",
+     "options": [
+      "The work, not the person",
+      "Whether you like the person",
+      "How someone looks",
+      "Who is the cleverest"
+     ],
+     "answer": 0,
+     "hints": [
+      "Feedback helps improve something.",
+      "It is not about who you are.",
+      "Focus on what was done."
+     ],
+     "explain": "Feedback is about the work, so people can improve without feeling attacked."
+    },
+    {
+     "type": "sort",
+     "q": "Sort comments into strengths and suggestions.",
+     "items": [
+      "Your labels are clear.",
+      "Add a title.",
+      "Use a ruler next time.",
+      "Your diagram shows every part."
+     ],
+     "bins": [
+      "Wish",
+      "Star"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "A wish suggests a change for next time."
+     ],
+     "explain": "The stars name what works. The wishes suggest a title and a ruler."
+    }
+   ],
+   "reflect": {
+    "q": "What do you find easier?",
+    "options": [
+     "Giving feedback",
+     "Receiving feedback",
+     "Both are hard",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised giving kind, specific feedback and receiving feedback calmly.",
+   "teacher": "Shows distinction between specific and vague feedback, constructive suggestions, and appropriate responses to feedback from adults.",
+   "done": "Feedback helps everyone grow."
+  },
+  {
+   "id": "l5-relationships",
+   "grade": 5,
+   "subject": "Life Skills",
+   "title": "Safe and healthy relationships",
+   "topic": "Personal and Social Well-being: relationships with peers, older people and strangers",
+   "domain": "Creativity and Metacognition",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 5 Life Skills, Term 1, Personal and Social Well-being: Relationships with peers, older people and strangers (safe and unsafe, good and bad relationships)",
+   "intention": "Today I am practising telling safe relationships from unsafe ones.",
+   "prompt": "How would that make you feel?",
+   "lesson": [
+    {
+     "h": "Healthy relationships",
+     "say": "In a healthy relationship, people are kind, honest and respectful. They listen to each other and you feel safe.",
+     "html": "<p>In a <b>healthy relationship</b> with a friend or an adult, people are kind, honest and respectful. They listen, they keep you safe, and you feel good being with them.</p>"
+    },
+    {
+     "h": "Warning signs and strangers",
+     "say": "Be careful if someone asks you to keep secrets, makes you feel scared, or asks for personal information. Never go anywhere with a stranger, and check with a trusted adult first.",
+     "html": "<p><b>Warning signs</b>: someone asks you to keep secrets from your family, makes you feel scared or uncomfortable, pressures you, or asks for personal information.</p><ul class=\"plain\"><li>Never go anywhere with a stranger, even if they seem kind</li><li>Don't share your address, school or photos online</li><li>Always check with a trusted adult first</li><li>Tell a trusted adult if something feels wrong</li></ul>"
+    }
+   ],
+   "example": {
+    "q": "Someone Bongi met online asks for her home address so they can send a gift. What should she do?",
+    "steps": [
+     "Notice the warning sign: a person she doesn't know is asking for personal information.",
+     "Don't share the address, and don't reply further.",
+     "Tell a trusted adult and show them the message."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these: signs of a healthy relationship, or warning signs?",
+     "items": [
+      "Listens to you",
+      "Asks you to keep secrets from your family",
+      "Respects your \"no\"",
+      "Makes you feel scared"
+     ],
+     "bins": [
+      "Healthy",
+      "Warning sign"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Healthy relationships feel safe.",
+      "Secrets from family are a warning sign.",
+      "Feeling scared is a warning sign."
+     ],
+     "explain": "Listening and respecting \"no\" are healthy. Secrets from family and feeling scared are warning signs."
+    },
+    {
+     "type": "mcq",
+     "q": "A stranger in a car says your mom sent him to fetch you. What should you do?",
+     "options": [
+      "Don't go. Go to a safe place and tell a trusted adult",
+      "Get in the car",
+      "Ask him for sweets first",
+      "Wait alone at the gate"
+     ],
+     "answer": 0,
+     "hints": [
+      "Is he someone you know?",
+      "Your family would tell you about any change of plan.",
+      "Go to a safe place, like back into school."
+     ],
+     "explain": "Never go with a stranger. Go to a safe place and tell a trusted adult."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these examples by the kind of information they contain.",
+     "items": [
+      "Home address",
+      "Favourite colour",
+      "Favourite game",
+      "Account password"
+     ],
+     "bins": [
+      "General preference",
+      "Private detail"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which details identify a home or give access to an account?"
+     ],
+     "explain": "An address and a password need protection. A favourite colour or game describes a preference."
+    },
+    {
+     "type": "sort",
+     "q": "Match a respectful response to each situation.",
+     "items": [
+      "Someone is speaking",
+      "A friend says no",
+      "Two people want a turn"
+     ],
+     "bins": [
+      "Accept the answer",
+      "Agree on turns",
+      "Listen without interrupting"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about what each person is asking for."
+     ],
+     "explain": "Listen to the speaker, respect a refusal and find a fair way to share turns."
+    },
+    {
+     "type": "mcq",
+     "q": "Your friend always makes fun of you in front of others, then says it's \"just a joke\". What is true?",
+     "options": [
+      "A good friend wouldn't keep hurting you. You can talk to a trusted adult",
+      "You must accept it",
+      "It's always your fault",
+      "You should do it back"
+     ],
+     "answer": 0,
+     "hints": [
+      "Does it feel good or bad?",
+      "Healthy friendships are kind.",
+      "You can get help."
+     ],
+     "explain": "Repeated hurtful \"jokes\" are not healthy. You can say how it feels and talk to a trusted adult."
+    }
+   ],
+   "reflect": {
+    "q": "What would you do if something felt wrong?",
+    "options": [
+     "Tell a trusted adult",
+     "Say no and leave",
+     "Go to a safe place",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt to recognise safe and unsafe relationships, online safety and stranger safety. Please talk about trusted adults at home.",
+   "teacher": "Protective, scenario-based content. If a learner discloses anything, follow your school's safeguarding procedure.",
+   "done": "Safe people respect you. You can always ask for help."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp5-chance",
+   "grade": 5,
+   "title": "Chance",
+   "topic": "Statistics and probability: likelihood",
+   "category": "Flexible Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 5: Statistics and probability: use the language of chance (impossible, unlikely, even chance, likely, certain)",
+   "intention": "Today I am describing how likely things are.",
+   "prompt": "Will it snow in Durban tomorrow?",
+   "lesson": [
+    {
+     "h": "A scale of chance",
+     "say": "We can describe chance from impossible to certain.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Impossible</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Unlikely</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Even chance</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Likely</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Certain</span></div>"
+    },
+    {
+     "h": "Even chance",
+     "say": "When you flip a coin, heads and tails are equally likely. That's an even chance.",
+     "html": "<p>🪙 Heads or tails: even chance</p>"
+    },
+    {
+     "h": "Using reasons",
+     "say": "Explain your choice. It's unlikely to snow in Durban because it is warm there.",
+     "html": "<p>Give a reason for your answer.</p>"
+    }
+   ],
+   "example": {
+    "q": "A bag has 9 red balls and 1 blue. You pick one without looking. Is red likely?",
+    "steps": [
+     "Most balls are red.",
+     "Blue is only 1 out of 10.",
+     "Picking red is likely."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The sun will rise tomorrow. How likely?",
+     "options": [
+      "Certain",
+      "Impossible",
+      "Unlikely",
+      "Even chance"
+     ],
+     "answer": 0,
+     "hints": [
+      "Does it happen every day?",
+      "Yes.",
+      "Certain."
+     ],
+     "explain": "The sun rising is certain."
+    },
+    {
+     "type": "order",
+     "q": "Order the chances on a fair six-sided die from least to most likely.",
+     "items": [
+      "Rolling 7",
+      "Rolling 6",
+      "Rolling an even number",
+      "Rolling less than 7"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Count the faces that work for each event."
+     ],
+     "explain": "The events match zero, one, three and six faces."
+    },
+    {
+     "type": "sort",
+     "q": "Match each event on a fair six-sided die to its chance.",
+     "items": [
+      "Roll an odd number",
+      "Roll 8",
+      "Roll 1 to 6"
+     ],
+     "bins": [
+      "Certain",
+      "Even chance",
+      "Impossible"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "There are three odd faces out of six."
+     ],
+     "explain": "Odd numbers cover half the faces. Eight is impossible and every face is between one and six."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The chance scale",
+     "Giving reasons",
+     "The bag example",
+     "Not sure"
+    ]
+   },
+   "parent": "Talk about chance during the day: is it likely to rain? Is it certain we'll eat supper?",
+   "teacher": "Shows using the vocabulary of probability and justifying likelihood (Cambridge Primary Mathematics Stage 5).",
+   "done": "Use the chance scale and give a reason."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "English",
+   "domain": "Communication and Expression",
+   "id": "camp5-story-structure",
+   "grade": 5,
+   "title": "Planning a story",
+   "topic": "Writing: narrative structure",
+   "category": "Planning and Organisation",
+   "caps": "Cambridge Primary English (0058), Stage 5: Writing: plan and write narratives with an opening, a build-up, a problem, a resolution and an ending",
+   "intention": "Today I am planning a story with a clear structure.",
+   "prompt": "What makes a story exciting to read?",
+   "lesson": [
+    {
+     "h": "Story mountain",
+     "say": "Many stories follow a story mountain: opening, build-up, problem, resolution and ending.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Opening</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Build-up</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Problem</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Resolution</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Ending</span></div>"
+    },
+    {
+     "h": "The problem",
+     "say": "The problem is the most exciting part. It's when something goes wrong.",
+     "html": "<p>Problem: the climax of the story</p>"
+    },
+    {
+     "h": "Plan before writing",
+     "say": "Write one sentence for each part before you write the whole story.",
+     "html": "<p>Plan → write → check</p>"
+    }
+   ],
+   "example": {
+    "q": "Plan a story about a lost dog.",
+    "steps": [
+     "Opening: Zola walks her dog in the park. Build-up: the dog chases a ball.",
+     "Problem: the dog disappears.",
+     "Resolution: Zola follows barking and finds him. Ending: they walk home happily."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the parts of the story mountain in order.",
+     "items": [
+      "Opening",
+      "Build-up",
+      "Problem",
+      "Resolution",
+      "Ending"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start at the beginning.",
+      "The problem is at the top.",
+      "The ending is last."
+     ],
+     "explain": "Opening, build-up, problem, resolution, ending."
+    },
+    {
+     "type": "sort",
+     "q": "Match the story events to their roles.",
+     "items": [
+      "The dog disappears",
+      "The family searches nearby streets",
+      "The dog is found"
+     ],
+     "bins": [
+      "Search",
+      "Resolution",
+      "Problem"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Find the event that solves the problem."
+     ],
+     "explain": "The disappearance creates the problem. Finding the dog resolves it."
+    },
+    {
+     "type": "mcq",
+     "q": "What is a resolution?",
+     "options": [
+      "How the problem is solved",
+      "The first sentence",
+      "The title",
+      "A character's name"
+     ],
+     "answer": 0,
+     "hints": [
+      "It resolves something.",
+      "It fixes the problem.",
+      "The solution."
+     ],
+     "explain": "The resolution is how the problem gets solved."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The story mountain",
+     "Planning first",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Plan a story together with one sentence for each part of the story mountain.",
+   "teacher": "Shows planning a narrative using a five-part structure (Cambridge Primary English Stage 5: writing).",
+   "done": "Opening, build-up, problem, resolution, ending."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp5-sun-earth-moon",
+   "grade": 5,
+   "title": "The Sun, Earth and Moon",
+   "topic": "Earth and space: day, night and the Moon",
+   "caps": "Cambridge Primary Science (0097), Stage 5: Earth and space: explain day and night, the Earth's orbit and the phases of the Moon",
+   "intention": "Today I am explaining day, night and a year.",
+   "prompt": "Why is it dark at night?",
+   "lesson": [
+    {
+     "h": "Day and night",
+     "say": "The Earth spins on its axis once every 24 hours. The side facing the Sun has day; the side facing away has night.",
+     "html": "<p>1 spin = 1 day (24 hours)</p>"
+    },
+    {
+     "h": "A year",
+     "say": "The Earth also travels around the Sun. One full orbit takes about 365 days: one year.",
+     "html": "<p>1 orbit = 1 year (365 days)</p>"
+    },
+    {
+     "h": "The Moon",
+     "say": "The Moon orbits the Earth about once a month. It doesn't make its own light: it reflects sunlight.",
+     "html": "<p>🌑🌓🌕🌗 phases of the Moon</p>"
+    }
+   ],
+   "example": {
+    "q": "Why does the Sun seem to move across the sky?",
+    "steps": [
+     "The Sun doesn't move around us.",
+     "The Earth spins.",
+     "So the Sun appears to rise and set."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order these durations from shortest to longest.",
+     "items": [
+      "One hour",
+      "Half a day",
+      "One day",
+      "Two days"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Express each duration in hours."
+     ],
+     "explain": "The durations are 1, 12, 24 and 48 hours."
+    },
+    {
+     "type": "order",
+     "q": "Follow one place through a full turn of Earth. Start at sunrise.",
+     "items": [
+      "Sunrise",
+      "Midday",
+      "Sunset",
+      "Midnight",
+      "Next sunrise"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Trace the move into daylight and back into darkness."
+     ],
+     "explain": "Earth rotates, carrying the place through daylight and night to another sunrise."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does the Moon shine?",
+     "options": [
+      "It reflects light from the Sun",
+      "It is on fire",
+      "It has lamps",
+      "It is a star"
+     ],
+     "answer": 0,
+     "hints": [
+      "It makes no light of its own.",
+      "Light bounces off it.",
+      "Reflects sunlight."
+     ],
+     "explain": "The Moon reflects sunlight."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Spin vs orbit",
+     "The Moon",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Use a torch and a ball to show day and night as the 'Earth' spins.",
+   "teacher": "Shows explaining day and night by rotation, the year by orbit, and moonlight as reflection (Cambridge Primary Science Stage 5).",
+   "done": "Spin = day; orbit = year; the Moon reflects sunlight."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp5-fdp",
+   "grade": 5,
+   "title": "Fractions, decimals and percentages",
+   "topic": "Number: equivalence",
+   "category": "Flexible Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 5: Number (equivalence of simple fractions, decimals and percentages)",
+   "intention": "Today I am matching fractions, decimals and percentages.",
+   "prompt": "What does 50% off mean in a shop?",
+   "lesson": [
+    {
+     "h": "Three ways to say it",
+     "say": "One half can be written as a fraction, a half, as a decimal, 0.5, or as a percentage, 50 percent. They all mean the same amount.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1/2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">0.5</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">50%</span></div>"
+    },
+    {
+     "h": "Key facts",
+     "say": "A quarter is 0.25, or 25 percent. Three quarters is 0.75, or 75 percent. One tenth is 0.1, or 10 percent.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1/4 = 0.25 = 25%</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3/4 = 0.75 = 75%</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1/10 = 0.1 = 10%</span></div>"
+    },
+    {
+     "h": "Per cent means out of 100",
+     "say": "Per cent means out of 100. 30 percent means 30 out of 100, which is 0.3.",
+     "html": "<p>30% = 30/100 = <b>0.3</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Write 2/5 as a percentage.",
+    "steps": [
+     "Make the bottom 100: multiply top and bottom by 20.",
+     "2/5 = 40/100.",
+     "40/100 = 40%."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each fraction to a percentage.",
+     "items": [
+      "1/2",
+      "1/4",
+      "3/4"
+     ],
+     "bins": [
+      "75%",
+      "50%",
+      "25%"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Think of one whole as one hundred equal parts."
+     ],
+     "explain": "Half is 50%, a quarter is 25% and three quarters is 75%."
+    },
+    {
+     "type": "order",
+     "q": "Order the decimals from least to greatest.",
+     "items": [
+      "0.1",
+      "0.25",
+      "0.5",
+      "0.75"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Write each as hundredths."
+     ],
+     "explain": "The decimals stand for 10, 25, 50 and 75 hundredths."
+    },
+    {
+     "type": "num",
+     "q": "Write 70% as a decimal.",
+     "answer": "0.7",
+     "options": [
+      "0.7",
+      "7",
+      "0.07",
+      "70"
+     ],
+     "hints": [
+      "70 out of 100.",
+      "70 ÷ 100.",
+      "0.7."
+     ],
+     "explain": "70 ÷ 100 = 0.7."
+    },
+    {
+     "type": "num",
+     "q": "Write 3/10 as a percentage. (Type the number only.)",
+     "answer": "30",
+     "options": [
+      "30",
+      "3",
+      "10",
+      "0.3"
+     ],
+     "hints": [
+      "Multiply top and bottom by 10.",
+      "30/100.",
+      "30%."
+     ],
+     "explain": "3/10 = 30/100 = 30%."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Remembering key facts",
+     "Thinking 'out of 100'",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child matched fractions, decimals and percentages.",
+   "teacher": "Shows recognising equivalent fractions, decimals and percentages, including tenths, quarters and halves.",
+   "done": "Per cent means out of 100: 1/2 = 0.5 = 50%."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "camp5-fact-opinion",
+   "grade": 5,
+   "title": "Fact and opinion",
+   "topic": "Reading: non-fiction",
+   "category": "Flexible Thinking",
+   "caps": "Cambridge Primary English (0058), Stage 5: Reading (distinguishing between fact and opinion)",
+   "intention": "Today I am telling facts from opinions.",
+   "prompt": "Is 'pizza is the best food' a fact?",
+   "lesson": [
+    {
+     "h": "Facts",
+     "say": "A fact can be checked and proved true. For example: the Orange River is the longest river in South Africa.",
+     "html": "<p>Fact: <b>can be proved</b>.</p>"
+    },
+    {
+     "h": "Opinions",
+     "say": "An opinion is what someone thinks or feels. People can disagree. For example: the Orange River is the most beautiful river.",
+     "html": "<p>Opinion: <b>what someone thinks</b>.</p>"
+    },
+    {
+     "h": "Clue words",
+     "say": "Opinion words include best, worst, beautiful, I think and should.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">best</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">worst</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">I think</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">should</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Fact or opinion: 'Cheetahs can run faster than lions.'",
+    "steps": [
+     "Can it be checked?",
+     "Yes, by measuring their speeds.",
+     "It is a fact."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "'There are seven days in a week.' Is this a fact or an opinion?",
+     "options": [
+      "Fact",
+      "Opinion"
+     ],
+     "answer": 0,
+     "hints": [
+      "Can it be checked?",
+      "Yes, on a calendar.",
+      "Fact."
+     ],
+     "explain": "It can be checked, so it is a fact."
+    },
+    {
+     "type": "mcq",
+     "q": "'Saturday is the best day of the week.' Is this a fact or an opinion?",
+     "options": [
+      "Opinion",
+      "Fact"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look for 'best'.",
+      "People could disagree.",
+      "Opinion."
+     ],
+     "explain": "'Best' shows an opinion."
+    },
+    {
+     "type": "sort",
+     "q": "Match each clue to the sort of statement it suggests.",
+     "items": [
+      "A recorded distance",
+      "A personal favourite",
+      "A measured temperature",
+      "A personal judgement of beauty"
+     ],
+     "bins": [
+      "Opinion",
+      "Checkable fact"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which claims could someone check by measuring?"
+     ],
+     "explain": "Distance and temperature can be checked. Favourites and judgements of beauty can differ."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the sentences.",
+     "items": [
+      "Water boils at 100 °C.",
+      "Maths is boring.",
+      "Durban is in KwaZulu-Natal.",
+      "Cats are better than dogs."
+     ],
+     "bins": [
+      "Fact",
+      "Opinion"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Can it be checked?",
+      "Boiling point and Durban can be checked.",
+      "The others are feelings."
+     ],
+     "explain": "The boiling point and Durban's location are facts; the others are opinions."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Asking 'can it be checked?'",
+     "Spotting opinion words",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt to tell facts from opinions.",
+   "teacher": "Shows distinguishing fact from opinion and recognising evaluative language.",
+   "done": "A fact can be checked. An opinion is what someone thinks."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp5-sound",
+   "grade": 5,
+   "title": "Sound and vibrations",
+   "topic": "Physics: sound",
+   "caps": "Cambridge Primary Science (0097), Stage 5: Physics (sound is made by vibrations; pitch and loudness)",
+   "intention": "Today I am finding out how sounds are made and changed.",
+   "prompt": "Put your hand on your throat and hum. What do you feel?",
+   "lesson": [
+    {
+     "h": "Vibrations",
+     "say": "Sound is made when something vibrates, moving quickly back and forth. When you hum, your vocal cords vibrate.",
+     "html": "<p>Sound comes from <b>vibrations</b>.</p>"
+    },
+    {
+     "h": "Loudness",
+     "say": "Bigger vibrations make louder sounds. Hitting a drum harder makes it louder.",
+     "html": "<p>Bigger vibrations → <b>louder</b></p>"
+    },
+    {
+     "h": "Pitch",
+     "say": "Pitch is how high or low a sound is. Faster vibrations make a higher pitch. A short, tight string gives a higher note than a long, loose one.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fast vibration: high pitch</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Slow vibration: low pitch</span></div>"
+    }
+   ],
+   "example": {
+    "q": "How can you make a guitar string play a higher note?",
+    "steps": [
+     "A higher note needs faster vibrations.",
+     "Shorten the string by pressing it, or tighten it.",
+     "The string vibrates faster, so the pitch is higher."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Follow a sound from a plucked string to a listener.",
+     "items": [
+      "A finger releases the string",
+      "The string vibrates",
+      "Sound travels through the air",
+      "The sound reaches the ear"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What moves first after the pluck?"
+     ],
+     "explain": "A vibrating string causes sound to travel through air to the ear."
+    },
+    {
+     "type": "mcq",
+     "q": "How do you make a drum louder?",
+     "options": [
+      "Hit it harder",
+      "Hit it softer",
+      "Paint it",
+      "Make it smaller"
+     ],
+     "answer": 0,
+     "hints": [
+      "Bigger vibrations.",
+      "More force.",
+      "Harder."
+     ],
+     "explain": "Hitting harder makes bigger vibrations."
+    },
+    {
+     "type": "mcq",
+     "q": "Which string makes the higher note?",
+     "options": [
+      "A short, tight string",
+      "A long, loose string",
+      "They are the same",
+      "Neither makes a sound"
+     ],
+     "answer": 0,
+     "hints": [
+      "Higher pitch = faster vibration.",
+      "Short and tight vibrate faster.",
+      "Short, tight."
+     ],
+     "explain": "Short, tight strings vibrate faster: higher pitch."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the descriptions by the feature of sound.",
+     "items": [
+      "High",
+      "Quiet",
+      "Loud",
+      "Low"
+     ],
+     "bins": [
+      "Loudness",
+      "Pitch"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Can a high note also be quiet?"
+     ],
+     "explain": "High and low describe pitch. Loud and quiet describe loudness."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Feeling the vibration",
+     "Loudness versus pitch",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt how sounds are made and how pitch and loudness change.",
+   "teacher": "Shows explaining sound as vibration and relating vibration size and speed to loudness and pitch.",
+   "done": "Bigger vibrations: louder. Faster vibrations: higher pitch."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m5-capacity",
+   "grade": 5,
+   "title": "Capacity: millilitres and litres",
+   "topic": "Measurement: capacity and volume",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 5 Mathematics: Measurement: capacity and volume in millilitres and litres, including converting and calculating",
+   "intention": "Today I am measuring and converting millilitres and litres.",
+   "prompt": "How much juice fits in a lunchbox bottle?",
+   "lesson": [
+    {
+     "h": "Units",
+     "say": "We measure liquids in millilitres and litres. 1 litre equals 1 000 millilitres.",
+     "html": "<p>1 ℓ = 1 000 mℓ</p>"
+    },
+    {
+     "h": "Reading a jug",
+     "say": "Read the scale on a measuring jug at eye level, at the top of the liquid.",
+     "html": "<p>Eye level → read the line</p>"
+    },
+    {
+     "h": "Converting",
+     "say": "To change litres to millilitres, multiply by 1 000. 2 litres is 2 000 millilitres.",
+     "html": "<p>2 ℓ = 2 000 mℓ · 500 mℓ = ½ ℓ</p>"
+    }
+   ],
+   "example": {
+    "q": "A 2 ℓ bottle fills cups of 250 mℓ. How many cups?",
+    "steps": [
+     "2 ℓ = 2 000 mℓ.",
+     "2 000 ÷ 250.",
+     "8 cups."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the capacities to millilitres.",
+     "items": [
+      "3 litres",
+      "Half a litre",
+      "2 litres"
+     ],
+     "bins": [
+      "500 mL",
+      "2 000 mL",
+      "3 000 mL"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "One litre contains a thousand millilitres."
+     ],
+     "explain": "Three litres hold 3 000 mL, half a litre holds 500 mL and two litres hold 2 000 mL."
+    },
+    {
+     "type": "order",
+     "q": "Order the amounts from least to greatest.",
+     "items": [
+      "250 mL",
+      "Half a litre",
+      "750 mL",
+      "1 litre"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Convert litres to millilitres first."
+     ],
+     "explain": "The amounts go up by 250 mL each time."
+    },
+    {
+     "type": "num",
+     "q": "A jug holds 1 ℓ. You pour out 300 mℓ. How many mℓ are left?",
+     "answer": "700",
+     "options": [
+      "700",
+      "1300",
+      "300",
+      "970"
+     ],
+     "hints": [
+      "1 ℓ = 1 000 mℓ.",
+      "1 000 − 300.",
+      "700."
+     ],
+     "explain": "1 000 − 300 = 700 mℓ."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "1 ℓ = 1 000 mℓ",
+     "Reading the jug",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Let your child measure water or milk with a measuring jug when cooking.",
+   "teacher": "Shows converting between litres and millilitres and solving capacity problems (CAPS Grade 5 Mathematics: measurement).",
+   "done": "1 litre = 1 000 millilitres."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e5-prefixes",
+   "grade": 5,
+   "title": "Prefixes and suffixes",
+   "topic": "Language structures: prefixes and suffixes",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 5 English Home Language: Language structures and word building: prefixes (un-, re-, dis-) and suffixes (-ful, -less, -ly)",
+   "intention": "Today I am building new words with prefixes and suffixes.",
+   "prompt": "What does 'unhappy' mean?",
+   "lesson": [
+    {
+     "h": "Prefixes",
+     "say": "A prefix goes at the start of a word and changes its meaning. Un- and dis- mean not; re- means again.",
+     "html": "<p><b>un</b>happy · <b>dis</b>agree · <b>re</b>write</p>"
+    },
+    {
+     "h": "Suffixes",
+     "say": "A suffix goes at the end. -ful means full of; -less means without; -ly often makes an adverb.",
+     "html": "<p>help<b>ful</b> · help<b>less</b> · quick<b>ly</b></p>"
+    },
+    {
+     "h": "Work it out",
+     "say": "Knowing prefixes and suffixes helps you work out new words.",
+     "html": "<p>re + build = build again</p>"
+    }
+   ],
+   "example": {
+    "q": "What does 'careless' mean?",
+    "steps": [
+     "Base word: care.",
+     "-less means without.",
+     "Without care."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each word to its meaning.",
+     "items": [
+      "reread",
+      "unpack",
+      "careless"
+     ],
+     "bins": [
+      "Without care",
+      "Read again",
+      "Take out of a bag"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Look for the part added to the base word."
+     ],
+     "explain": "Re means again, un reverses packing and less means without."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word means 'without fear'?",
+     "options": [
+      "fearless",
+      "fearful",
+      "unfear",
+      "refear"
+     ],
+     "answer": 0,
+     "hints": [
+      "-less means without.",
+      "Fear + less.",
+      "Fearless."
+     ],
+     "explain": "Fearless means without fear."
+    },
+    {
+     "type": "sort",
+     "q": "Group the words by what their prefix does.",
+     "items": [
+      "unhappy",
+      "rewrite",
+      "reread",
+      "unkind"
+     ],
+     "bins": [
+      "Again",
+      "Not"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look at the first two letters."
+     ],
+     "explain": "Re signals repetition. Un gives the opposite in unhappy and unkind."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Prefixes at the start",
+     "Suffixes at the end",
+     "Working out meanings",
+     "Not sure"
+    ]
+   },
+   "parent": "Build word families together: help, helpful, helpless, unhelpful.",
+   "teacher": "Shows forming and interpreting words with common prefixes and suffixes (CAPS Grade 5 English: word building).",
+   "done": "Prefixes go at the start, suffixes at the end; both change meaning."
+  },
+  {
+   "subject": "Life Skills",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "id": "l5-germs",
+   "grade": 5,
+   "title": "Germs and staying healthy",
+   "topic": "Health: preventing the spread of illness",
+   "caps": "CAPS Grade 5 Life Skills: Personal and social well-being: health: how germs spread and how to prevent common illnesses",
+   "intention": "Today I am explaining how germs spread and how to stop them.",
+   "prompt": "Why do we wash our hands?",
+   "lesson": [
+    {
+     "h": "What germs are",
+     "say": "Germs are tiny living things, like bacteria and viruses, that can make us sick. They're too small to see.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🦠</p>"
+    },
+    {
+     "h": "How they spread",
+     "say": "Germs spread through coughs and sneezes, dirty hands, unclean water and food that isn't stored properly.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Coughs and sneezes</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Dirty hands</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Unclean water</span></div>"
+    },
+    {
+     "h": "Stopping them",
+     "say": "Wash hands with soap for 20 seconds, cough into your elbow, drink clean water and keep food covered.",
+     "html": "<p>Soap · elbow · clean water · covered food</p>"
+    }
+   ],
+   "example": {
+    "q": "Why cough into your elbow?",
+    "steps": [
+     "Coughs spread germs.",
+     "Hands touch many things.",
+     "Your elbow keeps germs off your hands."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Build the reminder from the lesson. Start with Wash.",
+     "items": [
+      "Wash",
+      "your hands",
+      "with soap",
+      "for 20 seconds."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put what you use before how long you wash."
+     ],
+     "explain": "The reminder gives both the material and the time for washing."
+    },
+    {
+     "type": "sort",
+     "q": "Match each everyday action to the habit from the lesson.",
+     "items": [
+      "Before eating",
+      "When coughing",
+      "After serving food"
+     ],
+     "bins": [
+      "Cover leftover food",
+      "Wash hands",
+      "Cough into an elbow"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which habit involves hands before a meal?"
+     ],
+     "explain": "The lesson pairs meals with clean hands, coughs with elbows and leftovers with covers."
+    },
+    {
+     "type": "mcq",
+     "q": "Germs are…",
+     "options": [
+      "tiny living things that can make us sick",
+      "big insects",
+      "a kind of soap",
+      "always helpful"
+     ],
+     "answer": 0,
+     "hints": [
+      "Too small to see.",
+      "Bacteria and viruses.",
+      "Tiny living things."
+     ],
+     "explain": "Germs are tiny living things, like bacteria and viruses."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "How germs spread",
+     "Washing hands",
+     "The elbow trick",
+     "Not sure"
+    ]
+   },
+   "parent": "Practise 20-second handwashing together, singing a song.",
+   "teacher": "Shows explaining how germs spread and preventive hygiene practices (CAPS Grade 5 Life Skills: health).",
+   "done": "Wash with soap, cough into your elbow, keep food and water clean."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e5-friendly-letter",
+   "grade": 5,
+   "title": "Writing a friendly letter",
+   "topic": "Writing: a friendly letter",
+   "category": "Communication",
+   "caps": "CAPS Grade 5 English Home Language: Writing: write a friendly letter using the correct format and an informal register",
+   "intention": "Today I am writing a friendly letter in the right format.",
+   "prompt": "Who would you like to write to, and what would you tell them?",
+   "lesson": [
+    {
+     "h": "The format",
+     "say": "A friendly letter has your address and the date at the top right, a greeting, the body in paragraphs, an ending and your name.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Address and date</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Dear …,</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Body</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Love, …</span></div>"
+    },
+    {
+     "h": "Informal language",
+     "say": "Because you know the person, you can write in a warm, chatty way, as you would speak to them.",
+     "html": "<p>“I can't wait to tell you about our school trip!”</p>"
+    },
+    {
+     "h": "Paragraphs",
+     "say": "Use a new paragraph for each new idea: news, a question for them, and plans.",
+     "html": "<p>One idea per paragraph.</p>"
+    }
+   ],
+   "example": {
+    "q": "How do you begin a letter to your cousin Thabo?",
+    "steps": [
+     "Write your address and the date at the top right.",
+     "Write the greeting: Dear Thabo,",
+     "Start the body on a new line."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Where do you write the date in a friendly letter?",
+     "options": [
+      "At the top right, under your address",
+      "At the very end",
+      "In the greeting",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "hints": [
+      "It goes with your address.",
+      "At the top.",
+      "Top right."
+     ],
+     "explain": "The date goes at the top right, under your address."
+    },
+    {
+     "type": "sort",
+     "q": "Match the part of the letter to its example.",
+     "items": [
+      "Greeting",
+      "Closing",
+      "Date"
+     ],
+     "bins": [
+      "14 March",
+      "Dear Zola",
+      "Your friend"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find the words that welcome the reader."
+     ],
+     "explain": "Dear Zola opens a letter. Your friend closes it and 14 March gives the date."
+    },
+    {
+     "type": "order",
+     "q": "Put the parts of a friendly letter in order.",
+     "items": [
+      "Address and date",
+      "Greeting",
+      "Body",
+      "Ending and name"
+     ],
+     "orderLabel": "top to bottom",
+     "hints": [
+      "Start at the top right.",
+      "Greet before you write news.",
+      "Sign at the end."
+     ],
+     "explain": "Address and date, greeting, body, ending and name."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The format",
+     "Informal language",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child wrote a friendly letter in the correct format. Encourage them to write to a relative.",
+   "teacher": "Shows using the friendly-letter format, paragraphing and an informal register (CAPS Grade 5 English Home Language: writing).",
+   "done": "Address and date, greeting, paragraphs, ending and name."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m5-perimeter-area",
+   "grade": 5,
+   "title": "Perimeter and area",
+   "topic": "Measurement: perimeter and area",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 5 Mathematics: Measurement: perimeter of polygons and area by counting square units",
+   "intention": "Today I am finding the perimeter and area of shapes.",
+   "prompt": "How much fencing would you need around a garden?",
+   "lesson": [
+    {
+     "h": "Perimeter",
+     "say": "Perimeter is the distance all the way around a shape. Add the lengths of all the sides.",
+     "html": "<p>Rectangle 5 cm by 3 cm: 5 + 3 + 5 + 3 = 16 cm</p>"
+    },
+    {
+     "h": "Area",
+     "say": "Area is the amount of flat space inside a shape. We measure it in square units, like square centimetres.",
+     "html": "<p>Count the squares inside: that is the area.</p>"
+    },
+    {
+     "h": "Rectangles",
+     "say": "For a rectangle, you can find the area by multiplying the length by the breadth.",
+     "html": "<p>5 cm × 3 cm = 15 cm²</p>"
+    }
+   ],
+   "example": {
+    "q": "A square has sides of 4 cm. Find its perimeter and area.",
+    "steps": [
+     "Perimeter: 4 + 4 + 4 + 4 = 16 cm.",
+     "Area: 4 × 4 = 16 cm².",
+     "Same number, different units and meaning."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each rectangle to its perimeter. Sides are in centimetres.",
+     "items": [
+      "6 by 2",
+      "5 by 2",
+      "4 by 5"
+     ],
+     "bins": [
+      "14 cm",
+      "18 cm",
+      "16 cm"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Double the sum of two adjacent sides."
+     ],
+     "explain": "The side sums are 8, 7 and 9. Doubling them gives 16, 14 and 18 cm."
+    },
+    {
+     "type": "num",
+     "q": "What is the area of that 6 cm by 2 cm rectangle, in cm²?",
+     "answer": "12",
+     "options": [
+      "12",
+      "16",
+      "8",
+      "36"
+     ],
+     "hints": [
+      "Area = length × breadth.",
+      "6 × 2.",
+      "12."
+     ],
+     "explain": "6 × 2 = 12 cm²."
+    },
+    {
+     "type": "mcq",
+     "q": "You want to put a fence around a garden. Do you need the perimeter or the area?",
+     "options": [
+      "Perimeter",
+      "Area"
+     ],
+     "answer": 0,
+     "fixed": true,
+     "hints": [
+      "A fence goes around the edge.",
+      "Around means perimeter.",
+      "Perimeter."
+     ],
+     "explain": "A fence goes around the edge, so you need the perimeter."
+    },
+    {
+     "type": "sort",
+     "q": "Group the units by what they measure.",
+     "items": [
+      "cm²",
+      "m",
+      "cm",
+      "m²"
+     ],
+     "bins": [
+      "Length",
+      "Area"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for the small raised two."
+     ],
+     "explain": "Area uses square units. Length uses metres or centimetres."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Around vs inside",
+     "Length × breadth",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found the perimeter and area of rectangles. Measure a table or room together.",
+   "teacher": "Shows distinguishing perimeter and area and calculating each for rectangles (CAPS Grade 5 Mathematics: measurement).",
+   "done": "Perimeter goes around the edge; area is the space inside."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "ss5-first-farmers",
+   "grade": 5,
+   "title": "The first farmers in southern Africa",
+   "topic": "History: The first farmers",
+   "caps": "CAPS Grade 5 Social Sciences (History): The first farmers in southern Africa: settling, farming, iron-working and trade",
+   "intention": "Today I am explaining how farming changed the way people lived.",
+   "prompt": "What do you need to grow your own food?",
+   "lesson": [
+    {
+     "h": "From moving to settling",
+     "say": "Hunter-gatherers moved to find food. About two thousand years ago, farmers came into southern Africa. They planted crops like sorghum and millet and kept cattle, sheep and goats.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Hunting and gathering</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Farming</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Settling in villages</span></div>"
+    },
+    {
+     "h": "Living in villages",
+     "say": "Because crops take months to grow, farmers stayed in one place. They built homesteads, stored grain and lived in larger groups.",
+     "html": "<p>Staying in one place → building homes → bigger communities</p>"
+    },
+    {
+     "h": "Iron and trade",
+     "say": "Many first farmers could smelt iron to make hoes and spears. They traded iron tools, pots and cattle with other communities.",
+     "html": "<p>Iron tools made farming easier, and gave people things to trade.</p>"
+    }
+   ],
+   "example": {
+    "q": "Why did farmers stay in one place?",
+    "steps": [
+     "Crops take months to grow.",
+     "Someone has to plant, look after and harvest them.",
+     "So farmers settled near their fields."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the examples from early farming communities.",
+     "items": [
+      "Millet",
+      "Cattle",
+      "Sorghum",
+      "Goats"
+     ],
+     "bins": [
+      "Livestock",
+      "Crops"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which examples are grains?"
+     ],
+     "explain": "Millet and sorghum are crops. Cattle and goats are livestock."
+    },
+    {
+     "type": "mcq",
+     "q": "How was a farmer's life different from a hunter-gatherer's?",
+     "options": [
+      "Farmers stayed in one place",
+      "Farmers moved every day",
+      "Farmers never kept animals",
+      "Farmers didn't eat plants"
+     ],
+     "answer": 0,
+     "hints": [
+      "Crops need looking after.",
+      "Fields stay where they are.",
+      "They settled."
+     ],
+     "explain": "Farmers settled in one place to look after their crops and animals."
+    },
+    {
+     "type": "mcq",
+     "q": "What did the first farmers make from iron?",
+     "options": [
+      "Hoes and spears",
+      "Cars",
+      "Plastic bottles",
+      "Paper"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think of farming tools.",
+      "Something to dig with.",
+      "Hoes."
+     ],
+     "explain": "They smelted iron to make tools like hoes and weapons like spears."
+    },
+    {
+     "type": "order",
+     "q": "Put these in order.",
+     "items": [
+      "Farmers arrive with seeds and animals",
+      "They plant crops",
+      "They stay to harvest",
+      "They build a village"
+     ],
+     "orderLabel": "First to last",
+     "hints": [
+      "Start with arriving.",
+      "You plant before you harvest.",
+      "The village grows last."
+     ],
+     "explain": "Arrive, plant, harvest, and settle into a village."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The before-and-after chain",
+     "The example",
+     "Thinking about iron tools",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how the first farmers settled, farmed and traded in southern Africa.",
+   "teacher": "Shows explaining the shift from hunting and gathering to settled farming, and the role of iron-working and trade (CAPS Grade 5 History: The first farmers).",
+   "done": "Farming meant settling, building villages, making iron tools and trading."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "id": "ss5-sa-features",
+   "grade": 5,
+   "title": "Physical features of South Africa",
+   "topic": "Geography: Physical features of South Africa",
+   "caps": "CAPS Grade 5 Social Sciences (Geography): Physical features of South Africa: mountains, rivers, the plateau and the coast",
+   "intention": "Today I am naming South Africa's main physical features and where they are.",
+   "prompt": "What is the highest place you have ever been?",
+   "lesson": [
+    {
+     "h": "Physical features",
+     "say": "Physical features are natural parts of the land, like mountains, rivers, plains and the coast. People didn't build them.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mountains</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rivers</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Plateau</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Coast</span></div>"
+    },
+    {
+     "h": "Mountains and the plateau",
+     "say": "Much of the inside of South Africa is a high, flat area called a plateau. The Drakensberg mountains form part of the edge of the plateau, called the Great Escarpment.",
+     "html": "<p>High, flat inland → <b>plateau</b>. Its steep edge → <b>escarpment</b>.</p>"
+    },
+    {
+     "h": "Rivers and coast",
+     "say": "The Orange River is South Africa's longest river. It flows west into the Atlantic Ocean. The Limpopo River forms part of our northern border.",
+     "html": "<p>Atlantic Ocean on the west coast, Indian Ocean on the east coast.</p>"
+    }
+   ],
+   "example": {
+    "q": "Which ocean is on South Africa's east coast?",
+    "steps": [
+     "There are two oceans.",
+     "The Atlantic is on the west.",
+     "The Indian Ocean is on the east."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group the features on a map.",
+     "items": [
+      "Mountain",
+      "Shop",
+      "Road",
+      "River"
+     ],
+     "bins": [
+      "Built",
+      "Natural"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which features were constructed by people?"
+     ],
+     "explain": "Mountains and rivers are natural features. Shops and roads are built."
+    },
+    {
+     "type": "mcq",
+     "q": "What is South Africa's longest river?",
+     "options": [
+      "The Orange River",
+      "The Thames",
+      "The Nile",
+      "The Amazon"
+     ],
+     "answer": 0,
+     "hints": [
+      "It flows west to the Atlantic.",
+      "It is named after a colour.",
+      "Orange."
+     ],
+     "explain": "The Orange River is South Africa's longest river."
+    },
+    {
+     "type": "mcq",
+     "q": "What is a plateau?",
+     "options": [
+      "A high, flat area of land",
+      "A deep valley",
+      "A type of river",
+      "A small island"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is high up.",
+      "It is flat on top.",
+      "High and flat."
+     ],
+     "explain": "A plateau is a large, high, flat area of land."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these features: water or land?",
+     "items": [
+      "Orange River",
+      "Drakensberg",
+      "Indian Ocean",
+      "Plateau"
+     ],
+     "bins": [
+      "Water",
+      "Land"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Rivers and oceans hold water.",
+      "Mountains are land.",
+      "The plateau is land."
+     ],
+     "explain": "The Orange River and Indian Ocean are water; the Drakensberg and the plateau are land."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The list of features",
+     "The example",
+     "Picturing the map",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned South Africa's main physical features: mountains, the plateau, rivers and two oceans.",
+   "teacher": "Shows identifying and describing major physical features of South Africa (CAPS Grade 5 Geography).",
+   "done": "Know the plateau, the Drakensberg, the Orange River and our two oceans."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "pyp5-area-perimeter",
+   "grade": 5,
+   "title": "Area and perimeter",
+   "topic": "Measurement",
+   "category": "Problem Solving",
+   "caps": "IB PYP Mathematics: measurement (perimeter and area of rectangles)",
+   "intention": "Today I am finding the perimeter and area of rectangles.",
+   "prompt": "How much fencing would a school garden need?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Measuring space helps us plan and build. Key concept: Function. Today we are thinkers.",
+     "html": "<p><b>Central idea:</b> Measuring space helps us plan and build.</p><p>Key concept: <b>Function</b> · Learner profile: <b>Thinkers</b></p>"
+    },
+    {
+     "h": "Perimeter",
+     "say": "Perimeter is the distance all the way around a shape. Add up all the sides. A rectangle 5 metres by 3 metres has a perimeter of 16 metres.",
+     "html": "<p>5 + 3 + 5 + 3 = <b>16 m</b></p>"
+    },
+    {
+     "h": "Area",
+     "say": "Area is the space inside a shape, measured in squares. Multiply length by width: 5 times 3 is 15 square metres.",
+     "html": "<p>5 × 3 = <b>15 m²</b></p>"
+    }
+   ],
+   "example": {
+    "q": "A garden bed is 6 m long and 2 m wide. Find the perimeter and area.",
+    "steps": [
+     "Perimeter: 6 + 2 + 6 + 2 = 16 m.",
+     "Area: 6 × 2 = 12 m².",
+     "Fencing needs 16 m; soil covers 12 m²."
+    ]
+   },
+   "questions": [
+    {
+     "type": "num",
+     "q": "Find the perimeter of a rectangle 4 m by 2 m, in metres.",
+     "answer": "12",
+     "options": [
+      "12",
+      "8",
+      "6",
+      "16"
+     ],
+     "hints": [
+      "Add all four sides.",
+      "4 + 2 + 4 + 2.",
+      "12."
+     ],
+     "explain": "4 + 2 + 4 + 2 = 12 m."
+    },
+    {
+     "type": "order",
+     "q": "Order these rectangles by area, smallest first. Sides are in centimetres.",
+     "items": [
+      "3 by 4",
+      "4 by 4",
+      "7 by 3",
+      "5 by 5"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Multiply each pair of lengths."
+     ],
+     "explain": "The areas are 12, 16, 21 and 25 square centimetres."
+    },
+    {
+     "type": "sort",
+     "q": "Which measurement is needed for each job?",
+     "items": [
+      "Fence a field",
+      "Tile a floor",
+      "Paint a wall",
+      "Edge a garden"
+     ],
+     "bins": [
+      "Area",
+      "Perimeter"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Decide whether the job covers a surface or follows an edge."
+     ],
+     "explain": "Fencing and edging follow the boundary. Tiling and painting cover a surface."
+    },
+    {
+     "type": "mcq",
+     "q": "You want to cover a floor with tiles. What do you need?",
+     "options": [
+      "The area",
+      "The perimeter",
+      "The temperature",
+      "The time"
+     ],
+     "answer": 0,
+     "hints": [
+      "Tiles cover the inside.",
+      "Space inside.",
+      "Area."
+     ],
+     "explain": "Tiles cover the space inside: the area."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Around or inside?",
+     "Adding sides",
+     "Multiplying length by width",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child worked out the perimeter and area of rectangles.",
+   "teacher": "Shows calculating perimeter and area of rectangles and choosing the right measure for a task (thinker).",
+   "done": "Perimeter: around. Area: inside (length × width)."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Language",
+   "domain": "Communication and Expression",
+   "id": "pyp5-news",
+   "grade": 5,
+   "title": "Writing a news report",
+   "topic": "Writing: recounts",
+   "category": "Planning and Organisation",
+   "caps": "IB PYP Language: writing (news reports: headline, the five Ws, and order of importance)",
+   "intention": "Today I am writing a news report.",
+   "prompt": "What news happened at school this week?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: News reports tell people what happened, clearly and fairly. Key concept: Responsibility. Today we are principled.",
+     "html": "<p><b>Central idea:</b> News reports tell people what happened, clearly and fairly.</p><p>Key concept: <b>Responsibility</b> · Learner profile: <b>Principled</b></p>"
+    },
+    {
+     "h": "The five Ws",
+     "say": "A news report answers who, what, where, when and why in the first paragraph.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Who?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">What?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Where?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">When?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Why?</span></div>"
+    },
+    {
+     "h": "Headline and order",
+     "say": "A headline is short and grabs attention. The most important facts come first, then the details. A good reporter checks facts and stays fair.",
+     "html": "<p><b>Learners Clean Up Riverbank</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Write a first sentence for a report about a school clean-up.",
+    "steps": [
+     "Who: Grade 5 learners. What: cleaned the river. Where: Mngeni River.",
+     "When: on Friday. Why: to protect wildlife.",
+     "'On Friday, Grade 5 learners cleaned the banks of the Mngeni River to protect wildlife.'"
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the news features to their purposes.",
+     "items": [
+      "Headline",
+      "Opening paragraph",
+      "Direct quote"
+     ],
+     "bins": [
+      "Gives the key facts",
+      "Reports exact words",
+      "Attracts attention"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Find the short title above the story."
+     ],
+     "explain": "A headline attracts attention, the opening gives key facts and a quote records someone’s words."
+    },
+    {
+     "type": "sort",
+     "q": "Match the questions to the details they ask for.",
+     "items": [
+      "Who?",
+      "Where?",
+      "Why?"
+     ],
+     "bins": [
+      "Place",
+      "Reason",
+      "Person"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which question asks for a cause?"
+     ],
+     "explain": "Who asks about a person, where about a place and why about a reason."
+    },
+    {
+     "type": "mcq",
+     "q": "What comes first in a news report?",
+     "options": [
+      "The most important facts",
+      "The smallest details",
+      "The writer's opinion",
+      "A joke"
+     ],
+     "answer": 0,
+     "hints": [
+      "Readers may stop early.",
+      "Give them the key facts.",
+      "Most important."
+     ],
+     "explain": "The most important facts come first."
+    },
+    {
+     "type": "mcq",
+     "q": "Why should a reporter check their facts?",
+     "options": [
+      "So the report is true and fair",
+      "To make it longer",
+      "Because it is fun",
+      "It doesn't matter"
+     ],
+     "answer": 0,
+     "hints": [
+      "People trust the news.",
+      "It must be true.",
+      "True and fair."
+     ],
+     "explain": "Reporters are responsible for telling the truth."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The five Ws",
+     "Writing a headline",
+     "Checking facts",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child wrote a news report answering who, what, where, when and why.",
+   "teacher": "Shows structuring a news report with headline and five Ws, and recognising the responsibility to report accurately (principled).",
+   "done": "Headline, the five Ws first, then details. Check your facts."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Social Studies",
+   "id": "pyp5-trade",
+   "grade": 5,
+   "title": "How communities share and trade",
+   "topic": "How we organise ourselves",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "caps": "IB PYP Social studies, transdisciplinary theme 'How we organise ourselves': how communities organise trade, money and services",
+   "intention": "Today I am finding out how communities trade and share.",
+   "prompt": "Where does the bread in your shop come from?",
+   "lesson": [
+    {
+     "h": "Theme: How we organise ourselves",
+     "say": "Our theme is How we organise ourselves. Central idea: Communities organise trade and services so people can meet their needs. Key concept: Connection. Today we are thinkers.",
+     "html": "<p><b>Central idea:</b> Communities organise trade and services so people can meet their needs.</p><p>Key concept: <b>Connection</b> · Learner profile: <b>Thinkers</b></p>"
+    },
+    {
+     "h": "Needs and wants",
+     "say": "Needs are things we must have, like food, water and shelter. Wants are things we would like, like toys.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Needs: food, water, shelter</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wants: toys, games</span></div>"
+    },
+    {
+     "h": "Swapping and money",
+     "say": "Long ago, people swapped goods, called bartering. Today we usually use money, which makes trade easier. Shops, farms and transport are connected.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Farm grows wheat</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Bakery makes bread</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Truck delivers</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Shop sells</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Why is money easier than swapping?",
+    "steps": [
+     "Swapping only works if both people want what the other has.",
+     "Money can be used to buy anything.",
+     "So money makes trade easier."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is a need?",
+     "pics": [
+      "💧",
+      "🎮",
+      "🧸"
+     ],
+     "options": [
+      "Water",
+      "A game",
+      "A teddy"
+     ],
+     "answer": 0,
+     "hints": [
+      "We can't live without it.",
+      "We drink it.",
+      "Water."
+     ],
+     "explain": "Water is a need."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the exchanges by how the goods are paid for.",
+     "items": [
+      "Maize for beans",
+      "Coins for bread",
+      "Money for fruit",
+      "Eggs for flour"
+     ],
+     "bins": [
+      "Money",
+      "Barter"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Find exchanges of goods for other goods."
+     ],
+     "explain": "Barter swaps goods directly. The other exchanges use money."
+    },
+    {
+     "type": "order",
+     "q": "Put bread's journey in order.",
+     "items": [
+      "Farm grows wheat",
+      "Bakery makes bread",
+      "Truck delivers it",
+      "Shop sells it"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Wheat comes first.",
+      "Bread is made from wheat.",
+      "It is sold last."
+     ],
+     "explain": "Farm, bakery, truck, shop."
+    },
+    {
+     "type": "mcq",
+     "q": "What would happen if the trucks stopped running?",
+     "options": [
+      "Shops would run out of bread",
+      "Nothing",
+      "Farms would close at once",
+      "Bread would be cheaper"
+     ],
+     "answer": 0,
+     "hints": [
+      "The bread can't reach the shop.",
+      "Everything is connected.",
+      "Empty shelves."
+     ],
+     "explain": "Without delivery, shops can't get bread."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Needs and wants",
+     "Following the bread's journey",
+     "Seeing connections",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored how communities trade and how goods reach shops.",
+   "teacher": "How we organise ourselves: shows distinguishing needs and wants and explaining connections in a supply chain (thinker).",
+   "done": "Communities are connected: farms, bakeries, transport and shops."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "subject": "Life Skills",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "id": "sid5-road",
+   "grade": 5,
+   "title": "Crossing the road safely",
+   "topic": "Personal safety: road safety",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life Skills (personal and social well-being: road safety)",
+   "intention": "Today I am learning how to cross the road safely.",
+   "prompt": "Where is a safe place to cross the road?",
+   "lesson": [
+    {
+     "h": "Stop",
+     "say": "Stop at the edge of the road. Don't run.",
+     "html": "<p style=\"font-size:2rem;margin:0\">✋</p>"
+    },
+    {
+     "h": "Look and listen",
+     "say": "Look right, look left, and look right again. Listen for cars.",
+     "html": "<p style=\"font-size:2rem;margin:0\">👀 👂</p>"
+    },
+    {
+     "h": "Cross",
+     "say": "When there are no cars, walk straight across. Use a crossing if there is one.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🚶 🦓</p>"
+    }
+   ],
+   "example": {
+    "q": "You want to cross the road.",
+    "steps": [
+     "Stop.",
+     "Look right, left, right.",
+     "No cars? Walk across."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the steps in order.",
+     "items": [
+      "Stop",
+      "Look and listen",
+      "Walk across"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "First, stop.",
+      "Then check for cars.",
+      "Then cross."
+     ],
+     "explain": "Stop, look and listen, then walk across."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a safe place to cross?",
+     "pics": [
+      "🦓",
+      "🚗",
+      "🌳"
+     ],
+     "options": [
+      "A crossing",
+      "Between cars",
+      "Behind a tree"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look for the stripes.",
+      "Cars stop there.",
+      "A crossing."
+     ],
+     "explain": "A pedestrian crossing is the safest place."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Stop, look, listen",
+     "The pictures",
+     "Practising",
+     "Not sure"
+    ]
+   },
+   "parent": "Practise crossing roads with your child: stop, look right-left-right, listen, then walk.",
+   "teacher": "Shows sequencing safe road-crossing steps (CAPS for SID: personal safety).",
+   "done": "Stop, look, listen, then walk across."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "id": "sid5-shopping",
+   "grade": 5,
+   "title": "Shopping with a list",
+   "topic": "Money: shopping with a list",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Mathematics (money and measurement: use a picture list to shop and check change)",
+   "intention": "Today I am using a shopping list.",
+   "prompt": "What do we buy at the shop?",
+   "lesson": [
+    {
+     "h": "The list",
+     "say": "A list shows what to buy. Ours has bread and milk.",
+     "html": "<p style=\"font-size:2rem;margin:0\">📝 🍞 🥛</p>"
+    },
+    {
+     "h": "Find and tick",
+     "say": "Find each thing in the shop. Tick it when it is in the basket.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍞 ✅ 🥛 ✅</p>"
+    },
+    {
+     "h": "Pay",
+     "say": "Give the money to the cashier, and wait for your change and your slip.",
+     "html": "<p style=\"font-size:2rem;margin:0\">💵 🧾</p>"
+    }
+   ],
+   "example": {
+    "q": "List: bread, milk. You have bread.",
+    "steps": [
+     "Tick bread.",
+     "Look for milk.",
+     "Then pay."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Your list says bread, milk and eggs. You have bread and eggs. Sort the list.",
+     "items": [
+      "Bread",
+      "Milk",
+      "Eggs"
+     ],
+     "bins": [
+      "Still needed",
+      "In basket"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Check the basket one item at a time."
+     ],
+     "explain": "Bread and eggs are in the basket. Milk is still needed."
+    },
+    {
+     "type": "mcq",
+     "q": "Who do you pay at the shop?",
+     "pics": [
+      "🧑‍💼",
+      "🐱",
+      "🚌"
+     ],
+     "options": [
+      "The cashier",
+      "A cat",
+      "The bus"
+     ],
+     "answer": 0,
+     "hints": [
+      "They work at the till.",
+      "They take the money.",
+      "The cashier."
+     ],
+     "explain": "You pay the cashier."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Ticking the list",
+     "Paying",
+     "The pictures",
+     "Not sure"
+    ]
+   },
+   "parent": "Make a picture shopping list with your child and let them find and tick the items.",
+   "teacher": "Shows following a picture shopping list and completing a simple purchase (CAPS for SID: money).",
+   "done": "Find it, tick it, then pay."
+  }
+ ],
+ "words": {
+  "m5-fractions": {
+   "words": [
+    [
+     "⬆️",
+     "Numerator",
+     "the top number. It tells how many parts we have"
+    ],
+    [
+     "⬇️",
+     "Denominator",
+     "the bottom number. It tells how many equal parts the whole has"
+    ],
+    [
+     "🍞",
+     "Mixed number",
+     "a whole number and a fraction together"
+    ]
+   ]
+  },
+  "e5-info": {
+   "words": [
+    [
+     "🏖️",
+     "Coast",
+     "where the land meets the sea"
+    ],
+    [
+     "🫏",
+     "Braying",
+     "the loud sound a donkey makes"
+    ],
+    [
+     "🔤",
+     "Heading",
+     "a title for one part of a text"
+    ]
+   ]
+  },
+  "n5-foodchains": {
+   "words": [
+    [
+     "🌿",
+     "Producer",
+     "a plant that makes its own food"
+    ],
+    [
+     "🦓",
+     "Consumer",
+     "an animal that eats to get energy"
+    ],
+    [
+     "🐄",
+     "Herbivore",
+     "eats only plants"
+    ],
+    [
+     "🦁",
+     "Carnivore",
+     "eats only animals"
+    ],
+    [
+     "🐒",
+     "Omnivore",
+     "eats plants and animals"
+    ]
+   ]
+  },
+  "l5-emotions": {
+   "words": [
+    [
+     "💛",
+     "Emotion",
+     "a feeling, like happy, sad or angry"
+    ],
+    [
+     "😞",
+     "Disappointed",
+     "sad because something you hoped for did not happen"
+    ],
+    [
+     "🤗",
+     "Empathy",
+     "trying to understand how someone else feels"
+    ],
+    [
+     "🧘",
+     "Cope",
+     "deal with something in a healthy way"
+    ]
+   ]
+  },
+  "m5-bignumbers": {
+   "words": [
+    [
+     "🔢",
+     "Place value",
+     "what a digit is worth because of where it is"
+    ],
+    [
+     "🎯",
+     "Round",
+     "change a number to a simpler number close to it"
+    ],
+    [
+     "🤔",
+     "Estimate",
+     "a sensible guess that is close to the real answer"
+    ]
+   ]
+  },
+  "m5-factors": {
+   "words": [
+    [
+     "✖️",
+     "Multiple",
+     "an answer in a times table"
+    ],
+    [
+     "🧩",
+     "Factor",
+     "a number that divides exactly into another number"
+    ],
+    [
+     "🤝",
+     "Common",
+     "shared by both"
+    ]
+   ]
+  },
+  "e5-news": {
+   "words": [
+    [
+     "📰",
+     "Headline",
+     "the title of a news report"
+    ],
+    [
+     "🗑️",
+     "Litter",
+     "rubbish left lying around"
+    ],
+    [
+     "💬",
+     "Quote",
+     "the exact words someone said"
+    ]
+   ]
+  },
+  "e5-similes": {
+   "words": [
+    [
+     "🔗",
+     "Simile",
+     "a comparison using like or as"
+    ],
+    [
+     "👵",
+     "Gogo",
+     "grandmother"
+    ],
+    [
+     "➰",
+     "Plait",
+     "to weave hair into a braid"
+    ]
+   ],
+   "phrases": [
+    [
+     "as soft as bread dough",
+     "very soft"
+    ],
+    [
+     "her laugh is like thunder",
+     "her laugh is very loud"
+    ],
+    [
+     "as warm as the sun after gloom",
+     "her voice makes you feel warm and happy"
+    ],
+    [
+     "as long as the road to the sea",
+     "her stories are very long"
+    ],
+    [
+     "her hugs are like blankets",
+     "her hugs feel warm and safe"
+    ]
+   ]
+  },
+  "n5-lifecycles": {
+   "words": [
+    [
+     "🐸",
+     "Tadpole",
+     "a baby frog that lives in water"
+    ],
+    [
+     "🦋",
+     "Metamorphosis",
+     "a big change in body shape"
+    ],
+    [
+     "🌱",
+     "Seedling",
+     "a very young plant"
+    ]
+   ]
+  },
+  "n5-metals": {
+   "words": [
+    [
+     "🔩",
+     "Metal",
+     "a hard, shiny material like iron or copper"
+    ],
+    [
+     "⚡",
+     "Conductor",
+     "lets heat or electricity pass through"
+    ],
+    [
+     "🧤",
+     "Insulator",
+     "does not let heat or electricity pass through"
+    ]
+   ]
+  },
+  "l5-feedback": {
+   "words": [
+    [
+     "📝",
+     "Feedback",
+     "comments that help someone improve"
+    ],
+    [
+     "🎯",
+     "Specific",
+     "saying exactly what"
+    ],
+    [
+     "🔧",
+     "Improve",
+     "make something better"
+    ]
+   ]
+  },
+  "l5-relationships": {
+   "words": [
+    [
+     "👫",
+     "Relationship",
+     "how you get on with another person"
+    ],
+    [
+     "❓",
+     "Stranger",
+     "someone you do not know"
+    ],
+    [
+     "🏠",
+     "Personal information",
+     "facts about you, like your address or school"
+    ]
+   ]
+  },
+  "camp5-chance": {
+   "words": [
+    [
+     "🎲",
+     "Chance",
+     "how likely something is to happen"
+    ],
+    [
+     "✅",
+     "Certain",
+     "it will definitely happen"
+    ],
+    [
+     "❌",
+     "Impossible",
+     "it can't happen"
+    ]
+   ]
+  },
+  "camp5-story-structure": {
+   "words": [
+    [
+     "⛰️",
+     "Story mountain",
+     "a plan showing how a story builds up and resolves"
+    ],
+    [
+     "💥",
+     "Problem",
+     "when something goes wrong in a story"
+    ],
+    [
+     "🛠️",
+     "Resolution",
+     "how the problem is solved"
+    ]
+   ]
+  },
+  "camp5-sun-earth-moon": {
+   "words": [
+    [
+     "🌍",
+     "Orbit",
+     "the path one object takes around another"
+    ],
+    [
+     "🔄",
+     "Axis",
+     "an imaginary line the Earth spins around"
+    ],
+    [
+     "🌓",
+     "Phases",
+     "the changing shapes of the Moon we see"
+    ]
+   ]
+  },
+  "camp5-fdp": {
+   "words": [
+    [
+     "🍕",
+     "Fraction",
+     "a part of a whole, like a half"
+    ],
+    [
+     "🔸",
+     "Decimal",
+     "a number with tenths and hundredths, like 0.5"
+    ],
+    [
+     "💯",
+     "Percent",
+     "out of 100"
+    ]
+   ]
+  },
+  "camp5-fact-opinion": {
+   "words": [
+    [
+     "✅",
+     "Fact",
+     "something that can be proved true"
+    ],
+    [
+     "💭",
+     "Opinion",
+     "what someone thinks or feels"
+    ],
+    [
+     "🔍",
+     "Clue word",
+     "a word like think or best that shows an opinion"
+    ]
+   ]
+  },
+  "camp5-sound": {
+   "words": [
+    [
+     "〰️",
+     "Vibration",
+     "moving quickly back and forth"
+    ],
+    [
+     "🔊",
+     "Loudness",
+     "how loud or soft a sound is"
+    ],
+    [
+     "🎵",
+     "Pitch",
+     "how high or low a sound is"
+    ]
+   ]
+  },
+  "m5-capacity": {
+   "words": [
+    [
+     "🥛",
+     "Capacity",
+     "how much a container can hold"
+    ],
+    [
+     "💧",
+     "Millilitre",
+     "a tiny amount of liquid (mℓ)"
+    ],
+    [
+     "🍶",
+     "Litre",
+     "1 000 millilitres (ℓ)"
+    ]
+   ]
+  },
+  "e5-prefixes": {
+   "words": [
+    [
+     "⬅️",
+     "Prefix",
+     "letters added to the start of a word"
+    ],
+    [
+     "➡️",
+     "Suffix",
+     "letters added to the end of a word"
+    ],
+    [
+     "🧱",
+     "Base word",
+     "the word you add to"
+    ]
+   ]
+  },
+  "l5-germs": {
+   "words": [
+    [
+     "🦠",
+     "Germ",
+     "a tiny living thing that can make you sick"
+    ],
+    [
+     "🧼",
+     "Soap",
+     "helps wash germs off"
+    ],
+    [
+     "🤧",
+     "Spread",
+     "pass from one person to another"
+    ]
+   ]
+  },
+  "e5-friendly-letter": {
+   "words": [
+    [
+     "✉️",
+     "Letter",
+     "a written message to someone"
+    ],
+    [
+     "👋",
+     "Greeting",
+     "the hello at the start, like Dear Thabo"
+    ],
+    [
+     "¶",
+     "Paragraph",
+     "a group of sentences about one idea"
+    ]
+   ]
+  },
+  "m5-perimeter-area": {
+   "words": [
+    [
+     "🔲",
+     "Perimeter",
+     "the distance all the way around a shape"
+    ],
+    [
+     "⬛",
+     "Area",
+     "the flat space inside a shape"
+    ],
+    [
+     "📏",
+     "Breadth",
+     "how wide something is"
+    ]
+   ]
+  },
+  "ss5-first-farmers": {
+   "words": [
+    [
+     "🌾",
+     "Crop",
+     "a plant people grow for food"
+    ],
+    [
+     "🏘️",
+     "Settle",
+     "stay and live in one place"
+    ],
+    [
+     "⚒️",
+     "Iron",
+     "a strong metal made by heating rock"
+    ]
+   ]
+  },
+  "ss5-sa-features": {
+   "words": [
+    [
+     "⛰️",
+     "Plateau",
+     "a high, flat area of land"
+    ],
+    [
+     "🧗",
+     "Escarpment",
+     "a long, steep slope at the edge of high land"
+    ],
+    [
+     "🏞️",
+     "Physical feature",
+     "a natural part of the land, like a river or mountain"
+    ]
+   ]
+  },
+  "pyp5-area-perimeter": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "📏",
+     "Perimeter",
+     "the distance around the edge"
+    ],
+    [
+     "🟫",
+     "Area",
+     "the space a flat shape covers"
+    ]
+   ]
+  },
+  "pyp5-news": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "❓",
+     "The five Ws",
+     "who, what, where, when and why"
+    ],
+    [
+     "📰",
+     "Headline",
+     "the title of a news report"
+    ]
+   ]
+  },
+  "pyp5-trade": {
+   "words": [
+    [
+     "🌍",
+     "Theme",
+     "the big topic we explore across subjects"
+    ],
+    [
+     "🍞",
+     "Need",
+     "something you must have to live"
+    ],
+    [
+     "🎮",
+     "Want",
+     "something nice to have, but not needed"
+    ],
+    [
+     "🔄",
+     "Trade",
+     "swap things, or buy them with money"
+    ]
+   ]
+  },
+  "sid5-road": {
+   "words": [
+    [
+     "🛑",
+     "Stop",
+     "stand still"
+    ],
+    [
+     "🦓",
+     "Crossing",
+     "a safe place to cross the road"
+    ],
+    [
+     "🚗",
+     "Traffic",
+     "cars and buses on the road"
+    ]
+   ]
+  },
+  "sid5-shopping": {
+   "words": [
+    [
+     "📝",
+     "List",
+     "the things we need"
+    ],
+    [
+     "✅",
+     "Tick",
+     "a mark to show it is done"
+    ],
+    [
+     "🧑‍💼",
+     "Cashier",
+     "the person you pay at the shop"
+    ]
+   ]
+  }
+ }
+}

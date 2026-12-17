@@ -1,0 +1,7 @@
+{
+  "appId": "africa.pholoso.thinkinglab",
+  "appName": "2to.iQ",
+  "webDir": "dist",
+  "backgroundColor": "#EEF2F0",
+  "android": { "allowMixedContent": false, "webContentsDebuggingEnabled": false }
+}

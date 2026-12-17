@@ -1,0 +1,206 @@
+name: Platform
+
+# The React platform (apps/, packages/, supabase/): checks on every push and pull request that touches it,
+# plus test builds of the Android and iOS apps. Pushes to the platform branch also publish the new app at its own
+# Netlify address (app--<site>.netlify.app), connected to Supabase through the repository variables VITE_SUPABASE_URL
+# and VITE_SUPABASE_ANON_KEY. The live site and its pipeline (ci-cd.yml) are untouched.
+on:
+  push:
+    paths: ["apps/**", "packages/**", "supabase/**", "tools/**", "js/content/**", "css/app.css", "package*.json", "tsconfig.platform.json", "vitest.platform.config.mts", "eslint.config.mjs", ".github/workflows/platform.yml"]
+  pull_request:
+    paths: ["apps/**", "packages/**", "supabase/**", "tools/**", "js/content/**", "css/app.css", "package*.json", "tsconfig.platform.json", "vitest.platform.config.mts", "eslint.config.mjs", ".github/workflows/platform.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Types, lint, module boundaries, tests (database rules included), build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Lessons and styles match the live site
+        run: |
+          node tools/export-content.mjs
+          git diff --exit-code -- packages/content/data packages/ui/src apps/app/src/modules/avatar/legacy-avatar.js || { echo "::error::Run node tools/export-content.mjs and commit the result"; exit 1; }
+      - run: npm run platform:types
+      - run: npm run platform:lint
+      - run: npm run platform:bounds
+      - run: npm run platform:test
+      - name: Build, and check the download stays small for low-end phones
+        run: |
+          npm run app:build
+          size=$(cat apps/app/dist/assets/index-*.js | gzip -c | wc -c)
+          echo "Main bundle: $((size / 1024)) KB gzipped" >> "$GITHUB_STEP_SUMMARY"
+          [ "$size" -lt 150000 ] || { echo "::error::Main bundle is $((size / 1024)) KB gzipped; the budget is 150 KB"; exit 1; }
+
+  preview:
+    name: Publish the new app (app--<site>.netlify.app)
+    needs: checks
+    if: github.event_name == 'push' && github.ref_name == 'platform'
+    runs-on: ubuntu-latest
+    environment:
+      # The same environment as the live site's dev preview, so it gets the same Netlify secrets.
+      name: development
+      url: ${{ steps.deploy.outputs.url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Build, connected to Supabase
+        env:
+          # The project URL and publishable key are public by design (every visitor's browser gets them); they are kept
+          # as repository variables, not in the code. Without them the app is built in demo mode.
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+        run: |
+          [ -n "$VITE_SUPABASE_URL" ] || echo "::warning::VITE_SUPABASE_URL isn't set (Settings > Secrets and variables > Actions > Variables), so this build is in demo mode"
+          npm run app:build
+      - name: Deploy to Netlify
+        id: deploy
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID || vars.NETLIFY_SITE_ID }}
+        run: |
+          [ -n "$NETLIFY_AUTH_TOKEN" ] || { echo "::error::NETLIFY_AUTH_TOKEN isn't available to this job. Add it as a repository secret (Settings > Secrets and variables > Actions > Secrets)"; exit 1; }
+          [ -n "$NETLIFY_SITE_ID" ] || { echo "::error::NETLIFY_SITE_ID isn't available to this job. Add it as a repository secret or variable"; exit 1; }
+          # Deploy from a folder outside the repo: inside it, Netlify's tool sees the workspaces and asks which to use.
+          cp -R apps/app/dist "$RUNNER_TEMP/site" && cd "$RUNNER_TEMP"
+          npx --yes netlify-cli@17.38.1 deploy --dir=site --alias=app \
+            --message="platform @ ${GITHUB_SHA::7}" --json > deploy.json
+          url=$(python3 -c "import json; d=json.load(open('deploy.json')); print(d.get('deploy_url') or d['url'])")
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "New app published at $url" >> "$GITHUB_STEP_SUMMARY"
+
+  android:
+    name: Android app (test build)
+    needs: checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - run: npm ci
+      - run: apps/app/native/build.sh android
+      - uses: actions/upload-artifact@v4
+        with:
+          name: thinking-lab-platform-android
+          path: apps/app/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
+
+  ios:
+    name: iOS app (simulator build)
+    needs: checks
+    # Not on pull requests: GitHub's Mac runners are often unavailable ("not acquired by Runner"), which marks the PR red
+    # although nothing is wrong with our code. It runs on every push and by hand (Run workflow), where that does no harm.
+    if: github.event_name != 'pull_request'
+    runs-on: macos-15
+    # When it does run and no Mac is free, it doesn't fail the run; check this job's own result, and use "Re-run jobs".
+    continue-on-error: true
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: apps/app/native/build.sh ios
+
+  # Signed builds for testers on every push (Platform PRD v1.2, F1): Play internal testing and TestFlight.
+  # They need the store accounts' keys as repository secrets (see apps/app/native/release.sh). Until those are added,
+  # each job says what's missing and stops without failing the run.
+  play-internal:
+    name: Android to Play internal testing
+    needs: checks
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    env:
+      ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+      PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+    steps:
+      - name: Signing keys present?
+        id: keys
+        run: |
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ] && [ -n "$PLAY_SERVICE_ACCOUNT_JSON" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Play upload skipped: add ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD and PLAY_SERVICE_ACCOUNT_JSON as repository secrets"; fi
+      - uses: actions/checkout@v4
+        if: steps.keys.outputs.ok
+      - uses: actions/setup-node@v4
+        if: steps.keys.outputs.ok
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-java@v4
+        if: steps.keys.outputs.ok
+        with:
+          distribution: temurin
+          java-version: "21"
+      - run: npm ci
+        if: steps.keys.outputs.ok
+      - run: apps/app/native/release.sh android
+        if: steps.keys.outputs.ok
+        env:
+          BUILD_NUMBER: ${{ github.run_number }}
+      - uses: r0adkll/upload-google-play@v1
+        if: steps.keys.outputs.ok
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: africa.pholoso.thinkinglab
+          releaseFiles: apps/app/android/app/build/outputs/bundle/release/app-release.aab
+          track: internal
+          status: completed
+
+  testflight:
+    name: iOS to TestFlight
+    needs: checks
+    if: github.event_name == 'push'
+    runs-on: macos-15
+    continue-on-error: true # GitHub's Mac runners are sometimes unavailable; check this job's own result
+    timeout-minutes: 60
+    env:
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - name: Signing keys present?
+        id: keys
+        run: |
+          if [ -n "$APPLE_TEAM_ID" ] && [ -n "$ASC_KEY_ID" ] && [ -n "$ASC_ISSUER_ID" ] && [ -n "$ASC_KEY_P8" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::TestFlight upload skipped: add APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY_P8 as repository secrets"; fi
+      - uses: actions/checkout@v4
+        if: steps.keys.outputs.ok
+      - uses: actions/setup-node@v4
+        if: steps.keys.outputs.ok
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+        if: steps.keys.outputs.ok
+      - run: apps/app/native/release.sh ios
+        if: steps.keys.outputs.ok
+        env:
+          BUILD_NUMBER: ${{ github.run_number }}

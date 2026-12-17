@@ -1,0 +1,5905 @@
+{
+ "level": "grade-7",
+ "units": [
+  {
+   "id": "g7-integers",
+   "grade": 7,
+   "subject": "Mathematics",
+   "title": "Integers: below zero",
+   "topic": "Ordering, adding and subtracting integers",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Flexible Thinking",
+   "caps": "CAPS Grade 7 Mathematics, Term 3: Integers (count, order and compare integers; add and subtract integers; integers in context)",
+   "intention": "Today I am working with numbers below zero.",
+   "prompt": "How did the number line help you?",
+   "lesson": [
+    {
+     "h": "Numbers below zero",
+     "say": "Integers are whole numbers, including negative numbers. Negative numbers are less than zero. Minus five degrees is colder than zero degrees.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−3</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−1</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">0</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3</span></div><p>Numbers to the <b>left</b> of 0 are <b>negative</b>. The further left, the smaller.</p>"
+    },
+    {
+     "h": "Comparing integers",
+     "say": "Minus eight is less than minus two, because it is further left on the number line.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−8</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">&lt;</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−2</span></div><p>Think of temperature: −8 °C is colder than −2 °C.</p>"
+    },
+    {
+     "h": "Adding and subtracting",
+     "say": "Adding a positive number moves right. Subtracting moves left. Minus three plus five equals two. Two minus six equals minus four.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−3 + 5 = 2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2 − 6 = −4</span></div><p>Subtracting a negative is the same as adding: 4 − (−3) = 4 + 3 = 7.</p>"
+    }
+   ],
+   "example": {
+    "q": "At 6 am it was −4 °C in Sutherland. By noon it was 9 degrees warmer. What was the temperature at noon?",
+    "steps": [
+     "Warmer means add.",
+     "Start at −4 and move 9 to the right.",
+     "−4 + 9 = 5 °C."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Place the numbers from smallest to largest.",
+     "items": [
+      "−7",
+      "−1",
+      "0",
+      "3"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start furthest left on a number line."
+     ],
+     "explain": "−7 is left of −1. Both are below zero."
+    },
+    {
+     "type": "sort",
+     "q": "Match each move to its landing point.",
+     "items": [
+      "−6 + 10",
+      "−6 + 6",
+      "−6 + 2"
+     ],
+     "bins": [
+      "0",
+      "−4",
+      "4"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Start at −6 and move right."
+     ],
+     "explain": "Six steps reach zero. Four more reach 4."
+    },
+    {
+     "type": "num",
+     "q": "What is 3 − 8?",
+     "answer": "−5",
+     "options": [
+      "−5",
+      "5",
+      "11",
+      "−11"
+     ],
+     "hints": [
+      "Start at 3.",
+      "Move 8 to the left.",
+      "3 steps gets you to 0, then 5 more."
+     ],
+     "explain": "3 − 8 = −5."
+    },
+    {
+     "type": "num",
+     "q": "What is 5 − (−2)?",
+     "answer": "7",
+     "options": [
+      "7",
+      "3",
+      "−7",
+      "−3"
+     ],
+     "hints": [
+      "Subtracting a negative is adding.",
+      "5 + 2.",
+      "7."
+     ],
+     "explain": "5 − (−2) = 5 + 2 = 7."
+    },
+    {
+     "type": "order",
+     "q": "Order from smallest to biggest.",
+     "items": [
+      "−9",
+      "−4",
+      "0",
+      "6"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "Negatives come first.",
+      "−9 is further left than −4.",
+      "Then 0, then 6."
+     ],
+     "explain": "−9, −4, 0, 6."
+    },
+    {
+     "type": "mcq",
+     "q": "A diver is 12 m below sea level and swims up 5 m. Where is she now?",
+     "options": [
+      "−7 m",
+      "−17 m",
+      "7 m",
+      "17 m"
+     ],
+     "answer": 0,
+     "hints": [
+      "Below sea level is negative: −12.",
+      "Up means add.",
+      "−12 + 5."
+     ],
+     "explain": "−12 + 5 = −7, so 7 m below sea level."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The number line",
+     "Thinking about temperature",
+     "The rule for subtracting negatives",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child compared, added and subtracted negative and positive numbers.",
+   "teacher": "Shows ordering integers and adding and subtracting integers, including subtracting a negative, in context.",
+   "done": "Negative numbers are less than zero. Use a number line to add and subtract."
+  },
+  {
+   "id": "g7-exponents",
+   "grade": 7,
+   "subject": "Mathematics",
+   "title": "Squares, cubes and roots",
+   "topic": "Exponents",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 7 Mathematics, Term 1: Exponents (squares, cubes, square roots and cube roots; exponential form)",
+   "intention": "Today I am using exponents to write repeated multiplication.",
+   "prompt": "How is squaring different from doubling?",
+   "lesson": [
+    {
+     "h": "Exponential form",
+     "say": "Two to the power of four means two times two times two times two, which is sixteen. The small number is the exponent.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2⁴</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">=</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2 × 2 × 2 × 2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">=</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">16</span></div><p>The <b>base</b> is 2. The <b>exponent</b> 4 says how many times to multiply it.</p>"
+    },
+    {
+     "h": "Squares and cubes",
+     "say": "Five squared is five times five, which is twenty-five. Three cubed is three times three times three, which is twenty-seven.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">5² = 25</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3³ = 27</span></div><p class=\"pics\" role=\"img\" aria-label=\"A square and a cube\">🟩 🧊</p><p><b>Squared</b> makes the area of a square. <b>Cubed</b> makes the volume of a cube.</p>"
+    },
+    {
+     "h": "Roots undo powers",
+     "say": "The square root of forty-nine is seven, because seven squared is forty-nine. The cube root of eight is two, because two cubed is eight.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">√49 = 7</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">∛8 = 2</span></div><p>A <b>root</b> works backwards.</p>"
+    }
+   ],
+   "example": {
+    "q": "A square garden has an area of 64 m². How long is each side?",
+    "steps": [
+     "Area of a square = side × side.",
+     "Which number times itself is 64?",
+     "8 × 8 = 64, so each side is 8 m."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each square to its value.",
+     "items": [
+      "6²",
+      "4²",
+      "5²"
+     ],
+     "bins": [
+      "25",
+      "36",
+      "16"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Multiply each number by itself."
+     ],
+     "explain": "6 × 6 is 36; 4 × 4 is 16 and 5 × 5 is 25."
+    },
+    {
+     "type": "order",
+     "q": "Order the cubes from smallest to largest.",
+     "items": [
+      "2³",
+      "3³",
+      "4³",
+      "5³"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Use three equal factors."
+     ],
+     "explain": "The values are 8, 27, 64 and 125."
+    },
+    {
+     "type": "sort",
+     "q": "Match each root to its value.",
+     "items": [
+      "√81",
+      "√49",
+      "√64"
+     ],
+     "bins": [
+      "7",
+      "9",
+      "8"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
+     "hints": [
+      "Which number squared gives the number inside?"
+     ],
+     "explain": "9² is 81, 7² is 49 and 8² is 64."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the same as 10 × 10 × 10?",
+     "options": [
+      "10³",
+      "3¹⁰",
+      "30",
+      "10 × 3"
+     ],
+     "answer": 0,
+     "hints": [
+      "Count how many tens.",
+      "Three tens multiplied.",
+      "10 to the power 3."
+     ],
+     "explain": "10 × 10 × 10 = 10³ = 1 000."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is bigger, 2⁵ or 5²?",
+     "options": [
+      "2⁵",
+      "5²"
+     ],
+     "fixed": true,
+     "answer": 0,
+     "hints": [
+      "Work out each one.",
+      "2⁵ = 32 and 5² = 25.",
+      "32 is bigger."
+     ],
+     "explain": "2⁵ = 32 is bigger than 5² = 25."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you?",
+    "options": [
+     "Writing out the multiplication",
+     "Thinking of squares and cubes",
+     "Working backwards for roots",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child worked with squares, cubes, square roots and cube roots.",
+   "teacher": "Shows exponential notation, calculating squares and cubes, and finding square and cube roots.",
+   "done": "An exponent tells you how many times to multiply. Roots work backwards."
+  },
+  {
+   "id": "g7-equations",
+   "grade": 7,
+   "subject": "Mathematics",
+   "title": "Solving simple equations",
+   "topic": "Algebraic equations",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 7 Mathematics, Term 3: Algebraic equations (write equations from descriptions; solve by inspection and by trial and improvement)",
+   "intention": "Today I am finding the missing number in an equation.",
+   "prompt": "How did you check your answer?",
+   "lesson": [
+    {
+     "h": "What is an equation?",
+     "say": "An equation says two things are equal. x plus four equals ten. The letter x stands for a number we do not know yet.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">x + 4</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">=</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">10</span></div><p>An <b>equation</b> is balanced, like a scale.</p>"
+    },
+    {
+     "h": "Undo to solve",
+     "say": "To solve x plus four equals ten, undo adding four by subtracting four. Ten minus four is six, so x is six.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">x + 4 = 10</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">x = 10 − 4</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">x = 6</span></div><p>Use the <b>opposite operation</b> to find x.</p>"
+    },
+    {
+     "h": "Always check",
+     "say": "Put your answer back in. Six plus four equals ten. It works.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">6 + 4 = 10</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">✓</span></div><p><b>Substitute</b> your answer to check it.</p>"
+    }
+   ],
+   "example": {
+    "q": "Solve 3x = 21.",
+    "steps": [
+     "3x means 3 times x.",
+     "Undo times 3 by dividing by 3: 21 ÷ 3.",
+     "x = 7. Check: 3 × 7 = 21."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the steps for finding x in order.",
+     "items": [
+      "x + 9 = 15",
+      "x = 15 − 9",
+      "x = 6"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Undo addition by subtracting 9."
+     ],
+     "explain": "Subtract 9 from both sides to leave x on its own."
+    },
+    {
+     "type": "sort",
+     "q": "Match each equation to the value of y.",
+     "items": [
+      "4y = 32",
+      "4y = 20",
+      "4y = 12"
+     ],
+     "bins": [
+      "5",
+      "3",
+      "8"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Divide both sides by four."
+     ],
+     "explain": "32 ÷ 4 is 8, 20 ÷ 4 is 5 and 12 ÷ 4 is 3."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps for finding m in order.",
+     "items": [
+      "m − 7 = 12",
+      "m = 12 + 7",
+      "m = 19"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Undo subtraction by adding 7."
+     ],
+     "explain": "Adding 7 to both sides gives m = 19."
+    },
+    {
+     "type": "mcq",
+     "q": "Thabo thinks of a number, doubles it and adds 3. He gets 17. Which equation fits?",
+     "options": [
+      "2n + 3 = 17",
+      "n + 2 + 3 = 17",
+      "3n + 2 = 17",
+      "2(n + 3) = 17"
+     ],
+     "answer": 0,
+     "hints": [
+      "Doubling is times 2.",
+      "Then add 3.",
+      "2n + 3."
+     ],
+     "explain": "2n + 3 = 17."
+    },
+    {
+     "type": "num",
+     "q": "Solve: 2n + 3 = 17",
+     "answer": "7",
+     "options": [
+      "7",
+      "10",
+      "14",
+      "8,5"
+     ],
+     "hints": [
+      "First undo adding 3: 17 − 3.",
+      "Then undo times 2.",
+      "14 ÷ 2."
+     ],
+     "explain": "2n = 14, so n = 7."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Thinking of a balance",
+     "Using the opposite operation",
+     "Checking my answer",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child solved simple equations by undoing operations and checking the answer.",
+   "teacher": "Shows writing and solving one- and two-step linear equations by inverse operations and substitution.",
+   "done": "Undo each operation to find the unknown, then check."
+  },
+  {
+   "id": "g7-story",
+   "grade": 7,
+   "subject": "English Home Language",
+   "title": "Short story: The Last Bus",
+   "topic": "Plot, conflict and character",
+   "domain": "Communication and Expression",
+   "category": "Reflection",
+   "caps": "CAPS Grade 7 English Home Language: Reading and Viewing (short story: plot, conflict, character, setting; inference)",
+   "intention": "Today I am reading a short story and analysing its plot and conflict.",
+   "prompt": "What would you have done in Kaya's place?",
+   "passage": "<div class=\"passage-text\"><p><b>The Last Bus</b> <span class=\"muted\">(a 2to.iQ short story)</span></p>\n<p>Kaya checked her phone again. 17:52. The last bus to Mdantsane left at six, and she was still three blocks from the rank.</p>\n<p>She had stayed late to finish the science project, because her partner, Ludwe, had not shown up. Again.</p>\n<p>She ran. Her school bag bounced against her back like a drum. At the corner, an old man was struggling to lift a crate of oranges onto his cart. Kaya slowed down. If she stopped, she would miss the bus. If she didn't, he might hurt himself.</p>\n<p>She stopped. Together they lifted the crate. \"Enkosi, ntombi,\" he said, and pressed two oranges into her hands.</p>\n<p>When she reached the rank, the bus was pulling away. Kaya's heart sank. Then she saw Ludwe at the back window, waving wildly at the driver. The bus stopped.</p>\n<p>\"I'm sorry about today,\" Ludwe said as she sat down, breathing hard. Kaya handed him an orange. \"Tomorrow,\" she said, \"you're doing the poster.\"</p></div>",
+   "lesson": [
+    {
+     "h": "Read the story",
+     "say": "Read the story, or press Read aloud to hear it part by part.",
+     "html": "<div class=\"passage-text\"><p><b>The Last Bus</b> <span class=\"muted\">(a 2to.iQ short story)</span></p>\n<p>Kaya checked her phone again. 17:52. The last bus to Mdantsane left at six, and she was still three blocks from the rank.</p>\n<p>She had stayed late to finish the science project, because her partner, Ludwe, had not shown up. Again.</p>\n<p>She ran. Her school bag bounced against her back like a drum. At the corner, an old man was struggling to lift a crate of oranges onto his cart. Kaya slowed down. If she stopped, she would miss the bus. If she didn't, he might hurt himself.</p>\n<p>She stopped. Together they lifted the crate. \"Enkosi, ntombi,\" he said, and pressed two oranges into her hands.</p>\n<p>When she reached the rank, the bus was pulling away. Kaya's heart sank. Then she saw Ludwe at the back window, waving wildly at the driver. The bus stopped.</p>\n<p>\"I'm sorry about today,\" Ludwe said as she sat down, breathing hard. Kaya handed him an orange. \"Tomorrow,\" she said, \"you're doing the poster.\"</p></div>"
+    },
+    {
+     "h": "Conflict",
+     "say": "Conflict is the problem in a story. Kaya faces an inner conflict: help the old man, or catch the bus.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Kaya</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">vs</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">time</span></div><p><b>Inner conflict</b> is a struggle inside a character's mind. <b>Outer conflict</b> is with another person or with the world.</p>"
+    },
+    {
+     "h": "Plot and character",
+     "say": "The climax is the moment of greatest tension, when the bus pulls away. We learn about characters from what they do. Kaya stops to help, so she is kind.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Setting</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rising action</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Climax</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Resolution</span></div><p><b>Show, don't tell</b>: actions reveal character.</p>"
+    }
+   ],
+   "example": {
+    "q": "What does Kaya's choice to stop tell us about her?",
+    "steps": [
+     "She knew she might miss the bus.",
+     "She still chose to help a stranger.",
+     "She is kind and puts others first."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the story details to their roles.",
+     "items": [
+      "Kaya",
+      "The way to the bus rank",
+      "Help or catch the bus"
+     ],
+     "bins": [
+      "Setting",
+      "Dilemma",
+      "Character"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "A setting tells you where the action happens."
+     ],
+     "explain": "Kaya faces a difficult choice on her way to the bus rank."
+    },
+    {
+     "type": "mcq",
+     "q": "What is Kaya's inner conflict?",
+     "options": [
+      "Whether to help the man or catch the bus",
+      "Whether to buy oranges",
+      "Whether to do her project",
+      "Whether to call her mother"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is a choice in her mind.",
+      "Two things she wants pull against each other.",
+      "The bus or the old man."
+     ],
+     "explain": "She must choose between helping and catching the bus."
+    },
+    {
+     "type": "sort",
+     "q": "Match the comparisons to the words that signal them.",
+     "items": [
+      "Like a drum",
+      "As quick as a flash",
+      "Like a bell"
+     ],
+     "bins": [
+      "Uses as",
+      "Uses like"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for the word that starts each comparison."
+     ],
+     "explain": "These similes use like or as to connect two things."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does Ludwe stop the bus?",
+     "options": [
+      "He feels sorry for letting her down",
+      "He wants an orange",
+      "The driver asks him",
+      "He missed his stop"
+     ],
+     "answer": 0,
+     "hints": [
+      "What does he say to Kaya?",
+      "I'm sorry about today.",
+      "He wants to make up for it."
+     ],
+     "explain": "He apologises, so he is trying to make up for not helping with the project."
+    },
+    {
+     "type": "order",
+     "q": "Put the plot in order.",
+     "items": [
+      "Kaya is late because she worked alone",
+      "She stops to help the old man",
+      "The bus pulls away",
+      "Ludwe stops the bus"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Why is she late?",
+      "What happens on the way?",
+      "The climax, then the resolution."
+     ],
+     "explain": "Late, helps the man, the bus leaves, Ludwe stops it."
+    }
+   ],
+   "reflect": {
+    "q": "How did you understand the story best?",
+    "options": [
+     "Reading it myself",
+     "Listening to it",
+     "Thinking about the choice",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read a short story and analysed its conflict, plot and characters.",
+   "teacher": "Shows identifying setting, inner conflict, plot structure, a simile and inferring character motivation.",
+   "done": "Stories are driven by conflict, and actions reveal character."
+  },
+  {
+   "id": "g7-figurative",
+   "grade": 7,
+   "subject": "English Home Language",
+   "title": "Figures of speech",
+   "topic": "Simile, metaphor, personification, hyperbole",
+   "domain": "Communication and Expression",
+   "category": "Creativity",
+   "caps": "CAPS Grade 7 English Home Language: Language Structures and Conventions; Literature (figurative language: simile, metaphor, personification, hyperbole, alliteration)",
+   "intention": "Today I am identifying figures of speech and their effect.",
+   "prompt": "Which figure of speech do you use when you talk?",
+   "lesson": [
+    {
+     "h": "Simile and metaphor",
+     "say": "A simile compares using like or as. He ran like the wind. A metaphor says one thing is another. The classroom was a zoo.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Simile: like / as</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Metaphor: is</span></div><p>Both compare. A <b>metaphor</b> is stronger because it says the thing <b>is</b> the other.</p>"
+    },
+    {
+     "h": "Personification",
+     "say": "Personification gives human actions to things that are not human. The wind whispered through the trees.",
+     "html": "<div class=\"passage-text\"><p>The wind <b>whispered</b> through the trees.</p></div><p>Wind cannot whisper. It is given a <b>human</b> action.</p>"
+    },
+    {
+     "h": "Hyperbole and alliteration",
+     "say": "Hyperbole is huge exaggeration. I have told you a million times. Alliteration repeats the first sound. Seven slippery snakes.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Hyperbole: a million times</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Alliteration: seven slippery snakes</span></div><p>Writers use these for <b>effect</b>: to make us feel, see or remember.</p>"
+    }
+   ],
+   "example": {
+    "q": "What figure of speech is: My bag weighs a ton?",
+    "steps": [
+     "Does the bag really weigh a ton?",
+     "No, it is a huge exaggeration.",
+     "It is hyperbole."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the comparisons.",
+     "items": [
+      "As bright as the sun",
+      "Time is a thief",
+      "She ran like the wind"
+     ],
+     "bins": [
+      "Metaphor",
+      "Simile"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for like or as."
+     ],
+     "explain": "A simile uses like or as. A metaphor says one thing is another."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the descriptions of objects.",
+     "items": [
+      "The old car groaned",
+      "The door is blue",
+      "The wind whispered",
+      "The gate is shut"
+     ],
+     "bins": [
+      "Literal",
+      "Personification"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which objects seem to act like people?"
+     ],
+     "explain": "Groaning and whispering give human qualities to the car and wind."
+    },
+    {
+     "type": "mcq",
+     "q": "Time is a thief. What is this?",
+     "options": [
+      "Metaphor",
+      "Simile",
+      "Alliteration",
+      "Personification"
+     ],
+     "answer": 0,
+     "hints": [
+      "Is there like or as?",
+      "No. Time is said to be a thief.",
+      "Metaphor."
+     ],
+     "explain": "It says time is a thief, so it is a metaphor."
+    },
+    {
+     "type": "sort",
+     "q": "Match the phrases to the sound they repeat at the start of words.",
+     "items": [
+      "Big brown bears",
+      "Soft summer sand",
+      "Tall tin towers"
+     ],
+     "bins": [
+      "t sound",
+      "b sound",
+      "s sound"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Say the first sound of each word."
+     ],
+     "explain": "Alliteration repeats an opening sound."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the effect of: I'm so hungry I could eat a horse?",
+     "options": [
+      "It shows how very hungry the speaker is",
+      "It tells us the speaker likes horses",
+      "It describes a horse",
+      "It is a fact"
+     ],
+     "answer": 0,
+     "hints": [
+      "Is it meant to be true?",
+      "It exaggerates.",
+      "It emphasises the hunger."
+     ],
+     "explain": "The hyperbole emphasises extreme hunger."
+    }
+   ],
+   "reflect": {
+    "q": "Which figure of speech is easiest to spot?",
+    "options": [
+     "Simile",
+     "Metaphor",
+     "Personification",
+     "Hyperbole"
+    ]
+   },
+   "parent": "Your child identified similes, metaphors, personification, hyperbole and alliteration.",
+   "teacher": "Shows identifying figures of speech and explaining their effect.",
+   "done": "Figures of speech help writers create pictures and feelings."
+  },
+  {
+   "id": "g7-reported",
+   "grade": 7,
+   "subject": "English Home Language",
+   "title": "Direct and reported speech",
+   "topic": "Direct and indirect speech",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 7 English Home Language: Language Structures and Conventions (direct and indirect speech; tense changes; punctuation)",
+   "intention": "Today I am changing direct speech into reported speech.",
+   "prompt": "What changes when you report what someone said?",
+   "lesson": [
+    {
+     "h": "Direct speech",
+     "say": "Direct speech gives the exact words, inside speech marks. Sipho said, I am tired.",
+     "html": "<div class=\"passage-text\"><p>Sipho said, \"I am tired.\"</p></div><p><b>Direct</b>: the exact words in inverted commas.</p>"
+    },
+    {
+     "h": "Reported speech",
+     "say": "Reported speech tells what someone said without their exact words. Sipho said that he was tired.",
+     "html": "<div class=\"passage-text\"><p>Sipho said that he was tired.</p></div><p><b>Reported</b> (indirect): no speech marks, often with <b>that</b>.</p>"
+    },
+    {
+     "h": "What changes",
+     "say": "In reported speech, the tense moves back. Am becomes was. Will becomes would. I becomes he or she. Today becomes that day.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">am → was</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">will → would</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">I → he/she</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">today → that day</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">here → there</span></div><p>Pronouns, tenses and time words <b>shift</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Change to reported speech: Lindi said, \"I will call you tomorrow.\"",
+    "steps": [
+     "Remove the speech marks and add that.",
+     "I becomes she. Will becomes would. You becomes me or the listener.",
+     "Lindi said that she would call me the next day."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the speech examples.",
+     "items": [
+      "Ama said she was hungry.",
+      "“I am hungry,” said Ama.",
+      "“I agree,” said Neo."
+     ],
+     "bins": [
+      "Direct",
+      "Reported"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Quotation marks show the actual words."
+     ],
+     "explain": "Reported speech tells us what someone said in other words."
+    },
+    {
+     "type": "order",
+     "q": "Build the reported sentence for Neo said, “I am playing soccer.”",
+     "items": [
+      "Neo said",
+      "that he",
+      "was playing",
+      "soccer."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Begin with the speaker."
+     ],
+     "explain": "Neo said that he was playing soccer."
+    },
+    {
+     "type": "sort",
+     "q": "Match each verb to its usual past form in a report.",
+     "items": [
+      "will",
+      "am",
+      "can"
+     ],
+     "bins": [
+      "could",
+      "would",
+      "was"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Imagine telling the story later."
+     ],
+     "explain": "Will can become would, am can become was and can can become could."
+    },
+    {
+     "type": "mcq",
+     "q": "Mom said, \"Come here.\" Which is correct reported speech?",
+     "options": [
+      "Mom told me to come there.",
+      "Mom said come here.",
+      "Mom told me that come here.",
+      "Mom said, come here."
+     ],
+     "answer": 0,
+     "hints": [
+      "A command becomes told someone to.",
+      "Here becomes there.",
+      "Mom told me to come there."
+     ],
+     "explain": "Commands are reported with told … to, and here becomes there."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word often joins the reporting verb to the reported words?",
+     "options": [
+      "that",
+      "but",
+      "because",
+      "and"
+     ],
+     "answer": 0,
+     "hints": [
+      "He said … he was tired.",
+      "A small joining word.",
+      "That."
+     ],
+     "explain": "He said that he was tired."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The list of changes",
+     "Saying it out loud",
+     "Thinking who is speaking",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised changing direct speech into reported speech.",
+   "teacher": "Shows conversion from direct to indirect speech, including tense, pronoun and time-word changes and reported commands.",
+   "done": "Reported speech shifts the tense, pronouns and time words."
+  },
+  {
+   "id": "g7-biodiversity",
+   "grade": 7,
+   "subject": "Natural Sciences",
+   "title": "Biodiversity and classification",
+   "topic": "Classifying living things",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 7 Natural Sciences, Life and Living: Biodiversity (classification of living things; vertebrates and invertebrates; plants with and without seeds; importance of biodiversity)",
+   "intention": "Today I am classifying living things into groups.",
+   "prompt": "Why do scientists classify living things?",
+   "lesson": [
+    {
+     "h": "What is biodiversity?",
+     "say": "Biodiversity is the variety of all living things in an area. South Africa has some of the highest biodiversity in the world.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Many kinds of living things\">🦏 🌿 🐋 🦋 🌸</p><p><b>Bio</b> means life. <b>Diversity</b> means variety.</p>"
+    },
+    {
+     "h": "Vertebrates and invertebrates",
+     "say": "Animals with a backbone are vertebrates: fish, amphibians, reptiles, birds and mammals. Animals without a backbone are invertebrates, such as insects, spiders and worms.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fish</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Amphibians</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Reptiles</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Birds</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mammals</span></div><p><b>Vertebrates</b> have a backbone. <b>Invertebrates</b> do not.</p>"
+    },
+    {
+     "h": "Why it matters",
+     "say": "Every species plays a role. Bees pollinate crops. Wetlands clean water. When we lose species, ecosystems become weaker.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Bees pollinate fruit\">🐝 → 🍎</p><p>Biodiversity gives us <b>food</b>, <b>medicine</b> and <b>clean water</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "A gecko has dry, scaly skin, lays eggs on land and has a backbone. Which group is it in?",
+    "steps": [
+     "It has a backbone, so it is a vertebrate.",
+     "Dry, scaly skin and eggs on land.",
+     "It is a reptile."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort animals by whether they have a backbone.",
+     "items": [
+      "Spider",
+      "Frog",
+      "Snail",
+      "Dog"
+     ],
+     "bins": [
+      "Vertebrate",
+      "Invertebrate"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Feel the bones down the middle of your back."
+     ],
+     "explain": "Frogs and dogs have backbones. Spiders and snails do not."
+    },
+    {
+     "type": "sort",
+     "q": "Match each animal to its group.",
+     "items": [
+      "Cat",
+      "Eagle",
+      "Frog"
+     ],
+     "bins": [
+      "Bird",
+      "Amphibian",
+      "Mammal"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for fur, feathers or a tadpole stage."
+     ],
+     "explain": "Cats are mammals, eagles are birds and frogs are amphibians."
+    },
+    {
+     "type": "mcq",
+     "q": "A frog lives in water as a tadpole and on land as an adult. Which group?",
+     "options": [
+      "Amphibian",
+      "Reptile",
+      "Fish",
+      "Mammal"
+     ],
+     "answer": 0,
+     "hints": [
+      "It lives two lives: water and land.",
+      "Amphi means both.",
+      "Amphibian."
+     ],
+     "explain": "Frogs are amphibians."
+    },
+    {
+     "type": "sort",
+     "q": "Vertebrate or invertebrate?",
+     "items": [
+      "Snail",
+      "Penguin",
+      "Earthworm",
+      "Lizard"
+     ],
+     "bins": [
+      "Invertebrate",
+      "Vertebrate"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Does it have a backbone?",
+      "Snails and worms have none.",
+      "Penguins and lizards do."
+     ],
+     "explain": "Snail and earthworm are invertebrates. Penguin and lizard are vertebrates."
+    },
+    {
+     "type": "mcq",
+     "q": "Why is biodiversity important?",
+     "options": [
+      "Ecosystems need many species to stay healthy",
+      "It is not important",
+      "Only big animals matter",
+      "It only matters in zoos"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about bees and crops.",
+      "Every species has a role.",
+      "Healthy ecosystems."
+     ],
+     "explain": "Many species working together keep ecosystems healthy."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you classify?",
+    "options": [
+     "Asking: does it have a backbone?",
+     "Thinking of examples",
+     "Looking at body features",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned about biodiversity and classified animals into vertebrate and invertebrate groups.",
+   "teacher": "Shows classification of animals by key features and explaining the importance of biodiversity.",
+   "done": "Scientists group living things by their features."
+  },
+  {
+   "id": "g7-separating",
+   "grade": 7,
+   "subject": "Natural Sciences",
+   "title": "Separating mixtures",
+   "topic": "Filtration, evaporation, distillation, chromatography",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 7 Natural Sciences, Matter and Materials: Separating mixtures (hand sorting, sieving, filtration, decanting, evaporation, distillation, chromatography)",
+   "intention": "Today I am choosing the right method to separate a mixture.",
+   "prompt": "Which method would you use at home?",
+   "lesson": [
+    {
+     "h": "Filtration and sieving",
+     "say": "A sieve separates big pieces from small ones. A filter lets liquid through and traps solid particles, like sand in muddy water.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Sieve and filter\">🥣 ☕</p><p><b>Filtration</b> separates an insoluble solid from a liquid.</p>"
+    },
+    {
+     "h": "Evaporation",
+     "say": "When salt is dissolved in water, filtering will not work. Heat the solution. The water evaporates and the salt is left behind.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Salt water</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Heat</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Salt crystals</span></div><p><b>Evaporation</b> gets back a dissolved solid.</p>"
+    },
+    {
+     "h": "Distillation and chromatography",
+     "say": "Distillation boils a liquid and cools the steam to collect pure water. Chromatography separates the colours in ink as water moves up paper.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Boil</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Steam</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cool</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Pure water</span></div><p class=\"pics\" role=\"img\" aria-label=\"Ink colours separating on paper\">🖊️ 📄 🌈</p><p>Each method uses a different <b>property</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "How would you separate sand, salt and water?",
+    "steps": [
+     "First filter: the sand stays in the filter paper.",
+     "The salt water passes through.",
+     "Then evaporate the water to get the salt."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the steps for filtering sandy water in order.",
+     "items": [
+      "Fit filter paper in a funnel",
+      "Pour in the sandy water",
+      "Collect the water that drips through"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Set up the filter before pouring."
+     ],
+     "explain": "The paper holds back grains of sand while water passes through."
+    },
+    {
+     "type": "sort",
+     "q": "Match the mixture to a way of getting the named part.",
+     "items": [
+      "Salt from salt water",
+      "Sand from water",
+      "Iron filings from sand"
+     ],
+     "bins": [
+      "Magnet",
+      "Evaporation",
+      "Filtration"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which solid has dissolved?"
+     ],
+     "explain": "Water evaporates to leave salt. A filter catches sand and a magnet attracts iron."
+    },
+    {
+     "type": "mcq",
+     "q": "Which method separates the colours in black ink?",
+     "options": [
+      "Chromatography",
+      "Filtration",
+      "Sieving",
+      "Decanting"
+     ],
+     "answer": 0,
+     "hints": [
+      "Paper and water.",
+      "Colours travel different distances.",
+      "Chromatography."
+     ],
+     "explain": "Chromatography separates ink colours."
+    },
+    {
+     "type": "mcq",
+     "q": "Which method gives you pure drinking water from sea water?",
+     "options": [
+      "Distillation",
+      "Sieving",
+      "Chromatography",
+      "Hand sorting"
+     ],
+     "answer": 0,
+     "hints": [
+      "Boil and collect the steam.",
+      "Cool the steam back to liquid.",
+      "Distillation."
+     ],
+     "explain": "Distillation collects pure water from steam."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps for separating sand, salt and water in order.",
+     "items": [
+      "Filter the mixture",
+      "Collect the salt water",
+      "Evaporate the water",
+      "Salt remains"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Remove the sand first.",
+      "Then deal with the dissolved salt.",
+      "Salt is left last."
+     ],
+     "explain": "Filter, collect, evaporate, salt remains."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you choose a method?",
+    "options": [
+     "Thinking about dissolving",
+     "Picturing the equipment",
+     "Thinking about particle size",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how to separate mixtures by filtering, evaporating, distilling and chromatography.",
+   "teacher": "Shows selecting separation methods based on properties such as solubility and particle size.",
+   "done": "Choose a separation method based on the properties of the mixture."
+  },
+  {
+   "id": "g7-heat",
+   "grade": 7,
+   "subject": "Natural Sciences",
+   "title": "How heat moves",
+   "topic": "Conduction, convection and radiation",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 7 Natural Sciences, Energy and Change: Heat transfer (conduction, convection, radiation; insulation and energy saving)",
+   "intention": "Today I am learning the three ways heat moves.",
+   "prompt": "Where do you see heat moving at home?",
+   "lesson": [
+    {
+     "h": "Conduction",
+     "say": "Conduction is heat moving through a solid, by touch. A metal spoon in hot tea gets hot all the way up.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Spoon in tea\">🥄 ☕</p><p>Metals are good <b>conductors</b>. Wood and plastic are <b>insulators</b>.</p>"
+    },
+    {
+     "h": "Convection",
+     "say": "Convection is heat moving through liquids and gases. Warm water or air rises, cool water or air sinks, making a current.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Warm rises</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cool sinks</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Current</span></div><p><b>Convection currents</b> heat a pot of water.</p>"
+    },
+    {
+     "h": "Radiation",
+     "say": "Radiation is heat moving as invisible waves, even through empty space. The sun warms Earth by radiation.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Sun's rays to Earth\">☀️ 〰️ 🌍</p><p><b>Radiation</b> needs no particles. Dark, dull surfaces absorb it best.</p>"
+    }
+   ],
+   "example": {
+    "q": "Why do pots have plastic or wooden handles?",
+    "steps": [
+     "Metal conducts heat well.",
+     "Plastic and wood are insulators.",
+     "The handle stays cool, so you do not get burnt."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each example to the main way heat travels.",
+     "items": [
+      "Along a metal rod",
+      "In rising warm air",
+      "Across space from the sun"
+     ],
+     "bins": [
+      "Radiation",
+      "Conduction",
+      "Convection"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Look for touching particles, moving air or waves."
+     ],
+     "explain": "Conduction moves heat along the rod. Convection carries it with air. Radiation crosses space."
+    },
+    {
+     "type": "order",
+     "q": "Order one convection cycle starting at the heater.",
+     "items": [
+      "Air near the heater warms",
+      "The warmer air rises",
+      "Far from the heater the air cools",
+      "The cooler air sinks"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Warmer air is less dense."
+     ],
+     "explain": "Rising warm air and sinking cool air form a moving current."
+    },
+    {
+     "type": "mcq",
+     "q": "How does heat from the sun reach Earth?",
+     "options": [
+      "Radiation",
+      "Conduction",
+      "Convection"
+     ],
+     "answer": 0,
+     "hints": [
+      "Space is empty.",
+      "No particles to pass it on.",
+      "Radiation."
+     ],
+     "explain": "Radiation can travel through empty space."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the materials by how well they conduct heat.",
+     "items": [
+      "Wool",
+      "Copper",
+      "Aluminium",
+      "Cork"
+     ],
+     "bins": [
+      "Good conductor",
+      "Insulator"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Compare metals with materials that trap air."
+     ],
+     "explain": "Copper and aluminium conduct heat well. Wool and cork slow its transfer."
+    },
+    {
+     "type": "mcq",
+     "q": "Why do people in hot places often paint roofs white?",
+     "options": [
+      "Light colours reflect radiation",
+      "White conducts heat",
+      "White is cheaper",
+      "It causes convection"
+     ],
+     "answer": 0,
+     "hints": [
+      "Dark surfaces absorb heat.",
+      "Light surfaces reflect it.",
+      "Reflect radiation."
+     ],
+     "explain": "White reflects the sun's radiation and keeps the house cooler."
+    }
+   ],
+   "reflect": {
+    "q": "Which way of heat moving made most sense?",
+    "options": [
+     "Conduction",
+     "Convection",
+     "Radiation",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how heat moves by conduction, convection and radiation.",
+   "teacher": "Shows distinguishing the three modes of heat transfer and applying insulation to everyday contexts.",
+   "done": "Heat moves by conduction, convection and radiation."
+  },
+  {
+   "id": "g7-selfimage",
+   "grade": 7,
+   "subject": "Life Orientation",
+   "title": "Self-image and peer pressure",
+   "topic": "Development of the self",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "caps": "CAPS Grade 7 Life Orientation: Development of the self in society (self-image; peer pressure; personal strengths; respect for self and others)",
+   "intention": "Today I am thinking about how I see myself and how to handle peer pressure.",
+   "prompt": "What is one thing you like about yourself?",
+   "lesson": [
+    {
+     "h": "Self-image",
+     "say": "Self-image is how you see yourself. It is shaped by your family, friends, media and your own thoughts. A healthy self-image accepts strengths and things you are working on.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"A mirror\">🪞</p><p>Social media shows <b>edited</b> lives. Compare yourself to who you were yesterday, not to a filter.</p>"
+    },
+    {
+     "h": "Peer pressure",
+     "say": "Peer pressure is when people your age push you to do something. It can be positive, like studying together, or negative, like skipping class.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Positive: join a team</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Negative: bunk school</span></div><p><b>Peer pressure</b> can go either way.</p>"
+    },
+    {
+     "h": "Saying no with confidence",
+     "say": "To resist negative pressure, say no clearly. Give a reason, or suggest something else. Walk away if you need to. Choose friends who respect your no.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Say no</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Give a reason</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Suggest something else</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Walk away</span></div><p>Being <b>assertive</b> is clear and respectful.</p>"
+    }
+   ],
+   "example": {
+    "q": "Friends dare Lebo to share a rude photo of a classmate. What can she do?",
+    "steps": [
+     "It would hurt the classmate and could be against school rules or the law.",
+     "She says: No, that's not cool.",
+     "She suggests something else, and tells an adult if the photo is being shared."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these things friends might say.",
+     "items": [
+      "Join us if you like.",
+      "Do it or we will laugh.",
+      "It is fine to say no.",
+      "You must copy us."
+     ],
+     "bins": [
+      "Pressure",
+      "Support"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Can the other person choose freely?"
+     ],
+     "explain": "Support respects your choice. Threats and demands put pressure on you."
+    },
+    {
+     "type": "order",
+     "q": "Build a clear and polite refusal.",
+     "items": [
+      "No thanks.",
+      "I would rather",
+      "stay here."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the refusal."
+     ],
+     "explain": "No thanks sets a limit. The rest explains your choice."
+    },
+    {
+     "type": "mcq",
+     "q": "What shapes your self-image?",
+     "options": [
+      "All of these",
+      "Family",
+      "Friends",
+      "Media"
+     ],
+     "answer": 0,
+     "hints": [
+      "Many things influence us.",
+      "Family, friends, media and our thoughts.",
+      "All of these."
+     ],
+     "explain": "Family, friends, media and our own thoughts all shape self-image."
+    },
+    {
+     "type": "mcq",
+     "q": "Why can comparing yourself to social media be unhelpful?",
+     "options": [
+      "Posts are often edited and show only the best moments",
+      "Social media is always true",
+      "Everyone looks the same",
+      "It is not unhelpful"
+     ],
+     "answer": 0,
+     "hints": [
+      "Do people post their bad days?",
+      "Photos can be filtered.",
+      "Edited highlights."
+     ],
+     "explain": "Social media often shows edited highlights, not real life."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the strategies.",
+     "items": [
+      "Walk away",
+      "Give in to fit in",
+      "Suggest another activity",
+      "Keep it secret when someone is in danger"
+     ],
+     "bins": [
+      "Helpful",
+      "Unhelpful"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones keep you true to yourself?",
+      "Giving in and hiding danger do not help.",
+      "Walking away and suggesting something else help."
+     ],
+     "explain": "Walking away and suggesting something else are helpful."
+    }
+   ],
+   "reflect": {
+    "q": "Which strategy will you use?",
+    "options": [
+     "Saying no clearly",
+     "Suggesting something else",
+     "Walking away",
+     "Talking to an adult"
+    ]
+   },
+   "parent": "Your child explored self-image and practised assertive ways to handle peer pressure.",
+   "teacher": "Shows understanding of influences on self-image, positive and negative peer pressure, and assertive refusal skills.",
+   "done": "You can say no clearly and respectfully."
+  },
+  {
+   "id": "g7-rights",
+   "grade": 7,
+   "subject": "Life Orientation",
+   "title": "Rights and responsibilities",
+   "topic": "The Bill of Rights",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Reflection",
+   "caps": "CAPS Grade 7 Life Orientation: Constitutional rights and responsibilities (the Bill of Rights; children's rights; responsibilities that go with rights)",
+   "intention": "Today I am learning about my rights and the responsibilities that go with them.",
+   "prompt": "Which right matters most to you, and why?",
+   "lesson": [
+    {
+     "h": "The Bill of Rights",
+     "say": "South Africa's Constitution was adopted in 1996. Chapter 2 is the Bill of Rights. It protects the rights of everyone in the country.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Constitution and justice\">📜 ⚖️</p><p>The <b>Constitution</b> is the highest law in South Africa.</p>"
+    },
+    {
+     "h": "Some of your rights",
+     "say": "Everyone has the right to equality, dignity, life, freedom of expression and a basic education. Children have extra protection, such as the right to be protected from abuse and harmful work.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Equality</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Dignity</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Education</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Freedom of expression</span></div><p>Section 28 protects <b>children's rights</b>.</p>"
+    },
+    {
+     "h": "Rights come with responsibilities",
+     "say": "If you have the right to education, you have the responsibility to attend and let others learn. Your freedom of expression must not be used to spread hate.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Right to education</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">→</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Respect others' learning</span></div><p>My rights end where they <b>harm</b> someone else's.</p>"
+    }
+   ],
+   "example": {
+    "q": "You have freedom of expression. Can you post lies about a classmate?",
+    "steps": [
+     "Freedom of expression is a right.",
+     "But your classmate has a right to dignity.",
+     "No. Rights have limits and come with responsibilities."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which chapter of the Constitution is the Bill of Rights?",
+     "options": [
+      "Chapter 2",
+      "Chapter 1",
+      "Chapter 10",
+      "Chapter 5"
+     ],
+     "answer": 0,
+     "hints": [
+      "It comes early in the Constitution.",
+      "Right after the founding provisions.",
+      "Chapter 2."
+     ],
+     "explain": "The Bill of Rights is Chapter 2."
+    },
+    {
+     "type": "sort",
+     "q": "Match an action to the right it respects.",
+     "items": [
+      "Let others study",
+      "Ask before sharing a photo",
+      "Give everyone a fair turn"
+     ],
+     "bins": [
+      "Privacy",
+      "Equality",
+      "Education"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about what each action protects."
+     ],
+     "explain": "Study time supports learning. Permission protects privacy. Fair turns support equality."
+    },
+    {
+     "type": "sort",
+     "q": "Sort examples by how learners are treated.",
+     "items": [
+      "Everyone may take a turn",
+      "Only boys may speak",
+      "Girls may not join",
+      "All may apply"
+     ],
+     "bins": [
+      "Unfair exclusion",
+      "Equal opportunity"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look at who is allowed to take part."
+     ],
+     "explain": "An equal opportunity gives everyone a chance."
+    },
+    {
+     "type": "mcq",
+     "q": "In what year was the current Constitution adopted?",
+     "options": [
+      "1996",
+      "1994",
+      "1976",
+      "2000"
+     ],
+     "answer": 0,
+     "hints": [
+      "Two years after the first democratic election.",
+      "1994 + 2.",
+      "1996."
+     ],
+     "explain": "The Constitution was adopted in 1996."
+    },
+    {
+     "type": "sort",
+     "q": "Right or responsibility?",
+     "items": [
+      "To be safe at school",
+      "To not bully others",
+      "To have a basic education",
+      "To look after school property"
+     ],
+     "bins": [
+      "Right",
+      "Responsibility"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "A right is something you are entitled to.",
+      "A responsibility is something you must do.",
+      "Not bullying and caring for property are duties."
+     ],
+     "explain": "Safety and education are rights. Not bullying and caring for property are responsibilities."
+    }
+   ],
+   "reflect": {
+    "q": "Which right matters most to you?",
+    "options": [
+     "Equality",
+     "Dignity",
+     "Education",
+     "Freedom of expression"
+    ]
+   },
+   "parent": "Your child learned about the Bill of Rights and the responsibilities that go with rights.",
+   "teacher": "Shows knowledge of the Bill of Rights, children's rights and linking rights to responsibilities.",
+   "done": "Every right comes with a responsibility."
+  },
+  {
+   "id": "g7-study",
+   "grade": 7,
+   "subject": "Life Orientation",
+   "title": "Study skills that work",
+   "topic": "World of work: study skills",
+   "domain": "Creativity and Metacognition",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 7 Life Orientation: World of work (study skills and study methods; planning a study timetable; learning styles and strategies)",
+   "intention": "Today I am learning study methods that help me remember.",
+   "prompt": "Which study method will you try this week?",
+   "lesson": [
+    {
+     "h": "Test yourself",
+     "say": "Re-reading feels easy but does not help much. Testing yourself, by covering your notes and trying to recall, helps you remember far better.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Read</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cover</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Recall</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Check</span></div><p><b>Active recall</b> beats re-reading.</p>"
+    },
+    {
+     "h": "Spread it out",
+     "say": "Study a little each day instead of everything the night before. Short sessions spread over time help memory.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mon</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wed</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fri</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sun</span></div><p><b>Spaced practice</b>: 25 minutes, then a 5-minute break.</p>"
+    },
+    {
+     "h": "Make it visual",
+     "say": "Mind maps, flow diagrams and summaries in your own words help you see how ideas connect.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Mind map\">🧠 🗺️</p><p>Turn notes into <b>pictures</b>, <b>diagrams</b> or <b>questions</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Zinhle has a science test on Friday. It is Monday. How should she plan?",
+    "steps": [
+     "Split the work into small parts.",
+     "Study one part each day, and test herself on earlier parts.",
+     "On Thursday, do practice questions, then sleep well."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the steps for testing yourself with a card.",
+     "items": [
+      "Read the question",
+      "Try to recall the answer",
+      "Turn the card over",
+      "Compare with your answer"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Try to remember before looking."
+     ],
+     "explain": "Checking after you recall shows what you still need to practise."
+    },
+    {
+     "type": "mcq",
+     "q": "When is the best time to start studying for a test?",
+     "options": [
+      "A few days before, a little each day",
+      "The night before",
+      "The morning of the test",
+      "Never"
+     ],
+     "answer": 0,
+     "hints": [
+      "Spread it out.",
+      "Small sessions over days.",
+      "A few days before."
+     ],
+     "explain": "Spaced practice over several days works better than cramming."
+    },
+    {
+     "type": "order",
+     "q": "Build a mind map from the centre outwards.",
+     "items": [
+      "Write the central topic",
+      "Draw branches for main ideas",
+      "Add details to each branch"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Begin with the broadest idea."
+     ],
+     "explain": "Branches link details to ideas and ideas to the central topic."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the best study space?",
+     "options": [
+      "Quiet, with your phone away",
+      "In bed with music videos",
+      "With friends chatting",
+      "In front of the TV"
+     ],
+     "answer": 0,
+     "hints": [
+      "Fewer distractions.",
+      "Phones pull attention.",
+      "Quiet, phone away."
+     ],
+     "explain": "A quiet space without phone distractions helps focus."
+    },
+    {
+     "type": "order",
+     "q": "Put the active recall steps in order.",
+     "items": [
+      "Read a section",
+      "Cover it",
+      "Recall it aloud or on paper",
+      "Check what you missed"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start by learning.",
+      "Then hide it.",
+      "Then test and check."
+     ],
+     "explain": "Read, cover, recall, check."
+    }
+   ],
+   "reflect": {
+    "q": "Which method suits you best?",
+    "options": [
+     "Testing myself",
+     "Mind maps",
+     "Short daily sessions",
+     "Studying with a partner"
+    ]
+   },
+   "parent": "Your child learned study methods such as testing yourself, spacing practice and mind maps.",
+   "teacher": "Shows knowledge of evidence-based study strategies and planning study time.",
+   "done": "Test yourself, spread study out, and make it visual."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "cam7-integers",
+   "grade": 7,
+   "title": "Negative numbers",
+   "topic": "Number: integers",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Lower Secondary Mathematics (0862), Stage 7: Number (adding, subtracting, multiplying and dividing integers)",
+   "intention": "Today I am calculating with negative numbers.",
+   "prompt": "Where do you see negative numbers in real life?",
+   "lesson": [
+    {
+     "h": "The number line",
+     "say": "Negative numbers are less than zero. On a number line they are to the left of zero. Minus 5 is colder than minus 2.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−5</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">0</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3</span></div>"
+    },
+    {
+     "h": "Adding and subtracting",
+     "say": "Adding a negative number is the same as subtracting. Subtracting a negative number is the same as adding. 4 minus minus 3 is 4 plus 3, which is 7.",
+     "html": "<p>4 + (−3) = 1 · 4 − (−3) = <b>7</b></p>"
+    },
+    {
+     "h": "Multiplying and dividing",
+     "say": "When multiplying or dividing, two signs the same give a positive answer. Two different signs give a negative answer.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+ × + = +</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">− × − = +</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+ × − = −</span></div>"
+    }
+   ],
+   "example": {
+    "q": "The temperature is −4 °C and rises by 9 degrees. What is the new temperature?",
+    "steps": [
+     "Start at −4.",
+     "Rise by 9: −4 + 9.",
+     "= 5 °C."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each sum to its value.",
+     "items": [
+      "−6 + 10",
+      "−6 + 3",
+      "−6 + 5"
+     ],
+     "bins": [
+      "−3",
+      "−1",
+      "4"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Move right from −6."
+     ],
+     "explain": "Adding 10 passes zero. Adding 3 or 5 leaves a negative value."
+    },
+    {
+     "type": "order",
+     "q": "Put the calculation in order.",
+     "items": [
+      "5 − (−2)",
+      "5 + 2",
+      "7"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Subtracting a negative means adding."
+     ],
+     "explain": "Moving two steps right from 5 gives 7."
+    },
+    {
+     "type": "sort",
+     "q": "Sort products by their sign.",
+     "items": [
+      "−3 × −4",
+      "3 × −4",
+      "−3 × 4",
+      "3 × 4"
+     ],
+     "bins": [
+      "Negative",
+      "Positive"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Compare the signs of the factors."
+     ],
+     "explain": "Equal signs give a positive product. Different signs give a negative product."
+    },
+    {
+     "type": "num",
+     "q": "Work out −20 ÷ 5.",
+     "answer": "−4",
+     "options": [
+      "−4",
+      "4",
+      "−15",
+      "−100"
+     ],
+     "hints": [
+      "Different signs give negative.",
+      "20 ÷ 5 = 4.",
+      "−4."
+     ],
+     "explain": "Different signs give a negative: −4."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the coldest temperature?",
+     "options": [
+      "−8 °C",
+      "−3 °C",
+      "0 °C",
+      "2 °C"
+     ],
+     "answer": 0,
+     "hints": [
+      "Coldest is lowest.",
+      "Furthest left on the number line.",
+      "−8."
+     ],
+     "explain": "−8 is the lowest temperature."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The number line",
+     "The sign rules",
+     "Thinking about temperature",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child calculated with negative numbers.",
+   "teacher": "Shows ordering integers and applying the four operations with negative numbers.",
+   "done": "Subtracting a negative adds. Same signs multiply to positive."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "cam7-expressions",
+   "grade": 7,
+   "title": "Expressions and substitution",
+   "topic": "Algebra",
+   "category": "Problem Solving",
+   "caps": "Cambridge Lower Secondary Mathematics (0862), Stage 7: Algebra (writing expressions; collecting like terms; substitution)",
+   "intention": "Today I am writing and simplifying expressions.",
+   "prompt": "How would you write 'three more than a number' in maths?",
+   "lesson": [
+    {
+     "h": "Letters for numbers",
+     "say": "In algebra, a letter stands for an unknown number. 'Three more than n' is n plus 3. 'Double n' is 2n.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">n + 3</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2n</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">n − 5</span></div>"
+    },
+    {
+     "h": "Collecting like terms",
+     "say": "Like terms have the same letter. 3a plus 2a is 5a. But 3a plus 2b can't be simplified, because the letters are different.",
+     "html": "<p>3a + 2a + 4b = <b>5a + 4b</b></p>"
+    },
+    {
+     "h": "Substitution",
+     "say": "To substitute, replace the letter with its value. If n is 4, then 2n plus 3 is 2 times 4 plus 3, which is 11.",
+     "html": "<p>n = 4: 2n + 3 = <b>11</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Simplify 5x + 3 + 2x − 1, then find its value when x = 2.",
+    "steps": [
+     "Collect x terms: 5x + 2x = 7x. Numbers: 3 − 1 = 2.",
+     "7x + 2.",
+     "When x = 2: 7 × 2 + 2 = 16."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the words to the expression.",
+     "items": [
+      "Five less than y",
+      "Five times y",
+      "Five more than y"
+     ],
+     "bins": [
+      "5y",
+      "y + 5",
+      "y − 5"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Less than means subtract here."
+     ],
+     "explain": "Start with y, then subtract, multiply or add as directed."
+    },
+    {
+     "type": "sort",
+     "q": "Match like terms to their sum.",
+     "items": [
+      "4a + 3a",
+      "4a + a",
+      "4a + 2a"
+     ],
+     "bins": [
+      "5a",
+      "7a",
+      "6a"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
+     "hints": [
+      "Add the numbers in front of a."
+     ],
+     "explain": "Four plus three gives seven lots of a. A single a counts as one."
+    },
+    {
+     "type": "mcq",
+     "q": "Simplify 2x + 5y + 3x.",
+     "options": [
+      "5x + 5y",
+      "10xy",
+      "5x + 8y",
+      "10x"
+     ],
+     "answer": 0,
+     "hints": [
+      "Collect the x terms.",
+      "2x + 3x = 5x.",
+      "Keep 5y."
+     ],
+     "explain": "5x + 5y."
+    },
+    {
+     "type": "order",
+     "q": "Find 3n − 2 when n = 5. Put the steps in order.",
+     "items": [
+      "3 × 5 − 2",
+      "15 − 2",
+      "13"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Replace n first."
+     ],
+     "explain": "Multiply before subtracting."
+    },
+    {
+     "type": "num",
+     "q": "Find a + b when a = 7 and b = −3.",
+     "answer": "4",
+     "options": [
+      "4",
+      "10",
+      "−4",
+      "−10"
+     ],
+     "hints": [
+      "7 + (−3).",
+      "7 − 3.",
+      "4."
+     ],
+     "explain": "7 + (−3) = 4."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Writing words as algebra",
+     "Collecting like terms",
+     "Substituting carefully",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child wrote, simplified and evaluated algebraic expressions.",
+   "teacher": "Shows forming expressions from words, collecting like terms and substituting integer values.",
+   "done": "Collect like terms, then substitute to find the value."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "cam7-eng-inference",
+   "grade": 7,
+   "title": "Reading between the lines",
+   "topic": "Reading: inference",
+   "category": "Communication",
+   "caps": "Cambridge Lower Secondary English (1111), Stage 7: Reading (inferring meaning and character from clues)",
+   "intention": "Today I am working out what a writer suggests without saying.",
+   "prompt": "How can you tell what someone is thinking without asking them?",
+   "passage": "<div class=\"passage-text\"><p><b>The Gate</b> <span class=\"muted\">(a 2to.iQ story opening)</span></p>\n<p>Ayanda had walked past the old gate every day for a year, and every day it had been locked. Today it stood open, just a little, the padlock hanging from the chain like a loose tooth. She checked the street behind her. Empty. Her hand was already on the cold metal before she had decided anything at all.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the text",
+     "say": "Read the text, or press Read aloud to hear it part by part.",
+     "html": "<div class=\"passage-text\"><p><b>The Gate</b> <span class=\"muted\">(a 2to.iQ story opening)</span></p>\n<p>Ayanda had walked past the old gate every day for a year, and every day it had been locked. Today it stood open, just a little, the padlock hanging from the chain like a loose tooth. She checked the street behind her. Empty. Her hand was already on the cold metal before she had decided anything at all.</p></div>"
+    },
+    {
+     "h": "Clues and inferences",
+     "say": "An inference is a sensible conclusion from clues. Ayanda checks the empty street, which suggests she feels she might be doing something she shouldn't.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Clue</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">What it suggests</span></div>"
+    },
+    {
+     "h": "Explaining your inference",
+     "say": "Always say which words led you to your inference. Look at this line: 'Her hand was already on the cold metal before she had decided.' It suggests her curiosity is stronger than her caution.",
+     "html": "<p>Inference + <b>quotation</b> + explanation</p>"
+    }
+   ],
+   "example": {
+    "q": "What does 'every day it had been locked' tell us about Ayanda?",
+    "steps": [
+     "She noticed the gate every single day.",
+     "That suggests she has wondered about it for a long time.",
+     "She is curious about what is behind it."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each clue to the idea it supports.",
+     "items": [
+      "Checks behind her",
+      "Padlock like a loose tooth",
+      "Acts before deciding"
+     ],
+     "bins": [
+      "Unsteady lock",
+      "Curiosity takes over",
+      "Worries about being seen"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Link a movement or comparison to its likely meaning."
+     ],
+     "explain": "Looking back suggests caution. A loose tooth wobbles. Acting quickly suggests curiosity."
+    },
+    {
+     "type": "mcq",
+     "q": "What does the simile 'like a loose tooth' suggest about the padlock?",
+     "options": [
+      "It is about to come off",
+      "It is new and strong",
+      "It is made of teeth",
+      "It is painful"
+     ],
+     "answer": 0,
+     "hints": [
+      "What happens to a loose tooth?",
+      "It falls out soon.",
+      "About to come off."
+     ],
+     "explain": "A loose tooth will soon fall out, like the padlock."
+    },
+    {
+     "type": "mcq",
+     "q": "What does 'before she had decided anything at all' suggest?",
+     "options": [
+      "Her curiosity acts before her caution",
+      "She is very careful",
+      "She doesn't want to go in",
+      "She is asleep"
+     ],
+     "answer": 0,
+     "hints": [
+      "Her hand moves first.",
+      "Thinking comes later.",
+      "Curiosity wins."
+     ],
+     "explain": "She acts on curiosity before thinking it through."
+    },
+    {
+     "type": "sort",
+     "q": "Sort details from the story and ideas a reader adds.",
+     "items": [
+      "Ayanda checks the street",
+      "Ayanda is curious",
+      "She wants to avoid being seen"
+     ],
+     "bins": [
+      "Inference",
+      "Stated action"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Which detail could a camera record directly?"
+     ],
+     "explain": "Checking the street is visible. Her feelings and motives are inferred."
+    },
+    {
+     "type": "order",
+     "q": "Build a sentence that supports an inference.",
+     "items": [
+      "I think the lock is loose",
+      "because the writer compares it",
+      "to a loose tooth."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Give the idea before the reason."
+     ],
+     "explain": "A detail from the text supports the interpretation."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Finding clues",
+     "Quoting the words",
+     "Explaining what they suggest",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child worked out what a story suggests about a character, using clues.",
+   "teacher": "Shows making and justifying inferences about character and situation with reference to the text.",
+   "done": "Find the clue, quote it, and explain what it suggests."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "cam7-eng-paragraphs",
+   "grade": 7,
+   "title": "Paragraphs that flow",
+   "topic": "Writing: cohesion",
+   "category": "Planning and Organisation",
+   "caps": "Cambridge Lower Secondary English (1111), Stage 7: Writing (organising paragraphs; topic sentences; connectives for cohesion)",
+   "intention": "Today I am organising my writing into clear, linked paragraphs.",
+   "prompt": "How do you know when to start a new paragraph?",
+   "lesson": [
+    {
+     "h": "One idea per paragraph",
+     "say": "Start a new paragraph for a new idea, a new time, a new place or a new speaker. Each paragraph should have one main idea.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">New idea</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">New time</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">New place</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">New speaker</span></div>"
+    },
+    {
+     "h": "Topic sentences",
+     "say": "A topic sentence tells the reader what the paragraph is about. It usually comes first.",
+     "html": "<p><b>Topic sentence:</b> Our school garden has changed the way we eat.</p>"
+    },
+    {
+     "h": "Connectives",
+     "say": "Connectives link ideas. Use firstly and next for order, however for contrast, and as a result for cause and effect.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Firstly</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">However</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">As a result</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Finally</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Write a topic sentence for a paragraph about why exercise helps learning.",
+    "steps": [
+     "Decide the main idea: exercise helps learning.",
+     "Make it a clear, general sentence.",
+     "'Regular exercise can help learners concentrate in class.'"
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "When should you start a new paragraph?",
+     "options": [
+      "When you move to a new idea",
+      "After every sentence",
+      "Only at the end",
+      "When the page is full"
+     ],
+     "answer": 0,
+     "hints": [
+      "Paragraphs group ideas.",
+      "A new idea needs…",
+      "…a new paragraph."
+     ],
+     "explain": "A new idea, time, place or speaker starts a new paragraph."
+    },
+    {
+     "type": "order",
+     "q": "Arrange this paragraph from its main idea to its conclusion.",
+     "items": [
+      "Litter can harm wildlife.",
+      "For example, birds may swallow plastic.",
+      "That is why we collect litter."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the broad claim."
+     ],
+     "explain": "The example supports the topic sentence and leads to the closing line."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the linking words by their purpose.",
+     "items": [
+      "However",
+      "Therefore",
+      "In contrast",
+      "As a result"
+     ],
+     "bins": [
+      "Result",
+      "Contrast"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Does the next idea differ or follow from the first?"
+     ],
+     "explain": "However and in contrast signal a difference. Therefore and as a result introduce effects."
+    },
+    {
+     "type": "order",
+     "q": "Put the cause before its result.",
+     "items": [
+      "It rained all night.",
+      "As a result, the river rose.",
+      "By noon it had flooded the path."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Follow the time clues."
+     ],
+     "explain": "Overnight rain raises the river before it reaches the path."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the best topic sentence for a paragraph about the dangers of litter?",
+     "options": [
+      "Litter harms animals, rivers and our health.",
+      "I saw a packet.",
+      "Litter.",
+      "Have you ever wondered?"
+     ],
+     "answer": 0,
+     "hints": [
+      "Clear and general.",
+      "Sets up the paragraph.",
+      "The first."
+     ],
+     "explain": "It clearly states the paragraph's main idea."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "One idea per paragraph",
+     "Writing the topic sentence first",
+     "Choosing connectives",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child organised writing into clear paragraphs with topic sentences and connectives.",
+   "teacher": "Shows paragraphing by idea, writing topic sentences and using connectives for cohesion.",
+   "done": "One idea per paragraph, a clear topic sentence, linked by connectives."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "cam7-sci-specialised-cells",
+   "grade": 7,
+   "title": "Specialised cells",
+   "topic": "Biology: cells",
+   "caps": "Cambridge Lower Secondary Science (0893), Stage 7: Biology (cell structure; specialised cells and their functions)",
+   "intention": "Today I am finding out how cells are shaped for their jobs.",
+   "prompt": "Why do you think nerve cells are so long?",
+   "lesson": [
+    {
+     "h": "Cells have jobs",
+     "say": "All living things are made of cells. Many cells are specialised: their shape and structure suit a particular job.",
+     "html": "<p>Structure fits <b>function</b>.</p>"
+    },
+    {
+     "h": "Examples",
+     "say": "Red blood cells have no nucleus and a dimpled shape, so they carry more oxygen. Root hair cells have long extensions to take in water. Nerve cells are long, to carry messages around the body.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Red blood cell: carries oxygen</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Root hair cell: absorbs water</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Nerve cell: carries messages</span></div>"
+    },
+    {
+     "h": "Cells, tissues, organs",
+     "say": "Similar cells working together form a tissue. Tissues form organs, like the heart. Organs work together in organ systems.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cell</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tissue</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Organ</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Organ system</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Explain how a root hair cell is adapted to its job.",
+    "steps": [
+     "Its job is to absorb water from the soil.",
+     "It has a long, thin extension.",
+     "This gives a large surface area for absorbing water."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each cell to its job.",
+     "items": [
+      "Red blood cell",
+      "Root hair cell",
+      "Nerve cell"
+     ],
+     "bins": [
+      "Carries messages",
+      "Carries oxygen",
+      "Absorbs water"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Think about where the cell lives."
+     ],
+     "explain": "Blood transports oxygen, roots take up water and nerves carry signals."
+    },
+    {
+     "type": "sort",
+     "q": "Match each feature to what it helps a cell do.",
+     "items": [
+      "Long nerve fibre",
+      "Large root hair surface",
+      "Haemoglobin in red cells"
+     ],
+     "bins": [
+      "Bind oxygen",
+      "Send signals far",
+      "Take up more water"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Compare length, surface area and the oxygen carrier."
+     ],
+     "explain": "Long fibres carry signals over distance. More surface helps absorption. Haemoglobin carries oxygen."
+    },
+    {
+     "type": "mcq",
+     "q": "What is formed when similar cells work together?",
+     "options": [
+      "A tissue",
+      "An organ system",
+      "An organism",
+      "A nucleus"
+     ],
+     "answer": 0,
+     "hints": [
+      "The next level up from cells.",
+      "Before organs.",
+      "A tissue."
+     ],
+     "explain": "Groups of similar cells form tissues."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does a root hair cell have a large surface area?",
+     "options": [
+      "To absorb more water",
+      "To look nice",
+      "To make it heavier",
+      "To photosynthesise"
+     ],
+     "answer": 0,
+     "hints": [
+      "More surface…",
+      "…more contact with the soil.",
+      "More water absorbed."
+     ],
+     "explain": "A larger surface absorbs more water."
+    },
+    {
+     "type": "order",
+     "q": "Order the levels of organisation from smallest to largest.",
+     "items": [
+      "Cell",
+      "Tissue",
+      "Organ",
+      "Organ system"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Similar cells work together."
+     ],
+     "explain": "Tissues form organs, which work together in systems."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Linking shape to job",
+     "The examples",
+     "The levels of organisation",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt how cells are specially shaped for their jobs.",
+   "teacher": "Shows relating the structure of specialised cells to function and describing levels of organisation.",
+   "done": "A cell's shape suits its job. Cells → tissues → organs → systems."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "cam7-sci-dissolving",
+   "grade": 7,
+   "title": "Dissolving and solutions",
+   "topic": "Chemistry: the particle model",
+   "caps": "Cambridge Lower Secondary Science (0893), Stage 7: Chemistry (dissolving; solutions; solubility; the particle model)",
+   "intention": "Today I am explaining dissolving using particles.",
+   "prompt": "Where does the sugar go when you stir it into tea?",
+   "lesson": [
+    {
+     "h": "Solute, solvent, solution",
+     "say": "When sugar dissolves in water, sugar is the solute, water is the solvent, and the mixture is a solution.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Solute (sugar)</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Solvent (water)</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Solution</span></div>"
+    },
+    {
+     "h": "What particles do",
+     "say": "The sugar particles spread out between the water particles. They are too small to see, but they are still there. The mass is conserved.",
+     "html": "<p>Mass of solution = mass of solute + mass of solvent</p>"
+    },
+    {
+     "h": "Dissolving faster",
+     "say": "Sugar dissolves faster in warm water, when stirred, and when the particles are smaller, like caster sugar.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Heat</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Stir</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Smaller pieces</span></div>"
+    }
+   ],
+   "example": {
+    "q": "10 g of salt dissolves in 100 g of water. What is the mass of the solution?",
+    "steps": [
+     "Mass is conserved when dissolving.",
+     "10 g + 100 g.",
+     "110 g."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each part of salty water to its role.",
+     "items": [
+      "Water",
+      "Salt",
+      "Salty water"
+     ],
+     "bins": [
+      "Solute",
+      "Solution",
+      "Solvent"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which part does the dissolving?"
+     ],
+     "explain": "Salt is the solute. Water is the solvent. Together they form the solution."
+    },
+    {
+     "type": "sort",
+     "q": "Match each mass of sugar added to 200 g of water to the total mass.",
+     "items": [
+      "5 g",
+      "10 g",
+      "2 g"
+     ],
+     "bins": [
+      "210 g",
+      "202 g",
+      "205 g"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Add each mass to 200 g separately."
+     ],
+     "explain": "Dissolving keeps the mass of both ingredients."
+    },
+    {
+     "type": "mcq",
+     "q": "Where does sugar go when it dissolves?",
+     "options": [
+      "Its particles spread between the water particles",
+      "It disappears completely",
+      "It turns into water",
+      "It sinks and hides"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is still there.",
+      "Too small to see.",
+      "Spread out."
+     ],
+     "explain": "The particles spread out among the water particles."
+    },
+    {
+     "type": "mcq",
+     "q": "Which makes sugar dissolve faster?",
+     "options": [
+      "Stirring",
+      "Using cold water",
+      "Using bigger lumps",
+      "Waiting without stirring"
+     ],
+     "answer": 0,
+     "hints": [
+      "Movement helps.",
+      "It mixes the particles.",
+      "Stirring."
+     ],
+     "explain": "Stirring helps the particles spread out faster."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the solids by whether they dissolve in water.",
+     "items": [
+      "Sugar",
+      "Sand",
+      "Salt",
+      "Small stones"
+     ],
+     "bins": [
+      "Insoluble",
+      "Soluble"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which solids would leave grains behind?"
+     ],
+     "explain": "Sugar and salt dissolve. Sand and stones remain separate."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Picturing the particles",
+     "Solute, solvent, solution",
+     "Mass is conserved",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explained dissolving using particles.",
+   "teacher": "Shows using solute, solvent and solution correctly, explaining dissolving with the particle model and applying conservation of mass.",
+   "done": "Dissolved particles spread out, and the total mass stays the same."
+  },
+  {
+   "subject": "Creative Arts",
+   "domain": "Creativity and Metacognition",
+   "category": "Creativity",
+   "id": "ca-sp-drama",
+   "grade": 7,
+   "upTo": 9,
+   "title": "Building a character in drama",
+   "topic": "Dramatic arts: creating a character",
+   "caps": "CAPS Senior Phase Creative Arts (Dramatic arts): use voice, body and space to create and sustain a character",
+   "intention": "Today I am using voice, body and space to create a believable character.",
+   "prompt": "How can you tell someone is nervous without them saying so?",
+   "lesson": [
+    {
+     "h": "Three tools",
+     "say": "Actors use voice, body and space. Voice: pitch, pace and volume. Body: posture, gestures and facial expression. Space: where you stand and how close you are to others.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Voice</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Body</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Space</span></div>"
+    },
+    {
+     "h": "Making choices",
+     "say": "A nervous character might speak quickly and quietly, fiddle with their hands and stand at the edge of the stage.",
+     "html": "<p>Nervous: fast, quiet voice · fidgeting hands · far from others</p>"
+    },
+    {
+     "h": "Sustaining it",
+     "say": "Stay in character the whole time, even when you aren't speaking. Your character still reacts and listens.",
+     "html": "<p>Stay in role, even in silence.</p>"
+    }
+   ],
+   "example": {
+    "q": "How could you show a confident leader?",
+    "steps": [
+     "Voice: steady, clear and fairly loud.",
+     "Body: upright posture, open gestures, eye contact.",
+     "Space: centre stage, comfortable near others."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the actor’s choices.",
+     "items": [
+      "Whisper",
+      "Stand tall",
+      "Speak slowly",
+      "Fold arms"
+     ],
+     "bins": [
+      "Body",
+      "Voice"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Could you hear it with your eyes closed?"
+     ],
+     "explain": "Pace and volume shape the voice. Posture and gesture use the body."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these choices for a frightened character.",
+     "items": [
+      "Trembling hands",
+      "A shaky, high voice",
+      "Backing away from others",
+      "Hunched shoulders"
+     ],
+     "bins": [
+      "Body",
+      "Voice",
+      "Space"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Hands and shoulders are body.",
+      "Shaky voice is voice.",
+      "Backing away is about space."
+     ],
+     "explain": "Trembling hands and hunched shoulders are body; the shaky voice is voice; backing away uses space."
+    },
+    {
+     "type": "mcq",
+     "q": "Why should an actor stay in character when not speaking?",
+     "options": [
+      "The audience still sees and believes the character",
+      "To rest",
+      "It doesn't matter",
+      "To remember lines"
+     ],
+     "answer": 0,
+     "hints": [
+      "The audience is always watching.",
+      "Reactions show character.",
+      "Believability."
+     ],
+     "explain": "The audience still watches, so reactions keep the character believable."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Voice, body, space",
+     "The example",
+     "Staying in role",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored how actors use voice, body and space. Play a guessing game: act a feeling without words.",
+   "teacher": "Shows making and sustaining character choices using voice, body and space (CAPS Senior Phase Creative Arts: dramatic arts).",
+   "done": "Use voice, body and space, and stay in character."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m7-probability",
+   "grade": 7,
+   "title": "Probability",
+   "topic": "Data handling: probability",
+   "category": "Flexible Thinking",
+   "caps": "CAPS Grade 7 Mathematics: Data handling: probability: list possible outcomes and calculate probability and relative frequency",
+   "intention": "Today I am calculating probability.",
+   "prompt": "What are your chances of rolling a 6?",
+   "lesson": [
+    {
+     "h": "Outcomes",
+     "say": "An outcome is a possible result. A dice has 6 outcomes: 1, 2, 3, 4, 5, 6.",
+     "html": "<p>Dice: 1, 2, 3, 4, 5, 6</p>"
+    },
+    {
+     "h": "Probability",
+     "say": "Probability equals the number of favourable outcomes divided by the total number of outcomes.",
+     "html": "<p>P = favourable ÷ total</p>"
+    },
+    {
+     "h": "Relative frequency",
+     "say": "In an experiment, relative frequency is how often something happened divided by the number of trials. With many trials, it gets close to the probability.",
+     "html": "<p>Relative frequency = times it happened ÷ trials</p>"
+    }
+   ],
+   "example": {
+    "q": "What is the probability of rolling an even number?",
+    "steps": [
+     "Even outcomes: 2, 4, 6 → 3.",
+     "Total outcomes: 6.",
+     "3/6 = 1/2."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each event on a fair six-sided die to its probability.",
+     "items": [
+      "Roll a six",
+      "Roll an even number",
+      "Roll below three"
+     ],
+     "bins": [
+      "1/2",
+      "1/3",
+      "1/6"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Count favourable faces out of six."
+     ],
+     "explain": "One face shows six, three are even and two are below three."
+    },
+    {
+     "type": "order",
+     "q": "Order the chances from least to greatest for a bag of 3 red and 7 blue beads.",
+     "items": [
+      "Pick a green bead",
+      "Pick a red bead",
+      "Pick a blue bead",
+      "Pick red or blue"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Compare how many beads fit each event."
+     ],
+     "explain": "The chances out of ten are 0, 3, 7 and 10."
+    },
+    {
+     "type": "mcq",
+     "q": "A coin is flipped 20 times and lands heads 12 times. Relative frequency of heads?",
+     "options": [
+      "12/20",
+      "1/2",
+      "20/12",
+      "8/20"
+     ],
+     "answer": 0,
+     "hints": [
+      "Times it happened ÷ trials.",
+      "12 ÷ 20.",
+      "12/20."
+     ],
+     "explain": "12 heads out of 20 flips: 12/20."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Listing outcomes",
+     "The formula",
+     "Relative frequency",
+     "Not sure"
+    ]
+   },
+   "parent": "Flip a coin 20 times together and compare the result with 1/2.",
+   "teacher": "Shows listing outcomes and calculating probability and relative frequency (CAPS Grade 7 Mathematics: probability).",
+   "done": "P = favourable ÷ total."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e7-diary",
+   "grade": 7,
+   "title": "Writing a diary entry",
+   "topic": "Writing: diary entry",
+   "category": "Reflection",
+   "caps": "CAPS Grade 7 English Home Language: Writing: personal and creative texts, including a diary entry in the first person with reflection",
+   "intention": "Today I am writing a diary entry that shares feelings and reflection.",
+   "prompt": "Why do people keep diaries?",
+   "lesson": [
+    {
+     "h": "Features",
+     "say": "A diary entry has a date, is written in the first person, and uses a personal, informal tone.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Date</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">First person (I)</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Informal tone</span></div>"
+    },
+    {
+     "h": "Events and feelings",
+     "say": "Tell what happened, but also how you felt and what you think about it.",
+     "html": "<div class=\"passage-text\"><p><b>Diary extract</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Tuesday, 4 March<br>Dear Diary,<br>Today I finally spoke in front of the class. My hands were shaking, but when everyone clapped, I felt ten feet tall. Maybe I'm braver than I think.</p></div>"
+    },
+    {
+     "h": "Reflection",
+     "say": "End by reflecting: what did you learn, or what will you do next?",
+     "html": "<p>“Maybe I'm braver than I think.”</p>"
+    }
+   ],
+   "example": {
+    "q": "Which sentence shows reflection?",
+    "steps": [
+     "Look for thinking about meaning.",
+     "'Maybe I'm braver than I think.'",
+     "That's reflection."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the lines by point of view.",
+     "items": [
+      "I walked on stage.",
+      "She walked on stage.",
+      "My hands shook.",
+      "His hands shook."
+     ],
+     "bins": [
+      "Third person",
+      "First person"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for I and my."
+     ],
+     "explain": "I and my tell the story from the writer’s own point of view."
+    },
+    {
+     "type": "mcq",
+     "q": "In the extract, how did the writer feel when everyone clapped?",
+     "options": [
+      "Proud and confident",
+      "Bored",
+      "Angry",
+      "Sleepy"
+     ],
+     "answer": 0,
+     "hints": [
+      "'I felt ten feet tall.'",
+      "That's a big, good feeling.",
+      "Proud."
+     ],
+     "explain": "'Ten feet tall' shows pride and confidence."
+    },
+    {
+     "type": "order",
+     "q": "Put this diary entry in order with the date first.",
+     "items": [
+      "12 March",
+      "Dear Diary,",
+      "Today I spoke in class.",
+      "Goodnight!"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Place the greeting before the news."
+     ],
+     "explain": "The date comes above the greeting, then the experience and the sign-off."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The features",
+     "Feelings and reflection",
+     "The extract",
+     "Not sure"
+    ]
+   },
+   "parent": "Encourage your child to keep a diary for a week.",
+   "teacher": "Shows writing a first-person diary entry with events, feelings and reflection (CAPS Grade 7 English: writing).",
+   "done": "Date, first person, feelings, and a reflection at the end."
+  },
+  {
+   "subject": "Life Orientation",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "id": "lo7-friendships",
+   "grade": 7,
+   "title": "Healthy friendships",
+   "topic": "Development of the self in society: relationships",
+   "caps": "CAPS Grade 7 Life Orientation: Development of the self in society: healthy and unhealthy friendships and peer relationships",
+   "intention": "Today I am telling healthy friendships from unhealthy ones.",
+   "prompt": "What makes someone a good friend?",
+   "lesson": [
+    {
+     "h": "Healthy friendships",
+     "say": "In a healthy friendship, people respect each other, are honest, support each other and can disagree without being cruel.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Respect</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Honesty</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Support</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fair disagreements</span></div>"
+    },
+    {
+     "h": "Warning signs",
+     "say": "Warning signs include pressure to do things you don't want to, put-downs, jealousy and controlling who you see.",
+     "html": "<p>Pressure · put-downs · control</p>"
+    },
+    {
+     "h": "What to do",
+     "say": "Talk honestly, set boundaries, and get help from a trusted adult if a friendship makes you feel unsafe.",
+     "html": "<p>Talk · set boundaries · get help</p>"
+    }
+   ],
+   "example": {
+    "q": "A friend says you can't sit with anyone else. Healthy?",
+    "steps": [
+     "They are controlling who you see.",
+     "That's a warning sign.",
+     "It's unhealthy: talk about it, and get help if needed."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Healthy or unhealthy?",
+     "items": [
+      "Listening to each other",
+      "Mocking you in front of others",
+      "Being honest",
+      "Pressuring you to skip school"
+     ],
+     "bins": [
+      "Healthy",
+      "Unhealthy"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones show respect?",
+      "Which ones hurt or pressure?",
+      "Listening and honesty are healthy."
+     ],
+     "explain": "Listening and honesty are healthy; mocking and pressure are unhealthy."
+    },
+    {
+     "type": "sort",
+     "q": "Sort examples of setting and respecting a boundary.",
+     "items": [
+      "Please ask before borrowing.",
+      "I will ask first.",
+      "I need quiet time.",
+      "I will give you space."
+     ],
+     "bins": [
+      "Respecting",
+      "Setting"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Who says what they need and who responds?"
+     ],
+     "explain": "Stating a limit sets a boundary. Listening and adjusting respects it."
+    },
+    {
+     "type": "mcq",
+     "q": "A friendship makes you feel unsafe. What should you do?",
+     "options": [
+      "Talk to a trusted adult",
+      "Keep it secret",
+      "Do what they say",
+      "Ignore your feelings"
+     ],
+     "answer": 0,
+     "hints": [
+      "You don't have to cope alone.",
+      "Get support.",
+      "Trusted adult."
+     ],
+     "explain": "A trusted adult can help you stay safe."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Signs of a healthy friendship",
+     "Warning signs",
+     "Setting boundaries",
+     "Not sure"
+    ]
+   },
+   "parent": "Talk with your child about what makes a good friend, and who they can go to for help.",
+   "teacher": "Shows distinguishing healthy and unhealthy relationships and strategies to respond (CAPS Grade 7 LO: development of the self in society).",
+   "done": "Good friends respect you; set boundaries and get help when needed."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e7-formal-letter",
+   "grade": 7,
+   "title": "Writing a formal letter of complaint",
+   "topic": "Writing: a formal letter",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 7 English Home Language: Writing: transactional texts, including a formal letter of complaint with the correct format and register",
+   "intention": "Today I am writing a formal letter that is clear, polite and correctly set out.",
+   "prompt": "How do you complain politely but firmly?",
+   "lesson": [
+    {
+     "h": "The format",
+     "say": "A formal letter has two addresses: yours, then the recipient's. Then the date, a formal greeting, a subject line, the body and a formal ending.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Your address</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Recipient's address</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Date</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Dear Sir/Madam</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">RE: …</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Body</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Yours faithfully</span></div>"
+    },
+    {
+     "h": "Formal register",
+     "say": "Use polite, formal language. Don't use slang or contractions like can't. State the facts calmly.",
+     "html": "<p>“I am writing to complain about…” ✅ · “You guys messed up!” ❌</p>"
+    },
+    {
+     "h": "Structure the body",
+     "say": "Paragraph one: why you are writing. Paragraph two: the facts. Paragraph three: what you would like them to do.",
+     "html": "<p>Reason → facts → request</p>"
+    }
+   ],
+   "example": {
+    "q": "Write a subject line for a complaint about a broken school bag.",
+    "steps": [
+     "Keep it short and specific.",
+     "Begin with RE:",
+     "RE: Faulty school bag bought on 3 May"
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which ending suits a formal letter that begins 'Dear Sir/Madam'?",
+     "options": [
+      "Yours faithfully",
+      "Love",
+      "Cheers",
+      "See you soon"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is formal.",
+      "You don't know the person's name.",
+      "Yours faithfully."
+     ],
+     "explain": "Use 'Yours faithfully' when you begin with 'Dear Sir/Madam'."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these requests by tone.",
+     "items": [
+      "Please arrange a refund.",
+      "Give me my cash back!",
+      "I would appreciate a reply.",
+      "Hey, get back to me!"
+     ],
+     "bins": [
+      "Casual",
+      "Formal"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for polite phrasing suitable for a business."
+     ],
+     "explain": "Formal requests use respectful wording and avoid slang."
+    },
+    {
+     "type": "order",
+     "q": "Put the body paragraphs in order.",
+     "items": [
+      "Why I am writing",
+      "What happened",
+      "What I would like you to do"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the reason.",
+      "Then the facts.",
+      "End with your request."
+     ],
+     "explain": "Reason, facts, request."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The format chain",
+     "Formal language",
+     "Reason, facts, request",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child wrote a formal letter of complaint. Talk about a time a polite complaint got results.",
+   "teacher": "Shows formal-letter conventions, formal register and a reason–facts–request structure (CAPS Grade 7 English Home Language: transactional writing).",
+   "done": "Two addresses, formal greeting and subject line, reason, facts, request, 'Yours faithfully'."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m7-area-triangle",
+   "grade": 7,
+   "title": "Area of triangles",
+   "topic": "Measurement: area and perimeter of 2-D shapes",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 7 Mathematics: Measurement: area and perimeter of squares, rectangles and triangles, including converting units",
+   "intention": "Today I am calculating the area of triangles.",
+   "prompt": "How is a triangle related to a rectangle?",
+   "lesson": [
+    {
+     "h": "Half a rectangle",
+     "say": "Cut a rectangle along its diagonal and you get two equal triangles. So a triangle's area is half of base times height.",
+     "html": "<p>Area of △ = ½ × base × height</p>"
+    },
+    {
+     "h": "The height",
+     "say": "The height must be perpendicular to the base: it meets the base at a right angle. It is not always a side of the triangle.",
+     "html": "<p>Height ⟂ base</p>"
+    },
+    {
+     "h": "Units",
+     "say": "Area is in square units. If the base and height are in centimetres, the area is in square centimetres.",
+     "html": "<p>cm × cm = cm²</p>"
+    }
+   ],
+   "example": {
+    "q": "A triangle has a base of 10 cm and a height of 6 cm. Find its area.",
+    "steps": [
+     "½ × base × height.",
+     "½ × 10 × 6.",
+     "30 cm²."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the calculation for a triangle with base 8 cm and height 5 cm.",
+     "items": [
+      "8 × 5 ÷ 2",
+      "40 ÷ 2",
+      "20 cm²"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Multiply the base and height first."
+     ],
+     "explain": "The triangle covers half the corresponding rectangle."
+    },
+    {
+     "type": "sort",
+     "q": "Match each rectangle to the area of half of it.",
+     "items": [
+      "12 cm × 4 cm",
+      "6 cm × 4 cm",
+      "8 cm × 4 cm"
+     ],
+     "bins": [
+      "12 cm²",
+      "16 cm²",
+      "24 cm²"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Multiply the dimensions and halve the result."
+     ],
+     "explain": "Half of 48 is 24. Half of 24 is 12 and half of 32 is 16."
+    },
+    {
+     "type": "mcq",
+     "q": "The height of a triangle must be…",
+     "options": [
+      "perpendicular to the base",
+      "the longest side",
+      "parallel to the base",
+      "half the base"
+     ],
+     "answer": 0,
+     "hints": [
+      "It meets the base at a right angle.",
+      "Perpendicular means at 90°.",
+      "Perpendicular."
+     ],
+     "explain": "The height is measured perpendicular to the base."
+    },
+    {
+     "type": "num",
+     "q": "A triangle has an area of 18 cm² and a base of 6 cm. What is its height in cm?",
+     "answer": "6",
+     "options": [
+      "6",
+      "3",
+      "12",
+      "108"
+     ],
+     "hints": [
+      "18 = ½ × 6 × h.",
+      "18 = 3 × h.",
+      "h = 6."
+     ],
+     "explain": "18 = ½ × 6 × h = 3h, so h = 6 cm."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Half a rectangle",
+     "Finding the height",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child calculated the area of triangles as half of base times height.",
+   "teacher": "Shows deriving and applying A = ½bh, including identifying the perpendicular height and solving for a missing dimension (CAPS Grade 7 Mathematics).",
+   "done": "Area of a triangle = ½ × base × perpendicular height."
+  },
+  {
+   "subject": "Technology",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "id": "tech7-structures",
+   "grade": 7,
+   "title": "Strong structures",
+   "topic": "Structures: frame and shell structures",
+   "caps": "CAPS Grade 7 Technology: Structures: frame, shell and solid structures, and strengthening with triangulation",
+   "intention": "Today I am explaining how structures are made strong and stable.",
+   "prompt": "Why do electricity pylons have so many triangles?",
+   "lesson": [
+    {
+     "h": "Three kinds of structure",
+     "say": "A frame structure has a skeleton of parts, like a pylon. A shell structure has a hard outer skin, like an egg or a cooldrink can. A solid structure is solid all through, like a brick wall.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Frame: pylon</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Shell: egg</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Solid: dam wall</span></div>"
+    },
+    {
+     "h": "Triangulation",
+     "say": "A square frame can be pushed out of shape. Adding a diagonal makes two triangles, and triangles don't change shape. This is called triangulation.",
+     "html": "<p>□ wobbles → ⊠ is rigid</p>"
+    },
+    {
+     "h": "Stability",
+     "say": "A structure is stable if it doesn't fall over. A wide base and a low centre of gravity make it more stable.",
+     "html": "<p>Wide base + low centre of gravity = stable</p>"
+    }
+   ],
+   "example": {
+    "q": "Why does a pylon use triangles?",
+    "steps": [
+     "A pylon is a frame structure.",
+     "Triangles can't be pushed out of shape.",
+     "So the pylon stays rigid in strong wind."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these structures.",
+     "items": [
+      "Electricity pylon",
+      "Egg",
+      "Bicycle frame",
+      "Cooldrink can"
+     ],
+     "bins": [
+      "Frame",
+      "Shell"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Frames are skeletons of parts.",
+      "Shells have a hard outer skin.",
+      "The egg and can are shells."
+     ],
+     "explain": "Pylons and bicycle frames are frames; eggs and cans are shells."
+    },
+    {
+     "type": "order",
+     "q": "Order the changes when a square frame gains a diagonal brace.",
+     "items": [
+      "Start with a square frame",
+      "Join two opposite corners",
+      "Count the two triangles formed"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "A diagonal crosses the frame."
+     ],
+     "explain": "The brace makes two triangles that resist a change of shape."
+    },
+    {
+     "type": "mcq",
+     "q": "Which makes a structure more stable?",
+     "options": [
+      "A wide base",
+      "A narrow base",
+      "A high centre of gravity",
+      "Fewer supports"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think of a cone standing on its base.",
+      "Wide bases resist tipping.",
+      "A wide base."
+     ],
+     "explain": "A wide base and low centre of gravity make a structure more stable."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The three kinds",
+     "Triangulation",
+     "The pylon example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how structures are made strong. Spot triangles in bridges, roofs and pylons.",
+   "teacher": "Shows classifying frame and shell structures and explaining triangulation and stability (CAPS Grade 7 Technology: structures).",
+   "done": "Triangles make frames rigid; a wide, low base makes structures stable."
+  },
+  {
+   "subject": "Economic and Management Sciences",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Planning and Organisation",
+   "id": "ems7-needs-wants",
+   "grade": 7,
+   "title": "Needs, wants and the economy",
+   "topic": "The economy: needs and wants, goods and services",
+   "caps": "CAPS Grade 7 Economic and Management Sciences: The economy: needs and wants, goods and services, and scarcity",
+   "intention": "Today I am telling needs from wants and explaining why we must choose.",
+   "prompt": "If you had R100, what would you buy first?",
+   "lesson": [
+    {
+     "h": "Needs and wants",
+     "say": "Needs are things we must have to survive, like food, water, shelter and clothing. Wants are things we would like but can live without.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Needs: food, water, shelter</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wants: games, takeaways</span></div>"
+    },
+    {
+     "h": "Goods and services",
+     "say": "Goods are things you can touch, like bread. Services are things people do for you, like a haircut or a taxi ride.",
+     "html": "<p>Goods: bread, shoes · Services: haircut, taxi ride</p>"
+    },
+    {
+     "h": "Scarcity and choice",
+     "say": "Our money and resources are limited, but our wants are unlimited. This is scarcity, so we must choose what matters most.",
+     "html": "<p>Limited resources + unlimited wants = scarcity → choices</p>"
+    }
+   ],
+   "example": {
+    "q": "Lindiwe has R50. She needs bread and wants sweets. What should she buy first?",
+    "steps": [
+     "Bread is a need; sweets are a want.",
+     "Needs come first.",
+     "She buys bread, then sweets if money is left."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these.",
+     "items": [
+      "Clean water",
+      "A new phone game",
+      "A warm jacket in winter",
+      "Concert tickets"
+     ],
+     "bins": [
+      "Need",
+      "Want"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which can you not live without?",
+      "Water and warmth are essential.",
+      "Games and concerts are wants."
+     ],
+     "explain": "Water and a warm jacket are needs; a phone game and tickets are wants."
+    },
+    {
+     "type": "sort",
+     "q": "Goods or services?",
+     "items": [
+      "A loaf of bread",
+      "A haircut",
+      "School shoes",
+      "A taxi ride"
+     ],
+     "bins": [
+      "Goods",
+      "Services"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Can you touch it?",
+      "Bread and shoes are things.",
+      "Haircuts and rides are done for you."
+     ],
+     "explain": "Bread and shoes are goods; haircuts and taxi rides are services."
+    },
+    {
+     "type": "mcq",
+     "q": "What is scarcity?",
+     "options": [
+      "Limited resources but unlimited wants",
+      "Having too much money",
+      "When shops are closed",
+      "When prices fall"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about limits.",
+      "We can't have everything.",
+      "Limited resources."
+     ],
+     "explain": "Scarcity means resources are limited while wants are unlimited."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Needs vs wants",
+     "Goods vs services",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned about needs, wants and scarcity. Plan a small shopping list together, needs first.",
+   "teacher": "Shows distinguishing needs from wants and goods from services, and explaining scarcity and choice (CAPS Grade 7 EMS: the economy).",
+   "done": "Needs before wants; scarcity means we must choose."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-taxi",
+   "title": "Taking a taxi safely",
+   "topic": "Getting around",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (independence: travelling safely by minibus taxi)",
+   "intention": "Today I am learning to take a taxi safely.",
+   "prompt": "Where would you like to travel on your own?",
+   "lesson": [
+    {
+     "h": "Before you go",
+     "say": "Know where you are going. Have the right money ready. Tell someone at home where you are going.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Know the place</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Money ready</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tell someone</span></div>"
+    },
+    {
+     "h": "In the taxi",
+     "say": "Pass your money to the front. Tell the driver where you want to get off. Keep your bag on your lap.",
+     "html": "<p>When you want to get off, say: <b>Short left, please.</b></p>"
+    },
+    {
+     "h": "Staying safe",
+     "say": "Sit near other people. If you feel unsafe, get off at a busy place and phone someone you trust.",
+     "html": "<p>Feel unsafe? Get off somewhere <b>busy</b> and phone home.</p>"
+    }
+   ],
+   "example": {
+    "q": "You want to get off at the next corner. What do you say?",
+    "steps": [
+     "The driver needs to know.",
+     "Use the taxi words.",
+     "Say: Short left, please."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What should you have ready before the taxi comes?",
+     "pics": [
+      "💰",
+      "🍦",
+      "🎮"
+     ],
+     "options": [
+      "The right money",
+      "An ice cream",
+      "A game"
+     ],
+     "answer": 0,
+     "hints": [
+      "You must pay.",
+      "Have it in your hand.",
+      "The right money."
+     ],
+     "explain": "Have the right money ready to pay."
+    },
+    {
+     "type": "order",
+     "q": "Build a polite request for the next stop.",
+     "items": [
+      "Driver,",
+      "short left,",
+      "please."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Address the driver first."
+     ],
+     "explain": "Driver, short left, please asks to get off at the next stop."
+    },
+    {
+     "type": "mcq",
+     "q": "You feel unsafe in a taxi. What do you do?",
+     "pics": [
+      "📞",
+      "🙈",
+      "🏃"
+     ],
+     "options": [
+      "Get off at a busy place and phone someone",
+      "Close your eyes",
+      "Jump out while it moves"
+     ],
+     "answer": 0,
+     "hints": [
+      "Choose the safe way.",
+      "Somewhere with people.",
+      "Then phone someone."
+     ],
+     "explain": "Get off safely where there are people, and phone someone you trust."
+    },
+    {
+     "type": "order",
+     "q": "Put the trip in order.",
+     "items": [
+      "Tell someone where you are going",
+      "Get the right money ready",
+      "Pay the driver",
+      "Say 'Short left' at your stop"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start at home.",
+      "Money before paying.",
+      "Getting off is last."
+     ],
+     "explain": "Tell someone, get money ready, pay, then say 'Short left'."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Practising the words",
+     "Planning before I go",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised planning and taking a taxi safely.",
+   "teacher": "Shows planning a journey, using taxi etiquette and applying personal safety strategies (independence and community access).",
+   "done": "Plan, have money ready, say 'Short left', and stay safe."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-budget",
+   "title": "Shopping with R50",
+   "topic": "Money",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (functional numeracy: shopping within a budget and checking change)",
+   "intention": "Today I am shopping with a budget.",
+   "prompt": "What do you buy at the shop most often?",
+   "lesson": [
+    {
+     "h": "Make a list",
+     "say": "Before shopping, write or draw a list of what you need.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍞 🥛 🍌</p><p>bread · milk · bananas</p>"
+    },
+    {
+     "h": "Add the prices",
+     "say": "Look at the price of each thing. Add them up. Make sure the total is not more than your money.",
+     "html": "<p>Bread R18 + milk R20 = <b>R38</b></p>"
+    },
+    {
+     "h": "Check your change",
+     "say": "If you pay with R50 and spend R38, you get R12 change. Count your change before you leave.",
+     "html": "<p>R50 − R38 = <b>R12</b> change</p>"
+    }
+   ],
+   "example": {
+    "q": "You have R50. Bread is R18 and milk is R20. Can you buy both?",
+    "steps": [
+     "Add: R18 + R20 = R38.",
+     "R38 is less than R50.",
+     "Yes. You get R12 change."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each shopping basket to its total.",
+     "items": [
+      "R18 + R20",
+      "R10 + R20",
+      "R18 + R10"
+     ],
+     "bins": [
+      "R30",
+      "R28",
+      "R38"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Add the two prices in each basket."
+     ],
+     "explain": "Bread at R18 and milk at R20 cost R38 together."
+    },
+    {
+     "type": "mcq",
+     "q": "You have R50. Can you buy things that cost R38 in total?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "hints": [
+      "Is R38 more or less than R50?",
+      "Less.",
+      "Yes."
+     ],
+     "explain": "R38 is less than R50, so yes."
+    },
+    {
+     "type": "sort",
+     "q": "Match the cost to the change from R50.",
+     "items": [
+      "Spend R38",
+      "Spend R40",
+      "Spend R25"
+     ],
+     "bins": [
+      "R10",
+      "R25",
+      "R12"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Take the cost away from R50."
+     ],
+     "explain": "R50 less R38 leaves R12. R40 leaves R10 and R25 leaves R25."
+    },
+    {
+     "type": "mcq",
+     "q": "What should you do before you leave the till?",
+     "pics": [
+      "🪙",
+      "🏃",
+      "📱"
+     ],
+     "options": [
+      "Count your change",
+      "Run out",
+      "Play on your phone"
+     ],
+     "answer": 0,
+     "hints": [
+      "Check your money.",
+      "Is the change right?",
+      "Count it."
+     ],
+     "explain": "Count your change to check it is right."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Making a list",
+     "Adding the prices",
+     "Checking my change",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised shopping with R50: adding prices and checking change.",
+   "teacher": "Shows planning purchases, adding prices, staying within a budget and checking change (functional numeracy: money).",
+   "done": "Make a list, add the prices, and check your change."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Communication and Expression",
+   "category": "Planning and Organisation",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-instructions",
+   "title": "Following instructions at work",
+   "topic": "Work readiness",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (work readiness: following multi-step instructions)",
+   "intention": "Today I am learning to follow instructions at work.",
+   "prompt": "What is hard about following instructions?",
+   "lesson": [
+    {
+     "h": "Listen carefully",
+     "say": "At work, your supervisor gives instructions. Look at them, listen to all the words, and wait until they finish.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Look</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Listen</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wait</span></div>"
+    },
+    {
+     "h": "One step at a time",
+     "say": "Do the steps in order. If there are many steps, ask for them one at a time, or ask for a picture list.",
+     "html": "<p>Ask: <b>Can you show me, please?</b></p>"
+    },
+    {
+     "h": "Check and ask",
+     "say": "If you are not sure, ask. It is good to ask. When you finish, say: I am done. What next?",
+     "html": "<p>Say: <b>I am done. What next?</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Your supervisor says: 'Fold the towels, then put them on the shelf.' What do you do first?",
+    "steps": [
+     "There are two steps.",
+     "The first step is to fold the towels.",
+     "Fold the towels first, then put them on the shelf."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Your supervisor is talking. What do you do?",
+     "pics": [
+      "👀",
+      "📱",
+      "🚶"
+     ],
+     "options": [
+      "Look and listen",
+      "Play on your phone",
+      "Walk away"
+     ],
+     "answer": 0,
+     "hints": [
+      "Pay attention.",
+      "Eyes and ears.",
+      "Look and listen."
+     ],
+     "explain": "Look at your supervisor and listen to every word."
+    },
+    {
+     "type": "sort",
+     "q": "Match each situation to what you could say.",
+     "items": [
+      "I missed a step.",
+      "I need a tool.",
+      "I finished."
+     ],
+     "bins": [
+      "What is next?",
+      "Please repeat that.",
+      "May I use the brush?"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Think about what you need now."
+     ],
+     "explain": "Ask for the missing step, the tool or the next task."
+    },
+    {
+     "type": "order",
+     "q": "'Sweep the floor, then empty the bin, then wash your hands.' Put the steps in order.",
+     "items": [
+      "Sweep the floor",
+      "Empty the bin",
+      "Wash your hands"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Listen to the order.",
+      "Sweep comes first.",
+      "Wash your hands last."
+     ],
+     "explain": "Sweep, empty the bin, wash your hands."
+    },
+    {
+     "type": "mcq",
+     "q": "You have finished your task. What do you say?",
+     "pics": [
+      "🗣️",
+      "🤐",
+      "🏠"
+     ],
+     "options": [
+      "'I am done. What next?'",
+      "Nothing",
+      "Go home without telling anyone"
+     ],
+     "answer": 0,
+     "hints": [
+      "Your supervisor needs to know.",
+      "Tell them.",
+      "What next?"
+     ],
+     "explain": "Tell your supervisor and ask what is next."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Doing one step at a time",
+     "Asking questions",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised listening to and following instructions at work.",
+   "teacher": "Shows attending to, sequencing and clarifying multi-step workplace instructions (work readiness).",
+   "done": "Look, listen, do it in order, and ask when you're not sure."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-customers",
+   "title": "Greeting customers",
+   "topic": "Work readiness: customer service",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (work readiness: communicating politely with customers)",
+   "intention": "Today I am learning to greet and help customers.",
+   "prompt": "How do you like to be greeted in a shop?",
+   "lesson": [
+    {
+     "h": "First impressions",
+     "say": "When a customer comes in, look at them, smile and greet them. Say: Good morning, how can I help you?",
+     "html": "<p><b>Good morning, how can I help you?</b></p>"
+    },
+    {
+     "h": "Being polite",
+     "say": "Use please and thank you. Speak clearly, not too loud and not too soft.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Please</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Thank you</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Clear voice</span></div>"
+    },
+    {
+     "h": "When you can't help",
+     "say": "If you don't know the answer, say: Let me call someone to help you. Then find your supervisor.",
+     "html": "<p><b>Let me call someone to help you.</b></p>"
+    }
+   ],
+   "example": {
+    "q": "A customer asks where the bread is, but you don't know. What do you say?",
+    "steps": [
+     "You don't know the answer.",
+     "Don't guess or ignore them.",
+     "Say: Let me call someone to help you."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put this customer visit in order.",
+     "items": [
+      "Welcome the customer",
+      "Ask what they need",
+      "Find the item they request",
+      "Say goodbye"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start when the customer arrives."
+     ],
+     "explain": "The request comes before you find the item."
+    },
+    {
+     "type": "sort",
+     "q": "Match each time to a greeting.",
+     "items": [
+      "09:00",
+      "15:00",
+      "19:00"
+     ],
+     "bins": [
+      "Good afternoon",
+      "Good evening",
+      "Good morning"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Noon separates morning and afternoon."
+     ],
+     "explain": "Nine is in the morning, three is in the afternoon and seven at night is evening."
+    },
+    {
+     "type": "mcq",
+     "q": "You can't answer a customer's question. What do you say?",
+     "options": [
+      "'Let me call someone to help you.'",
+      "'I don't know. Go away.'",
+      "Say nothing"
+     ],
+     "answer": 0,
+     "hints": [
+      "Stay polite.",
+      "Find someone who knows.",
+      "Call someone."
+     ],
+     "explain": "Politely get someone who can help."
+    },
+    {
+     "type": "mcq",
+     "q": "A customer says thank you. What do you say?",
+     "pics": [
+      "😊",
+      "😠",
+      "🤐"
+     ],
+     "options": [
+      "'You're welcome.'",
+      "'Whatever.'",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hints": [
+      "Be polite back.",
+      "A friendly answer.",
+      "You're welcome."
+     ],
+     "explain": "Say 'You're welcome.'"
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Practising the words",
+     "Role-playing with someone",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised greeting and helping customers politely.",
+   "teacher": "Shows using polite greetings, appropriate volume and help-seeking scripts in customer service (work readiness: communication).",
+   "done": "Smile, greet, be polite, and call someone if you can't help."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-safety",
+   "title": "Safety signs at work",
+   "topic": "Work readiness: health and safety",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (work readiness: safety signs, protective clothing and reporting hazards)",
+   "intention": "Today I am learning to stay safe at work.",
+   "prompt": "What safety signs have you seen?",
+   "lesson": [
+    {
+     "h": "Safety colours",
+     "say": "At work, signs use colours. Red means stop or fire. Yellow means be careful. Green means safe, like the way out. Blue means you must do something, like wear gloves.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">🔴 stop or fire</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">🟡 be careful</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">🟢 safe</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">🔵 must do</span></div>"
+    },
+    {
+     "h": "Protective clothing",
+     "say": "Some jobs need gloves, a mask or safety shoes. They protect your body. Always wear them when the sign says so.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🧤 😷 🥾</p><p>gloves · mask · safety shoes</p>"
+    },
+    {
+     "h": "If something goes wrong",
+     "say": "If you see a spill, a fire or someone hurt, do not try to fix it alone. Tell your supervisor straight away.",
+     "html": "<p><b>Tell your supervisor straight away.</b></p>"
+    }
+   ],
+   "example": {
+    "q": "You see a blue sign with gloves on it. What does it mean?",
+    "steps": [
+     "Blue signs tell you what you must do.",
+     "The picture shows gloves.",
+     "You must wear gloves here."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which colour means safe, like the way out?",
+     "pics": [
+      "🟢",
+      "🔴",
+      "🟡"
+     ],
+     "options": [
+      "Green",
+      "Red",
+      "Yellow"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think of the exit sign.",
+      "It is like 'go'.",
+      "Green."
+     ],
+     "explain": "Green means safe."
+    },
+    {
+     "type": "sort",
+     "q": "Match each picture on a workplace sign to the item it shows.",
+     "items": [
+      "Mask over a face",
+      "Gloves on hands",
+      "Boots on feet"
+     ],
+     "bins": [
+      "Foot protection",
+      "Face covering",
+      "Hand protection"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Look at the part of the body shown."
+     ],
+     "explain": "Masks cover the face, gloves cover hands and boots cover feet."
+    },
+    {
+     "type": "sort",
+     "q": "Match each message to what was spotted.",
+     "items": [
+      "Water on the floor",
+      "A broken tile",
+      "A blocked doorway"
+     ],
+     "bins": [
+      "The exit is blocked.",
+      "There is a spill.",
+      "The tile is cracked."
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Name the problem in each message."
+     ],
+     "explain": "A clear report says what happened and where."
+    },
+    {
+     "type": "mcq",
+     "q": "What does a yellow sign usually mean?",
+     "pics": [
+      "🟡",
+      "🟢",
+      "🔵"
+     ],
+     "options": [
+      "Be careful",
+      "The safe way out",
+      "Free food"
+     ],
+     "answer": 0,
+     "hints": [
+      "Yellow is a warning colour.",
+      "Watch out.",
+      "Be careful."
+     ],
+     "explain": "Yellow signs warn you to be careful."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Learning the colours",
+     "Knowing who to tell",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt safety sign colours and what to do if something goes wrong at work.",
+   "teacher": "Shows interpreting safety sign colours and symbols, using protective equipment and reporting hazards (work readiness: health and safety).",
+   "done": "Know the colours, wear your protection, and report problems."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-cleaning",
+   "title": "Cleaning a workspace",
+   "topic": "Work readiness: practical skills",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (work readiness: following a cleaning routine safely)",
+   "intention": "Today I am learning to clean a workspace in the right order.",
+   "prompt": "What jobs do you do at home?",
+   "lesson": [
+    {
+     "h": "Get ready",
+     "say": "Before cleaning, put on gloves and get your cloth, spray and bin bag.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Gloves</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cloth</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Spray</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Bin bag</span></div>"
+    },
+    {
+     "h": "Top to bottom",
+     "say": "Clean from the top to the bottom, so dirt falls down to the floor. Wipe the tables before you sweep the floor.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Shelves</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tables</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Floor</span></div>"
+    },
+    {
+     "h": "Finish well",
+     "say": "Put rubbish in the bin, put the cleaning things away, take off your gloves, and wash your hands.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rubbish in the bin</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Pack away</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wash hands</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Should you sweep the floor before or after wiping the table?",
+    "steps": [
+     "Crumbs from the table fall on the floor.",
+     "If you sweep first, the floor gets dirty again.",
+     "Wipe the table first, then sweep."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the cleaning steps in order.",
+     "items": [
+      "Put on gloves",
+      "Wipe the table",
+      "Sweep the floor",
+      "Wash your hands"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Gloves go on first.",
+      "Top to bottom.",
+      "Wash your hands last."
+     ],
+     "explain": "Gloves, table, floor, wash hands."
+    },
+    {
+     "type": "mcq",
+     "q": "What do you put on before using cleaning spray?",
+     "pics": [
+      "🧤",
+      "🧢",
+      "🕶️"
+     ],
+     "options": [
+      "Gloves",
+      "A cap",
+      "Sunglasses"
+     ],
+     "answer": 0,
+     "hints": [
+      "Protect your hands.",
+      "Spray can hurt skin.",
+      "Gloves."
+     ],
+     "explain": "Gloves protect your hands from the spray."
+    },
+    {
+     "type": "order",
+     "q": "Clean the shelves from top to bottom and finish with the floor.",
+     "items": [
+      "High shelf",
+      "Middle shelf",
+      "Low shelf",
+      "Floor"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start at the highest spot."
+     ],
+     "explain": "Dust can fall onto lower surfaces as you clean."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Doing it top to bottom",
+     "Remembering the gloves",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt a cleaning routine done safely and in the right order.",
+   "teacher": "Shows sequencing a cleaning routine, using protective equipment and applying top-to-bottom logic (work readiness: practical skills).",
+   "done": "Gloves on, top to bottom, pack away and wash your hands."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-help",
+   "title": "Asking for help",
+   "topic": "Self-advocacy",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (self-advocacy: asking for help at work and at home)",
+   "intention": "Today I am learning how to ask for help.",
+   "prompt": "Who do you ask when you need help?",
+   "lesson": [
+    {
+     "h": "Everyone needs help",
+     "say": "Asking for help is a strength. Workers ask for help every day.",
+     "html": "<p>Asking for help is <b>smart</b>.</p>"
+    },
+    {
+     "h": "Who to ask",
+     "say": "At work, ask your supervisor or a colleague you trust. At home, ask a family member.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Supervisor</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Colleague</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Family</span></div>"
+    },
+    {
+     "h": "What to say",
+     "say": "Say what you need clearly: Excuse me, can you help me, please? I don't know how to do this.",
+     "html": "<p><b>Excuse me, can you help me, please?</b></p>"
+    }
+   ],
+   "example": {
+    "q": "The printer is jammed and you don't know how to fix it. What do you do?",
+    "steps": [
+     "You don't know how to fix it.",
+     "Don't force it or leave it.",
+     "Say: Excuse me, can you help me with the printer, please?"
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the steps for getting help in order.",
+     "items": [
+      "Notice where you are stuck",
+      "Ask about that step",
+      "Listen to the reply",
+      "Try the step again"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Ask before you try again."
+     ],
+     "explain": "Naming the difficult step makes it easier to ask for useful help."
+    },
+    {
+     "type": "mcq",
+     "q": "Who can you ask for help at work?",
+     "pics": [
+      "👷",
+      "🐶",
+      "📺"
+     ],
+     "options": [
+      "Your supervisor",
+      "A dog",
+      "The TV"
+     ],
+     "answer": 0,
+     "hints": [
+      "A person at work.",
+      "The one in charge.",
+      "Your supervisor."
+     ],
+     "explain": "Ask your supervisor or a colleague."
+    },
+    {
+     "type": "order",
+     "q": "Build a polite request for help.",
+     "items": [
+      "Excuse me,",
+      "could you show me",
+      "how to do this step?"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start by getting the person’s attention."
+     ],
+     "explain": "A clear question tells someone what help you need."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Knowing who to ask",
+     "Practising the words",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised asking for help clearly and politely.",
+   "teacher": "Shows recognising when help is needed, identifying appropriate people and using a polite help-seeking script (self-advocacy).",
+   "done": "It is smart to ask: 'Excuse me, can you help me, please?'"
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Planning and Organisation",
+   "subject": "Life and work skills",
+   "grade": 7,
+   "upTo": 12,
+   "id": "sidw-time",
+   "title": "Being on time",
+   "topic": "Work readiness: time",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life and work skills (work readiness: reading digital time and planning to arrive on time)",
+   "intention": "Today I am learning to plan so I arrive on time.",
+   "prompt": "What makes it hard to be on time?",
+   "lesson": [
+    {
+     "h": "Why time matters",
+     "say": "At work, you must arrive on time. If you are late, other people have to wait.",
+     "html": "<p>Work starts at <b>8:00</b>.</p>"
+    },
+    {
+     "h": "Reading the clock",
+     "say": "On a digital clock, the first number is the hour. 7:30 means half past seven.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">7:00 seven o'clock</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">7:30 half past seven</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">8:00 eight o'clock</span></div>"
+    },
+    {
+     "h": "Planning to arrive",
+     "say": "Find out how long the trip takes, then leave early. If the trip takes 30 minutes and work starts at 8:00, leave by 7:30 or a bit earlier. If you will be late, phone your supervisor.",
+     "html": "<p>Start 8:00 − trip 30 minutes = leave by <b>7:30</b></p><p>Running late? <b>Phone your supervisor.</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Work starts at 9:00. The taxi takes 30 minutes. When should you leave?",
+    "steps": [
+     "Work starts at 9:00.",
+     "The trip takes 30 minutes.",
+     "Leave by 8:30, or a bit earlier to be safe."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the clocks to the times in words.",
+     "items": [
+      "07:30",
+      "07:15",
+      "08:00"
+     ],
+     "bins": [
+      "Eight o’clock",
+      "Half past seven",
+      "Quarter past seven"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Thirty minutes is half an hour."
+     ],
+     "explain": "Fifteen minutes is a quarter hour and thirty is half."
+    },
+    {
+     "type": "sort",
+     "q": "Match each start time to when you must leave for a 30-minute trip.",
+     "items": [
+      "08:00",
+      "09:00",
+      "07:00"
+     ],
+     "bins": [
+      "06:30",
+      "07:30",
+      "08:30"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Count back half an hour."
+     ],
+     "explain": "Leaving at half past the previous hour allows 30 minutes for travel."
+    },
+    {
+     "type": "mcq",
+     "q": "The taxi is late and you will be late for work. What do you do?",
+     "pics": [
+      "📞",
+      "🙈",
+      "🏠"
+     ],
+     "options": [
+      "Phone your supervisor",
+      "Say nothing",
+      "Go home"
+     ],
+     "answer": 0,
+     "hints": [
+      "Your supervisor should know.",
+      "Tell them.",
+      "Phone them."
+     ],
+     "explain": "Phone your supervisor to tell them."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Reading the clock",
+     "Working out when to leave",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised reading the time and planning to arrive at work on time.",
+   "teacher": "Shows reading digital time, calculating departure times and communicating lateness (work readiness: time management).",
+   "done": "Know the start time, leave early, and phone if you'll be late."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "ss7-mali",
+   "grade": 7,
+   "title": "Mali and Timbuktu",
+   "topic": "History: The kingdom of Mali and the city of Timbuktu",
+   "caps": "CAPS Grade 7 Social Sciences (History): The kingdom of Mali and the city of Timbuktu: trade across the Sahara, wealth and learning",
+   "intention": "Today I am explaining why Timbuktu became a centre of trade and learning.",
+   "prompt": "What makes a city important?",
+   "lesson": [
+    {
+     "h": "Trade across the desert",
+     "say": "In the 1300s, the kingdom of Mali in West Africa grew rich from trade across the Sahara. Camel caravans carried gold south to north, and salt north to south.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Gold from Mali</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Camel caravans</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Salt from the Sahara</span></div>"
+    },
+    {
+     "h": "Mansa Musa",
+     "say": "Mansa Musa was a famous ruler of Mali. On his journey to Mecca in 1324, he carried so much gold that people across North Africa and Europe heard of Mali's wealth.",
+     "html": "<p>Mansa Musa's journey put Mali on European maps.</p>"
+    },
+    {
+     "h": "A city of learning",
+     "say": "Timbuktu had mosques and libraries, and scholars came to study there. Thousands of old handwritten manuscripts from Timbuktu still exist today.",
+     "html": "<p>Manuscripts are <b>primary sources</b>: written at the time.</p>"
+    }
+   ],
+   "example": {
+    "q": "Why was salt so valuable in West Africa?",
+    "steps": [
+     "People need salt to stay healthy and to preserve food.",
+     "There was little salt in the south.",
+     "So people traded gold for it."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What two goods were traded across the Sahara?",
+     "options": [
+      "Gold and salt",
+      "Oil and coal",
+      "Tea and coffee",
+      "Cotton and wool"
+     ],
+     "answer": 0,
+     "hints": [
+      "One came from Mali's mines.",
+      "The other came from the desert.",
+      "Gold and salt."
+     ],
+     "explain": "Gold and salt were the main goods traded across the Sahara."
+    },
+    {
+     "type": "sort",
+     "q": "Match the details from the lesson.",
+     "items": [
+      "Mansa Musa",
+      "Timbuktu",
+      "Gold and salt"
+     ],
+     "bins": [
+      "Trade goods",
+      "Ruler",
+      "Centre of learning"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find the person, the place and the goods."
+     ],
+     "explain": "Mansa Musa ruled Mali. Timbuktu was a centre of learning and merchants traded gold and salt."
+    },
+    {
+     "type": "mcq",
+     "q": "Why are the Timbuktu manuscripts useful to historians?",
+     "options": [
+      "They were written at the time, so they are primary sources",
+      "They are modern copies",
+      "They are maps of Europe",
+      "They are fiction"
+     ],
+     "answer": 0,
+     "hints": [
+      "When were they written?",
+      "Written by people of that time.",
+      "Primary sources."
+     ],
+     "explain": "The manuscripts were written at the time, so they give first-hand evidence."
+    },
+    {
+     "type": "order",
+     "q": "Put this trade journey in order.",
+     "items": [
+      "Gold is mined in Mali",
+      "Traders load camels",
+      "Caravans cross the Sahara",
+      "Gold is swapped for salt"
+     ],
+     "orderLabel": "First to last",
+     "hints": [
+      "Start where the gold comes from.",
+      "Load before travelling.",
+      "The swap happens at the end."
+     ],
+     "explain": "Mine, load, cross the desert, then trade."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The trade chain",
+     "The primary sources idea",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how Mali and Timbuktu grew rich from trade and became a centre of learning.",
+   "teacher": "Shows explaining trans-Saharan trade, Mansa Musa's significance and the value of the Timbuktu manuscripts as primary sources (CAPS Grade 7 History).",
+   "done": "Mali grew rich from gold and salt trade; Timbuktu became a city of scholars."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "id": "ss7-earthquakes",
+   "grade": 7,
+   "title": "Earthquakes, volcanoes and floods",
+   "topic": "Geography: Earthquakes, volcanoes and floods",
+   "caps": "CAPS Grade 7 Social Sciences (Geography): Earthquakes, volcanoes and floods: causes, effects and how communities prepare",
+   "intention": "Today I am explaining what causes earthquakes and volcanoes, and how people stay safe.",
+   "prompt": "What would you do if the ground started shaking?",
+   "lesson": [
+    {
+     "h": "Plates that move",
+     "say": "The Earth's crust is broken into huge pieces called tectonic plates. They move very slowly. Where plates meet, pressure builds up.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Plates move</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Pressure builds</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sudden release</span></div>"
+    },
+    {
+     "h": "Earthquakes and volcanoes",
+     "say": "An earthquake happens when built-up pressure is suddenly released and the ground shakes. A volcano forms where hot melted rock, called magma, rises to the surface.",
+     "html": "<p>Magma underground → <b>lava</b> when it reaches the surface.</p>"
+    },
+    {
+     "h": "Being prepared",
+     "say": "Communities prepare with strong buildings, warning systems and drills. In a flood, move to high ground and never walk or drive through moving water.",
+     "html": "<p>Prepare → warn → act safely.</p>"
+    }
+   ],
+   "example": {
+    "q": "During an earthquake indoors, what should you do?",
+    "steps": [
+     "Drop down low.",
+     "Take cover under a strong table.",
+     "Hold on until the shaking stops."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What causes most earthquakes?",
+     "options": [
+      "Tectonic plates moving and releasing pressure",
+      "Heavy rain",
+      "The Moon getting closer",
+      "Strong wind"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about the Earth's crust.",
+      "The pieces move.",
+      "Plates releasing pressure."
+     ],
+     "explain": "Most earthquakes happen when pressure between moving plates is suddenly released."
+    },
+    {
+     "type": "sort",
+     "q": "Match the rock to its name.",
+     "items": [
+      "Molten rock underground",
+      "Molten rock at the surface",
+      "A cloud of fine rock fragments"
+     ],
+     "bins": [
+      "Ash",
+      "Magma",
+      "Lava"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "The name changes when molten rock reaches the surface."
+     ],
+     "explain": "Magma reaches the surface as lava. Fine fragments form ash."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the safest thing to do in a flood?",
+     "options": [
+      "Move to high ground",
+      "Walk through the water",
+      "Drive across a flooded bridge",
+      "Swim in the river"
+     ],
+     "answer": 0,
+     "hints": [
+      "Water flows downhill.",
+      "Get above the water.",
+      "High ground."
+     ],
+     "explain": "Move to high ground and stay out of moving water."
+    },
+    {
+     "type": "order",
+     "q": "Put the earthquake safety steps in order.",
+     "items": [
+      "Drop",
+      "Cover",
+      "Hold on"
+     ],
+     "orderLabel": "First to last",
+     "hints": [
+      "Get low first.",
+      "Then protect yourself.",
+      "Then hold on."
+     ],
+     "explain": "Drop, cover, hold on."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The cause chain",
+     "The safety steps",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned what causes earthquakes and volcanoes, and how to stay safe in an earthquake or flood.",
+   "teacher": "Shows explaining tectonic causes of earthquakes and volcanoes and describing preparedness and safety responses (CAPS Grade 7 Geography).",
+   "done": "Moving plates cause earthquakes and volcanoes; preparation keeps people safe."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "ib7-ratio",
+   "grade": 7,
+   "title": "Ratio and fair shares",
+   "topic": "Number: ratio and proportion",
+   "category": "Problem Solving",
+   "caps": "IB MYP year 2 Mathematics: Number: ratio and proportion (criterion D: applying mathematics in real-life contexts)",
+   "intention": "Today I am using ratios to share things fairly.",
+   "prompt": "Is 'equal' always the same as 'fair'?",
+   "lesson": [
+    {
+     "h": "Statement of inquiry",
+     "say": "Statement of inquiry: Relationships between quantities help communities share resources fairly. Key concept: Relationships. Global context: Fairness and development.",
+     "html": "<p><b>Statement of inquiry:</b> Relationships between quantities help communities share resources fairly.</p><p>Key concept: <b>Relationships</b> · Global context: <b>Fairness and development</b></p>"
+    },
+    {
+     "h": "What a ratio says",
+     "say": "A ratio compares quantities. If two families share maize in the ratio 3 to 2, for every 3 bags the first family gets, the second gets 2.",
+     "html": "<p>3 : 2 → 5 parts in total</p>"
+    },
+    {
+     "h": "Sharing in a ratio",
+     "say": "To share an amount in a ratio, add the parts, find the value of one part, then multiply.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Add the parts</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Amount ÷ parts</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Multiply</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Share 40 bags of maize in the ratio 3 : 2.",
+    "steps": [
+     "3 + 2 = 5 parts.",
+     "40 ÷ 5 = 8 bags per part.",
+     "3 × 8 = 24 and 2 × 8 = 16."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Share R60 in the ratio 1 to 2. Order the steps to find the larger share.",
+     "items": [
+      "Add 1 + 2 to get 3 parts",
+      "Divide R60 by 3 to get R20",
+      "Double R20 to get R40"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Find the value of one part first."
+     ],
+     "explain": "The larger share has two of the three parts."
+    },
+    {
+     "type": "sort",
+     "q": "Match each ratio to its simplest form.",
+     "items": [
+      "12 : 8",
+      "8 : 12",
+      "12 : 4"
+     ],
+     "bins": [
+      "3 : 1",
+      "3 : 2",
+      "2 : 3"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Divide both sides by four."
+     ],
+     "explain": "Keep the two numbers in the same order as you divide."
+    },
+    {
+     "type": "num",
+     "q": "A recipe uses 2 cups of rice for 6 people. How many cups for 15 people?",
+     "answer": "5",
+     "options": [
+      "5",
+      "6",
+      "4",
+      "7.5"
+     ],
+     "hints": [
+      "Find cups per person, or scale up.",
+      "6 people → 2 cups, so 3 people → 1 cup.",
+      "15 ÷ 3."
+     ],
+     "explain": "1 cup feeds 3 people, so 15 people need 5 cups."
+    },
+    {
+     "type": "mcq",
+     "q": "Two families share land in the ratio of their family sizes, 6 : 4. Why might this be fairer than sharing equally?",
+     "options": [
+      "The larger family needs more food",
+      "Ratios are always fair",
+      "Equal shares are never allowed",
+      "Smaller families don't need land"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about needs.",
+      "More people need more.",
+      "Fairness and need."
+     ],
+     "explain": "Sharing by family size matches the land to each family's needs."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Adding the parts",
+     "The statement of inquiry",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child used ratios to share amounts fairly, and discussed when 'fair' differs from 'equal'.",
+   "teacher": "Shows simplifying ratios, sharing in a given ratio and proportional reasoning in a real-life context (MYP year 2 Mathematics, criterion D).",
+   "done": "Add the parts, find one part, then multiply."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Language and Literature",
+   "domain": "Communication and Expression",
+   "id": "ib7-ll-character",
+   "grade": 7,
+   "title": "How writers build a character",
+   "topic": "Analysing characterisation",
+   "category": "Communication",
+   "caps": "IB MYP year 2 Language and Literature: analysing how writers create character through actions, speech and description (criterion A: analysing)",
+   "intention": "Today I am explaining how a writer shows what a character is like.",
+   "prompt": "How can you tell what someone is like without being told?",
+   "lesson": [
+    {
+     "h": "Statement of inquiry",
+     "say": "Statement of inquiry: Writers make choices that shape how readers see characters and identities. Key concept: Perspective. Global context: Identities and relationships.",
+     "html": "<p><b>Statement of inquiry:</b> Writers make choices that shape how readers see characters and identities.</p><p>Key concept: <b>Perspective</b> · Global context: <b>Identities and relationships</b></p>"
+    },
+    {
+     "h": "Show, don't tell",
+     "say": "Writers often show character through what a character does, says and thinks, and how others react, instead of telling us directly.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Actions</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Speech</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Thoughts</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Others' reactions</span></div>"
+    },
+    {
+     "h": "Read closely",
+     "say": "Read this. Zola gave her last biscuit to the new girl, then said, 'I wasn't hungry anyway,' and looked away. What does this show?",
+     "html": "<div class=\"passage-text\"><p>Zola gave her last biscuit to the new girl, then said, “I wasn't hungry anyway,” and looked away. <span class=\"muted\">(a 2to.iQ text)</span></p></div>"
+    }
+   ],
+   "example": {
+    "q": "What does 'looked away' suggest about Zola?",
+    "steps": [
+     "She doesn't want attention for being kind.",
+     "She may be modest, or hiding that she was hungry.",
+     "So she is generous and modest."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each action to the trait it suggests.",
+     "items": [
+      "Shares her last biscuit",
+      "Waits calmly in a long queue",
+      "Returns a lost wallet untouched"
+     ],
+     "bins": [
+      "Patience",
+      "Honesty",
+      "Generosity"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "What does each choice tell us about the person?"
+     ],
+     "explain": "Sharing suggests generosity, waiting suggests patience and returning the wallet suggests honesty."
+    },
+    {
+     "type": "mcq",
+     "q": "She says 'I wasn't hungry anyway.' What might this suggest?",
+     "options": [
+      "She is playing down her kindness",
+      "She hates biscuits",
+      "She is lying to be mean",
+      "She is very hungry and angry"
+     ],
+     "answer": 0,
+     "hints": [
+      "Why would she say it?",
+      "She doesn't want the girl to feel bad.",
+      "Playing it down."
+     ],
+     "explain": "She plays down her kindness so the new girl doesn't feel guilty."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the lines by how they describe feelings.",
+     "items": [
+      "His hands shook.",
+      "He was nervous.",
+      "She was delighted.",
+      "She grinned from ear to ear."
+     ],
+     "bins": [
+      "Tells",
+      "Shows"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which lines name a feeling directly?"
+     ],
+     "explain": "Actions show feelings. Naming the emotion tells the reader."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The four methods",
+     "Close reading",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child analysed how a writer shows character through actions and speech.",
+   "teacher": "Shows inferring character from actions, speech and reactions, and distinguishing showing from telling (MYP year 2 Language and Literature, criterion A).",
+   "done": "Look at what characters do, say and think to see what they are like."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "ib7-sci-variables",
+   "grade": 7,
+   "title": "Planning an investigation",
+   "topic": "Inquiring and designing: variables",
+   "caps": "IB MYP year 2 Sciences: inquiring and designing: independent, dependent and control variables (criterion B)",
+   "intention": "Today I am identifying the variables in an investigation.",
+   "prompt": "How do you make sure a test is fair?",
+   "lesson": [
+    {
+     "h": "Statement of inquiry",
+     "say": "Statement of inquiry: Scientists control conditions to find reliable relationships in the natural world. Key concept: Relationships. Global context: Scientific and technical innovation.",
+     "html": "<p><b>Statement of inquiry:</b> Scientists control conditions to find reliable relationships in the natural world.</p><p>Key concept: <b>Relationships</b> · Global context: <b>Scientific and technical innovation</b></p>"
+    },
+    {
+     "h": "Three kinds of variable",
+     "say": "The independent variable is what you change. The dependent variable is what you measure. Control variables are kept the same, so the test is fair.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Change: independent</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Measure: dependent</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Keep the same: control</span></div>"
+    },
+    {
+     "h": "An example",
+     "say": "Does the amount of sunlight affect how tall bean plants grow? You change the sunlight, measure the height, and keep the water, soil and pot size the same.",
+     "html": "<p>Change sunlight → measure height → control water, soil, pot</p>"
+    }
+   ],
+   "example": {
+    "q": "Investigation: Does water temperature affect how fast sugar dissolves? Name the variables.",
+    "steps": [
+     "Independent: water temperature.",
+     "Dependent: time for sugar to dissolve.",
+     "Control: amount of sugar, amount of water, stirring."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "A class varies light and measures plant height with equal water. Match the variables.",
+     "items": [
+      "Hours of light",
+      "Plant height",
+      "Amount of water"
+     ],
+     "bins": [
+      "Measured",
+      "Kept the same",
+      "Changed on purpose"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Find what the class measures at the end."
+     ],
+     "explain": "The class changes the light, measures height and keeps water constant."
+    },
+    {
+     "type": "mcq",
+     "q": "Why do scientists keep control variables the same?",
+     "options": [
+      "So only one thing changes and the test is fair",
+      "To save money",
+      "Because they forgot to change them",
+      "To make the experiment longer"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about fairness.",
+      "If many things change, you can't tell the cause.",
+      "One change only."
+     ],
+     "explain": "Keeping other things the same makes sure only the independent variable could cause the result."
+    },
+    {
+     "type": "sort",
+     "q": "Sugar investigation: sort the variables.",
+     "items": [
+      "Water temperature",
+      "Time to dissolve",
+      "Amount of sugar"
+     ],
+     "bins": [
+      "Independent",
+      "Dependent",
+      "Control"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "hints": [
+      "What do you change?",
+      "What do you measure?",
+      "What do you keep the same?"
+     ],
+     "explain": "Temperature is changed, time is measured, and the amount of sugar is kept the same."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Change, measure, keep the same",
+     "The statement of inquiry",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned to plan a fair test by identifying variables.",
+   "teacher": "Shows identifying independent, dependent and control variables when designing an investigation (MYP year 2 Sciences, criterion B).",
+   "done": "Change one thing, measure one thing, keep everything else the same."
+  }
+ ],
+ "words": {
+  "g7-integers": {
+   "words": [
+    [
+     "➖",
+     "Integer",
+     "a whole number that can be positive, negative or zero"
+    ],
+    [
+     "❄️",
+     "Negative",
+     "less than zero"
+    ]
+   ]
+  },
+  "g7-exponents": {
+   "words": [
+    [
+     "⬆️",
+     "Exponent",
+     "the small number that says how many times to multiply"
+    ],
+    [
+     "🌱",
+     "Root",
+     "the number that was multiplied by itself"
+    ]
+   ]
+  },
+  "g7-equations": {
+   "words": [
+    [
+     "⚖️",
+     "Equation",
+     "a statement that two things are equal"
+    ],
+    [
+     "❓",
+     "Variable",
+     "a letter that stands for an unknown number"
+    ],
+    [
+     "🔁",
+     "Substitute",
+     "put a number in place of the letter"
+    ]
+   ]
+  },
+  "g7-story": {
+   "words": [
+    [
+     "⚔️",
+     "Conflict",
+     "the main problem in a story"
+    ],
+    [
+     "⛰️",
+     "Climax",
+     "the moment of greatest tension"
+    ],
+    [
+     "🍊",
+     "Enkosi, ntombi",
+     "isiXhosa for thank you, girl"
+    ]
+   ],
+   "phrases": [
+    [
+     "her heart sank",
+     "she suddenly felt disappointed"
+    ]
+   ]
+  },
+  "g7-figurative": {
+   "words": [
+    [
+     "🔗",
+     "Simile",
+     "a comparison using like or as"
+    ],
+    [
+     "🎭",
+     "Metaphor",
+     "saying one thing is another"
+    ],
+    [
+     "📢",
+     "Hyperbole",
+     "huge exaggeration for effect"
+    ]
+   ]
+  },
+  "g7-reported": {
+   "words": [
+    [
+     "💬",
+     "Direct speech",
+     "the exact words someone said, in speech marks"
+    ],
+    [
+     "🗒️",
+     "Reported speech",
+     "telling what someone said without their exact words"
+    ]
+   ]
+  },
+  "g7-biodiversity": {
+   "words": [
+    [
+     "🌍",
+     "Biodiversity",
+     "the variety of living things in an area"
+    ],
+    [
+     "🦴",
+     "Vertebrate",
+     "an animal with a backbone"
+    ],
+    [
+     "🐛",
+     "Invertebrate",
+     "an animal without a backbone"
+    ]
+   ]
+  },
+  "g7-separating": {
+   "words": [
+    [
+     "☕",
+     "Filtration",
+     "separating a solid from a liquid with a filter"
+    ],
+    [
+     "♨️",
+     "Evaporation",
+     "a liquid turning into a gas"
+    ],
+    [
+     "🧪",
+     "Distillation",
+     "boiling a liquid and cooling the steam to collect it"
+    ]
+   ]
+  },
+  "g7-heat": {
+   "words": [
+    [
+     "🥄",
+     "Conduction",
+     "heat moving through a solid"
+    ],
+    [
+     "🌀",
+     "Convection",
+     "heat moving through liquids and gases in currents"
+    ],
+    [
+     "☀️",
+     "Radiation",
+     "heat moving as waves"
+    ],
+    [
+     "🧤",
+     "Insulator",
+     "a material that slows heat down"
+    ]
+   ]
+  },
+  "g7-selfimage": {
+   "words": [
+    [
+     "🪞",
+     "Self-image",
+     "how you see yourself"
+    ],
+    [
+     "👥",
+     "Peer pressure",
+     "a push from people your age"
+    ],
+    [
+     "🗣️",
+     "Assertive",
+     "clear and respectful"
+    ]
+   ]
+  },
+  "g7-rights": {
+   "words": [
+    [
+     "📜",
+     "Constitution",
+     "the highest law of the country"
+    ],
+    [
+     "⚖️",
+     "Bill of Rights",
+     "the part of the Constitution that protects everyone's rights"
+    ],
+    [
+     "🤝",
+     "Dignity",
+     "being treated with respect as a person"
+    ]
+   ]
+  },
+  "g7-study": {
+   "words": [
+    [
+     "🧠",
+     "Active recall",
+     "testing yourself to bring information back from memory"
+    ],
+    [
+     "📅",
+     "Spaced practice",
+     "studying a little at a time over several days"
+    ]
+   ]
+  },
+  "cam7-integers": {
+   "words": [
+    [
+     "➖",
+     "Negative number",
+     "a number less than zero"
+    ],
+    [
+     "📏",
+     "Number line",
+     "a line with numbers in order"
+    ],
+    [
+     "🔢",
+     "Integer",
+     "a whole number: positive, negative or zero"
+    ]
+   ]
+  },
+  "cam7-expressions": {
+   "words": [
+    [
+     "🔤",
+     "Variable",
+     "a letter that stands for a number"
+    ],
+    [
+     "🧺",
+     "Like terms",
+     "terms with the same letter, like 3x and 5x"
+    ],
+    [
+     "🔁",
+     "Substitute",
+     "put a number in place of a letter"
+    ]
+   ]
+  },
+  "cam7-eng-inference": {
+   "words": [
+    [
+     "🕵️",
+     "Inference",
+     "something you work out from clues"
+    ],
+    [
+     "🔍",
+     "Clue",
+     "a detail that helps you work something out"
+    ],
+    [
+     "🧾",
+     "Evidence",
+     "the words that support your idea"
+    ]
+   ]
+  },
+  "cam7-eng-paragraphs": {
+   "words": [
+    [
+     "📄",
+     "Paragraph",
+     "a group of sentences about one idea"
+    ],
+    [
+     "🥇",
+     "Topic sentence",
+     "the sentence that says what the paragraph is about"
+    ],
+    [
+     "🔗",
+     "Connective",
+     "a word that links ideas, like however"
+    ]
+   ]
+  },
+  "cam7-sci-specialised-cells": {
+   "words": [
+    [
+     "🧫",
+     "Specialised cell",
+     "a cell with a special job"
+    ],
+    [
+     "🧱",
+     "Tissue",
+     "a group of similar cells"
+    ],
+    [
+     "🫀",
+     "Organ",
+     "tissues working together, like the heart"
+    ]
+   ]
+  },
+  "cam7-sci-dissolving": {
+   "words": [
+    [
+     "🧂",
+     "Solute",
+     "the substance that dissolves"
+    ],
+    [
+     "💧",
+     "Solvent",
+     "the liquid it dissolves in"
+    ],
+    [
+     "🥤",
+     "Solution",
+     "the solute and solvent mixed together"
+    ]
+   ]
+  },
+  "ca-sp-drama": {
+   "words": [
+    [
+     "🎭",
+     "Character",
+     "a person an actor plays"
+    ],
+    [
+     "🙆",
+     "Posture",
+     "the way you hold your body"
+    ],
+    [
+     "🗣️",
+     "Pitch",
+     "how high or low a voice sounds"
+    ]
+   ]
+  },
+  "m7-probability": {
+   "words": [
+    [
+     "🎲",
+     "Outcome",
+     "a possible result"
+    ],
+    [
+     "📈",
+     "Probability",
+     "how likely something is, from 0 to 1"
+    ],
+    [
+     "🔁",
+     "Trial",
+     "one go of an experiment"
+    ]
+   ]
+  },
+  "e7-diary": {
+   "words": [
+    [
+     "📔",
+     "Diary",
+     "a private book where you write about your days"
+    ],
+    [
+     "🙋",
+     "First person",
+     "writing with I, me and my"
+    ],
+    [
+     "🤔",
+     "Reflect",
+     "think about what something means"
+    ]
+   ]
+  },
+  "lo7-friendships": {
+   "words": [
+    [
+     "🤝",
+     "Respect",
+     "treating others as they matter"
+    ],
+    [
+     "🚧",
+     "Boundary",
+     "a limit about what you are okay with"
+    ],
+    [
+     "⚠️",
+     "Warning sign",
+     "a clue that something is wrong"
+    ]
+   ]
+  },
+  "e7-formal-letter": {
+   "words": [
+    [
+     "👔",
+     "Formal",
+     "polite and serious, for people you don't know well"
+    ],
+    [
+     "😤",
+     "Complaint",
+     "saying something is wrong and should be fixed"
+    ],
+    [
+     "📌",
+     "Subject line",
+     "a short line saying what the letter is about"
+    ]
+   ]
+  },
+  "m7-area-triangle": {
+   "words": [
+    [
+     "⬇️",
+     "Base",
+     "the side a shape stands on"
+    ],
+    [
+     "↕️",
+     "Perpendicular height",
+     "the straight-up distance at a right angle to the base"
+    ],
+    [
+     "½",
+     "Half",
+     "one of two equal parts"
+    ]
+   ]
+  },
+  "tech7-structures": {
+   "words": [
+    [
+     "🗼",
+     "Frame structure",
+     "a structure built from a skeleton of parts"
+    ],
+    [
+     "🥚",
+     "Shell structure",
+     "a structure with a hard outer skin"
+    ],
+    [
+     "🔺",
+     "Triangulation",
+     "adding triangles to make a frame rigid"
+    ]
+   ]
+  },
+  "ems7-needs-wants": {
+   "words": [
+    [
+     "🍞",
+     "Need",
+     "something you must have to survive"
+    ],
+    [
+     "🎮",
+     "Want",
+     "something nice to have but not essential"
+    ],
+    [
+     "⚖️",
+     "Scarcity",
+     "not enough resources for everything we want"
+    ]
+   ]
+  },
+  "sidw-taxi": {
+   "words": [
+    [
+     "🚕",
+     "Taxi",
+     "a minibus that takes people for money"
+    ],
+    [
+     "💵",
+     "Fare",
+     "the money you pay for the trip"
+    ],
+    [
+     "📍",
+     "Get off",
+     "climb out of the taxi where you need to be"
+    ],
+    [
+     "📞",
+     "Someone you trust",
+     "a person who will help you"
+    ]
+   ]
+  },
+  "sidw-budget": {
+   "words": [
+    [
+     "📝",
+     "List",
+     "the things you need, written down"
+    ],
+    [
+     "💰",
+     "Budget",
+     "how much money you can spend"
+    ],
+    [
+     "🪙",
+     "Change",
+     "money you get back when you pay too much"
+    ]
+   ]
+  },
+  "sidw-instructions": {
+   "words": [
+    [
+     "👂",
+     "Listen",
+     "pay attention to what is said"
+    ],
+    [
+     "1️⃣",
+     "Step",
+     "one part of a job"
+    ],
+    [
+     "🙋",
+     "Ask",
+     "find out when you are not sure"
+    ]
+   ]
+  },
+  "sidw-customers": {
+   "words": [
+    [
+     "🛍️",
+     "Customer",
+     "a person who comes to buy or to get help"
+    ],
+    [
+     "👋",
+     "Greet",
+     "say hello"
+    ],
+    [
+     "🙂",
+     "Polite",
+     "kind and respectful"
+    ]
+   ]
+  },
+  "sidw-safety": {
+   "words": [
+    [
+     "🟥",
+     "Red sign",
+     "stop, or fire"
+    ],
+    [
+     "🟨",
+     "Yellow sign",
+     "be careful"
+    ],
+    [
+     "🟩",
+     "Green sign",
+     "safe, like the way out"
+    ],
+    [
+     "🟦",
+     "Blue sign",
+     "you must do this, like wear gloves"
+    ],
+    [
+     "🧤",
+     "Protective clothing",
+     "gloves, masks or shoes that keep your body safe"
+    ],
+    [
+     "🧑‍💼",
+     "Supervisor",
+     "the person in charge of your work"
+    ]
+   ]
+  },
+  "sidw-cleaning": {
+   "words": [
+    [
+     "🧽",
+     "Clean",
+     "take away the dirt"
+    ],
+    [
+     "🧴",
+     "Detergent",
+     "soap for cleaning"
+    ],
+    [
+     "⬇️",
+     "Top to bottom",
+     "clean high places first, so dirt falls down"
+    ]
+   ]
+  },
+  "sidw-help": {
+   "words": [
+    [
+     "🙋",
+     "Help",
+     "when someone does something for you"
+    ],
+    [
+     "🧑‍💼",
+     "Supervisor",
+     "the person in charge of your work"
+    ],
+    [
+     "💬",
+     "Please",
+     "a polite word when you ask"
+    ]
+   ]
+  },
+  "sidw-time": {
+   "words": [
+    [
+     "⏰",
+     "On time",
+     "at the right time, not late"
+    ],
+    [
+     "⌛",
+     "Late",
+     "after the right time"
+    ],
+    [
+     "🗓️",
+     "Plan",
+     "decide before what you will do"
+    ]
+   ]
+  },
+  "ss7-mali": {
+   "words": [
+    [
+     "🐪",
+     "Caravan",
+     "a group of traders travelling together with camels"
+    ],
+    [
+     "📜",
+     "Manuscript",
+     "a book or paper written by hand"
+    ],
+    [
+     "🧂",
+     "Salt",
+     "a mineral people need to stay healthy and keep food fresh"
+    ]
+   ]
+  },
+  "ss7-earthquakes": {
+   "words": [
+    [
+     "🧩",
+     "Tectonic plate",
+     "a huge piece of the Earth's crust that moves slowly"
+    ],
+    [
+     "🌋",
+     "Lava",
+     "hot melted rock that comes out of a volcano"
+    ],
+    [
+     "🌊",
+     "Flood",
+     "water covering land that is usually dry"
+    ]
+   ]
+  },
+  "ib7-ratio": {
+   "words": [
+    [
+     "⚖️",
+     "Ratio",
+     "a way of comparing two amounts"
+    ],
+    [
+     "🧩",
+     "Part",
+     "one of the equal pieces in a ratio"
+    ],
+    [
+     "🤝",
+     "Fair",
+     "right for everyone's needs"
+    ]
+   ]
+  },
+  "ib7-ll-character": {
+   "words": [
+    [
+     "🎭",
+     "Character",
+     "a person in a story"
+    ],
+    [
+     "👀",
+     "Show, don't tell",
+     "let actions reveal feelings instead of naming them"
+    ],
+    [
+     "💭",
+     "Infer",
+     "work something out from clues"
+    ]
+   ]
+  },
+  "ib7-sci-variables": {
+   "words": [
+    [
+     "🔧",
+     "Independent variable",
+     "the thing you change"
+    ],
+    [
+     "📏",
+     "Dependent variable",
+     "the thing you measure"
+    ],
+    [
+     "🔒",
+     "Control variable",
+     "something you keep the same"
+    ]
+   ]
+  }
+ }
+}

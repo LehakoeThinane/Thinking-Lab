@@ -1,0 +1,8 @@
+.learner-mail {padding-block:1.5rem;border-block:1px solid var(--line);min-width:0;overflow-wrap:anywhere}
+.learner-mail :is(h2,p,ol) {margin:0}
+.learner-mail ol {list-style:none;padding:0}
+.learner-mail li {max-width:90%;background:var(--bg);border-radius:1rem 1rem 1rem .25rem;justify-self:start;padding:.75rem 1rem;white-space:pre-wrap}
+.learner-mail li[data-own="true"] {background:var(--brand-soft);border-radius:1rem 1rem .25rem 1rem;justify-self:end}
+.mail-replies {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.5rem}
+.mail-replies .tl-btn {justify-content:flex-start;gap:.65rem;border-radius:1rem}
+.mail-replies .tl-symbol {color:var(--ok);flex:none}

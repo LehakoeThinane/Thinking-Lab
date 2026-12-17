@@ -1,0 +1,4637 @@
+{
+ "level": "grade-8",
+ "units": [
+  {
+   "id": "g8-algebra",
+   "grade": 8,
+   "subject": "Mathematics",
+   "title": "Algebraic expressions",
+   "topic": "Like terms and expanding brackets",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 8 Mathematics, Term 2: Algebraic expressions (like terms; add, subtract, multiply and divide expressions; expand using the distributive law)",
+   "intention": "Today I am simplifying expressions and expanding brackets.",
+   "prompt": "How did you decide which terms were like terms?",
+   "lesson": [
+    {
+     "h": "Like terms",
+     "say": "Like terms have the same letter and the same exponent. Three x and five x are like terms. Three x and five y are not.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3x + 5x = 8x</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3x + 5y stays</span></div><p>Only add or subtract <b>like terms</b>.</p>"
+    },
+    {
+     "h": "Simplifying",
+     "say": "To simplify four a plus three b minus a plus two b, group like terms. Four a minus a is three a. Three b plus two b is five b. The answer is three a plus five b.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">4a − a = 3a</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3b + 2b = 5b</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3a + 5b</span></div><p>Group, then combine.</p>"
+    },
+    {
+     "h": "Expanding brackets",
+     "say": "To expand three times x plus four in brackets, multiply each term inside by three. Three x plus twelve.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3(x + 4)</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">= 3x + 12</span></div><p>The <b>distributive law</b>: multiply <b>every</b> term inside.</p>"
+    }
+   ],
+   "example": {
+    "q": "Simplify 2(x + 5) + 3x.",
+    "steps": [
+     "Expand: 2x + 10.",
+     "Add 3x: 2x + 10 + 3x.",
+     "Combine like terms: 5x + 10."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group like terms.",
+     "items": [
+      "7y",
+      "−2y",
+      "7x",
+      "3x"
+     ],
+     "bins": [
+      "y",
+      "x"
+     ],
+     "answer": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "hints": [
+      "Match the variable, regardless of its coefficient."
+     ],
+     "explain": "7y → y. −2y → y. 7x → x. 3x → x."
+    },
+    {
+     "type": "sort",
+     "q": "Match each sum to its simplified form.",
+     "items": [
+      "3n − n",
+      "6n − 4n",
+      "6m − 4m",
+      "m + m"
+     ],
+     "bins": [
+      "2m",
+      "2n"
+     ],
+     "answer": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Combine the coefficients of like terms."
+     ],
+     "explain": "3n − n → 2n. 6n − 4n → 2n. 6m − 4m → 2m. m + m → 2m."
+    },
+    {
+     "type": "sort",
+     "q": "Expand each bracket.",
+     "items": [
+      "−5(3 − 2a)",
+      "5(2a − 3)",
+      "5(2a + 3)"
+     ],
+     "bins": [
+      "10a − 15",
+      "10a + 15"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Multiply both terms by the outside factor."
+     ],
+     "explain": "−5(3 − 2a) → 10a − 15. 5(2a − 3) → 10a − 15. 5(2a + 3) → 10a + 15."
+    },
+    {
+     "type": "mcq",
+     "q": "Expand: x(x + 6)",
+     "options": [
+      "x² + 6x",
+      "2x + 6",
+      "x² + 6",
+      "x + 6x"
+     ],
+     "answer": 0,
+     "hints": [
+      "Multiply each term by x.",
+      "x × x = x².",
+      "x × 6 = 6x."
+     ],
+     "explain": "x(x + 6) = x² + 6x."
+    },
+    {
+     "type": "mcq",
+     "q": "Simplify: 3(p + 2) − p",
+     "options": [
+      "2p + 6",
+      "3p + 2",
+      "2p + 2",
+      "4p + 6"
+     ],
+     "answer": 0,
+     "hints": [
+      "Expand first: 3p + 6.",
+      "Then subtract p.",
+      "2p + 6."
+     ],
+     "explain": "3p + 6 − p = 2p + 6."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you?",
+    "options": [
+     "Circling like terms",
+     "Expanding step by step",
+     "Checking signs",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child simplified algebraic expressions and expanded brackets.",
+   "teacher": "Shows identifying like terms, simplifying expressions and applying the distributive law, including with a variable outside the bracket.",
+   "done": "Combine like terms and multiply every term inside the brackets."
+  },
+  {
+   "id": "g8-pythagoras",
+   "grade": 8,
+   "subject": "Mathematics",
+   "title": "The Theorem of Pythagoras",
+   "topic": "Right-angled triangles",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 8 Mathematics, Term 3: Theorem of Pythagoras (determine whether a triangle is right-angled; calculate missing lengths)",
+   "intention": "Today I am using Pythagoras to find a missing side.",
+   "prompt": "How do you know which side is the hypotenuse?",
+   "lesson": [
+    {
+     "h": "The hypotenuse",
+     "say": "In a right-angled triangle, the longest side is opposite the right angle. It is called the hypotenuse.",
+     "html": "<svg width=\"170\" height=\"130\" viewBox=\"0 0 170 130\" role=\"img\" aria-label=\"Right-angled triangle with sides a, b and hypotenuse c\"><polygon points=\"20,110 150,110 20,20\" fill=\"var(--brand-soft)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"20\" y=\"96\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"var(--ink)\"/><text x=\"85\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">b</text><text x=\"8\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">a</text><text x=\"98\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">c</text></svg><p><b>c</b> is the <b>hypotenuse</b>, opposite the square corner.</p>"
+    },
+    {
+     "h": "The theorem",
+     "say": "The square of the hypotenuse equals the sum of the squares of the other two sides. So c squared equals a squared plus b squared.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">c² = a² + b²</span></div><p>This only works for <b>right-angled</b> triangles.</p>"
+    },
+    {
+     "h": "Using it",
+     "say": "If the two shorter sides are three and four, then c squared is nine plus sixteen, which is twenty-five. So c is five.",
+     "html": "<svg width=\"170\" height=\"130\" viewBox=\"0 0 170 130\" role=\"img\" aria-label=\"Right-angled triangle with sides 3, 4 and hypotenuse 5\"><polygon points=\"20,110 150,110 20,20\" fill=\"var(--brand-soft)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"20\" y=\"96\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"var(--ink)\"/><text x=\"85\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">4</text><text x=\"8\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">3</text><text x=\"98\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">5</text></svg><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3² + 4² = 9 + 16 = 25</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">c = √25 = 5</span></div>"
+    }
+   ],
+   "example": {
+    "q": "A ladder leans against a wall. Its foot is 6 m from the wall and it reaches 8 m up. How long is the ladder?",
+    "steps": [
+     "The wall and ground make a right angle. The ladder is the hypotenuse.",
+     "c² = 6² + 8² = 36 + 64 = 100.",
+     "c = √100 = 10 m."
+    ]
+   },
+   "questions": [
+    {
+     "type": "num",
+     "q": "The two shorter sides are 5 cm and 12 cm. How long is the hypotenuse?",
+     "html": "<svg width=\"170\" height=\"130\" viewBox=\"0 0 170 130\" role=\"img\" aria-label=\"Right-angled triangle with sides 5, 12 and hypotenuse ?\"><polygon points=\"20,110 150,110 20,20\" fill=\"var(--brand-soft)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><rect x=\"20\" y=\"96\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"var(--ink)\"/><text x=\"85\" y=\"126\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">12</text><text x=\"8\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">5</text><text x=\"98\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--ink)\">?</text></svg>",
+     "answer": "13",
+     "options": [
+      "13",
+      "17",
+      "169",
+      "7"
+     ],
+     "hints": [
+      "c² = 5² + 12².",
+      "25 + 144 = 169.",
+      "√169."
+     ],
+     "explain": "c² = 169, so c = 13 cm."
+    },
+    {
+     "type": "mcq",
+     "q": "Which side is the hypotenuse?",
+     "options": [
+      "The side opposite the right angle",
+      "The shortest side",
+      "Any side",
+      "The bottom side"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is the longest side.",
+      "Look across from the square corner.",
+      "Opposite the right angle."
+     ],
+     "explain": "The hypotenuse is opposite the right angle."
+    },
+    {
+     "type": "sort",
+     "q": "Check these side lengths.",
+     "items": [
+      "6, 8, 10",
+      "5, 12, 13",
+      "3, 4, 6"
+     ],
+     "bins": [
+      "Right triangle",
+      "Other triangle"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Square the two shorter sides and add."
+     ],
+     "explain": "6, 8, 10 → Right triangle. 5, 12, 13 → Right triangle. 3, 4, 6 → Other triangle."
+    },
+    {
+     "type": "order",
+     "q": "Find the missing leg when the hypotenuse is 10.",
+     "items": [
+      "Square 10",
+      "Square 6 and subtract it from 100",
+      "Take the square root of 64"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the square of the longest side."
+     ],
+     "explain": "The missing length is √(100 − 36) or 8."
+    },
+    {
+     "type": "sort",
+     "q": "Match each pair of legs to its hypotenuse.",
+     "items": [
+      "5 and 12",
+      "3 and 4",
+      "9 and 12"
+     ],
+     "bins": [
+      "5",
+      "15",
+      "13"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Find the square root of the sum of squares."
+     ],
+     "explain": "5 and 12 → 13. 3 and 4 → 5. 9 and 12 → 15."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Drawing the triangle",
+     "Finding the hypotenuse first",
+     "Writing c² = a² + b²",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child used the Theorem of Pythagoras to find missing sides of right-angled triangles.",
+   "teacher": "Shows identifying the hypotenuse, applying the theorem to find a missing side and testing whether a triangle is right-angled.",
+   "done": "In a right-angled triangle, c² = a² + b²."
+  },
+  {
+   "id": "g8-interest",
+   "grade": 8,
+   "subject": "Mathematics",
+   "title": "Simple and compound interest",
+   "topic": "Financial mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 8 Mathematics, Term 1: Financial mathematics (profit, loss, discount, VAT; simple and compound interest; hire purchase)",
+   "intention": "Today I am calculating interest on savings and loans.",
+   "prompt": "Would you rather save with simple or compound interest? Why?",
+   "lesson": [
+    {
+     "h": "Simple interest",
+     "say": "Simple interest is paid only on the amount you start with. R1 000 at ten percent simple interest earns R100 every year.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Year 1: +R100</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Year 2: +R100</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Year 3: +R100</span></div><p>Simple interest = principal × rate × time.</p>"
+    },
+    {
+     "h": "Compound interest",
+     "say": "Compound interest is paid on the amount plus the interest already earned. R1 000 at ten percent becomes R1 100, then R1 210, then R1 331.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R1 000</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R1 100</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R1 210</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R1 331</span></div><p>Interest earns <b>interest</b>. It grows faster over time.</p>"
+    },
+    {
+     "h": "Borrowing costs money",
+     "say": "When you borrow, interest works against you. Buying on credit or hire purchase can cost much more than the cash price.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Card and rising graph\">💳 📈</p><p>Compare the <b>total cost</b>, not just the monthly payment.</p>"
+    }
+   ],
+   "example": {
+    "q": "You invest R2 000 at 5% simple interest for 3 years. How much interest do you earn?",
+    "steps": [
+     "5% of R2 000 is R100 per year.",
+     "For 3 years: 3 × R100.",
+     "R300 interest."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the simple interest earned on R500 at 10% per year, least first.",
+     "items": [
+      "6 months",
+      "1 year",
+      "2 years",
+      "3 years"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Each full year adds R50."
+     ],
+     "explain": "The interest amounts are R25, R50, R100 and R150."
+    },
+    {
+     "type": "order",
+     "q": "Track R1 000 at 10% compound growth from deposit to year two.",
+     "items": [
+      "R1 000",
+      "R1 100",
+      "R1 210"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Multiply each balance by 1.1."
+     ],
+     "explain": "R1 000 → R1 100 → R1 210."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does compound interest grow faster?",
+     "options": [
+      "You earn interest on your interest",
+      "The rate goes up each year",
+      "The bank adds a bonus",
+      "It doesn't"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at year 2.",
+      "Interest is worked out on the new total.",
+      "Interest on interest."
+     ],
+     "explain": "Each year's interest is added to the amount, so you earn interest on interest."
+    },
+    {
+     "type": "sort",
+     "q": "Compare each payment plan with R4 000 cash.",
+     "items": [
+      "10 × R400",
+      "20 × R220",
+      "24 × R250"
+     ],
+     "bins": [
+      "Costs more",
+      "Same total"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Multiply before comparing totals."
+     ],
+     "explain": "10 × R400 → Same total. 20 × R220 → Costs more. 24 × R250 → Costs more."
+    },
+    {
+     "type": "num",
+     "q": "What is 15% VAT on R200?",
+     "answer": "R30",
+     "options": [
+      "R30",
+      "R15",
+      "R230",
+      "R3"
+     ],
+     "hints": [
+      "10% is R20.",
+      "5% is R10.",
+      "R20 + R10."
+     ],
+     "explain": "15% of R200 = R30."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Working year by year",
+     "Finding 10% first",
+     "Comparing totals",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child calculated simple and compound interest and compared the cost of credit with cash.",
+   "teacher": "Shows calculating simple and compound interest, VAT and the total cost of credit.",
+   "done": "Compound interest grows on itself. Borrowing adds to the cost."
+  },
+  {
+   "id": "g8-poetry",
+   "grade": 8,
+   "subject": "English Home Language",
+   "title": "Poem: Morning in Our Street",
+   "topic": "Imagery, tone and mood",
+   "domain": "Communication and Expression",
+   "category": "Creativity",
+   "caps": "CAPS Grade 8 English Home Language: Literature (poetry: imagery, figures of speech, rhyme, tone and mood)",
+   "intention": "Today I am analysing imagery, tone and mood in a poem.",
+   "prompt": "Which line created the clearest picture for you?",
+   "passage": "<div class=\"passage-text\"><p><b>Morning in Our Street</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>Before the sun has rubbed its eyes,<br>the taxis hoot their sharp goodbyes;<br>a rooster shouts from someone's yard,<br>the pavement, cold and grey and hard.</p>\n<p>Mama Thandi lights her stove,<br>the vetkoek dance in oil and rise;<br>the smell runs down the street to find<br>each sleepy child with hungry eyes.</p>\n<p>And we, in blue and grey and green,<br>a river flowing to the school,<br>are pebbles carried, side by side,<br>still sleepy, laughing, breaking rules.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the poem",
+     "say": "Read the poem, or press Read aloud to hear it part by part.",
+     "html": "<div class=\"passage-text\"><p><b>Morning in Our Street</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>Before the sun has rubbed its eyes,<br>the taxis hoot their sharp goodbyes;<br>a rooster shouts from someone's yard,<br>the pavement, cold and grey and hard.</p>\n<p>Mama Thandi lights her stove,<br>the vetkoek dance in oil and rise;<br>the smell runs down the street to find<br>each sleepy child with hungry eyes.</p>\n<p>And we, in blue and grey and green,<br>a river flowing to the school,<br>are pebbles carried, side by side,<br>still sleepy, laughing, breaking rules.</p></div>"
+    },
+    {
+     "h": "Imagery",
+     "say": "Imagery is language that appeals to the senses. The smell runs down the street appeals to smell. The taxis hoot appeals to sound.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sight</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sound</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Smell</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Touch</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Taste</span></div><p><b>Imagery</b> helps us see, hear and smell the street.</p>"
+    },
+    {
+     "h": "Tone and mood",
+     "say": "Tone is the poet's attitude. Here it is warm and fond. Mood is the feeling the reader gets: cosy, lively and familiar.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tone: the writer's attitude</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mood: the reader's feeling</span></div><p>The children as <b>a river</b> and <b>pebbles</b> is an extended metaphor.</p>"
+    }
+   ],
+   "example": {
+    "q": "What figure of speech is: Before the sun has rubbed its eyes?",
+    "steps": [
+     "Can the sun rub its eyes?",
+     "No, that is a human action.",
+     "It is personification, showing it is very early morning."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the poem’s details to senses.",
+     "items": [
+      "blue and grey and green",
+      "the smell runs",
+      "taxis hoot"
+     ],
+     "bins": [
+      "Hearing",
+      "Sight",
+      "Smell"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Imagine noticing each detail."
+     ],
+     "explain": "blue and grey and green → Sight. the smell runs → Smell. taxis hoot → Hearing."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the tone of the poem?",
+     "options": [
+      "Warm and fond",
+      "Angry",
+      "Fearful",
+      "Bored"
+     ],
+     "answer": 0,
+     "hints": [
+      "How does the poet feel about the street?",
+      "The details are loving.",
+      "Warm and fond."
+     ],
+     "explain": "The poet describes the street with warmth and affection."
+    },
+    {
+     "type": "mcq",
+     "q": "The children are a river flowing to the school. What does this suggest?",
+     "options": [
+      "They move together in a steady stream",
+      "They are wet",
+      "They are swimming",
+      "They are lost"
+     ],
+     "answer": 0,
+     "hints": [
+      "How does a river move?",
+      "Steadily, all in one direction.",
+      "Moving together."
+     ],
+     "explain": "Like a river, the children flow together towards school."
+    },
+    {
+     "type": "sort",
+     "q": "Group the rhyme pairs.",
+     "items": [
+      "yard",
+      "eyes",
+      "rise"
+     ],
+     "bins": [
+      "goodbyes",
+      "hard"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Listen for the final sound."
+     ],
+     "explain": "yard → hard. eyes → goodbyes. rise → goodbyes."
+    },
+    {
+     "type": "order",
+     "q": "Follow the poem from its opening to the walk to school.",
+     "items": [
+      "The sun rubs its eyes",
+      "Mama Thandi lights her stove",
+      "Children flow like a river"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Use one image from each stanza."
+     ],
+     "explain": "The sun rubs its eyes → Mama Thandi lights her stove → Children flow like a river."
+    }
+   ],
+   "reflect": {
+    "q": "How did you understand the poem best?",
+    "options": [
+     "Reading it myself",
+     "Listening to it",
+     "Picturing the street",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child analysed a poem's imagery, tone, mood and figures of speech.",
+   "teacher": "Shows identifying sensory imagery, personification, extended metaphor, rhyme scheme, tone and mood.",
+   "done": "Imagery, tone and mood bring a poem to life."
+  },
+  {
+   "id": "g8-voice",
+   "grade": 8,
+   "subject": "English Home Language",
+   "title": "Active and passive voice",
+   "topic": "Voice",
+   "domain": "Communication and Expression",
+   "category": "Flexible Thinking",
+   "caps": "CAPS Grade 8 English Home Language: Language Structures and Conventions (active and passive voice; subject and object; tense)",
+   "intention": "Today I am changing sentences between active and passive voice.",
+   "prompt": "When might a writer choose the passive voice?",
+   "lesson": [
+    {
+     "h": "Active voice",
+     "say": "In the active voice, the subject does the action. The dog chased the cat. The dog is doing the chasing.",
+     "html": "<div class=\"passage-text\"><p><b>The dog</b> chased the cat.</p></div><p>Subject → verb → object.</p>"
+    },
+    {
+     "h": "Passive voice",
+     "say": "In the passive voice, the object becomes the subject, and the action is done to it. The cat was chased by the dog.",
+     "html": "<div class=\"passage-text\"><p><b>The cat</b> was chased by the dog.</p></div><p>Passive uses a form of <b>to be</b> plus the past participle.</p>"
+    },
+    {
+     "h": "Keep the tense",
+     "say": "Keep the same tense. Active: Thandi writes the report. Passive: The report is written by Thandi. Active: She wrote it. Passive: It was written by her.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">writes → is written</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">wrote → was written</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">will write → will be written</span></div><p>The passive is useful when the doer is <b>unknown</b> or <b>unimportant</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Change to passive: The learners planted the trees.",
+    "steps": [
+     "The object is the trees. It becomes the subject.",
+     "Planted is past tense, so use were planted.",
+     "The trees were planted by the learners."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the sentences by voice.",
+     "items": [
+      "We swept up.",
+      "The ball broke the window.",
+      "The glass was broken."
+     ],
+     "bins": [
+      "Active",
+      "Passive"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Does the subject perform the action?"
+     ],
+     "explain": "We swept up. → Active. The ball broke the window. → Active. The glass was broken. → Passive."
+    },
+    {
+     "type": "order",
+     "q": "Build the passive version of “The chef cooks the meal.”",
+     "items": [
+      "The meal",
+      "is cooked",
+      "by the chef."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with what is cooked."
+     ],
+     "explain": "The meal → is cooked → by the chef.."
+    },
+    {
+     "type": "order",
+     "q": "Build the active version of “The song was sung by the choir.”",
+     "items": [
+      "The choir",
+      "sang",
+      "the song."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the singers first."
+     ],
+     "explain": "The choir → sang → the song.."
+    },
+    {
+     "type": "mcq",
+     "q": "Why might a news report say: The bank was robbed last night?",
+     "options": [
+      "The robber is unknown",
+      "To be rude",
+      "It is shorter",
+      "Banks prefer it"
+     ],
+     "answer": 0,
+     "hints": [
+      "Who robbed it?",
+      "Nobody knows yet.",
+      "The doer is unknown."
+     ],
+     "explain": "The passive works when we do not know who did it."
+    },
+    {
+     "type": "mcq",
+     "q": "Change to passive: They will announce the results.",
+     "options": [
+      "The results will be announced.",
+      "The results were announced.",
+      "The results are announced.",
+      "The results will announce."
+     ],
+     "answer": 0,
+     "hints": [
+      "Will announce is future.",
+      "Use will be plus the past participle.",
+      "Will be announced."
+     ],
+     "explain": "Future active → will be announced."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you?",
+    "options": [
+     "Finding the subject and object",
+     "Keeping the tense",
+     "Asking who did it",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child changed sentences between active and passive voice.",
+   "teacher": "Shows converting between active and passive voice across tenses and explaining when the passive is used.",
+   "done": "Active: the subject acts. Passive: the action is done to the subject."
+  },
+  {
+   "id": "g8-persuasive",
+   "grade": 8,
+   "subject": "English Home Language",
+   "title": "Persuasive language",
+   "topic": "Persuasive techniques and bias",
+   "domain": "Communication and Expression",
+   "category": "Reflection",
+   "caps": "CAPS Grade 8 English Home Language: Reading and Viewing, Listening and Speaking (persuasive texts and advertisements; emotive language; fact and opinion; bias)",
+   "intention": "Today I am spotting persuasive techniques in adverts and speeches.",
+   "prompt": "Which technique works on you most often?",
+   "lesson": [
+    {
+     "h": "Emotive language",
+     "say": "Emotive words make us feel strongly. Desperate, heroic, shocking. They push us towards a feeling, not just a fact.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">desperate</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">amazing</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">shocking</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">heroic</span></div><p><b>Emotive language</b> targets feelings.</p>"
+    },
+    {
+     "h": "Common techniques",
+     "say": "Advertisers use the bandwagon effect, everyone is buying it. Testimonials from famous people. Statistics. And rhetorical questions, like don't you deserve the best?",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Bandwagon</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Testimonial</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Statistics</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rhetorical question</span></div><p>Ask: <b>who</b> benefits if I believe this?</p>"
+    },
+    {
+     "h": "Fact, opinion and bias",
+     "say": "A fact can be checked. An opinion is a belief. Bias is when a text only shows one side.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fact: can be proven</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Opinion: a belief</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Bias: one-sided</span></div><p>Good readers <b>question</b> what they read.</p>"
+    }
+   ],
+   "example": {
+    "q": "An advert says: 9 out of 10 dentists choose Brite toothpaste! Which technique is this?",
+    "steps": [
+     "It uses a number to sound convincing.",
+     "It also uses experts.",
+     "Statistics and expert testimonial. Ask: which dentists, and who paid for the survey?"
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the sales pitch to its technique.",
+     "items": [
+      "Why wait?",
+      "Everyone has one!",
+      "Join millions today!"
+     ],
+     "bins": [
+      "Bandwagon",
+      "Question"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Look for pressure to follow a crowd."
+     ],
+     "explain": "Why wait? → Question. Everyone has one! → Bandwagon. Join millions today! → Bandwagon."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the stadium claims.",
+     "items": [
+      "It seats 94 000.",
+      "It looks amazing.",
+      "It opened in May."
+     ],
+     "bins": [
+      "Checkable",
+      "Opinion"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Could records settle the claim?"
+     ],
+     "explain": "It seats 94 000. → Checkable. It looks amazing. → Opinion. It opened in May. → Checkable."
+    },
+    {
+     "type": "mcq",
+     "q": "Why would you want to miss out? What is this?",
+     "options": [
+      "A rhetorical question",
+      "A statistic",
+      "A fact",
+      "A testimonial"
+     ],
+     "answer": 0,
+     "hints": [
+      "Does it expect an answer?",
+      "It is asked for effect.",
+      "Rhetorical question."
+     ],
+     "explain": "It is asked to persuade, not for an answer."
+    },
+    {
+     "type": "mcq",
+     "q": "A report about a mine only interviews the mine owner. What is the problem?",
+     "options": [
+      "It is biased",
+      "It is too long",
+      "It uses statistics",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hints": [
+      "Whose views are missing?",
+      "Workers, community, environment.",
+      "It is one-sided."
+     ],
+     "explain": "Only one side is shown, so it is biased."
+    },
+    {
+     "type": "sort",
+     "q": "Fact or opinion?",
+     "items": [
+      "Water boils at 100 °C at sea level",
+      "Winter is the worst season",
+      "Cape Town is in the Western Cape",
+      "Maths is boring"
+     ],
+     "bins": [
+      "Fact",
+      "Opinion"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Can it be checked?",
+      "Worst and boring are feelings.",
+      "The others can be proven."
+     ],
+     "explain": "Boiling point and location are facts. Worst and boring are opinions."
+    }
+   ],
+   "reflect": {
+    "q": "Which technique will you watch for?",
+    "options": [
+     "Emotive language",
+     "Bandwagon",
+     "Statistics",
+     "Bias"
+    ]
+   },
+   "parent": "Your child learned to spot persuasive techniques, tell fact from opinion and recognise bias.",
+   "teacher": "Shows identifying persuasive techniques, distinguishing fact from opinion and recognising bias.",
+   "done": "Question persuasive texts: check the facts and look for bias."
+  },
+  {
+   "id": "g8-photosynthesis",
+   "grade": 8,
+   "subject": "Natural Sciences",
+   "title": "Photosynthesis and respiration",
+   "topic": "How plants and animals use energy",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 8 Natural Sciences, Term 1 Life and Living: Photosynthesis and respiration (word equations; the role of light, carbon dioxide, water, glucose and oxygen)",
+   "intention": "Today I am comparing photosynthesis and respiration.",
+   "prompt": "Why do animals depend on plants?",
+   "lesson": [
+    {
+     "h": "Photosynthesis",
+     "say": "Plants make food by photosynthesis. Carbon dioxide plus water, with light energy, makes glucose and oxygen.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">carbon dioxide + water</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">→ light →</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">glucose + oxygen</span></div><p>It happens in <b>chloroplasts</b>, which contain green <b>chlorophyll</b>.</p>"
+    },
+    {
+     "h": "Respiration",
+     "say": "All living things release energy from food by respiration. Glucose plus oxygen makes carbon dioxide, water and energy.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">glucose + oxygen</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">→</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">carbon dioxide + water + energy</span></div><p>Respiration happens in <b>every</b> living cell, day and night.</p>"
+    },
+    {
+     "h": "A cycle",
+     "say": "Photosynthesis and respiration are opposites. Plants give out oxygen that animals breathe in. Animals give out carbon dioxide that plants use.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Plants and animals exchange gases\">🌿 ⇄ 🐄</p><p>They keep oxygen and carbon dioxide in <b>balance</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Do plants respire at night?",
+    "steps": [
+     "Respiration happens in all living cells.",
+     "It does not need light.",
+     "Yes, plants respire day and night. They only photosynthesise in light."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort inputs and products of photosynthesis.",
+     "items": [
+      "Glucose",
+      "Carbon dioxide",
+      "Oxygen",
+      "Water"
+     ],
+     "bins": [
+      "Input",
+      "Product"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Plants use light to make sugar."
+     ],
+     "explain": "Glucose → Product. Carbon dioxide → Input. Oxygen → Product. Water → Input."
+    },
+    {
+     "type": "order",
+     "q": "Trace oxygen from a leaf cell into the air.",
+     "items": [
+      "Oxygen forms in a chloroplast",
+      "It diffuses into leaf air spaces",
+      "It escapes through a stoma"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start where photosynthesis happens."
+     ],
+     "explain": "Oxygen forms in a chloroplast → It diffuses into leaf air spaces → It escapes through a stoma."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the purpose of respiration?",
+     "options": [
+      "To release energy from food",
+      "To make food",
+      "To make oxygen",
+      "To grow roots"
+     ],
+     "answer": 0,
+     "hints": [
+      "What do cells need to work?",
+      "Energy.",
+      "Release energy."
+     ],
+     "explain": "Respiration releases energy from glucose."
+    },
+    {
+     "type": "mcq",
+     "q": "Where in the plant cell does photosynthesis happen?",
+     "options": [
+      "Chloroplasts",
+      "The cell wall",
+      "The vacuole",
+      "The roots only"
+     ],
+     "answer": 0,
+     "hints": [
+      "They contain chlorophyll.",
+      "They are green.",
+      "Chloroplasts."
+     ],
+     "explain": "Photosynthesis happens in chloroplasts."
+    },
+    {
+     "type": "sort",
+     "q": "Which process uses each?",
+     "items": [
+      "Light energy",
+      "Releases energy",
+      "Makes glucose",
+      "Uses glucose"
+     ],
+     "bins": [
+      "Photosynthesis",
+      "Respiration"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Photosynthesis makes food using light.",
+      "Respiration breaks food down.",
+      "Match each."
+     ],
+     "explain": "Photosynthesis uses light and makes glucose. Respiration uses glucose and releases energy."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The word equations",
+     "Seeing them as opposites",
+     "Thinking of a real plant",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child compared photosynthesis and respiration using word equations.",
+   "teacher": "Shows writing word equations for photosynthesis and respiration and explaining their interdependence.",
+   "done": "Plants make food by photosynthesis. All living things release energy by respiration."
+  },
+  {
+   "id": "g8-atoms",
+   "grade": 8,
+   "subject": "Natural Sciences",
+   "title": "Atoms, elements and compounds",
+   "topic": "The particle model of matter",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 8 Natural Sciences, Term 2 Matter and Materials: Atoms (structure of the atom; elements and the Periodic Table; compounds; the particle model)",
+   "intention": "Today I am learning what atoms are and how they make elements and compounds.",
+   "prompt": "How can just over 100 elements make everything around us?",
+   "lesson": [
+    {
+     "h": "The atom",
+     "say": "Everything is made of atoms. An atom has a nucleus with protons and neutrons, and electrons moving around it.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"An atom\">⚛️</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Protons +</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Neutrons 0</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Electrons −</span></div><p>Atoms are far too small to see, even with an ordinary microscope.</p>"
+    },
+    {
+     "h": "Elements",
+     "say": "An element is made of only one kind of atom. Oxygen, iron and carbon are elements. They are listed on the Periodic Table with symbols, like O, Fe and C.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">O oxygen</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fe iron</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">C carbon</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Na sodium</span></div><p>There are 118 known <b>elements</b>.</p>"
+    },
+    {
+     "h": "Compounds",
+     "say": "A compound forms when two or more elements join chemically. Water is H two O: two hydrogen atoms and one oxygen atom.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">H₂O water</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">CO₂ carbon dioxide</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">NaCl table salt</span></div><p>A <b>compound</b> has new properties, different from its elements.</p>"
+    }
+   ],
+   "example": {
+    "q": "Is table salt, NaCl, an element or a compound?",
+    "steps": [
+     "Look at the symbols: Na and Cl.",
+     "There are two different elements, joined.",
+     "It is a compound."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Locate each particle.",
+     "items": [
+      "Electron",
+      "Neutron",
+      "Proton"
+     ],
+     "bins": [
+      "Nucleus",
+      "Outside nucleus"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Which particles make up the dense centre?"
+     ],
+     "explain": "Electron → Outside nucleus. Neutron → Nucleus. Proton → Nucleus."
+    },
+    {
+     "type": "sort",
+     "q": "Classify each substance.",
+     "items": [
+      "Iron",
+      "Water",
+      "Salt (NaCl)",
+      "Oxygen"
+     ],
+     "bins": [
+      "Element",
+      "Compound"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Count different kinds of atoms."
+     ],
+     "explain": "Iron → Element. Water → Compound. Salt (NaCl) → Compound. Oxygen → Element."
+    },
+    {
+     "type": "mcq",
+     "q": "How many atoms are in one molecule of H₂O?",
+     "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+     ],
+     "answer": 0,
+     "hints": [
+      "H₂ means two hydrogen.",
+      "Plus one oxygen.",
+      "2 + 1."
+     ],
+     "explain": "Two hydrogen atoms and one oxygen atom: 3."
+    },
+    {
+     "type": "mcq",
+     "q": "What charge does an electron have?",
+     "options": [
+      "Negative",
+      "Positive",
+      "None",
+      "It changes"
+     ],
+     "answer": 0,
+     "hints": [
+      "Protons are positive.",
+      "Neutrons are neutral.",
+      "Negative."
+     ],
+     "explain": "Electrons have a negative charge."
+    },
+    {
+     "type": "sort",
+     "q": "Element or compound?",
+     "items": [
+      "Oxygen (O₂)",
+      "Carbon dioxide (CO₂)",
+      "Gold (Au)",
+      "Water (H₂O)"
+     ],
+     "bins": [
+      "Element",
+      "Compound"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "How many different symbols?",
+      "O₂ and Au have one kind.",
+      "CO₂ and H₂O have two kinds."
+     ],
+     "explain": "O₂ and Au are elements. CO₂ and H₂O are compounds."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Counting the symbols",
+     "Picturing the atom",
+     "Real examples like water",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned about atoms and how elements combine to make compounds.",
+   "teacher": "Shows knowledge of subatomic particles, chemical symbols and distinguishing elements from compounds.",
+   "done": "Atoms make elements. Elements join to make compounds."
+  },
+  {
+   "id": "g8-circuits",
+   "grade": 8,
+   "subject": "Natural Sciences",
+   "title": "Electric circuits",
+   "topic": "Energy transfer in electrical systems",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 8 Natural Sciences, Term 3 Energy and Change: Energy transfer in electrical systems (components of circuits; series and parallel; effects of current; circuit diagrams)",
+   "intention": "Today I am learning how electric circuits work.",
+   "prompt": "Why are the lights in a house wired in parallel?",
+   "lesson": [
+    {
+     "h": "A complete circuit",
+     "say": "Electricity only flows in a complete, closed loop. A circuit needs three things. It needs a source of energy, such as a cell. It needs conductors, such as wires. And it needs a device, such as a bulb.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cell</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wire</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Switch</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Bulb</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wire</span></div><p>Open the <b>switch</b> and the loop is broken.</p>"
+    },
+    {
+     "h": "Series circuits",
+     "say": "In a series circuit, components are in one loop. If one bulb breaks, all the bulbs go out. More bulbs in series make each bulb dimmer.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Series\">🔋 → 💡 → 💡 ↩</p><p><b>Series</b>: one path.</p>"
+    },
+    {
+     "h": "Parallel circuits",
+     "say": "In a parallel circuit, each component has its own branch. If one bulb breaks, the others stay on.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Parallel\">🔋 ⇉ 💡 💡</p><p><b>Parallel</b>: several paths. Houses are wired in parallel.</p>"
+    }
+   ],
+   "example": {
+    "q": "Two bulbs are in series. One blows. What happens?",
+    "steps": [
+     "Series has only one path.",
+     "A blown bulb breaks the loop.",
+     "Both bulbs go out."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the switch state to the lamp in a working circuit.",
+     "items": [
+      "Gap in the path",
+      "Open switch",
+      "Closed switch"
+     ],
+     "bins": [
+      "Off",
+      "On"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Current needs a complete path."
+     ],
+     "explain": "Gap in the path → Off. Open switch → Off. Closed switch → On."
+    },
+    {
+     "type": "sort",
+     "q": "Group the materials.",
+     "items": [
+      "Plastic",
+      "Aluminium",
+      "Rubber",
+      "Copper"
+     ],
+     "bins": [
+      "Conductor",
+      "Insulator"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which materials are metals?"
+     ],
+     "explain": "Plastic → Insulator. Aluminium → Conductor. Rubber → Insulator. Copper → Conductor."
+    },
+    {
+     "type": "mcq",
+     "q": "In a parallel circuit, one bulb blows. What happens to the others?",
+     "options": [
+      "They stay on",
+      "They all go out",
+      "They get dimmer",
+      "They explode"
+     ],
+     "answer": 0,
+     "hints": [
+      "Each bulb has its own path.",
+      "The other paths are still complete.",
+      "They stay on."
+     ],
+     "explain": "Other branches remain complete, so the bulbs stay on."
+    },
+    {
+     "type": "order",
+     "q": "Order by brightness of each identical series bulb, brightest first, using the same battery.",
+     "items": [
+      "One bulb",
+      "Two bulbs",
+      "Three bulbs"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "More bulbs in series increase resistance."
+     ],
+     "explain": "One bulb → Two bulbs → Three bulbs."
+    },
+    {
+     "type": "mcq",
+     "q": "Why is it dangerous to touch a plug with wet hands?",
+     "options": [
+      "Water conducts electricity",
+      "Water is cold",
+      "Plugs are sharp",
+      "It is not dangerous"
+     ],
+     "answer": 0,
+     "hints": [
+      "Impure water carries current.",
+      "Current could pass through you.",
+      "Water conducts."
+     ],
+     "explain": "Water can conduct electricity through your body."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Picturing the loop",
+     "Comparing series and parallel",
+     "Thinking of my house",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned about complete circuits, series and parallel circuits, and electrical safety.",
+   "teacher": "Shows understanding of circuit components, comparing series and parallel circuits, conductors and safety.",
+   "done": "Electricity needs a complete circuit. Parallel circuits keep other branches working."
+  },
+  {
+   "id": "g8-careers",
+   "grade": 8,
+   "subject": "Life Orientation",
+   "title": "Career fields",
+   "topic": "World of work",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 8 Life Orientation: World of work (career fields; interests and abilities; subject choices for Grade 10; sources of career information)",
+   "intention": "Today I am matching my interests to career fields.",
+   "prompt": "Which career field fits you, and why?",
+   "lesson": [
+    {
+     "h": "Career fields",
+     "say": "Careers can be grouped into fields. Some fields are health, engineering and building, and business. Others are arts and design, agriculture, education and information technology.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Health</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Engineering</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Business</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Arts</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Agriculture</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">IT</span></div><p>Each field has jobs at <b>different levels</b> of study.</p>"
+    },
+    {
+     "h": "Interests and abilities",
+     "say": "Think about what you enjoy and what you are good at. Do you like working with people, with your hands, with ideas or with data?",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">People</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Things</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Ideas</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Data</span></div><p>Match <b>interests</b> and <b>abilities</b> to fields.</p>"
+    },
+    {
+     "h": "Paths to a career",
+     "say": "There are many paths: university, a TVET college, a learnership or apprenticeship, or starting a business. Grade 9 subject choices can open or close some paths, so find out early.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">University</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">TVET college</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Learnership</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Own business</span></div><p>Ask: what <b>subjects</b> does this career need?</p>"
+    }
+   ],
+   "example": {
+    "q": "Ayanda loves fixing bikes and is good at Technology. Which field could suit her?",
+    "steps": [
+     "She likes working with her hands and things.",
+     "She is strong in Technology.",
+     "Engineering and building, such as a mechanic or technician, could suit her."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each role to a field.",
+     "items": [
+      "Physiotherapist",
+      "Accountant",
+      "Nurse"
+     ],
+     "bins": [
+      "Health",
+      "Finance"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Think about the main service provided."
+     ],
+     "explain": "Physiotherapist → Health. Accountant → Finance. Nurse → Health."
+    },
+    {
+     "type": "sort",
+     "q": "Match each interest to a task.",
+     "items": [
+      "Organising numbers",
+      "Repairing pipes",
+      "Comparing trends"
+     ],
+     "bins": [
+      "Analyse data",
+      "Plumbing"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Picture the daily work."
+     ],
+     "explain": "Organising numbers → Analyse data. Repairing pipes → Plumbing. Comparing trends → Analyse data."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a path to a trade like plumbing?",
+     "options": [
+      "TVET college or apprenticeship",
+      "Only university",
+      "No training needed",
+      "A modelling agency"
+     ],
+     "answer": 0,
+     "hints": [
+      "Trades are learned by doing the work.",
+      "Colleges and workplaces train people.",
+      "TVET or apprenticeship."
+     ],
+     "explain": "Trades are usually learned at TVET colleges and through apprenticeships."
+    },
+    {
+     "type": "mcq",
+     "q": "Why are Grade 9 subject choices important?",
+     "options": [
+      "They can open or close some career paths",
+      "They are not important",
+      "They only affect sport",
+      "They decide your friends"
+     ],
+     "answer": 0,
+     "hints": [
+      "Some careers need certain subjects.",
+      "For example, engineering needs Mathematics.",
+      "They affect paths."
+     ],
+     "explain": "Some careers need specific Grade 10 to 12 subjects."
+    },
+    {
+     "type": "sort",
+     "q": "Match interest to field.",
+     "items": [
+      "Caring for the sick",
+      "Designing logos",
+      "Treating patients' teeth",
+      "Painting murals"
+     ],
+     "bins": [
+      "Health",
+      "Arts and design"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Health is about the body.",
+      "Arts is about creating.",
+      "Match each."
+     ],
+     "explain": "Caring for the sick and dentistry are health. Logos and murals are arts and design."
+    }
+   ],
+   "reflect": {
+    "q": "Which way of working do you enjoy most?",
+    "options": [
+     "With people",
+     "With my hands",
+     "With ideas",
+     "With data"
+    ]
+   },
+   "parent": "Your child explored career fields and how interests and subject choices link to careers. Talk together about what they enjoy.",
+   "teacher": "Shows knowledge of career fields, matching interests and abilities, and awareness of study pathways.",
+   "done": "Match your interests and abilities to career fields, and check which subjects you need."
+  },
+  {
+   "id": "g8-decisions",
+   "grade": 8,
+   "subject": "Life Orientation",
+   "title": "Making safe decisions",
+   "topic": "Risky situations and decision-making",
+   "domain": "Creativity and Metacognition",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 8 Life Orientation: Health, social and environmental responsibility (risky behaviour and situations; decision-making steps; where to get help)",
+   "intention": "Today I am using steps to make safe decisions.",
+   "prompt": "Who could you go to for help with a hard decision?",
+   "lesson": [
+    {
+     "h": "Spotting risk",
+     "say": "A risky situation could lead to harm. Examples are being alone with someone you do not trust, or meeting an online stranger. Getting into a car with a driver who has been drinking is also risky.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Warning\">⚠️</p><p>Trust your <b>gut feeling</b>. If something feels wrong, it may be.</p>"
+    },
+    {
+     "h": "Decision steps",
+     "say": "Use these steps. Stop. Think about the choices. Think about the consequences for you and others. Choose the safest option. Then reflect.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Stop</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Options</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Consequences</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Choose</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Reflect</span></div><p>Taking a <b>moment</b> helps you avoid pressure.</p>"
+    },
+    {
+     "h": "Getting help",
+     "say": "You do not have to decide alone. Talk to a trusted adult, a teacher or a counsellor. Childline South Africa is free on 116.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Trusted adult</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Teacher</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Counsellor</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Childline 116</span></div><p>Asking for help is a <b>strength</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "After a party, a friend's older brother offers Sizwe a lift, but he has been drinking. What should Sizwe do?",
+    "steps": [
+     "Stop: this is risky.",
+     "Options: accept, phone a parent, or get a lift with a sober adult.",
+     "Choose: phone a parent or another trusted adult. His safety comes first."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Plan a decision from first thought to review.",
+     "items": [
+      "Pause and name the problem",
+      "Compare possible consequences",
+      "Choose a safe option",
+      "Review what happened"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Think before acting."
+     ],
+     "explain": "Pause and name the problem → Compare possible consequences → Choose a safe option → Review what happened."
+    },
+    {
+     "type": "sort",
+     "q": "Group responses to a stranger asking to meet secretly.",
+     "items": [
+      "Tell a trusted adult",
+      "Go alone",
+      "Share my address",
+      "Ask a caregiver for support"
+     ],
+     "bins": [
+      "Get help",
+      "Risky"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for actions that involve trusted support."
+     ],
+     "explain": "Tell a trusted adult → Get help. Go alone → Risky. Share my address → Risky. Ask a caregiver for support → Get help."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the free number for Childline South Africa?",
+     "options": [
+      "116",
+      "10111",
+      "112",
+      "911"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is short.",
+      "Three digits.",
+      "116."
+     ],
+     "explain": "Childline South Africa is 116, free."
+    },
+    {
+     "type": "mcq",
+     "q": "Why think about consequences?",
+     "options": [
+      "To see how a choice affects you and others",
+      "To waste time",
+      "To blame others",
+      "It does not matter"
+     ],
+     "answer": 0,
+     "hints": [
+      "What could happen next?",
+      "To you and to others.",
+      "To see the effects."
+     ],
+     "explain": "Consequences show how a choice affects you and others."
+    },
+    {
+     "type": "order",
+     "q": "Put the decision steps in order.",
+     "items": [
+      "Stop",
+      "List options",
+      "Think about consequences",
+      "Choose",
+      "Reflect"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Stop first.",
+      "Then think of choices and their results.",
+      "Reflect last."
+     ],
+     "explain": "Stop, options, consequences, choose, reflect."
+    }
+   ],
+   "reflect": {
+    "q": "Which step is hardest for you?",
+    "options": [
+     "Stopping",
+     "Thinking of options",
+     "Saying no to friends",
+     "Asking for help"
+    ]
+   },
+   "parent": "Your child practised decision-making steps and learned where to get help, including Childline on 116.",
+   "teacher": "Shows recognising risky situations, applying a decision-making model and identifying support services.",
+   "done": "Stop, think, choose the safest option, and ask for help."
+  },
+  {
+   "id": "g8-diversity",
+   "grade": 8,
+   "subject": "Life Orientation",
+   "title": "Diversity and prejudice",
+   "topic": "Social responsibility",
+   "domain": "Creativity and Metacognition",
+   "category": "Reflection",
+   "caps": "CAPS Grade 8 Life Orientation: Constitutional rights and responsibilities; Social and environmental responsibility (cultural diversity; stereotyping, prejudice and discrimination; respect)",
+   "intention": "Today I am learning how stereotypes and prejudice affect people.",
+   "prompt": "How can you include someone who is different from you?",
+   "lesson": [
+    {
+     "h": "Diversity",
+     "say": "South Africa has 12 official languages and many cultures and beliefs. Diversity means a mix of different people. It makes communities richer.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Many people\">🌍 🤝</p><p>South Africa is often called the <b>Rainbow Nation</b>.</p>"
+    },
+    {
+     "h": "Stereotypes and prejudice",
+     "say": "A stereotype is a fixed idea about a whole group, like saying all boys are bad at cooking. Prejudice is judging someone before you know them.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Stereotype: a fixed idea</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Prejudice: judging early</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Discrimination: unfair treatment</span></div><p>Stereotypes ignore that every person is <b>an individual</b>.</p>"
+    },
+    {
+     "h": "Standing up",
+     "say": "You can challenge a stereotype by asking, is that true for everyone? You can include people, and report unfair treatment.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Question it</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Include others</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Report it</span></div><p>The Constitution protects everyone from <b>unfair discrimination</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "A classmate says: Girls can't be engineers. How could you respond?",
+    "steps": [
+     "Notice it is a stereotype about a whole group.",
+     "Ask: is that true for every girl?",
+     "Share an example: many South African women are engineers."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How many official languages does South Africa have?",
+     "options": [
+      "12",
+      "11",
+      "9",
+      "2"
+     ],
+     "answer": 0,
+     "hints": [
+      "South African Sign Language became official in 2023.",
+      "Before that there were 11.",
+      "12."
+     ],
+     "explain": "South Africa has 12 official languages, including South African Sign Language."
+    },
+    {
+     "type": "sort",
+     "q": "Sort statements about people.",
+     "items": [
+      "My aunt likes calls.",
+      "All older people dislike phones.",
+      "All teens love sport."
+     ],
+     "bins": [
+      "Stereotype",
+      "Individual"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Look for sweeping claims."
+     ],
+     "explain": "My aunt likes calls. → Individual. All older people dislike phones. → Stereotype. All teens love sport. → Stereotype."
+    },
+    {
+     "type": "sort",
+     "q": "Group actions by how they affect participation.",
+     "items": [
+      "Offer captions",
+      "Invite each person to speak",
+      "Exclude a child for their accent"
+     ],
+     "bins": [
+      "Include",
+      "Exclude"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Who has a chance to join?"
+     ],
+     "explain": "Offer captions → Include. Invite each person to speak → Include. Exclude a child for their accent → Exclude."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a good way to challenge a stereotype?",
+     "options": [
+      "Ask if it is true for everyone",
+      "Laugh along",
+      "Repeat it",
+      "Ignore the person it hurts"
+     ],
+     "answer": 0,
+     "hints": [
+      "Make people think.",
+      "Question it.",
+      "Ask if it is true for everyone."
+     ],
+     "explain": "Questioning it helps people think again."
+    },
+    {
+     "type": "sort",
+     "q": "Inclusive or exclusive?",
+     "items": [
+      "Inviting a new learner to sit with you",
+      "Mocking someone's accent",
+      "Learning a greeting in a classmate's language",
+      "Leaving someone out because of their religion"
+     ],
+     "bins": [
+      "Inclusive",
+      "Exclusive"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones welcome people?",
+      "Inviting and learning greetings include.",
+      "Mocking and leaving out exclude."
+     ],
+     "explain": "Inviting and learning a greeting are inclusive."
+    }
+   ],
+   "reflect": {
+    "q": "What will you do?",
+    "options": [
+     "Question stereotypes",
+     "Include others",
+     "Learn about other cultures",
+     "Report unfair treatment"
+    ]
+   },
+   "parent": "Your child explored diversity, stereotypes, prejudice and ways to be inclusive.",
+   "teacher": "Shows distinguishing stereotype, prejudice and discrimination, and strategies to challenge them.",
+   "done": "Every person is an individual. Question stereotypes and include others."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "cam8-equations",
+   "grade": 8,
+   "title": "Solving linear equations",
+   "topic": "Algebra: equations",
+   "category": "Problem Solving",
+   "caps": "Cambridge Lower Secondary Mathematics (0862), Stage 8: Algebra (solving linear equations, including with brackets and unknowns on both sides)",
+   "intention": "Today I am solving equations with unknowns on both sides.",
+   "prompt": "How is an equation like a balance scale?",
+   "lesson": [
+    {
+     "h": "Keep it balanced",
+     "say": "An equation is like a balance. Whatever you do to one side, you must do to the other.",
+     "html": "<p>Do the <b>same</b> to both sides.</p>"
+    },
+    {
+     "h": "Brackets first",
+     "say": "Expand brackets first. 3 times x plus 2 equals 21 becomes 3x plus 6 equals 21. Then 3x equals 15, so x equals 5.",
+     "html": "<p>3(x + 2) = 21 → 3x + 6 = 21 → 3x = 15 → <b>x = 5</b></p>"
+    },
+    {
+     "h": "Unknowns on both sides",
+     "say": "Collect the x terms on one side. 5x plus 3 equals 2x plus 12. Subtract 2x: 3x plus 3 equals 12. So 3x equals 9 and x equals 3.",
+     "html": "<p>5x + 3 = 2x + 12 → 3x = 9 → <b>x = 3</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Solve 4x − 7 = 2x + 5.",
+    "steps": [
+     "Subtract 2x from both sides: 2x − 7 = 5.",
+     "Add 7: 2x = 12.",
+     "Divide by 2: x = 6."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each equation to x.",
+     "items": [
+      "3x = 12",
+      "x − 2 = 4",
+      "2x + 4 = 16"
+     ],
+     "bins": [
+      "6",
+      "4"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Undo addition before dividing."
+     ],
+     "explain": "3x = 12 → 4. x − 2 = 4 → 6. 2x + 4 = 16 → 6."
+    },
+    {
+     "type": "order",
+     "q": "Solve 3x − 6 = 12 in steps.",
+     "items": [
+      "Add 6 to both sides",
+      "Divide 18 by 3",
+      "Check that 3 × 6 − 6 gives 12"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Undo subtraction first."
+     ],
+     "explain": "Add 6 to both sides → Divide 18 by 3 → Check that 3 × 6 − 6 gives 12."
+    },
+    {
+     "type": "order",
+     "q": "Order by the value of x, smallest first.",
+     "items": [
+      "x + 1 = 3",
+      "2x = 8",
+      "x − 1 = 6"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Solve each equation."
+     ],
+     "explain": "The solutions are 2, 4 and 7."
+    },
+    {
+     "type": "num",
+     "q": "Solve x ÷ 3 = 9.",
+     "answer": "27",
+     "options": [
+      "27",
+      "3",
+      "12",
+      "6"
+     ],
+     "hints": [
+      "Undo dividing by 3.",
+      "Multiply by 3.",
+      "27."
+     ],
+     "explain": "x = 9 × 3 = 27."
+    },
+    {
+     "type": "mcq",
+     "q": "Check: is x = 5 a solution of 3x − 4 = 11?",
+     "options": [
+      "Yes, because 15 − 4 = 11",
+      "No",
+      "Only if x is negative",
+      "You can't check"
+     ],
+     "answer": 0,
+     "hints": [
+      "Substitute x = 5.",
+      "3 × 5 − 4.",
+      "11."
+     ],
+     "explain": "3(5) − 4 = 11, so yes."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Doing the same to both sides",
+     "Expanding brackets first",
+     "Checking my answer",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child solved equations with brackets and unknowns on both sides.",
+   "teacher": "Shows solving linear equations involving brackets and unknowns on both sides, and verifying solutions.",
+   "done": "Expand, collect the unknowns on one side, solve, then check."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "cam8-percentage-change",
+   "grade": 8,
+   "title": "Percentage increase and decrease",
+   "topic": "Number: percentages",
+   "category": "Problem Solving",
+   "caps": "Cambridge Lower Secondary Mathematics (0862), Stage 8: Number (percentage increase and decrease; using multipliers)",
+   "intention": "Today I am working out percentage increases and decreases.",
+   "prompt": "How do you know if a sale is really a bargain?",
+   "lesson": [
+    {
+     "h": "Percentage of an amount",
+     "say": "To find 20 percent of 50, divide by 100 and multiply by 20, or multiply by 0.2. 20 percent of 50 is 10.",
+     "html": "<p>20% of 50 = 0.2 × 50 = <b>10</b></p>"
+    },
+    {
+     "h": "Using multipliers",
+     "say": "To increase by 20 percent, multiply by 1.2. To decrease by 20 percent, multiply by 0.8.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+20%: × 1.2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">−20%: × 0.8</span></div>"
+    },
+    {
+     "h": "Percentage change",
+     "say": "Percentage change is the change divided by the original amount, times 100. A price rising from 40 to 50 dollars is a 25 percent increase.",
+     "html": "<p>(50 − 40) ÷ 40 × 100 = <b>25%</b></p>"
+    }
+   ],
+   "example": {
+    "q": "A $60 jacket is reduced by 15%. What is the new price?",
+    "steps": [
+     "Multiplier for a 15% decrease: 0.85.",
+     "60 × 0.85.",
+     "= $51."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the discounts on R120 from smallest to largest.",
+     "items": [
+      "5% off",
+      "10% off",
+      "20% off"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "One tenth is R12."
+     ],
+     "explain": "The discounts are R6, R12 and R24."
+    },
+    {
+     "type": "sort",
+     "q": "Match the change to its multiplier.",
+     "items": [
+      "5% rise",
+      "5% fall",
+      "50% rise"
+     ],
+     "bins": [
+      "1.05",
+      "0.95",
+      "1.5"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "hints": [
+      "Start at 1 for the original amount."
+     ],
+     "explain": "5% rise → 1.05. 5% fall → 0.95. 50% rise → 1.5."
+    },
+    {
+     "type": "order",
+     "q": "Recover the original price after a 20% cut to R120.",
+     "items": [
+      "Find the percentage left",
+      "Divide R120 by 80 to find 1%",
+      "Multiply by 100"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The new price represents 80%."
+     ],
+     "explain": "The original price was R150."
+    },
+    {
+     "type": "num",
+     "q": "A price rises from $40 to $46. What is the percentage increase? (Type the number only.)",
+     "answer": "15",
+     "options": [
+      "15",
+      "6",
+      "13",
+      "46"
+     ],
+     "hints": [
+      "Change: 6.",
+      "6 ÷ 40 = 0.15.",
+      "15%."
+     ],
+     "explain": "6 ÷ 40 × 100 = 15%."
+    },
+    {
+     "type": "mcq",
+     "q": "A price goes up 10%, then down 10%. Is it back to the original?",
+     "options": [
+      "No, it is 1% lower",
+      "Yes",
+      "No, it is 1% higher",
+      "It doubles"
+     ],
+     "answer": 0,
+     "hints": [
+      "Try $100.",
+      "100 → 110 → 99.",
+      "Lower."
+     ],
+     "explain": "1.1 × 0.9 = 0.99, so it ends 1% lower."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Using multipliers",
+     "Change ÷ original",
+     "Trying with $100",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child worked out percentage increases, decreases and changes.",
+   "teacher": "Shows calculating percentages of amounts, using multipliers for increase and decrease, and finding percentage change.",
+   "done": "Use a multiplier, and for change: (new − old) ÷ old × 100."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "cam8-eng-character",
+   "grade": 8,
+   "title": "Character and setting",
+   "topic": "Reading: fiction",
+   "category": "Creativity",
+   "caps": "Cambridge Lower Secondary English (1111), Stage 8: Reading (how writers present character and setting through language and detail)",
+   "intention": "Today I am analysing how a writer reveals a character.",
+   "prompt": "How can you tell someone is worried without them saying so?",
+   "passage": "<div class=\"passage-text\"><p><b>The Harbour at Dawn</b> <span class=\"muted\">(a 2to.iQ story extract)</span></p>\n<p>The fishing boats came in one by one, low in the water. Uncle Sizwe stood on the wall with his arms folded, counting them the way other men count money. When the last boat rounded the point, his shoulders dropped. He laughed then, too loudly, and clapped the nearest stranger on the back.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the text",
+     "say": "Read the text, or press Read aloud to hear it part by part.",
+     "html": "<div class=\"passage-text\"><p><b>The Harbour at Dawn</b> <span class=\"muted\">(a 2to.iQ story extract)</span></p>\n<p>The fishing boats came in one by one, low in the water. Uncle Sizwe stood on the wall with his arms folded, counting them the way other men count money. When the last boat rounded the point, his shoulders dropped. He laughed then, too loudly, and clapped the nearest stranger on the back.</p></div>"
+    },
+    {
+     "h": "Show through action",
+     "say": "Writers reveal character through what people do, not only what they say. Uncle Sizwe counts the boats and his shoulders drop when the last one returns.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Action</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Body language</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">What it reveals</span></div>"
+    },
+    {
+     "h": "Setting creates mood",
+     "say": "The harbour at dawn, with boats low in the water, creates a quiet, tense mood. Setting can reflect how characters feel.",
+     "html": "<p>Setting shapes <b>mood</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "What does 'his shoulders dropped' reveal?",
+    "steps": [
+     "Dropping shoulders show tension leaving the body.",
+     "It happens when the last boat returns.",
+     "He had been worried, and now he is relieved."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match behaviour to the likely feeling.",
+     "items": [
+      "Scans for a missing boat",
+      "Shoulders relax",
+      "Checks again and again"
+     ],
+     "bins": [
+      "Worry",
+      "Relief"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Notice whether the tension is growing or easing."
+     ],
+     "explain": "Scans for a missing boat → Worry. Shoulders relax → Relief. Checks again and again → Worry."
+    },
+    {
+     "type": "sort",
+     "q": "Separate observation from inference.",
+     "items": [
+      "He looks towards the water.",
+      "He counts the boats.",
+      "He treasures the boats."
+     ],
+     "bins": [
+      "Action",
+      "Inference"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Could a camera show this directly?"
+     ],
+     "explain": "He looks towards the water. → Action. He counts the boats. → Action. He treasures the boats. → Inference."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does he laugh 'too loudly'?",
+     "options": [
+      "His relief bursts out after the tension",
+      "Something is funny",
+      "He is angry",
+      "He can't hear"
+     ],
+     "answer": 0,
+     "hints": [
+      "When does he laugh?",
+      "After the last boat.",
+      "Relief."
+     ],
+     "explain": "The loud laugh releases his built-up worry."
+    },
+    {
+     "type": "order",
+     "q": "Order the sounds from quietest to loudest.",
+     "items": [
+      "A faint whisper",
+      "An ordinary conversation",
+      "A shout"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Imagine the change in volume."
+     ],
+     "explain": "A faint whisper → An ordinary conversation → A shout."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the best analysis?",
+     "options": [
+      "The writer shows Uncle Sizwe's worry through his folded arms and careful counting.",
+      "Uncle Sizwe is a man.",
+      "There are boats.",
+      "I like the story."
+     ],
+     "answer": 0,
+     "hints": [
+      "Analysis explains how.",
+      "Refer to details.",
+      "The first."
+     ],
+     "explain": "It links details to what they reveal."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Watching actions",
+     "Body language",
+     "Linking setting to mood",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child analysed how a writer reveals a character's feelings through actions and setting.",
+   "teacher": "Shows analysing characterisation through action and body language and the effect of setting on mood.",
+   "done": "Actions reveal feelings; setting creates mood."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "cam8-eng-balanced",
+   "grade": 8,
+   "title": "A balanced argument",
+   "topic": "Reading and writing: discursive",
+   "category": "Flexible Thinking",
+   "caps": "Cambridge Lower Secondary English (1111), Stage 8: Reading and writing (balanced, discursive texts; presenting both sides; reaching a conclusion)",
+   "intention": "Today I am reading and planning a balanced argument.",
+   "prompt": "Is it ever hard to decide which side you're on?",
+   "passage": "<div class=\"passage-text\"><p><b>Should our town ban plastic bags?</b> <span class=\"muted\">(a 2to.iQ article)</span></p>\n<p>Plastic bags are cheap, light and useful, which is exactly the problem: we use them for minutes and throw them away. In our town, volunteers removed more than 3 000 bags from the river last year.</p>\n<p>However, a ban is not simple. Some small shop owners say paper bags cost them five times as much, and some families reuse plastic bags as bin liners.</p>\n<p>A charge for each bag may be a fairer first step. Where shops have charged for bags, many shoppers have switched to bags they can reuse.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the text",
+     "say": "Read the text, or press Read aloud to hear it part by part.",
+     "html": "<div class=\"passage-text\"><p><b>Should our town ban plastic bags?</b> <span class=\"muted\">(a 2to.iQ article)</span></p>\n<p>Plastic bags are cheap, light and useful, which is exactly the problem: we use them for minutes and throw them away. In our town, volunteers removed more than 3 000 bags from the river last year.</p>\n<p>However, a ban is not simple. Some small shop owners say paper bags cost them five times as much, and some families reuse plastic bags as bin liners.</p>\n<p>A charge for each bag may be a fairer first step. Where shops have charged for bags, many shoppers have switched to bags they can reuse.</p></div>"
+    },
+    {
+     "h": "Both sides",
+     "say": "A balanced argument presents both sides fairly before reaching a conclusion. This article gives reasons for a ban, then reasons against.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">For</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Against</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Conclusion</span></div>"
+    },
+    {
+     "h": "Signal words",
+     "say": "Writers use signal words to move between sides: however, on the other hand, despite this. The conclusion weighs the evidence.",
+     "html": "<p><b>However</b>, <b>on the other hand</b>, <b>despite this</b></p>"
+    }
+   ],
+   "example": {
+    "q": "What does the writer conclude, and why?",
+    "steps": [
+     "The writer suggests a charge for each bag.",
+     "This avoids the problems of a full ban.",
+     "It still encourages reusable bags, as other places have shown."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the evidence by topic.",
+     "items": [
+      "Litter collected",
+      "Plastic waste",
+      "Cost per bag"
+     ],
+     "bins": [
+      "Environment",
+      "Expense"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for money or waste."
+     ],
+     "explain": "Litter collected → Environment. Plastic waste → Environment. Cost per bag → Expense."
+    },
+    {
+     "type": "sort",
+     "q": "Group claims about paper bags.",
+     "items": [
+      "Higher shop costs",
+      "Tear when wet",
+      "Less plastic litter"
+     ],
+     "bins": [
+      "Drawback",
+      "Benefit"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Consider the effect on shoppers and streets."
+     ],
+     "explain": "Higher shop costs → Drawback. Tear when wet → Drawback. Less plastic litter → Benefit."
+    },
+    {
+     "type": "sort",
+     "q": "Match the linking words.",
+     "items": [
+      "Furthermore",
+      "However",
+      "Also",
+      "Yet"
+     ],
+     "bins": [
+      "Contrast",
+      "Addition"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Does the argument change direction?"
+     ],
+     "explain": "Furthermore → Addition. However → Contrast. Also → Addition. Yet → Contrast."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the writer's conclusion?",
+     "options": [
+      "A charge for each bag may be a fairer first step",
+      "Ban all plastic immediately",
+      "Do nothing",
+      "Ban paper bags"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at the last paragraph.",
+      "A middle way.",
+      "A charge."
+     ],
+     "explain": "The writer suggests charging for bags."
+    },
+    {
+     "type": "mcq",
+     "q": "What makes the argument balanced?",
+     "options": [
+      "It fairly presents both sides before concluding",
+      "It is very short",
+      "It uses only one side",
+      "It has a title"
+     ],
+     "answer": 0,
+     "hints": [
+      "Balance means fairness.",
+      "Both sides.",
+      "Then a conclusion."
+     ],
+     "explain": "It gives both sides fairly."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Sorting for and against",
+     "Signal words",
+     "Weighing up the conclusion",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored how a balanced argument presents both sides.",
+   "teacher": "Shows identifying arguments for and against, recognising discursive signal words and evaluating a reasoned conclusion.",
+   "done": "Present both sides fairly, signal the switch, and weigh them in the conclusion."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "cam8-sci-digestion",
+   "grade": 8,
+   "title": "The digestive system",
+   "topic": "Biology: digestion",
+   "caps": "Cambridge Lower Secondary Science (0893), Stage 8: Biology (the human digestive system; the role of enzymes; absorption)",
+   "intention": "Today I am following food through the digestive system.",
+   "prompt": "What happens to your lunch after you swallow it?",
+   "lesson": [
+    {
+     "h": "The journey",
+     "say": "Food travels from the mouth, down the oesophagus, to the stomach, then the small intestine and the large intestine.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mouth</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Oesophagus</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Stomach</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Small intestine</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Large intestine</span></div>"
+    },
+    {
+     "h": "Breaking food down",
+     "say": "Teeth break food into smaller pieces. Enzymes break large molecules into small ones the body can absorb. The stomach's acid helps enzymes there and kills bacteria.",
+     "html": "<p>Physical: <b>teeth</b>. Chemical: <b>enzymes</b>.</p>"
+    },
+    {
+     "h": "Absorption",
+     "say": "Small food molecules pass through the wall of the small intestine into the blood. The large intestine absorbs water.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Small intestine: nutrients into the blood</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Large intestine: water</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Why must large food molecules be broken down?",
+    "steps": [
+     "Large molecules are too big to pass through the gut wall.",
+     "Enzymes break them into small, soluble molecules.",
+     "These can be absorbed into the blood."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Trace food through the digestive tract.",
+     "items": [
+      "Mouth",
+      "Oesophagus",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start where chewing happens."
+     ],
+     "explain": "Mouth → Oesophagus → Stomach → Small intestine → Large intestine."
+    },
+    {
+     "type": "sort",
+     "q": "Match each structure to its role.",
+     "items": [
+      "Digestive enzymes",
+      "Villi",
+      "Teeth"
+     ],
+     "bins": [
+      "Absorption",
+      "Breakdown"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Villi increase surface area."
+     ],
+     "explain": "Digestive enzymes → Breakdown. Villi → Absorption. Teeth → Breakdown."
+    },
+    {
+     "type": "mcq",
+     "q": "What do digestive enzymes do?",
+     "options": [
+      "Break large molecules into small ones",
+      "Make food bigger",
+      "Carry oxygen",
+      "Absorb water"
+     ],
+     "answer": 0,
+     "hints": [
+      "They are chemical helpers.",
+      "Large to small.",
+      "Break down."
+     ],
+     "explain": "Enzymes break large molecules into smaller ones."
+    },
+    {
+     "type": "order",
+     "q": "Order these stages after food leaves the stomach.",
+     "items": [
+      "Most nutrients enter the blood in the small intestine",
+      "The large intestine absorbs more water",
+      "Faeces leave the body"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Follow the gut towards its end."
+     ],
+     "explain": "Most nutrients enter the blood in the small intestine → The large intestine absorbs more water → Faeces leave the body."
+    },
+    {
+     "type": "mcq",
+     "q": "Why does the stomach contain acid?",
+     "options": [
+      "It kills bacteria and helps stomach enzymes work",
+      "To dissolve teeth",
+      "To make food colder",
+      "To absorb water"
+     ],
+     "answer": 0,
+     "hints": [
+      "It protects us.",
+      "And helps digestion.",
+      "Two jobs."
+     ],
+     "explain": "Acid kills bacteria and provides the right pH for stomach enzymes."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Following the journey",
+     "Physical versus chemical digestion",
+     "Where absorption happens",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child followed food through the digestive system.",
+   "teacher": "Shows describing the pathway of digestion, the role of enzymes and acid, and the sites of absorption.",
+   "done": "Teeth and enzymes break food down; the small intestine absorbs it."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "cam8-sci-light",
+   "grade": 8,
+   "title": "Reflection and refraction",
+   "topic": "Physics: light",
+   "caps": "Cambridge Lower Secondary Science (0893), Stage 8: Physics (reflection and the law of reflection; refraction of light)",
+   "intention": "Today I am explaining how light reflects and bends.",
+   "prompt": "Why does a straw look bent in a glass of water?",
+   "lesson": [
+    {
+     "h": "Light travels in straight lines",
+     "say": "Light travels in straight lines called rays. We see objects when light from them enters our eyes.",
+     "html": "<p>Light → object → <b>eye</b></p>"
+    },
+    {
+     "h": "Reflection",
+     "say": "When light hits a mirror, it reflects. The angle of incidence equals the angle of reflection. Both angles are measured from the normal. The normal is a line at right angles to the mirror.",
+     "html": "<p>Angle of incidence = <b>angle of reflection</b></p>"
+    },
+    {
+     "h": "Refraction",
+     "say": "Light changes speed when it moves from one material to another, for example from water into air. This makes it change direction, or refract. That is why a straw looks bent.",
+     "html": "<p>Change of speed → change of <b>direction</b></p>"
+    }
+   ],
+   "example": {
+    "q": "A ray hits a mirror at 35° to the normal. What is the angle of reflection?",
+    "steps": [
+     "The angle of incidence is 35°.",
+     "The angle of reflection equals the angle of incidence.",
+     "35°."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match incidence and reflection angles at a mirror.",
+     "items": [
+      "70° in",
+      "20° in",
+      "50° in"
+     ],
+     "bins": [
+      "20° out",
+      "50° out",
+      "70° out"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Measure both angles from the normal."
+     ],
+     "explain": "70° in → 70° out. 20° in → 20° out. 50° in → 50° out."
+    },
+    {
+     "type": "order",
+     "q": "Order by angle to the normal, smallest first.",
+     "items": [
+      "Along the normal",
+      "At 45° to the normal",
+      "Almost parallel to the mirror"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The normal meets the mirror at 90°."
+     ],
+     "explain": "Along the normal → At 45° to the normal → Almost parallel to the mirror."
+    },
+    {
+     "type": "sort",
+     "q": "Group the light effects.",
+     "items": [
+      "Light bouncing off a wall",
+      "Bent-looking straw in water",
+      "Mirror image"
+     ],
+     "bins": [
+      "Reflection",
+      "Refraction"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Does light bounce back or bend as it enters another material?"
+     ],
+     "explain": "Light bouncing off a wall → Reflection. Bent-looking straw in water → Refraction. Mirror image → Reflection."
+    },
+    {
+     "type": "mcq",
+     "q": "What causes refraction?",
+     "options": [
+      "Light changing speed between materials",
+      "Light getting brighter",
+      "A mirror",
+      "Sound waves"
+     ],
+     "answer": 0,
+     "hints": [
+      "Speed changes.",
+      "Between materials.",
+      "That bends the ray."
+     ],
+     "explain": "Changing speed causes a change in direction."
+    },
+    {
+     "type": "mcq",
+     "q": "How do we see a book on a table?",
+     "options": [
+      "Light reflected from the book enters our eyes",
+      "Our eyes send out light",
+      "The book makes its own light",
+      "Sound bounces off it"
+     ],
+     "answer": 0,
+     "hints": [
+      "Books don't glow.",
+      "Light bounces off them.",
+      "Into our eyes."
+     ],
+     "explain": "Light from a source reflects off the book into our eyes."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Drawing ray diagrams",
+     "Measuring from the normal",
+     "The straw example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explained how light reflects off mirrors and bends in water.",
+   "teacher": "Shows applying the law of reflection with reference to the normal and explaining refraction in terms of change of speed.",
+   "done": "Reflection: angles equal. Refraction: speed changes, so direction changes."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m8-exponent-laws",
+   "grade": 8,
+   "title": "Laws of exponents",
+   "topic": "Exponents: laws of exponents",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 8 Mathematics: Exponents: laws of exponents (multiplying and dividing powers with the same base, power of a power, zero exponent)",
+   "intention": "Today I am simplifying with the laws of exponents.",
+   "prompt": "What is 2 to the power 10?",
+   "lesson": [
+    {
+     "h": "Multiplying",
+     "say": "When you multiply powers with the same base, add the exponents.",
+     "html": "<p>a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup></p>"
+    },
+    {
+     "h": "Dividing",
+     "say": "When you divide powers with the same base, subtract the exponents.",
+     "html": "<p>a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup></p>"
+    },
+    {
+     "h": "Powers and zero",
+     "say": "A power of a power multiplies the exponents. Anything, except zero, to the power zero is 1.",
+     "html": "<p>(a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup> · a<sup>0</sup> = 1</p>"
+    }
+   ],
+   "example": {
+    "q": "Simplify x³ × x⁴.",
+    "steps": [
+     "Same base, multiplying.",
+     "Add exponents: 3 + 4.",
+     "x⁷."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match powers after multiplying.",
+     "items": [
+      "2² × 2²",
+      "2⁷ × 2",
+      "2³ × 2⁵"
+     ],
+     "bins": [
+      "2⁸",
+      "2⁴"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Add exponents with equal bases."
+     ],
+     "explain": "2² × 2² → 2⁴. 2⁷ × 2 → 2⁸. 2³ × 2⁵ → 2⁸."
+    },
+    {
+     "type": "sort",
+     "q": "Match powers after dividing, for nonzero y.",
+     "items": [
+      "y⁵ ÷ y²",
+      "y⁶ ÷ y³",
+      "y⁴ ÷ y²"
+     ],
+     "bins": [
+      "y³",
+      "y²"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Subtract the lower exponent from the upper one."
+     ],
+     "explain": "y⁵ ÷ y² → y³. y⁶ ÷ y³ → y³. y⁴ ÷ y² → y²."
+    },
+    {
+     "type": "num",
+     "q": "What is 7⁰?",
+     "answer": "1",
+     "options": [
+      "1",
+      "0",
+      "7",
+      "70"
+     ],
+     "hints": [
+      "Any non-zero number to the power 0…",
+      "…equals 1.",
+      "1."
+     ],
+     "explain": "Any non-zero base to the power 0 is 1."
+    },
+    {
+     "type": "mcq",
+     "q": "Simplify (a²)³.",
+     "options": [
+      "a⁶",
+      "a⁵",
+      "a⁸",
+      "a²³"
+     ],
+     "answer": 0,
+     "hints": [
+      "Power of a power: multiply.",
+      "2 × 3.",
+      "a⁶."
+     ],
+     "explain": "(a²)³ = a⁶."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Add when multiplying",
+     "Subtract when dividing",
+     "Power of a power",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child simplified expressions with the laws of exponents.",
+   "teacher": "Shows applying the laws of exponents with the same base, including zero exponents (CAPS Grade 8 Mathematics).",
+   "done": "Multiply: add exponents. Divide: subtract. Power of a power: multiply."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e8-news-report",
+   "grade": 8,
+   "title": "Writing a news report",
+   "topic": "Writing: news report",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 8 English Home Language: Writing: transactional texts, including a newspaper report with headline, lead paragraph and the 5 Ws",
+   "intention": "Today I am writing a news report with a headline and a strong lead.",
+   "prompt": "What makes you click on a news story?",
+   "lesson": [
+    {
+     "h": "Headline",
+     "say": "A headline is short and catchy, and often leaves out small words.",
+     "html": "<p><b>Learners Rescue Stranded Dolphin</b></p>"
+    },
+    {
+     "h": "The lead",
+     "say": "The first paragraph, the lead, answers who, what, when, where and why.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Who</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">What</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">When</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Where</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Why</span></div>"
+    },
+    {
+     "h": "Inverted pyramid",
+     "say": "Put the most important information first, then details, then background. Use the third person and quotes from witnesses.",
+     "html": "<p>Most important → details → background</p>"
+    }
+   ],
+   "example": {
+    "q": "Write a lead: learners from Ikhwezi High cleaned Durban beach on Saturday for Clean-Up Day.",
+    "steps": [
+     "Who: learners from Ikhwezi High. What: cleaned the beach.",
+     "When: Saturday. Where: Durban.",
+     "Why: for Clean-Up Day."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Arrange the report from top to bottom.",
+     "items": [
+      "Headline",
+      "Opening summary",
+      "Supporting details"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the title."
+     ],
+     "explain": "Headline → Opening summary → Supporting details."
+    },
+    {
+     "type": "sort",
+     "q": "Match details to the reporter’s questions.",
+     "items": [
+      "Five schools",
+      "Durban",
+      "Monday"
+     ],
+     "bins": [
+      "What closed?",
+      "When?",
+      "Where?"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
+     "hints": [
+      "Find the time and place first."
+     ],
+     "explain": "Five schools → What closed?. Durban → Where?. Monday → When?."
+    },
+    {
+     "type": "mcq",
+     "q": "News reports are written in the…",
+     "options": [
+      "third person",
+      "first person",
+      "second person",
+      "future tense only"
+     ],
+     "answer": 0,
+     "hints": [
+      "Reporters report on others.",
+      "He, she, they.",
+      "Third person."
+     ],
+     "explain": "News reports use the third person."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The headline",
+     "The 5 Ws",
+     "The inverted pyramid",
+     "Not sure"
+    ]
+   },
+   "parent": "Read a news story together and find the 5 Ws in the first paragraph.",
+   "teacher": "Shows structuring a news report with headline, 5 Ws lead and inverted-pyramid order (CAPS Grade 8 English: transactional writing).",
+   "done": "Catchy headline, 5 Ws first, most important information at the top."
+  },
+  {
+   "subject": "Life Orientation",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "id": "lo8-stress",
+   "grade": 8,
+   "title": "Managing stress",
+   "topic": "Development of the self in society: coping with stress",
+   "caps": "CAPS Grade 8 Life Orientation: Development of the self in society: recognising stress and using healthy coping strategies",
+   "intention": "Today I am recognising stress and choosing healthy ways to cope.",
+   "prompt": "How does your body feel before a test?",
+   "lesson": [
+    {
+     "h": "Signs of stress",
+     "say": "Stress can show in your body, like a fast heartbeat or headaches; in feelings, like worry or irritability; and in behaviour, like trouble sleeping.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Body</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Feelings</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Behaviour</span></div>"
+    },
+    {
+     "h": "Healthy coping",
+     "say": "Healthy ways to cope include breathing slowly, exercise, talking to someone, breaking tasks into steps and getting enough sleep.",
+     "html": "<p>Breathe · move · talk · plan · sleep</p>"
+    },
+    {
+     "h": "Box breathing",
+     "say": "Try box breathing: breathe in for 4, hold for 4, breathe out for 4, hold for 4.",
+     "html": "<p>In 4 · hold 4 · out 4 · hold 4</p>"
+    }
+   ],
+   "example": {
+    "q": "You have three tests next week and feel overwhelmed. What helps?",
+    "steps": [
+     "Break it down: make a study timetable.",
+     "Take breaks and sleep well.",
+     "Talk to someone if you're struggling."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Healthy or unhealthy coping?",
+     "items": [
+      "Going for a walk",
+      "Skipping meals",
+      "Talking to a friend",
+      "Staying up all night"
+     ],
+     "bins": [
+      "Healthy",
+      "Unhealthy"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones look after you?",
+      "Skipping meals and sleep hurt you.",
+      "Walks and talking help."
+     ],
+     "explain": "Walking and talking help; skipping meals and sleep make stress worse."
+    },
+    {
+     "type": "sort",
+     "q": "Group possible signs of stress.",
+     "items": [
+      "Fast heartbeat",
+      "Racing thoughts",
+      "Tense shoulders"
+     ],
+     "bins": [
+      "Body",
+      "Thoughts"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which signs are physical?"
+     ],
+     "explain": "Fast heartbeat → Body. Racing thoughts → Thoughts. Tense shoulders → Body."
+    },
+    {
+     "type": "mcq",
+     "q": "Box breathing means…",
+     "options": [
+      "breathing in, holding, out, holding, each for 4",
+      "holding your breath for a minute",
+      "breathing as fast as you can",
+      "breathing into a box"
+     ],
+     "answer": 0,
+     "hints": [
+      "It has four equal sides.",
+      "Four counts each.",
+      "In 4, hold 4, out 4, hold 4."
+     ],
+     "explain": "Box breathing uses four equal counts: in, hold, out, hold."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Recognising signs",
+     "Healthy coping",
+     "Box breathing",
+     "Not sure"
+    ]
+   },
+   "parent": "Practise box breathing together, and talk about what helps each of you when stressed.",
+   "teacher": "Shows identifying signs of stress and selecting healthy coping strategies (CAPS Grade 8 LO).",
+   "done": "Notice the signs, breathe, plan, and talk to someone."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e8-passive",
+   "grade": 8,
+   "title": "Active and passive voice",
+   "topic": "Language structures: active and passive voice",
+   "category": "Flexible Thinking",
+   "caps": "CAPS Grade 8 English Home Language: Language structures and conventions: active and passive voice",
+   "intention": "Today I am changing sentences between the active and the passive voice.",
+   "prompt": "Who did it? Does the sentence tell you?",
+   "lesson": [
+    {
+     "h": "Active voice",
+     "say": "In the active voice, the subject does the action: The learner wrote the essay.",
+     "html": "<p><b>The learner</b> wrote the essay.</p>"
+    },
+    {
+     "h": "Passive voice",
+     "say": "In the passive voice, the action is done to the subject: The essay was written by the learner. It uses a form of 'to be' and the past participle.",
+     "html": "<p><b>The essay</b> was written by the learner.</p>"
+    },
+    {
+     "h": "Why use it?",
+     "say": "The passive is useful when the doer is unknown or unimportant, as in news reports and science: The window was broken.",
+     "html": "<p>“The road was closed.” Who closed it isn't the point.</p>"
+    }
+   ],
+   "example": {
+    "q": "Change to passive: The dog chased the cat.",
+    "steps": [
+     "The object 'the cat' becomes the subject.",
+     "Use 'was' plus the past participle: was chased.",
+     "The cat was chased by the dog."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Build a passive sentence about our team winning.",
+     "items": [
+      "The match",
+      "was won",
+      "by our team."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the match."
+     ],
+     "explain": "The match → was won → by our team.."
+    },
+    {
+     "type": "sort",
+     "q": "Match the verb to its passive tense.",
+     "items": [
+      "is cooked",
+      "were cooked",
+      "was cooked"
+     ],
+     "bins": [
+      "Past",
+      "Present"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Check the helping verb."
+     ],
+     "explain": "is cooked → Present. were cooked → Past. was cooked → Past."
+    },
+    {
+     "type": "mcq",
+     "q": "Change to active: The song was sung by the choir.",
+     "options": [
+      "The choir sang the song.",
+      "The song sang the choir.",
+      "The choir was singing.",
+      "The song is sung."
+     ],
+     "answer": 0,
+     "hints": [
+      "Who did the action?",
+      "The choir.",
+      "The choir sang the song."
+     ],
+     "explain": "The choir sang the song."
+    },
+    {
+     "type": "mcq",
+     "q": "When is the passive voice most useful?",
+     "options": [
+      "When the doer is unknown or unimportant",
+      "In every sentence",
+      "Only in poems",
+      "When you want to be informal"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think of 'The window was broken.'",
+      "We may not know who.",
+      "Unknown doer."
+     ],
+     "explain": "The passive is useful when the doer is unknown or not important."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Swapping subject and object",
+     "The 'was' plus participle pattern",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised the active and passive voice. Spot passive sentences in a newspaper together.",
+   "teacher": "Shows transforming sentences between active and passive voice and explaining the passive's purpose (CAPS Grade 8 English Home Language).",
+   "done": "Active: the subject acts. Passive: the subject is acted on, with 'was' plus the past participle."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m8-averages",
+   "grade": 8,
+   "title": "Mean, median and mode",
+   "topic": "Data handling: summarising data",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 8 Mathematics: Data handling: summarise data with measures of central tendency (mean, median, mode) and the range",
+   "intention": "Today I am finding the mean, median, mode and range of a data set.",
+   "prompt": "What does 'average' really mean?",
+   "lesson": [
+    {
+     "h": "Mean",
+     "say": "The mean is the total of all the values divided by how many values there are.",
+     "html": "<p>Mean = total ÷ number of values</p>"
+    },
+    {
+     "h": "Median and mode",
+     "say": "The median is the middle value when the data is in order. The mode is the value that appears most often.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Order the data</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Middle → median</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Most often → mode</span></div>"
+    },
+    {
+     "h": "Range",
+     "say": "The range is the highest value minus the lowest. It shows how spread out the data is.",
+     "html": "<p>Range = highest − lowest</p>"
+    }
+   ],
+   "example": {
+    "q": "Test marks: 4, 7, 7, 8, 9. Find the mean, median, mode and range.",
+    "steps": [
+     "Mean: 35 ÷ 5 = 7.",
+     "Median: the middle value is 7. Mode: 7 appears twice.",
+     "Range: 9 − 4 = 5."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Find the mean of 3, 5 and 7.",
+     "items": [
+      "Add the values",
+      "Divide 15 by the number of values",
+      "Record 5"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The mean shares the total equally."
+     ],
+     "explain": "Add the values → Divide 15 by the number of values → Record 5."
+    },
+    {
+     "type": "order",
+     "q": "Put the values in ascending order to find the median.",
+     "items": [
+      "2",
+      "4",
+      "5",
+      "8",
+      "12"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Find the middle after sorting."
+     ],
+     "explain": "The median is 5."
+    },
+    {
+     "type": "num",
+     "q": "Find the mode of 2, 3, 3, 4, 3, 5.",
+     "answer": "3",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "hints": [
+      "Which value appears most?",
+      "3 appears three times.",
+      "3."
+     ],
+     "explain": "3 appears most often, so the mode is 3."
+    },
+    {
+     "type": "num",
+     "q": "Find the range of 12, 5, 20, 8.",
+     "answer": "15",
+     "options": [
+      "15",
+      "20",
+      "5",
+      "45"
+     ],
+     "hints": [
+      "Highest is 20.",
+      "Lowest is 5.",
+      "20 − 5."
+     ],
+     "explain": "20 − 5 = 15."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Ordering first",
+     "The four measures",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found the mean, median, mode and range. Try them on the family's ages.",
+   "teacher": "Shows calculating mean, median, mode and range for a small data set (CAPS Grade 8 Mathematics: data handling).",
+   "done": "Mean shares out the total, median is the middle, mode is most common, range is the spread."
+  },
+  {
+   "subject": "Technology",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "id": "tech8-levers",
+   "grade": 8,
+   "title": "Levers",
+   "topic": "Mechanical systems: levers",
+   "caps": "CAPS Grade 8 Technology: Mechanical systems and control: levers (first, second and third class) and mechanical advantage",
+   "intention": "Today I am identifying the three classes of lever.",
+   "prompt": "How can a small push lift something heavy?",
+   "lesson": [
+    {
+     "h": "Parts of a lever",
+     "say": "A lever is a rigid bar that turns on a pivot called the fulcrum. The effort is the force you apply; the load is what you move.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Effort</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fulcrum</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Load</span></div>"
+    },
+    {
+     "h": "Three classes",
+     "say": "First class: the fulcrum is in the middle, like a see-saw. Second class: the load is in the middle, like a wheelbarrow. Third class: the effort is in the middle, like tweezers.",
+     "html": "<p>Middle part: <b>F</b>ulcrum = 1st · <b>L</b>oad = 2nd · <b>E</b>ffort = 3rd (FLE: 1, 2, 3)</p>"
+    },
+    {
+     "h": "Mechanical advantage",
+     "say": "Mechanical advantage is load divided by effort. A value bigger than 1 means the lever makes the job easier.",
+     "html": "<p>MA = load ÷ effort</p>"
+    }
+   ],
+   "example": {
+    "q": "A wheelbarrow lifts 600 N with an effort of 200 N. Find the mechanical advantage.",
+    "steps": [
+     "MA = load ÷ effort.",
+     "600 ÷ 200.",
+     "MA = 3."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group levers by the middle part.",
+     "items": [
+      "Scissors",
+      "Wheelbarrow",
+      "Seesaw"
+     ],
+     "bins": [
+      "Pivot",
+      "Load"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for the point that turns."
+     ],
+     "explain": "Scissors → Pivot. Wheelbarrow → Load. Seesaw → Pivot."
+    },
+    {
+     "type": "sort",
+     "q": "Match the parts of a loaded wheelbarrow.",
+     "items": [
+      "Wheel axle",
+      "Cargo",
+      "Lift at handles"
+     ],
+     "bins": [
+      "Pivot",
+      "Load",
+      "Effort"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "hints": [
+      "Identify what is being moved."
+     ],
+     "explain": "Wheel axle → Pivot. Cargo → Load. Lift at handles → Effort."
+    },
+    {
+     "type": "num",
+     "q": "A crowbar lifts a 900 N rock with 300 N of effort. What is the mechanical advantage?",
+     "answer": "3",
+     "options": [
+      "3",
+      "1200",
+      "600",
+      "0.3"
+     ],
+     "hints": [
+      "MA = load ÷ effort.",
+      "900 ÷ 300.",
+      "3."
+     ],
+     "explain": "900 ÷ 300 = 3."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "FLE: 1, 2, 3",
+     "Mechanical advantage",
+     "The wheelbarrow example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned the three classes of lever. Find a see-saw, a wheelbarrow and tweezers at home or in the park.",
+   "teacher": "Shows identifying lever classes and calculating mechanical advantage (CAPS Grade 8 Technology: mechanical systems).",
+   "done": "Look at what's in the middle to name the lever; MA = load ÷ effort."
+  },
+  {
+   "subject": "Economic and Management Sciences",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Planning and Organisation",
+   "id": "ems8-budget",
+   "grade": 8,
+   "title": "Making a budget",
+   "topic": "Financial literacy: income, expenditure and budgets",
+   "caps": "CAPS Grade 8 Economic and Management Sciences: Financial literacy: income and expenditure, and drawing up a personal budget",
+   "intention": "Today I am drawing up a budget and checking it balances.",
+   "prompt": "Why do some people run out of money before month-end?",
+   "lesson": [
+    {
+     "h": "Income and expenditure",
+     "say": "Income is money coming in, like pocket money or a wage. Expenditure is money going out, on things like food, transport and airtime.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Income: in</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Expenditure: out</span></div>"
+    },
+    {
+     "h": "A budget",
+     "say": "A budget is a plan for your money. List expected income, then planned expenses. Fixed expenses stay the same each month; variable expenses change.",
+     "html": "<p>Fixed: rent, school fees · Variable: food, airtime</p>"
+    },
+    {
+     "h": "Surplus or deficit",
+     "say": "Income minus expenditure gives a surplus if positive and a deficit if negative. A surplus can be saved.",
+     "html": "<p>Income − expenditure = surplus (+) or deficit (−)</p>"
+    }
+   ],
+   "example": {
+    "q": "Pocket money R300; transport R120, airtime R80, snacks R60. Surplus or deficit?",
+    "steps": [
+     "Expenses: 120 + 80 + 60 = R260.",
+     "300 − 260 = R40.",
+     "A surplus of R40, which can be saved."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each budget to its balance.",
+     "items": [
+      "R500 in, R350 out",
+      "R400 in, R550 out",
+      "R300 in, R150 out"
+     ],
+     "bins": [
+      "Surplus",
+      "Deficit"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Subtract spending from income."
+     ],
+     "explain": "R500 in, R350 out → Surplus. R400 in, R550 out → Deficit. R300 in, R150 out → Surplus."
+    },
+    {
+     "type": "sort",
+     "q": "Fixed or variable expense?",
+     "items": [
+      "Monthly rent",
+      "Groceries",
+      "School fees",
+      "Airtime"
+     ],
+     "bins": [
+      "Fixed",
+      "Variable"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which stay the same every month?",
+      "Rent and fees are set.",
+      "Food and airtime change."
+     ],
+     "explain": "Rent and school fees are fixed; groceries and airtime vary."
+    },
+    {
+     "type": "mcq",
+     "q": "Expenses are bigger than income. This is called a…",
+     "options": [
+      "deficit",
+      "surplus",
+      "profit",
+      "saving"
+     ],
+     "answer": 0,
+     "hints": [
+      "You spend more than you earn.",
+      "It is negative.",
+      "Deficit."
+     ],
+     "explain": "Spending more than you earn is a deficit."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Income vs expenditure",
+     "Fixed vs variable",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child drew up a budget. Let them plan the spending for a small family outing.",
+   "teacher": "Shows compiling a personal budget, classifying expenses and calculating surplus or deficit (CAPS Grade 8 EMS: financial literacy).",
+   "done": "Plan income and expenses; aim for a surplus to save."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "ss8-mineral-revolution",
+   "grade": 8,
+   "title": "The mineral revolution",
+   "topic": "History: The mineral revolution in South Africa",
+   "caps": "CAPS Grade 8 Social Sciences (History): The mineral revolution in South Africa: diamonds, gold, migrant labour and how they changed the country",
+   "intention": "Today I am explaining causes and effects of the mineral revolution.",
+   "prompt": "How can one discovery change a whole country?",
+   "lesson": [
+    {
+     "h": "Diamonds and gold",
+     "say": "Diamonds were found near Kimberley in the late 1860s, and gold on the Witwatersrand in 1886. Mining towns grew very quickly, and Johannesburg was founded.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Diamonds, Kimberley, 1867</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Gold, Witwatersrand, 1886</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Johannesburg grows</span></div>"
+    },
+    {
+     "h": "Migrant labour",
+     "say": "Mines needed many workers. Men came from across southern Africa as migrant labourers. They lived in compounds, were paid low wages and were separated from their families.",
+     "html": "<p>Migrant labour: working far from home for long periods.</p>"
+    },
+    {
+     "h": "Cause and effect",
+     "say": "Historians ask what caused an event and what its effects were. The mineral revolution brought wealth, railways and cities, but also hardship and laws that controlled black workers.",
+     "html": "<p>One cause can have many effects, good and harmful.</p>"
+    }
+   ],
+   "example": {
+    "q": "Why did Johannesburg grow so quickly after 1886?",
+    "steps": [
+     "Gold was found on the Witwatersrand.",
+     "Thousands of people came to work and trade.",
+     "A town grew into a city in a few years."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the mining centres to minerals.",
+     "items": [
+      "Johannesburg",
+      "Witwatersrand",
+      "Kimberley"
+     ],
+     "bins": [
+      "Diamonds",
+      "Gold"
+     ],
+     "answer": [
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Think of the discovery on the Rand."
+     ],
+     "explain": "Johannesburg → Gold. Witwatersrand → Gold. Kimberley → Diamonds."
+    },
+    {
+     "type": "mcq",
+     "q": "What was a migrant labourer?",
+     "options": [
+      "A worker who travelled far from home to work for long periods",
+      "A mine owner",
+      "A tourist",
+      "A farmer who never left home"
+     ],
+     "answer": 0,
+     "hints": [
+      "Migrant means moving.",
+      "They left their families.",
+      "Working far from home."
+     ],
+     "explain": "Migrant labourers left home to work far away, often for many months."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these effects of the mineral revolution.",
+     "items": [
+      "Railways were built",
+      "Families were separated",
+      "Cities grew",
+      "Workers were paid low wages"
+     ],
+     "bins": [
+      "Growth",
+      "Hardship"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones built the country up?",
+      "Which ones hurt workers?",
+      "Railways and cities were growth."
+     ],
+     "explain": "Railways and cities show growth; separated families and low wages show hardship."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a cause, not an effect, of the mineral revolution?",
+     "options": [
+      "The discovery of diamonds and gold",
+      "The growth of Johannesburg",
+      "Migrant labour",
+      "New railways"
+     ],
+     "answer": 0,
+     "hints": [
+      "A cause comes first.",
+      "What started everything?",
+      "The discovery."
+     ],
+     "explain": "The discovery of minerals caused the other changes."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Cause and effect",
+     "The sorting",
+     "The timeline",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how the discovery of diamonds and gold changed South Africa, for better and worse.",
+   "teacher": "Shows identifying causes and effects of the mineral revolution, including migrant labour (CAPS Grade 8 History).",
+   "done": "Diamonds and gold brought cities and railways, but also migrant labour and hardship."
+  },
+  {
+   "subject": "Social Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "id": "ss8-time-zones",
+   "grade": 8,
+   "title": "Time zones",
+   "topic": "Geography: Maps and globes: time zones",
+   "caps": "CAPS Grade 8 Social Sciences (Geography): Maps and globes: longitude and time zones, and calculating time differences",
+   "intention": "Today I am calculating the time in other parts of the world.",
+   "prompt": "Why is it night in some countries while it is day here?",
+   "lesson": [
+    {
+     "h": "The Earth turns",
+     "say": "The Earth turns once every 24 hours. As it turns, different places face the Sun. So it can't be the same time everywhere.",
+     "html": "<p>360° ÷ 24 hours = 15° of longitude per hour</p>"
+    },
+    {
+     "h": "Time zones",
+     "say": "The world is divided into time zones. Places east of the prime meridian are ahead of Greenwich time. Places west are behind. South Africa is 2 hours ahead of Greenwich.",
+     "html": "<p>South Africa: GMT + 2</p>"
+    },
+    {
+     "h": "Calculating",
+     "say": "To find the time somewhere else, find the difference in hours, then add if the place is further east, or subtract if it is further west.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Find the difference</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">East: add</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">West: subtract</span></div>"
+    }
+   ],
+   "example": {
+    "q": "It is 12:00 in South Africa (GMT+2). What time is it in London (GMT+0)?",
+    "steps": [
+     "The difference is 2 hours.",
+     "London is west of South Africa.",
+     "Subtract: it is 10:00 in London."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order these cities from earliest to latest local clock time at noon UTC.",
+     "items": [
+      "Accra (UTC+0)",
+      "Harare (UTC+2)",
+      "Nairobi (UTC+3)"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Add the offset to noon."
+     ],
+     "explain": "Accra (UTC+0) → Harare (UTC+2) → Nairobi (UTC+3)."
+    },
+    {
+     "type": "sort",
+     "q": "Match each time in UTC to Johannesburg time.",
+     "items": [
+      "11:00 UTC",
+      "09:00 UTC",
+      "10:00 UTC"
+     ],
+     "bins": [
+      "12:00",
+      "13:00",
+      "11:00"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Add two hours."
+     ],
+     "explain": "11:00 UTC → 13:00. 09:00 UTC → 11:00. 10:00 UTC → 12:00."
+    },
+    {
+     "type": "mcq",
+     "q": "It is 09:00 in South Africa (GMT+2). What time is it in Dubai (GMT+4)?",
+     "options": [
+      "11:00",
+      "07:00",
+      "09:00",
+      "13:00"
+     ],
+     "answer": 0,
+     "hints": [
+      "The difference is 2 hours.",
+      "Dubai is further east, so add.",
+      "9 + 2."
+     ],
+     "explain": "Dubai is 2 hours ahead: 09:00 + 2 hours = 11:00."
+    },
+    {
+     "type": "mcq",
+     "q": "Why do places have different times?",
+     "options": [
+      "Because the Earth turns, so places face the Sun at different times",
+      "Because clocks are broken",
+      "Because of the seasons",
+      "Because some countries are bigger"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about day and night.",
+      "The Earth spins.",
+      "Different places face the Sun."
+     ],
+     "explain": "As the Earth turns, places face the Sun at different times, so their times differ."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "East add, west subtract",
+     "The 15° rule",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned to calculate time differences between countries. Try working out the time where a relative lives.",
+   "teacher": "Shows relating longitude to time and calculating time differences across time zones (CAPS Grade 8 Geography: maps and globes).",
+   "done": "15° is one hour; add going east, subtract going west."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "ib8-linear-equations",
+   "grade": 8,
+   "title": "Solving linear equations",
+   "topic": "Algebra: linear equations",
+   "category": "Problem Solving",
+   "caps": "IB MYP year 3 Mathematics: Algebra: forming and solving linear equations (criterion A: knowing and understanding)",
+   "intention": "Today I am forming and solving linear equations.",
+   "prompt": "How can you find a missing number using balance?",
+   "lesson": [
+    {
+     "h": "Statement of inquiry",
+     "say": "Statement of inquiry: Representing situations as equations helps us find unknowns and make decisions. Key concept: Logic. Global context: Orientation in space and time.",
+     "html": "<p><b>Statement of inquiry:</b> Representing situations as equations helps us find unknowns and make decisions.</p><p>Key concept: <b>Logic</b> · Global context: <b>Orientation in space and time</b></p>"
+    },
+    {
+     "h": "Keep it balanced",
+     "say": "An equation is like a balance. Whatever you do to one side, do to the other.",
+     "html": "<p>2x + 3 = 11 → subtract 3 → 2x = 8 → divide by 2 → x = 4</p>"
+    },
+    {
+     "h": "Forming an equation",
+     "say": "Turn words into algebra. A taxi charges R10 plus R5 per kilometre, and a trip cost R45. Then 10 plus 5k equals 45.",
+     "html": "<p>10 + 5k = 45</p>"
+    }
+   ],
+   "example": {
+    "q": "Solve 10 + 5k = 45.",
+    "steps": [
+     "Subtract 10: 5k = 35.",
+     "Divide by 5: k = 7.",
+     "The trip was 7 km."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each equation to n.",
+     "items": [
+      "3n = 15",
+      "2n − 1 = 9",
+      "n + 2 = 8"
+     ],
+     "bins": [
+      "5",
+      "6"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Substitute the proposed value."
+     ],
+     "explain": "3n = 15 → 5. 2n − 1 = 9 → 5. n + 2 = 8 → 6."
+    },
+    {
+     "type": "order",
+     "q": "Solve 2(n + 1) = 14 by dividing first.",
+     "items": [
+      "Divide both sides by 2",
+      "Subtract 1 from 7",
+      "Check 2 × (6 + 1)"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Undo the outside operation first."
+     ],
+     "explain": "Divide both sides by 2 → Subtract 1 from 7 → Check 2 × (6 + 1)."
+    },
+    {
+     "type": "mcq",
+     "q": "A number doubled, plus 6, is 20. Which equation matches?",
+     "options": [
+      "2n + 6 = 20",
+      "n + 6 = 20",
+      "2(n + 6) = 20",
+      "6n + 2 = 20"
+     ],
+     "answer": 0,
+     "hints": [
+      "Doubled means 2n.",
+      "Then add 6.",
+      "2n + 6."
+     ],
+     "explain": "Double the number (2n), then add 6: 2n + 6 = 20."
+    },
+    {
+     "type": "num",
+     "q": "Solve 2n + 6 = 20. What is n?",
+     "answer": "7",
+     "options": [
+      "7",
+      "13",
+      "14",
+      "10"
+     ],
+     "hints": [
+      "Subtract 6.",
+      "2n = 14.",
+      "Divide by 2."
+     ],
+     "explain": "2n = 14, so n = 7."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Keeping the balance",
+     "Forming equations",
+     "The taxi example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child formed and solved linear equations from real situations.",
+   "teacher": "Shows forming linear equations from contexts and solving them using inverse operations (MYP year 3 Mathematics, criterion A).",
+   "done": "Do the same to both sides until the unknown is alone."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Language and Literature",
+   "domain": "Communication and Expression",
+   "id": "ib8-ll-persuasion",
+   "grade": 8,
+   "title": "Persuasive speeches",
+   "topic": "Rhetoric in speeches",
+   "category": "Communication",
+   "caps": "IB MYP year 3 Language and Literature: analysing persuasive techniques in speeches and creating a persuasive text (criteria A and C)",
+   "intention": "Today I am spotting persuasive techniques and using them in my own writing.",
+   "prompt": "What makes a speech stick in your mind?",
+   "lesson": [
+    {
+     "h": "Statement of inquiry",
+     "say": "Statement of inquiry: Speakers use language deliberately to influence how audiences think and act. Key concept: Communication. Global context: Fairness and development.",
+     "html": "<p><b>Statement of inquiry:</b> Speakers use language deliberately to influence how audiences think and act.</p><p>Key concept: <b>Communication</b> · Global context: <b>Fairness and development</b></p>"
+    },
+    {
+     "h": "Ethos, pathos, logos",
+     "say": "Persuasion appeals to trust in the speaker, called ethos; to feelings, called pathos; and to logic and evidence, called logos.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Ethos: trust</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Pathos: feelings</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Logos: logic</span></div>"
+    },
+    {
+     "h": "Techniques",
+     "say": "Speakers use repetition, rhetorical questions, the rule of three and inclusive pronouns like 'we'.",
+     "html": "<div class=\"passage-text\"><p>“We can clean this river. We can protect this river. We <i>will</i> protect this river. Who else will, if not us?” <span class=\"muted\">(a 2to.iQ text)</span></p></div>"
+    }
+   ],
+   "example": {
+    "q": "Name two techniques in the river speech.",
+    "steps": [
+     "'We can … We can … We will…' is repetition and the rule of three.",
+     "'Who else will, if not us?' is a rhetorical question.",
+     "'We' makes the audience feel included."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the speech devices.",
+     "items": [
+      "Who wants polluted water?",
+      "We can act together.",
+      "Why wait any longer?"
+     ],
+     "bins": [
+      "Rhetorical question",
+      "Inclusive language"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for questions intended to persuade."
+     ],
+     "explain": "Who wants polluted water? → Rhetorical question. We can act together. → Inclusive language. Why wait any longer? → Rhetorical question."
+    },
+    {
+     "type": "sort",
+     "q": "Match each appeal.",
+     "items": [
+      "Personal story of loss",
+      "Survey figures",
+      "Cost calculation"
+     ],
+     "bins": [
+      "Logos",
+      "Pathos"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Separate reasoning from emotion."
+     ],
+     "explain": "Personal story of loss → Pathos. Survey figures → Logos. Cost calculation → Logos."
+    },
+    {
+     "type": "mcq",
+     "q": "Why do speakers say 'we' instead of 'you'?",
+     "options": [
+      "It makes the audience feel part of the cause",
+      "It is shorter",
+      "It sounds more formal",
+      "It avoids responsibility"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about belonging.",
+      "We includes the speaker and audience.",
+      "Inclusion."
+     ],
+     "explain": "'We' makes listeners feel included and responsible together."
+    },
+    {
+     "type": "mcq",
+     "q": "'Over 2 000 tonnes of plastic enter our rivers each year.' This appeals mainly to…",
+     "options": [
+      "logos",
+      "pathos",
+      "ethos",
+      "humour"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is a number.",
+      "Numbers are evidence.",
+      "Logos."
+     ],
+     "explain": "A statistic is evidence, so it appeals to logos."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Ethos, pathos, logos",
+     "Spotting techniques",
+     "The river speech",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child analysed persuasive speeches. Watch a short speech together and spot the techniques.",
+   "teacher": "Shows identifying rhetorical appeals and techniques and explaining their effect on an audience (MYP year 3 Language and Literature, criteria A and C).",
+   "done": "Persuasion uses trust, feeling and logic, with techniques like repetition and questions."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Sciences",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "ib8-sci-chemical-change",
+   "grade": 8,
+   "title": "Physical and chemical changes",
+   "topic": "Chemistry: physical and chemical change",
+   "caps": "IB MYP year 3 Sciences: Chemistry: distinguishing physical and chemical changes from evidence (criterion A: knowing and understanding)",
+   "intention": "Today I am using evidence to decide whether a change is physical or chemical.",
+   "prompt": "Can you un-bake a cake?",
+   "lesson": [
+    {
+     "h": "Statement of inquiry",
+     "say": "Statement of inquiry: Evidence from observations helps us explain how matter changes. Key concept: Change. Global context: Scientific and technical innovation.",
+     "html": "<p><b>Statement of inquiry:</b> Evidence from observations helps us explain how matter changes.</p><p>Key concept: <b>Change</b> · Global context: <b>Scientific and technical innovation</b></p>"
+    },
+    {
+     "h": "Physical changes",
+     "say": "In a physical change, no new substance forms. Melting, freezing, dissolving and cutting are physical changes, and they can often be reversed.",
+     "html": "<p>Ice → water: still H₂O</p>"
+    },
+    {
+     "h": "Chemical changes",
+     "say": "In a chemical change, new substances form. Evidence includes a gas being given off, a colour change, light or heat, or a new solid forming.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Gas bubbles</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Colour change</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Heat or light</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">New solid</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Is rusting a physical or chemical change?",
+    "steps": [
+     "Iron turns into reddish-brown rust.",
+     "Rust is a new substance, iron oxide.",
+     "So it is a chemical change."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort these changes.",
+     "items": [
+      "Melting ice",
+      "Burning wood",
+      "Dissolving salt",
+      "Baking a cake"
+     ],
+     "bins": [
+      "Physical",
+      "Chemical"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Does a new substance form?",
+      "Burning and baking make new substances.",
+      "Melting and dissolving don't."
+     ],
+     "explain": "Melting and dissolving are physical; burning and baking are chemical."
+    },
+    {
+     "type": "sort",
+     "q": "Classify each change.",
+     "items": [
+      "Iron rusting",
+      "Ice melting",
+      "Paper tearing"
+     ],
+     "bins": [
+      "Physical",
+      "Chemical"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Look for a new substance."
+     ],
+     "explain": "Iron rusting → Chemical. Ice melting → Physical. Paper tearing → Physical."
+    },
+    {
+     "type": "mcq",
+     "q": "Why can't you 'un-bake' a cake?",
+     "options": [
+      "New substances formed in a chemical change",
+      "It is too hot",
+      "The cake is too big",
+      "Baking is a physical change"
+     ],
+     "answer": 0,
+     "hints": [
+      "What happened to the ingredients?",
+      "They reacted.",
+      "New substances."
+     ],
+     "explain": "Baking is a chemical change: new substances formed and it can't easily be reversed."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Looking for evidence",
+     "Sorting the changes",
+     "The rust example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned to tell physical and chemical changes apart using evidence. Spot both kinds while cooking.",
+   "teacher": "Shows classifying changes as physical or chemical using observable evidence (MYP year 3 Sciences, criterion A).",
+   "done": "New substance? Chemical change. Same substance? Physical change."
+  }
+ ],
+ "words": {
+  "g8-algebra": {
+   "words": [
+    [
+     "🧩",
+     "Like terms",
+     "terms with the same letter and exponent"
+    ],
+    [
+     "📦",
+     "Expand",
+     "multiply out the brackets"
+    ]
+   ]
+  },
+  "g8-pythagoras": {
+   "words": [
+    [
+     "📐",
+     "Hypotenuse",
+     "the longest side, opposite the right angle"
+    ],
+    [
+     "⊾",
+     "Right angle",
+     "a 90 degree angle"
+    ]
+   ]
+  },
+  "g8-interest": {
+   "words": [
+    [
+     "🏦",
+     "Principal",
+     "the amount you start with"
+    ],
+    [
+     "📈",
+     "Compound interest",
+     "interest on the amount plus earlier interest"
+    ],
+    [
+     "🧾",
+     "VAT",
+     "a 15% tax added to most goods"
+    ]
+   ]
+  },
+  "g8-poetry": {
+   "words": [
+    [
+     "🖼️",
+     "Imagery",
+     "words that appeal to the senses"
+    ],
+    [
+     "🎭",
+     "Tone",
+     "the writer's attitude"
+    ],
+    [
+     "🌤️",
+     "Mood",
+     "the feeling the reader gets"
+    ],
+    [
+     "🍩",
+     "Vetkoek",
+     "fried dough bread"
+    ]
+   ]
+  },
+  "g8-voice": {
+   "words": [
+    [
+     "🏃",
+     "Active voice",
+     "the subject does the action"
+    ],
+    [
+     "🎯",
+     "Passive voice",
+     "the action is done to the subject"
+    ]
+   ]
+  },
+  "g8-persuasive": {
+   "words": [
+    [
+     "❤️",
+     "Emotive",
+     "making you feel strongly"
+    ],
+    [
+     "🚌",
+     "Bandwagon",
+     "everyone is doing it, so you should too"
+    ],
+    [
+     "⚖️",
+     "Bias",
+     "showing only one side"
+    ]
+   ]
+  },
+  "g8-photosynthesis": {
+   "words": [
+    [
+     "☀️",
+     "Photosynthesis",
+     "how plants make food using light"
+    ],
+    [
+     "🔥",
+     "Respiration",
+     "releasing energy from food"
+    ],
+    [
+     "🍃",
+     "Chloroplast",
+     "the part of a plant cell where photosynthesis happens"
+    ]
+   ]
+  },
+  "g8-atoms": {
+   "words": [
+    [
+     "⚛️",
+     "Atom",
+     "the smallest unit of an element"
+    ],
+    [
+     "🧱",
+     "Element",
+     "made of one kind of atom"
+    ],
+    [
+     "🔗",
+     "Compound",
+     "two or more elements joined chemically"
+    ]
+   ]
+  },
+  "g8-circuits": {
+   "words": [
+    [
+     "🔁",
+     "Circuit",
+     "a complete path for electricity"
+    ],
+    [
+     "➡️",
+     "Series",
+     "one path"
+    ],
+    [
+     "⇉",
+     "Parallel",
+     "several paths"
+    ]
+   ]
+  },
+  "g8-careers": {
+   "words": [
+    [
+     "🗂️",
+     "Career field",
+     "a group of related jobs"
+    ],
+    [
+     "🛠️",
+     "Apprenticeship",
+     "learning a trade while working"
+    ]
+   ]
+  },
+  "g8-decisions": {
+   "words": [
+    [
+     "⚠️",
+     "Risk",
+     "the chance of harm"
+    ],
+    [
+     "🔮",
+     "Consequence",
+     "what happens because of a choice"
+    ]
+   ]
+  },
+  "g8-diversity": {
+   "words": [
+    [
+     "🏷️",
+     "Stereotype",
+     "a fixed idea about a whole group"
+    ],
+    [
+     "🚫",
+     "Prejudice",
+     "judging someone before you know them"
+    ],
+    [
+     "⚖️",
+     "Discrimination",
+     "unfair treatment"
+    ]
+   ]
+  },
+  "cam8-equations": {
+   "words": [
+    [
+     "⚖️",
+     "Equation",
+     "two sides that are equal"
+    ],
+    [
+     "❓",
+     "Unknown",
+     "the letter whose value you must find"
+    ],
+    [
+     "( )",
+     "Brackets",
+     "multiply these out first"
+    ]
+   ]
+  },
+  "cam8-percentage-change": {
+   "words": [
+    [
+     "💯",
+     "Percentage",
+     "out of 100"
+    ],
+    [
+     "✖️",
+     "Multiplier",
+     "the number you multiply by, like 1.1 for a 10% increase"
+    ],
+    [
+     "📈",
+     "Increase",
+     "get bigger"
+    ],
+    [
+     "📉",
+     "Decrease",
+     "get smaller"
+    ]
+   ]
+  },
+  "cam8-eng-character": {
+   "words": [
+    [
+     "🧑",
+     "Character",
+     "a person in a story"
+    ],
+    [
+     "🏞️",
+     "Setting",
+     "where and when a story happens"
+    ],
+    [
+     "🌫️",
+     "Mood",
+     "the feeling a place or scene creates"
+    ]
+   ]
+  },
+  "cam8-eng-balanced": {
+   "words": [
+    [
+     "⚖️",
+     "Balanced argument",
+     "looks at both sides fairly"
+    ],
+    [
+     "➕",
+     "For",
+     "reasons that support an idea"
+    ],
+    [
+     "➖",
+     "Against",
+     "reasons that oppose an idea"
+    ]
+   ],
+   "phrases": [
+    [
+     "on the other hand",
+     "here is the other side"
+    ]
+   ]
+  },
+  "cam8-sci-digestion": {
+   "words": [
+    [
+     "🍽️",
+     "Digestion",
+     "breaking food down so the body can use it"
+    ],
+    [
+     "🧪",
+     "Enzyme",
+     "a substance that breaks food down"
+    ],
+    [
+     "🩸",
+     "Absorption",
+     "food passing into the blood"
+    ]
+   ]
+  },
+  "cam8-sci-light": {
+   "words": [
+    [
+     "🪞",
+     "Reflection",
+     "light bouncing off a surface"
+    ],
+    [
+     "🌊",
+     "Refraction",
+     "light bending as it goes into a new material"
+    ],
+    [
+     "📐",
+     "Normal",
+     "a line at right angles to the surface"
+    ]
+   ]
+  },
+  "m8-exponent-laws": {
+   "words": [
+    [
+     "⬆️",
+     "Exponent",
+     "the small number showing how many times to multiply"
+    ],
+    [
+     "🧱",
+     "Base",
+     "the number being multiplied"
+    ],
+    [
+     "0️⃣",
+     "Zero exponent",
+     "any non-zero number to the power 0 is 1"
+    ]
+   ]
+  },
+  "e8-news-report": {
+   "words": [
+    [
+     "📰",
+     "Headline",
+     "the short title of a news story"
+    ],
+    [
+     "🥇",
+     "Lead",
+     "the first paragraph with the 5 Ws"
+    ],
+    [
+     "💬",
+     "Quote",
+     "someone's exact words"
+    ]
+   ]
+  },
+  "lo8-stress": {
+   "words": [
+    [
+     "😰",
+     "Stress",
+     "how your body and mind react to pressure"
+    ],
+    [
+     "🛠️",
+     "Coping",
+     "dealing with something difficult"
+    ],
+    [
+     "🌬️",
+     "Box breathing",
+     "breathing in equal counts of four"
+    ]
+   ]
+  },
+  "e8-passive": {
+   "words": [
+    [
+     "🏃",
+     "Active voice",
+     "the subject does the action"
+    ],
+    [
+     "📦",
+     "Passive voice",
+     "the action is done to the subject"
+    ],
+    [
+     "🧑",
+     "Subject",
+     "who or what the sentence is about"
+    ]
+   ]
+  },
+  "m8-averages": {
+   "words": [
+    [
+     "➗",
+     "Mean",
+     "the total shared equally between all the values"
+    ],
+    [
+     "🎯",
+     "Median",
+     "the middle value when the data is in order"
+    ],
+    [
+     "🔁",
+     "Mode",
+     "the value that appears most often"
+    ]
+   ]
+  },
+  "tech8-levers": {
+   "words": [
+    [
+     "⚖️",
+     "Fulcrum",
+     "the point a lever turns on"
+    ],
+    [
+     "💪",
+     "Effort",
+     "the force you apply"
+    ],
+    [
+     "🪨",
+     "Load",
+     "the thing being moved"
+    ]
+   ]
+  },
+  "ems8-budget": {
+   "words": [
+    [
+     "📋",
+     "Budget",
+     "a plan for your money"
+    ],
+    [
+     "💵",
+     "Income",
+     "money coming in"
+    ],
+    [
+     "🧾",
+     "Expenditure",
+     "money going out"
+    ]
+   ]
+  },
+  "ss8-mineral-revolution": {
+   "words": [
+    [
+     "💎",
+     "Mineral",
+     "a natural material dug from the ground, like gold or diamonds"
+    ],
+    [
+     "🧳",
+     "Migrant labourer",
+     "a worker who leaves home for a long time to work far away"
+    ],
+    [
+     "➡️",
+     "Effect",
+     "what happens because of something else"
+    ]
+   ]
+  },
+  "ss8-time-zones": {
+   "words": [
+    [
+     "🕐",
+     "Time zone",
+     "an area of the world that uses the same time"
+    ],
+    [
+     "🌍",
+     "Prime meridian",
+     "the line of 0° longitude, through Greenwich in England"
+    ],
+    [
+     "➕",
+     "Ahead",
+     "at a later time on the clock"
+    ]
+   ]
+  },
+  "ib8-linear-equations": {
+   "words": [
+    [
+     "⚖️",
+     "Equation",
+     "a statement that two things are equal"
+    ],
+    [
+     "❓",
+     "Unknown",
+     "the number you are trying to find"
+    ],
+    [
+     "🔄",
+     "Inverse operation",
+     "the opposite operation, like subtract for add"
+    ]
+   ]
+  },
+  "ib8-ll-persuasion": {
+   "words": [
+    [
+     "📣",
+     "Persuade",
+     "get someone to agree or act"
+    ],
+    [
+     "❔",
+     "Rhetorical question",
+     "a question asked to make people think, not to be answered"
+    ],
+    [
+     "🧠",
+     "Logos",
+     "persuading with logic and evidence"
+    ]
+   ]
+  },
+  "ib8-sci-chemical-change": {
+   "words": [
+    [
+     "🧪",
+     "Chemical change",
+     "a change that makes a new substance"
+    ],
+    [
+     "🧊",
+     "Physical change",
+     "a change where no new substance forms"
+    ],
+    [
+     "🔍",
+     "Evidence",
+     "what you observe that supports an idea"
+    ]
+   ]
+  }
+ }
+}

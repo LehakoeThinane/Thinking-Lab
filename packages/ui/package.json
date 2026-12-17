@@ -1,0 +1,15 @@
+{
+  "name": "@tl/ui",
+  "private": true,
+  "description": "Design system: tokens for every display mode (light, dark, high contrast, greyscale, calm) and accessible components.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tokens.css": "./src/tokens.css",
+    "./legacy.css": "./src/legacy.css",
+    "./theme.css": "./src/theme.css"
+  },
+  "peerDependencies": {
+    "react": "19.3.1"
+  }
+}

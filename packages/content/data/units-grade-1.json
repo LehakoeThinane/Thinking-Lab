@@ -1,0 +1,4419 @@
+{
+ "level": "grade-1",
+ "units": [
+  {
+   "id": "g1-count",
+   "grade": 1,
+   "subject": "Mathematics",
+   "title": "Counting to 100",
+   "topic": "Count, before and after",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 1 Mathematics: Numbers, Operations and Relationships (count forwards and backwards in 1s from any number 0 to 100; skip count in 2s, 5s and 10s; number before and after)",
+   "intention": "Today I am practising counting on, counting back and counting in tens.",
+   "prompt": "How did you find the number that comes next?",
+   "lesson": [
+    {
+     "h": "Counting on",
+     "say": "When we count on, we start at any number and keep going. Twenty-seven, twenty-eight, twenty-nine, thirty.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">27</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">28</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">29</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">30</span></div><p>Start at any number and <b>count on</b>, one more each time.</p>"
+    },
+    {
+     "h": "Before and after",
+     "say": "The number before 40 is 39. The number after 40 is 41.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">39</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">40</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">41</span></div><p><b>Before</b> means one less. <b>After</b> means one more.</p>"
+    },
+    {
+     "h": "Counting in tens",
+     "say": "We can count in tens. Ten, twenty, thirty, forty, fifty. It is faster than counting in ones.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Five groups of ten\">🔟 🔟 🔟 🔟 🔟</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">10</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">20</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">30</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">40</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">50</span></div><p>Counting in <b>tens</b> is quick: 10, 20, 30, 40, 50.</p>"
+    }
+   ],
+   "example": {
+    "q": "What number comes after 59?",
+    "steps": [
+     "Count on one more from 59.",
+     "Fifty-nine, …",
+     "After 59 comes 60."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Start at 34. Put the next four numbers in order.",
+     "items": [
+      "35",
+      "36",
+      "37",
+      "38"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Count one more each time."
+     ],
+     "explain": "One step after 34 is 35. Keep counting to 38."
+    },
+    {
+     "type": "mcq",
+     "q": "What number comes before 70?",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">70</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">71</span></div>",
+     "options": [
+      "69",
+      "60",
+      "71"
+     ],
+     "answer": 0,
+     "hints": [
+      "Before means one less.",
+      "Count back one from 70.",
+      "Sixty-nine."
+     ],
+     "explain": "69 comes before 70."
+    },
+    {
+     "type": "mcq",
+     "q": "Count in tens: 10, 20, 30, what comes next?",
+     "options": [
+      "40",
+      "31",
+      "35"
+     ],
+     "answer": 0,
+     "hints": [
+      "Add ten each time.",
+      "Thirty and ten more.",
+      "Forty."
+     ],
+     "explain": "10, 20, 30, 40."
+    },
+    {
+     "type": "mcq",
+     "q": "Count in fives: 5, 10, 15, what comes next?",
+     "options": [
+      "20",
+      "16",
+      "25"
+     ],
+     "answer": 0,
+     "hints": [
+      "Add five each time.",
+      "Fifteen and five more.",
+      "Twenty."
+     ],
+     "explain": "5, 10, 15, 20."
+    },
+    {
+     "type": "order",
+     "q": "Count back from 18. Put the next four numbers in order.",
+     "items": [
+      "17",
+      "16",
+      "15",
+      "14"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start one less than 18."
+     ],
+     "explain": "Counting back takes one away each time. After 18 come 17, 16, 15 and 14."
+    },
+    {
+     "type": "order",
+     "q": "Put the numbers in order, smallest first.",
+     "items": [
+      "19",
+      "46",
+      "83"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "Look at the tens first.",
+      "1 ten is less than 4 tens.",
+      "8 tens is the biggest."
+     ],
+     "explain": "19, 46, 83."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you count?",
+    "options": [
+     "Saying the numbers out loud",
+     "Counting in tens",
+     "Looking at the number row",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child counted on and back, found numbers before and after, and counted in 5s and 10s.",
+   "teacher": "Shows counting forwards and backwards within 100, before and after, and skip counting in 5s and 10s.",
+   "done": "You can count on, count back and count in tens."
+  },
+  {
+   "id": "g1-addsub",
+   "grade": 1,
+   "subject": "Mathematics",
+   "title": "Adding and taking away to 20",
+   "topic": "Addition and subtraction",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 1 Mathematics: Numbers, Operations and Relationships (add and subtract to 20; number bonds to 10; solve word problems in context)",
+   "intention": "Today I am practising adding and taking away with numbers up to 20.",
+   "prompt": "Did you count on or count back?",
+   "lesson": [
+    {
+     "h": "Adding means more",
+     "say": "Adding means putting groups together. Six marbles and three marbles make nine marbles.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Six marbles plus three marbles\">🔵 🔵 🔵 🔵 🔵 🔵 ➕ 🔵 🔵 🔵</p><p>6 + 3 = <b>9</b>. Start at 6 and <b>count on</b> 3: 7, 8, 9.</p>"
+    },
+    {
+     "h": "Taking away means less",
+     "say": "Taking away means some go. Twelve birds sit on a fence and four fly away. Eight are left.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Eight birds stay and four fly away\">🐦 🐦 🐦 🐦 🐦 🐦 🐦 🐦 🕊️ 🕊️ 🕊️ 🕊️</p><p>12 − 4 = <b>8</b>. Start at 12 and <b>count back</b> 4: 11, 10, 9, 8.</p>"
+    },
+    {
+     "h": "Number bonds to 10",
+     "say": "Pairs that make ten are called number bonds. Seven and three make ten. Six and four make ten.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1 + 9</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2 + 8</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3 + 7</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">4 + 6</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">5 + 5</span></div><p>These pairs all make <b>10</b>. Knowing them helps you add fast.</p>"
+    }
+   ],
+   "example": {
+    "q": "Thandi has 9 sweets. Her gogo gives her 5 more. How many does she have now?",
+    "steps": [
+     "More sweets means we add.",
+     "Start at 9 and count on 5: 10, 11, 12, 13, 14.",
+     "Thandi has 14 sweets."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each sum to its total.",
+     "items": [
+      "8 + 4",
+      "7 + 3",
+      "9 + 1",
+      "6 + 6"
+     ],
+     "bins": [
+      "10",
+      "12"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Start with the bigger number and count on."
+     ],
+     "explain": "Eight and four make twelve, just like six and six. The other pairs make ten."
+    },
+    {
+     "type": "mcq",
+     "q": "What is 15 take away 3?",
+     "options": [
+      "12",
+      "18",
+      "13"
+     ],
+     "answer": 0,
+     "hints": [
+      "Start at 15.",
+      "Count back 3.",
+      "14, 13, 12."
+     ],
+     "explain": "15 − 3 = 12."
+    },
+    {
+     "type": "mcq",
+     "q": "Which number makes 10 with 7?",
+     "options": [
+      "3",
+      "4",
+      "17"
+     ],
+     "answer": 0,
+     "hints": [
+      "7 and what make 10?",
+      "Count on from 7 to 10.",
+      "8, 9, 10 is three more."
+     ],
+     "explain": "7 + 3 = 10."
+    },
+    {
+     "type": "order",
+     "q": "Children get off the bus. Put the story in order.",
+     "items": [
+      "11 children ride the bus",
+      "5 get off",
+      "6 stay on the bus"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Find how many were riding before the stop."
+     ],
+     "explain": "Taking 5 away from 11 leaves 6 on the bus."
+    },
+    {
+     "type": "num",
+     "q": "Lebo has 10 crayons and finds 6 more. How many does she have now?",
+     "answer": "16",
+     "options": [
+      "16",
+      "4",
+      "15",
+      "17"
+     ],
+     "hints": [
+      "Finding more means adding.",
+      "Start at 10.",
+      "10 and 6 make 16."
+     ],
+     "explain": "10 + 6 = 16 crayons."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the sums. Which make 10 and which do not?",
+     "items": [
+      "6 + 4",
+      "5 + 4",
+      "2 + 8",
+      "3 + 6"
+     ],
+     "bins": [
+      "Makes 10",
+      "Not 10"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Work out each sum.",
+      "5 + 4 = 9 and 3 + 6 = 9.",
+      "6 + 4 and 2 + 8 make 10."
+     ],
+     "explain": "6 + 4 and 2 + 8 make 10. The others make 9."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Counting on",
+     "Counting back",
+     "Number bonds to 10",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child added and subtracted with numbers to 20 and practised pairs that make 10.",
+   "teacher": "Shows addition and subtraction to 20 using counting on and back, number bonds to 10 and word problems.",
+   "done": "You can add and take away with numbers up to 20."
+  },
+  {
+   "id": "g1-share",
+   "grade": 1,
+   "subject": "Mathematics",
+   "title": "Sharing and grouping",
+   "topic": "Equal sharing, grouping and repeated addition",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 1 Mathematics: Numbers, Operations and Relationships (repeated addition to 20; equal sharing and grouping to 20, including remainders)",
+   "intention": "Today I am practising sharing things fairly and making equal groups.",
+   "prompt": "How did you make the groups fair?",
+   "lesson": [
+    {
+     "h": "Sharing fairly",
+     "say": "Sharing fairly means everyone gets the same. Six oranges shared between two children. Each child gets three.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Two children with three oranges each\">🧒 🍊🍊🍊 &nbsp; 👧 🍊🍊🍊</p><p>6 shared between 2 is <b>3 each</b>. Everyone gets the <b>same</b>.</p>"
+    },
+    {
+     "h": "Making groups",
+     "say": "We can put things into equal groups. Ten eggs in groups of two make five groups.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Five groups of two eggs\">🥚🥚 🥚🥚 🥚🥚 🥚🥚 🥚🥚</p><p>10 in groups of 2 makes <b>5 groups</b>.</p>"
+    },
+    {
+     "h": "Some left over",
+     "say": "Sometimes some are left over. Seven sweets shared between two children is three each, with one left over.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Three each with one left over\">🧒 🍬🍬🍬 &nbsp; 👧 🍬🍬🍬 &nbsp; ➕ 🍬</p><p>7 shared between 2 is 3 each, and <b>1 left over</b>. The one left over is the <b>remainder</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Share 12 biscuits between 3 friends. How many does each friend get?",
+    "steps": [
+     "Give one biscuit to each friend, again and again.",
+     "Keep going until there are none left.",
+     "Each friend gets 4 biscuits."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Share 8 apples fairly. Put the steps in order.",
+     "items": [
+      "Start with 8 apples",
+      "Give one to each child",
+      "Keep taking turns until none are left",
+      "Count 4 apples each"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Give both children the same number."
+     ],
+     "explain": "Four apples for each of two children makes eight in all."
+    },
+    {
+     "type": "mcq",
+     "q": "How many groups of 5 can you make with 15 marbles?",
+     "options": [
+      "3",
+      "5",
+      "10"
+     ],
+     "answer": 0,
+     "hints": [
+      "Count in fives.",
+      "5, 10, 15.",
+      "That is 3 groups."
+     ],
+     "explain": "15 makes 3 groups of 5."
+    },
+    {
+     "type": "order",
+     "q": "Count the marbles as you add three groups of four. Start with one group.",
+     "items": [
+      "4",
+      "8",
+      "12"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Add four each time."
+     ],
+     "explain": "Four and four make eight. Four more make twelve."
+    },
+    {
+     "type": "mcq",
+     "q": "Share 9 pencils between 2 children. How many are left over?",
+     "options": [
+      "1",
+      "0",
+      "2"
+     ],
+     "answer": 0,
+     "hints": [
+      "Each child gets 4.",
+      "4 and 4 make 8.",
+      "9 take away 8 is 1."
+     ],
+     "explain": "Each child gets 4, and 1 pencil is left over."
+    },
+    {
+     "type": "sort",
+     "q": "Two friends share fruit. Sort the pairs of shares.",
+     "items": [
+      "3 and 3",
+      "4 and 2",
+      "1 and 5",
+      "2 and 2"
+     ],
+     "bins": [
+      "Equal",
+      "Unequal"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Compare the two numbers in each pair."
+     ],
+     "explain": "Equal shares give both friends the same number of pieces."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you share?",
+    "options": [
+     "Giving one at a time",
+     "Counting in groups",
+     "Drawing it",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child shared things fairly, made equal groups and found what was left over.",
+   "teacher": "Shows equal sharing and grouping to 20, repeated addition and remainders.",
+   "done": "Fair sharing means everyone gets the same amount."
+  },
+  {
+   "id": "g1-money",
+   "grade": 1,
+   "subject": "Mathematics",
+   "title": "Rands and cents",
+   "topic": "South African coins and notes",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 1 Mathematics: Measurement and Numbers (recognise South African coins and notes; solve money problems with totals and change to R20)",
+   "intention": "Today I am learning our coins and notes and adding up money.",
+   "prompt": "How did you work out the total?",
+   "lesson": [
+    {
+     "h": "Our coins",
+     "say": "South Africa has coins for 10 cents, 20 cents, 50 cents, 1 rand, 2 rand and 5 rand.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">10c</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">20c</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">50c</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R1</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R5</span></div><p><b>c</b> means cents. <b>R</b> means rand. 100 cents make R1.</p>"
+    },
+    {
+     "h": "Our notes",
+     "say": "Notes are paper money. The smallest notes are 10 rand and 20 rand.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Two bank notes\">💵 💵</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R10</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R20</span></div><p>Notes are worth more than most coins.</p>"
+    },
+    {
+     "h": "Adding money",
+     "say": "A R5 coin and a R2 coin make R7. We add rands the same way we add numbers.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R5</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">=</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R7</span></div><p>Add money just like numbers: 5 + 2 = 7, so <b>R7</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "A juice costs R6. You pay with a R10 note. How much change do you get?",
+    "steps": [
+     "Change is what is left after you pay.",
+     "Count on from 6 to 10: 7, 8, 9, 10.",
+     "That is R4 change."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the rand amounts in order. Start with the least money.",
+     "items": [
+      "R1",
+      "R2",
+      "R5",
+      "R10"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Read the number after the R."
+     ],
+     "explain": "One rand is the least here and ten rand is the most."
+    },
+    {
+     "type": "sort",
+     "q": "Match each group of coins to its total.",
+     "items": [
+      "R2 + R2",
+      "R2 + R2 + R1",
+      "R2 + R1 + R1",
+      "R2 + R1 + R2"
+     ],
+     "bins": [
+      "R5",
+      "R4"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Count the two-rand coins first. Add the ones."
+     ],
+     "explain": "Two twos make four rand. Another rand makes five."
+    },
+    {
+     "type": "mcq",
+     "q": "A pencil costs R3. You pay R5. How much change?",
+     "options": [
+      "R2",
+      "R8",
+      "R3"
+     ],
+     "answer": 0,
+     "hints": [
+      "Count on from 3 to 5.",
+      "4, 5.",
+      "That is 2."
+     ],
+     "explain": "R5 − R3 = R2 change."
+    },
+    {
+     "type": "num",
+     "q": "You buy an apple for R4 and a bun for R7. How much do you pay?",
+     "answer": "R11",
+     "options": [
+      "R11",
+      "R3",
+      "R10",
+      "R12"
+     ],
+     "hints": [
+      "Add the two prices.",
+      "Start at 7 and count on 4.",
+      "8, 9, 10, 11."
+     ],
+     "explain": "R4 + R7 = R11."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into coins and notes.",
+     "items": [
+      "R20",
+      "50c",
+      "R10",
+      "R5"
+     ],
+     "bins": [
+      "Coin",
+      "Note"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Notes are paper.",
+      "R10 and R20 are notes.",
+      "50c and R5 are coins."
+     ],
+     "explain": "50c and R5 are coins. R10 and R20 are notes."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you with money?",
+    "options": [
+     "Counting on",
+     "Knowing the coins",
+     "Thinking about shopping",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned South African coins and notes and added up small amounts of money.",
+   "teacher": "Shows recognition of SA coins and notes and solving totals and change to R20.",
+   "done": "You know our coins and notes and can add up money."
+  },
+  {
+   "id": "g1-phonics",
+   "grade": 1,
+   "subject": "English Home Language",
+   "title": "Word families",
+   "topic": "Letter sounds and word families",
+   "domain": "Communication and Expression",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 1 English Home Language: Phonics (letter-sound relationships of single letters; build word families such as -at, -ig, -op, -un)",
+   "intention": "Today I am building words that belong to the same family.",
+   "prompt": "Which part of the words stayed the same?",
+   "lesson": [
+    {
+     "h": "Sounds make words",
+     "say": "Every letter has a sound. C, a, t. Put the sounds together and you get cat.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">c</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">a</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">t</span></div><p class=\"pics\" role=\"img\" aria-label=\"Cat\">🐱</p><p>Say each sound, then <b>blend</b> them together: c-a-t, <b>cat</b>.</p>"
+    },
+    {
+     "h": "A word family",
+     "say": "Cat, hat, mat and sat all end with a t. They belong to the a t family.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">c-at</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">h-at</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">m-at</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">s-at</span></div><p>Words in a <b>family</b> end the same way. Only the first sound changes.</p>"
+    },
+    {
+     "h": "More families",
+     "say": "Pig, big and dig are in the i g family. Sun, run and fun are in the u n family.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">p-ig</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">b-ig</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">d-ig</span></div><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">s-un</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">r-un</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">f-un</span></div><p>Change the first sound to make a new word.</p>"
+    }
+   ],
+   "example": {
+    "q": "Change the first sound of hop to t. What word do you make?",
+    "steps": [
+     "Hop is h, o, p.",
+     "Take away h and put t: t, o, p.",
+     "The new word is top."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which word is in the same family as cat?",
+     "options": [
+      "hat",
+      "cup",
+      "dog"
+     ],
+     "answer": 0,
+     "hints": [
+      "Cat ends with a t.",
+      "Which word ends with a t?",
+      "Hat."
+     ],
+     "explain": "Cat and hat both end with -at."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the words by their endings.",
+     "items": [
+      "pig",
+      "run",
+      "fun",
+      "big"
+     ],
+     "bins": [
+      "Ends in un",
+      "Ends in ig"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Say each word and listen to the last two sounds."
+     ],
+     "explain": "Pig and big end in ig. Run and fun end in un."
+    },
+    {
+     "type": "order",
+     "q": "Blend the sounds. Build the word sun.",
+     "items": [
+      "s",
+      "u",
+      "n"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Stretch out the first sound in sun."
+     ],
+     "explain": "The sounds s, u and n blend to make sun."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the first sound in mop?",
+     "options": [
+      "m",
+      "o",
+      "p"
+     ],
+     "answer": 0,
+     "hints": [
+      "Say mop slowly.",
+      "Which sound comes first?",
+      "m."
+     ],
+     "explain": "Mop starts with the m sound."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the words into their families.",
+     "items": [
+      "mat",
+      "dig",
+      "sat",
+      "wig"
+     ],
+     "bins": [
+      "-at family",
+      "-ig family"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Look at how each word ends.",
+      "Mat and sat end in a t.",
+      "Dig and wig end in i g."
+     ],
+     "explain": "Mat and sat are -at words. Dig and wig are -ig words."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you read the words?",
+    "options": [
+     "Saying each sound",
+     "Finding the family",
+     "Looking at the picture",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child blended sounds to read words and sorted words into word families.",
+   "teacher": "Shows letter-sound knowledge, blending CVC words and recognising -at, -ig and -un word families.",
+   "done": "Words in a family end the same way. Change the first sound to make new words."
+  },
+  {
+   "id": "g1-sentences",
+   "grade": 1,
+   "subject": "English Home Language",
+   "title": "Writing a sentence",
+   "topic": "Capital letters and full stops",
+   "domain": "Communication and Expression",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 1 English Home Language: Writing and Language Structure (write sentences using a capital letter and a full stop)",
+   "intention": "Today I am learning how to write a sentence properly.",
+   "prompt": "How do you know where a sentence starts and ends?",
+   "lesson": [
+    {
+     "h": "What is a sentence?",
+     "say": "A sentence tells us one whole idea. The dog runs. That is a sentence.",
+     "html": "<div class=\"passage-text\"><p><b>T</b>he dog runs<b>.</b></p></div><p>A <b>sentence</b> is a group of words that makes sense on its own.</p>"
+    },
+    {
+     "h": "Start with a capital",
+     "say": "Every sentence starts with a capital letter. A capital letter is a big letter.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">a → A</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">t → T</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">m → M</span></div><p><b>The</b> cat sleeps. The first letter is a <b>capital</b>.</p>"
+    },
+    {
+     "h": "End with a full stop",
+     "say": "Most sentences end with a full stop. A full stop is a little dot that says stop.",
+     "html": "<div class=\"passage-text\"><p>We play outside<b style=\"font-size:1.6rem\">.</b></p></div><p>The <b>full stop</b> shows the sentence has ended.</p>"
+    }
+   ],
+   "example": {
+    "q": "Fix this sentence: my mum cooks.",
+    "steps": [
+     "A sentence starts with a capital letter.",
+     "Change my to My.",
+     "My mum cooks. It already ends with a full stop."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Build a sentence about a bird.",
+     "items": [
+      "The",
+      "bird",
+      "can",
+      "fly."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the capital letter. Look for the full stop."
+     ],
+     "explain": "The bird can fly. The words tell us what the bird can do."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the lines. Look for a capital letter and a full stop.",
+     "items": [
+      "We run.",
+      "dogs bark.",
+      "I jump",
+      "She sings."
+     ],
+     "bins": [
+      "Ready",
+      "Needs a fix"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Check the first letter and the last mark."
+     ],
+     "explain": "“We run.” and “She sings.” both start with capitals and end with full stops."
+    },
+    {
+     "type": "mcq",
+     "q": "What goes at the end of this sentence? We go to school",
+     "options": [
+      "A full stop",
+      "A capital letter",
+      "Nothing"
+     ],
+     "answer": 0,
+     "hints": [
+      "The sentence has ended.",
+      "What shows a sentence has ended?",
+      "A full stop."
+     ],
+     "explain": "We go to school. It needs a full stop."
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order to make a sentence.",
+     "items": [
+      "The",
+      "sun",
+      "is",
+      "hot."
+     ],
+     "orderLabel": "first word to last word",
+     "hints": [
+      "Which word has a capital letter?",
+      "The comes first.",
+      "Which word has the full stop?"
+     ],
+     "explain": "The sun is hot."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word should start with a capital letter? the baby sleeps.",
+     "options": [
+      "the",
+      "baby",
+      "sleeps"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which word is first?",
+      "The first word needs a capital.",
+      "The."
+     ],
+     "explain": "The baby sleeps. The first word needs a capital."
+    }
+   ],
+   "reflect": {
+    "q": "What will you remember when you write?",
+    "options": [
+     "Start with a capital",
+     "End with a full stop",
+     "Make it make sense",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned that a sentence starts with a capital letter and ends with a full stop.",
+   "teacher": "Shows understanding of sentence boundaries, capital letters and full stops, and word order.",
+   "done": "A sentence starts with a capital letter and ends with a full stop."
+  },
+  {
+   "id": "g1-story",
+   "grade": 1,
+   "subject": "English Home Language",
+   "title": "Story: Sipho and the Big Seed",
+   "topic": "Beginning, middle and end",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 1 English Home Language: Listening and Speaking, Reading (listen to a story; answer questions; retell a story with a beginning, middle and end)",
+   "intention": "Today I am listening to a story and finding its beginning, middle and end.",
+   "prompt": "What happened in the middle of the story?",
+   "passage": "<div class=\"passage-text\"><p><b>Sipho and the Big Seed</b> <span class=\"muted\">(a 2to.iQ story)</span></p>\n<p>Sipho found a big seed in the garden. \"What will you grow into?\" he asked.</p>\n<p>He dug a little hole. He put the seed in the hole and covered it with soil. Then he gave it some water.</p>\n<p>Every day, Sipho watered the seed. Every day, he looked. Nothing happened.</p>\n<p>Then one morning, he saw a tiny green shoot. \"You are growing!\" Sipho shouted.</p>\n<p>By the end of summer, a tall yellow sunflower stood in the garden. It was even taller than Sipho!</p></div>",
+   "lesson": [
+    {
+     "h": "Listen to the story",
+     "say": "Listen to the story. You can press Read aloud to hear it.",
+     "html": "<div class=\"passage-text\"><p><b>Sipho and the Big Seed</b> <span class=\"muted\">(a 2to.iQ story)</span></p>\n<p>Sipho found a big seed in the garden. \"What will you grow into?\" he asked.</p>\n<p>He dug a little hole. He put the seed in the hole and covered it with soil. Then he gave it some water.</p>\n<p>Every day, Sipho watered the seed. Every day, he looked. Nothing happened.</p>\n<p>Then one morning, he saw a tiny green shoot. \"You are growing!\" Sipho shouted.</p>\n<p>By the end of summer, a tall yellow sunflower stood in the garden. It was even taller than Sipho!</p></div>"
+    },
+    {
+     "h": "Beginning, middle and end",
+     "say": "Every story has a beginning, a middle and an end. The beginning starts the story. The middle is what happens. The end tells how it finishes.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Beginning</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Middle</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">End</span></div><p>Stories go in <b>order</b>, like steps.</p>"
+    },
+    {
+     "h": "Characters",
+     "say": "The people or animals in a story are the characters. Sipho is the main character.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Sipho and a sunflower\">👦🌻</p><p><b>Sipho</b> is the main <b>character</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "What happened at the beginning of the story?",
+    "steps": [
+     "Think about the first part.",
+     "Sipho was in the garden.",
+     "Sipho found a big seed."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each clue to the seed or the sunflower in Sipho’s story.",
+     "items": [
+      "Found in the garden",
+      "Tall and yellow",
+      "Taller than Sipho",
+      "Put in a hole"
+     ],
+     "bins": [
+      "Sunflower",
+      "Seed"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about what Sipho had before he planted anything."
+     ],
+     "explain": "Sipho put the seed in a hole. The tall yellow sunflower grew later."
+    },
+    {
+     "type": "sort",
+     "q": "Sort Sipho’s actions and the plant’s changes.",
+     "items": [
+      "Gave water",
+      "Sent up a shoot",
+      "Grew tall",
+      "Dug a hole"
+     ],
+     "bins": [
+      "Sipho",
+      "Plant"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Who could hold a watering can?"
+     ],
+     "explain": "Sipho dug and watered. The plant sent up a shoot and grew tall."
+    },
+    {
+     "type": "mcq",
+     "q": "How did Sipho feel when he saw the green shoot?",
+     "options": [
+      "Happy and excited",
+      "Sad",
+      "Angry"
+     ],
+     "answer": 0,
+     "hints": [
+      "He shouted.",
+      "What did he shout?",
+      "You are growing!"
+     ],
+     "explain": "He shouted, so he was happy and excited."
+    },
+    {
+     "type": "mcq",
+     "q": "What did the seed grow into?",
+     "pics": [
+      "🌻",
+      "🌳",
+      "🍎"
+     ],
+     "options": [
+      "A sunflower",
+      "A tree",
+      "An apple"
+     ],
+     "answer": 0,
+     "hints": [
+      "It was tall and yellow.",
+      "Look at the end of the story.",
+      "A sunflower."
+     ],
+     "explain": "The seed grew into a tall yellow sunflower."
+    },
+    {
+     "type": "order",
+     "q": "Put the story in order.",
+     "items": [
+      "Sipho found a seed.",
+      "He planted and watered it.",
+      "A sunflower grew."
+     ],
+     "orderLabel": "beginning to end",
+     "hints": [
+      "What happened first?",
+      "Then what did he do?",
+      "How did it end?"
+     ],
+     "explain": "He found the seed, planted and watered it, and a sunflower grew."
+    }
+   ],
+   "reflect": {
+    "q": "How did you understand the story best?",
+    "options": [
+     "Listening to it",
+     "Looking at the pictures",
+     "Thinking about the order",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child listened to a story and told its beginning, middle and end.",
+   "teacher": "Shows literal comprehension, inferring feelings, and sequencing a story into beginning, middle and end.",
+   "done": "Stories have a beginning, a middle and an end."
+  },
+  {
+   "id": "g1-words",
+   "grade": 1,
+   "subject": "English Home Language",
+   "title": "Naming words and doing words",
+   "topic": "Nouns and verbs",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 1 English Home Language: Language Structure and Use (nouns, verbs, pronouns I, you, he, she, it; plurals with -s)",
+   "intention": "Today I am learning naming words and doing words.",
+   "prompt": "How did you tell a naming word from a doing word?",
+   "lesson": [
+    {
+     "h": "Naming words",
+     "say": "A naming word is called a noun. It names a person, an animal, a place or a thing. Mum, dog, school and ball are nouns.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mum</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">dog</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">school</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">ball</span></div><p><b>Nouns</b> name people, animals, places and things.</p>"
+    },
+    {
+     "h": "Doing words",
+     "say": "A doing word is called a verb. It tells us what someone does. Run, jump, eat and sing are verbs.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Run, jump, eat, sing\">🏃 🤸 🍽️ 🎤</p><p><b>Verbs</b> are action words.</p>"
+    },
+    {
+     "h": "One or more",
+     "say": "When there is more than one, we often add s. One cup, two cups.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">cup → cups</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">hat → hats</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">dog → dogs</span></div><p>Add <b>s</b> for more than one.</p>"
+    }
+   ],
+   "example": {
+    "q": "In the sentence The baby cries, which word is the doing word?",
+    "steps": [
+     "Ask: what does the baby do?",
+     "The baby cries.",
+     "Cries is the doing word."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which word is a naming word?",
+     "options": [
+      "table",
+      "jump",
+      "run"
+     ],
+     "answer": 0,
+     "hints": [
+      "A naming word is a thing.",
+      "Can you touch it?",
+      "Table."
+     ],
+     "explain": "Table is a noun. It names a thing."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word is a doing word?",
+     "options": [
+      "swim",
+      "tree",
+      "girl"
+     ],
+     "answer": 0,
+     "hints": [
+      "A doing word is an action.",
+      "Can you do it?",
+      "Swim."
+     ],
+     "explain": "Swim is a verb. It is an action."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the naming words. Do they name one or more than one?",
+     "items": [
+      "books",
+      "dog",
+      "shoe",
+      "trees"
+     ],
+     "bins": [
+      "One",
+      "More than one"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for the ending that tells you there are several."
+     ],
+     "explain": "Books and trees name more than one. Dog and shoe name one each."
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence. Tell what Thabo does with the ball.",
+     "items": [
+      "Thabo",
+      "kicks",
+      "the",
+      "ball."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the action after Thabo’s name."
+     ],
+     "explain": "Thabo kicks the ball. Kicks tells what Thabo does."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into naming words and doing words.",
+     "items": [
+      "cat",
+      "sing",
+      "house",
+      "eat"
+     ],
+     "bins": [
+      "Naming word",
+      "Doing word"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Can you do it, or is it a thing?",
+      "Sing and eat are actions.",
+      "Cat and house are things."
+     ],
+     "explain": "Cat and house are nouns. Sing and eat are verbs."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Asking: can I do it?",
+     "Thinking of pictures",
+     "Using the word in a sentence",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned naming words (nouns), doing words (verbs) and adding s for more than one.",
+   "teacher": "Shows identification of nouns and verbs and regular plurals with -s.",
+   "done": "Nouns name things. Verbs tell what we do."
+  },
+  {
+   "id": "g1-healthy",
+   "grade": 1,
+   "subject": "Life Skills",
+   "title": "Healthy habits",
+   "topic": "Sleep, food, washing and exercise",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 1 Life Skills, Beginning Knowledge and Personal and Social Well-being, Term 1: Healthy habits (sleep, healthy eating, washing hands, personal cleanliness, exercise)",
+   "intention": "Today I am learning habits that keep my body healthy.",
+   "prompt": "Which healthy habit will you do today?",
+   "lesson": [
+    {
+     "h": "Wash your hands",
+     "say": "Wash your hands with soap after the toilet and before you eat. Soap washes germs away.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Soap, hands and water\">🧼 🙌 💧</p><p>Wash with <b>soap</b> after the toilet and before eating.</p>"
+    },
+    {
+     "h": "Eat well and drink water",
+     "say": "Fruit, vegetables and water help your body grow. Too many sweets are not good for your teeth.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Apple, carrot, milk and water\">🍎 🥕 🥛 💧</p><p>Healthy food and <b>water</b> help you grow strong.</p>"
+    },
+    {
+     "h": "Sleep and move",
+     "say": "Children need lots of sleep every night. Playing and running every day keeps your body strong.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Sleeping and playing\">😴 🛏️ &nbsp; ⚽ 🏃</p><p><b>Sleep</b> and <b>exercise</b> are healthy habits.</p>"
+    }
+   ],
+   "example": {
+    "q": "Ayanda has just played in the sand. Now it is lunch time. What should she do first?",
+    "steps": [
+     "Her hands may have germs.",
+     "Germs can make her sick.",
+     "She should wash her hands with soap first."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the steps for clean hands before a snack in order.",
+     "items": [
+      "Wet hands",
+      "Rub with soap",
+      "Rinse",
+      "Dry hands"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What washes the soap away?"
+     ],
+     "explain": "Rinse the soap off before drying your hands."
+    },
+    {
+     "type": "sort",
+     "q": "Pack the lunch box. Sort the fruit and vegetables.",
+     "items": [
+      "Carrot",
+      "Apple",
+      "Banana",
+      "Spinach"
+     ],
+     "bins": [
+      "Fruit",
+      "Vegetables"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Think of the fruits you can peel."
+     ],
+     "explain": "Apple and banana are fruits. Carrot and spinach are vegetables."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the best drink when you are thirsty?",
+     "pics": [
+      "💧",
+      "🥤"
+     ],
+     "options": [
+      "Water",
+      "Fizzy cooldrink"
+     ],
+     "fixed": true,
+     "answer": 0,
+     "hints": [
+      "Which one has no sugar?",
+      "Your body needs it every day.",
+      "Water."
+     ],
+     "explain": "Water is the best drink."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into healthy and not healthy.",
+     "items": [
+      "Brushing teeth",
+      "Staying up very late",
+      "Playing outside",
+      "Eating lots of sweets"
+     ],
+     "bins": [
+      "Healthy",
+      "Not healthy"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones help your body?",
+      "Sleep and exercise help.",
+      "Too many sweets and late nights do not."
+     ],
+     "explain": "Brushing teeth and playing outside are healthy."
+    },
+    {
+     "type": "mcq",
+     "q": "Why do we use soap?",
+     "options": [
+      "It washes germs away",
+      "It makes our hands dirty",
+      "It is food"
+     ],
+     "answer": 0,
+     "hints": [
+      "Germs can make us sick.",
+      "Soap cleans.",
+      "It washes germs away."
+     ],
+     "explain": "Soap washes germs away."
+    }
+   ],
+   "reflect": {
+    "q": "Which healthy habit is easiest for you?",
+    "options": [
+     "Washing my hands",
+     "Drinking water",
+     "Sleeping well",
+     "Playing outside"
+    ]
+   },
+   "parent": "Your child learned about washing hands, healthy food, water, sleep and exercise.",
+   "teacher": "Shows knowledge of personal hygiene, healthy eating, sleep and exercise as healthy habits.",
+   "done": "Healthy habits keep your body strong every day."
+  },
+  {
+   "id": "g1-homesafe",
+   "grade": 1,
+   "subject": "Life Skills",
+   "title": "Safe at home",
+   "topic": "Dangers at home and emergency numbers",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 1 Life Skills, Personal and Social Well-being, Term 2: Safety in the home (dangers at home; medicines and poisons; emergency numbers)",
+   "intention": "Today I am learning how to stay safe at home and who to call for help.",
+   "prompt": "What would you do if you saw something dangerous?",
+   "lesson": [
+    {
+     "h": "Dangers at home",
+     "say": "Some things at home can hurt us. Hot stoves, sharp knives, matches and plugs are not for playing with.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Fire, knife, plug\">🔥 🔪 🔌 🧯</p><p><b>Hot</b>, <b>sharp</b> and <b>electric</b> things can hurt you. Tell a grown-up.</p>"
+    },
+    {
+     "h": "Medicine and poison",
+     "say": "Medicine is only taken from a grown-up. Never drink from a bottle if you do not know what is inside. Some bottles have poison.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Medicine and poison bottles\">💊 ☠️ 🧴</p><p>Only take <b>medicine</b> from a grown-up you trust.</p>"
+    },
+    {
+     "h": "Call for help",
+     "say": "In an emergency, tell a grown-up. You can call 10111 for the police and 10177 for an ambulance. From a cellphone, you can also call 112.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Police 10111</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Ambulance 10177</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Cellphone 112</span></div><p>Learn your <b>address</b> so you can tell people where you are.</p>"
+    }
+   ],
+   "example": {
+    "q": "Lwazi finds a bottle with a skull on it under the sink. What should he do?",
+    "steps": [
+     "A skull means poison.",
+     "Poison can make you very sick.",
+     "He should not touch it and should tell a grown-up."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the things at home. Which are toys?",
+     "items": [
+      "Ball",
+      "Matches",
+      "Plug",
+      "Teddy"
+     ],
+     "bins": [
+      "Toy",
+      "Leave alone"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Find the things made for play."
+     ],
+     "explain": "Balls and teddies are toys. Matches and plugs are not for play."
+    },
+    {
+     "type": "mcq",
+     "q": "Who should give you medicine?",
+     "options": [
+      "A grown-up you trust",
+      "A friend",
+      "Nobody, take it yourself"
+     ],
+     "answer": 0,
+     "hints": [
+      "Medicine can be dangerous.",
+      "Only a grown-up knows how much.",
+      "A grown-up you trust."
+     ],
+     "explain": "Only take medicine from a grown-up you trust."
+    },
+    {
+     "type": "mcq",
+     "q": "What number do you call for the police?",
+     "options": [
+      "10111",
+      "10177",
+      "123"
+     ],
+     "answer": 0,
+     "hints": [
+      "Police has three ones.",
+      "One, zero, one, one, one.",
+      "10111."
+     ],
+     "explain": "10111 is the police number."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into safe and not safe.",
+     "items": [
+      "Playing with plugs",
+      "Telling a grown-up about a danger",
+      "Touching a hot pot",
+      "Learning your address"
+     ],
+     "bins": [
+      "Safe",
+      "Not safe"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which ones could hurt you?",
+      "Plugs and hot pots can hurt.",
+      "Telling a grown-up and knowing your address keep you safe."
+     ],
+     "explain": "Telling a grown-up and knowing your address are safe things to do."
+    },
+    {
+     "type": "sort",
+     "q": "Group the toys and the things that can burn you.",
+     "items": [
+      "Hot pot",
+      "Doll",
+      "Toy car",
+      "Hot stove"
+     ],
+     "bins": [
+      "Toys",
+      "Can burn"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for the things that are hot."
+     ],
+     "explain": "A hot stove and a hot pot can burn. Leave them alone."
+    }
+   ],
+   "reflect": {
+    "q": "What will you remember?",
+    "options": [
+     "Stay away from hot things",
+     "Ask before taking medicine",
+     "The emergency numbers",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned about dangers at home, medicine safety and South African emergency numbers. Please practise your home address together.",
+   "teacher": "Shows recognition of household dangers, medicine and poison safety, and emergency numbers (10111, 10177, 112).",
+   "done": "Stay away from danger, and tell a grown-up you trust."
+  },
+  {
+   "id": "g1-plants",
+   "grade": 1,
+   "subject": "Life Skills",
+   "title": "Plants and seeds",
+   "topic": "Plant parts and what plants need",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 1 Life Skills, Beginning Knowledge, Term 3: Plants and seeds (parts of a plant; seeds; what plants need; growing a seed)",
+   "intention": "Today I am learning the parts of a plant and what plants need to grow.",
+   "prompt": "What would happen if a plant got no water?",
+   "lesson": [
+    {
+     "h": "Parts of a plant",
+     "say": "A plant has roots, a stem, leaves and flowers. The roots are under the ground.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Flower, leaves, stem\">🌸 🍃 🌱</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Roots</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Stem</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Leaves</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Flower</span></div><p><b>Roots</b> hold the plant and drink water. The <b>stem</b> holds it up.</p>"
+    },
+    {
+     "h": "What plants need",
+     "say": "Plants need water, sunlight, air and soil to grow.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Water, sun, air and soil\">💧 ☀️ 💨 🟫</p><p>Plants need <b>water</b>, <b>sunlight</b>, <b>air</b> and <b>soil</b>.</p>"
+    },
+    {
+     "h": "From a seed",
+     "say": "Many plants grow from seeds. A bean seed grows roots, then a shoot, then leaves.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Seed</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Roots</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Shoot</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Leaves</span></div><p>A <b>seed</b> grows into a new plant.</p>"
+    }
+   ],
+   "example": {
+    "q": "A plant was kept in a dark cupboard. It turned yellow. Why?",
+    "steps": [
+     "Think about what plants need.",
+     "A cupboard has no sunlight.",
+     "The plant needs sunlight to stay green and healthy."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Build a sunflower from the bottom up.",
+     "items": [
+      "Roots",
+      "Stem",
+      "Flower"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the part in the soil."
+     ],
+     "explain": "Roots grow in the soil. The stem holds the flower up."
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these does a plant need?",
+     "pics": [
+      "☀️",
+      "🍫",
+      "📺"
+     ],
+     "options": [
+      "Sunlight",
+      "Chocolate",
+      "Television"
+     ],
+     "answer": 0,
+     "hints": [
+      "Plants make food with light.",
+      "It comes from the sky.",
+      "Sunlight."
+     ],
+     "explain": "Plants need sunlight."
+    },
+    {
+     "type": "mcq",
+     "q": "What holds the plant up?",
+     "options": [
+      "The stem",
+      "The flower",
+      "The seed"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is like a body.",
+      "It is between the roots and the leaves.",
+      "The stem."
+     ],
+     "explain": "The stem holds the plant up."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps in order to grow a bean.",
+     "items": [
+      "Plant the seed in soil",
+      "Water it",
+      "A shoot grows"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What do you do first?",
+      "Then it needs water.",
+      "Then it grows."
+     ],
+     "explain": "Plant it, water it, and a shoot grows."
+    },
+    {
+     "type": "sort",
+     "q": "What do plants need?",
+     "items": [
+      "Water",
+      "Sweets",
+      "Soil",
+      "Toys"
+     ],
+     "bins": [
+      "Plants need it",
+      "Plants do not need it"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about the garden.",
+      "Plants need water and soil.",
+      "Sweets and toys are not for plants."
+     ],
+     "explain": "Plants need water and soil."
+    }
+   ],
+   "reflect": {
+    "q": "Would you like to grow a seed?",
+    "options": [
+     "Yes, a bean",
+     "Yes, a flower",
+     "Yes, a vegetable",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned the parts of a plant and what plants need. You could plant a bean in a cup together.",
+   "teacher": "Shows naming of plant parts, plant needs and the sequence of a seed germinating.",
+   "done": "Plants need water, sunlight, air and soil to grow."
+  },
+  {
+   "id": "g1-manners",
+   "grade": 1,
+   "subject": "Life Skills",
+   "title": "Kindness and good manners",
+   "topic": "Manners and responsibilities",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "caps": "CAPS Grade 1 Life Skills, Personal and Social Well-being, Term 3: Manners and responsibilities (greeting; taking turns; listening; sharing; kindness; honesty; respect)",
+   "intention": "Today I am learning kind ways to treat other people.",
+   "prompt": "How can you be kind to someone today?",
+   "lesson": [
+    {
+     "h": "Kind words",
+     "say": "Please, thank you and sorry are kind words. They show respect.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Please</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Thank you</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sorry</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Excuse me</span></div><p>Kind words show <b>respect</b>.</p>"
+    },
+    {
+     "h": "Taking turns and listening",
+     "say": "When someone is speaking, we listen and wait for our turn.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Listen, wait, then speak\">👂 ⏳ 🙋</p><p><b>Listen</b> first, then take your <b>turn</b>.</p>"
+    },
+    {
+     "h": "Being honest",
+     "say": "Being honest means telling the truth, even when it is hard.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Telling the truth\">✅ 🗣️</p><p><b>Honest</b> people tell the truth.</p>"
+    }
+   ],
+   "example": {
+    "q": "You bump into a friend and their juice spills. What can you say?",
+    "steps": [
+     "It was an accident, but it upset your friend.",
+     "Kind words help.",
+     "Say sorry, and help clean up."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the conversation in order.",
+     "items": [
+      "May I borrow a crayon?",
+      "Here you are.",
+      "Thank you.",
+      "You are welcome."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Who needs to ask first?"
+     ],
+     "explain": "Ask politely, thank the person who helps and answer kindly."
+    },
+    {
+     "type": "mcq",
+     "q": "Your teacher is talking. What should you do?",
+     "options": [
+      "Listen and wait",
+      "Shout over her",
+      "Walk away"
+     ],
+     "answer": 0,
+     "hints": [
+      "Good manners mean taking turns.",
+      "Wait for your turn.",
+      "Listen and wait."
+     ],
+     "explain": "We listen and wait for our turn to speak."
+    },
+    {
+     "type": "mcq",
+     "q": "You broke a cup by mistake. What is the honest thing to do?",
+     "options": [
+      "Tell a grown-up",
+      "Hide it",
+      "Blame your brother"
+     ],
+     "answer": 0,
+     "hints": [
+      "Honest means telling the truth.",
+      "Hiding it is not honest.",
+      "Tell a grown-up."
+     ],
+     "explain": "Telling the truth is honest."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into kind and unkind.",
+     "items": [
+      "Sharing your ball",
+      "Pushing in the line",
+      "Saying please",
+      "Laughing at someone who fell"
+     ],
+     "bins": [
+      "Kind",
+      "Unkind"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "How would the other person feel?",
+      "Sharing and saying please feel good.",
+      "Pushing and laughing hurt others."
+     ],
+     "explain": "Sharing and saying please are kind."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the words you use when you meet or leave someone.",
+     "items": [
+      "Good morning",
+      "See you later",
+      "Goodbye",
+      "Hello"
+     ],
+     "bins": [
+      "Leaving",
+      "Meeting"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Imagine arriving at school in the morning."
+     ],
+     "explain": "Hello and good morning are greetings. Goodbye and see you later are ways to leave."
+    }
+   ],
+   "reflect": {
+    "q": "Which kind action will you try?",
+    "options": [
+     "Saying thank you",
+     "Taking turns",
+     "Telling the truth",
+     "Sharing"
+    ]
+   },
+   "parent": "Your child learned about kind words, listening, taking turns and being honest.",
+   "teacher": "Shows understanding of manners, turn-taking, honesty and respectful behaviour.",
+   "done": "Kind words and actions help everyone feel good."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp1-position",
+   "grade": 1,
+   "title": "Where is it?",
+   "topic": "Geometry: position and direction",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 1: Geometry and measure: describe position using words such as above, below, next to, in front of and behind",
+   "intention": "Today I am using position words to say where things are.",
+   "prompt": "Where is your bag right now?",
+   "lesson": [
+    {
+     "h": "Position words",
+     "say": "Position words tell us where something is: on, under, next to, in front of and behind.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">on</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">under</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">next to</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">in front of</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">behind</span></div>"
+    },
+    {
+     "h": "Look",
+     "say": "The cat is on the box. The ball is under the table.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🐱📦 · ⚽ under 🪑</p>"
+    },
+    {
+     "h": "Say it",
+     "say": "Use a whole sentence: The cup is next to the plate.",
+     "html": "<p>The cup is <b>next to</b> the plate.</p>"
+    }
+   ],
+   "example": {
+    "q": "The dog is in the kennel. Where is the dog?",
+    "steps": [
+     "Look at the dog.",
+     "It is inside the kennel.",
+     "The dog is in the kennel."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Where is each thing compared with the top of the tree?",
+     "items": [
+      "Bird high over the top",
+      "Roots in the ground",
+      "Kite higher than the top"
+     ],
+     "bins": [
+      "Below",
+      "Above"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Compare each thing with the top of the tree."
+     ],
+     "explain": "The bird and kite are above the top of the tree. The roots are below it."
+    },
+    {
+     "type": "order",
+     "q": "The line starts with a dog. The cat is behind the dog. The duck is behind the cat. Build the line.",
+     "items": [
+      "Dog",
+      "Cat",
+      "Duck"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Find the animal in front first."
+     ],
+     "explain": "The cat stands between the dog and the duck."
+    },
+    {
+     "type": "mcq",
+     "q": "Your shoes are on the floor, below the bed. They are ___ the bed.",
+     "options": [
+      "under",
+      "on",
+      "above",
+      "inside"
+     ],
+     "answer": 0,
+     "hints": [
+      "Below means lower.",
+      "Beneath it.",
+      "Under."
+     ],
+     "explain": "Below the bed means under it."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The position words",
+     "The pictures",
+     "Saying sentences",
+     "Not sure"
+    ]
+   },
+   "parent": "Play 'Where is it?' at home using on, under, next to, in front of and behind.",
+   "teacher": "Shows using positional language to describe location (Cambridge Primary Mathematics Stage 1: position and direction).",
+   "done": "Use position words like on, under and behind to say where things are."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "English",
+   "domain": "Communication and Expression",
+   "id": "camp1-retell",
+   "grade": 1,
+   "title": "Retelling a story",
+   "topic": "Speaking and listening: retelling",
+   "category": "Communication",
+   "caps": "Cambridge Primary English (0058), Stage 1: Speaking and listening: listen to a story and retell the main events in order",
+   "intention": "Today I am retelling a story in order.",
+   "prompt": "What is your favourite story?",
+   "lesson": [
+    {
+     "h": "Listen",
+     "say": "Listen to this story. Tumi planted a seed. She watered it every day. One morning, a green shoot came up. Tumi smiled.",
+     "html": "<div class=\"passage-text\"><p><b>Tumi's seed</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Tumi planted a seed. She watered it every day. One morning, a green shoot came up. Tumi smiled.</p></div>"
+    },
+    {
+     "h": "Beginning, middle, end",
+     "say": "A story has a beginning, a middle and an end.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Beginning: planted</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Middle: watered</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">End: shoot came up</span></div>"
+    },
+    {
+     "h": "Retell it",
+     "say": "Use first, then and at the end to retell it.",
+     "html": "<p>First… Then… At the end…</p>"
+    }
+   ],
+   "example": {
+    "q": "Retell Tumi's story in three parts.",
+    "steps": [
+     "First, Tumi planted a seed.",
+     "Then she watered it every day.",
+     "At the end, a shoot came up."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the story in order.",
+     "items": [
+      "Tumi planted a seed",
+      "She watered it every day",
+      "A green shoot came up"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What happened first?",
+      "Then she looked after it.",
+      "The shoot came last."
+     ],
+     "explain": "Planted, watered, shoot came up."
+    },
+    {
+     "type": "mcq",
+     "q": "How did Tumi feel at the end?",
+     "options": [
+      "Happy",
+      "Angry",
+      "Scared",
+      "Sleepy"
+     ],
+     "answer": 0,
+     "hints": [
+      "What did she do?",
+      "She smiled.",
+      "Happy."
+     ],
+     "explain": "She smiled, so she felt happy."
+    },
+    {
+     "type": "order",
+     "q": "Put the story words in the order you would use them.",
+     "items": [
+      "First",
+      "Then",
+      "At the end"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the word that introduces the beginning."
+     ],
+     "explain": "First starts the story. Then links the next event. At the end tells how it finishes."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Listening",
+     "Beginning, middle, end",
+     "Using order words",
+     "Not sure"
+    ]
+   },
+   "parent": "After a bedtime story, ask your child to retell it with first, then and at the end.",
+   "teacher": "Shows recalling and sequencing the main events of a heard story (Cambridge Primary English Stage 1: speaking and listening).",
+   "done": "First, then, at the end."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp1-senses",
+   "grade": 1,
+   "title": "My five senses",
+   "topic": "Biology: humans and the senses",
+   "caps": "Cambridge Primary Science (0097), Stage 1: Biology: identify the senses and the body parts linked to them",
+   "intention": "Today I am matching each sense to the part of my body that uses it.",
+   "prompt": "How do you know a cake is in the oven before you see it?",
+   "lesson": [
+    {
+     "h": "Five senses",
+     "say": "We have five senses: sight, hearing, smell, taste and touch.",
+     "html": "<p style=\"font-size:2rem;margin:0\">👀 👂 👃 👅 ✋</p>"
+    },
+    {
+     "h": "Body parts",
+     "say": "We see with our eyes, hear with our ears, smell with our nose, taste with our tongue and feel with our skin.",
+     "html": "<p>eyes · ears · nose · tongue · skin</p>"
+    },
+    {
+     "h": "Senses keep us safe",
+     "say": "Smelling smoke or hearing a car helps keep us safe.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🔥👃 · 🚗👂</p>"
+    }
+   ],
+   "example": {
+    "q": "Which sense tells you a cake is baking before you see it?",
+    "steps": [
+     "You can't see it yet.",
+     "You notice a lovely smell.",
+     "Smell, using your nose."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each job to a body part.",
+     "items": [
+      "Hear a bell",
+      "See a bird",
+      "See a rainbow",
+      "Hear a drum"
+     ],
+     "bins": [
+      "Eyes",
+      "Ears"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which jobs use sound?"
+     ],
+     "explain": "Eyes see the bird and rainbow. Ears hear the bell and drum."
+    },
+    {
+     "type": "sort",
+     "q": "Match each clue to a sense.",
+     "items": [
+      "Cold ice in your hand",
+      "Sweet mango on your tongue",
+      "Soft cloth on your arm",
+      "Salty soup on your tongue"
+     ],
+     "bins": [
+      "Touch",
+      "Taste"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which clues come from your skin?"
+     ],
+     "explain": "Skin feels the cold and the softness. Your tongue tastes sweet and salty."
+    },
+    {
+     "type": "num",
+     "q": "How many senses do we have?",
+     "answer": "5",
+     "options": [
+      "5",
+      "3",
+      "2",
+      "10"
+     ],
+     "hints": [
+      "Count them: sight, hearing…",
+      "…smell, taste, touch.",
+      "5."
+     ],
+     "explain": "We have 5 senses."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The five senses",
+     "Matching body parts",
+     "Staying safe",
+     "Not sure"
+    ]
+   },
+   "parent": "Play a senses game: guess foods by smell or objects by touch with eyes closed.",
+   "teacher": "Shows naming the five senses and linking each to a body part (Cambridge Primary Science Stage 1: biology).",
+   "done": "Eyes see, ears hear, nose smells, tongue tastes, skin feels."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "pyp1-sci-materials",
+   "grade": 1,
+   "title": "What is it made of?",
+   "topic": "How the world works: materials",
+   "caps": "IB PYP Science, transdisciplinary theme 'How the world works': exploring materials and their properties (hard, soft, bendy, waterproof)",
+   "intention": "Today I am finding out what things are made of and how they feel.",
+   "prompt": "What is your raincoat made of?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Materials have properties that make them useful for different jobs. Key concept: Function. Today we are inquirers.",
+     "html": "<p><b>Central idea:</b> Materials have properties that make them useful for different jobs.</p><p>Key concept: <b>Function</b> · Learner profile: <b>Inquirers</b></p>"
+    },
+    {
+     "h": "Properties",
+     "say": "Materials can be hard or soft, bendy or stiff, and waterproof or not.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Hard / soft</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Bendy / stiff</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Waterproof?</span></div>"
+    },
+    {
+     "h": "The right job",
+     "say": "A raincoat is plastic because plastic is waterproof. A window is glass because we can see through it.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🧥 plastic · 🪟 glass</p>"
+    }
+   ],
+   "example": {
+    "q": "Why are cushions soft?",
+    "steps": [
+     "We sit on them.",
+     "Soft materials are comfortable.",
+     "So cushions are made of soft fabric and foam."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which material is waterproof?",
+     "options": [
+      "Plastic",
+      "Paper",
+      "Cotton",
+      "Bread"
+     ],
+     "answer": 0,
+     "hints": [
+      "Water runs off it.",
+      "Raincoats use it.",
+      "Plastic."
+     ],
+     "explain": "Plastic is waterproof."
+    },
+    {
+     "type": "sort",
+     "q": "Hard or soft?",
+     "items": [
+      "Rock",
+      "Pillow",
+      "Metal spoon",
+      "Wool"
+     ],
+     "bins": [
+      "Hard",
+      "Soft"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Press it in your mind.",
+      "Rocks and spoons don't squash.",
+      "Pillows and wool do."
+     ],
+     "explain": "Rock and metal are hard; pillows and wool are soft."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the materials. Can you see through them?",
+     "items": [
+      "Clear glass",
+      "Thick wood",
+      "Cardboard",
+      "Clear plastic"
+     ],
+     "bins": [
+      "Can see through",
+      "Cannot see through"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Think of looking through a window."
+     ],
+     "explain": "Clear glass and clear plastic let you see through them. Thick wood and cardboard block the view."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Feeling materials",
+     "Matching to jobs",
+     "Being an inquirer",
+     "Not sure"
+    ]
+   },
+   "parent": "Go on a materials hunt at home: find something hard, soft, bendy and waterproof.",
+   "teacher": "Shows describing material properties and linking them to function (IB PYP Science, How the world works).",
+   "done": "Materials are chosen for their properties."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp1-bonds",
+   "grade": 1,
+   "title": "Number bonds to 10",
+   "topic": "Number: addition",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 1: Number (pairs of numbers that make 10)",
+   "intention": "Today I am finding pairs of numbers that make 10.",
+   "prompt": "How many fingers do you have altogether?",
+   "lesson": [
+    {
+     "h": "Ten fingers",
+     "say": "You have ten fingers. If you hold up 7 fingers, 3 are down. 7 and 3 make 10.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🖐️🖐️</p><p>7 + 3 = 10</p>"
+    },
+    {
+     "h": "All the pairs",
+     "say": "These pairs all make 10: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1 + 9</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2 + 8</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3 + 7</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">4 + 6</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">5 + 5</span></div>"
+    },
+    {
+     "h": "Missing numbers",
+     "say": "If 6 plus something makes 10, count on from 6 to 10: 7, 8, 9, 10. That is 4.",
+     "html": "<p>6 + <b>4</b> = 10</p>"
+    }
+   ],
+   "example": {
+    "q": "8 + ? = 10",
+    "steps": [
+     "Start at 8.",
+     "Count on: 9, 10.",
+     "That is 2 more. 8 + 2 = 10."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each number to the number it needs to make ten.",
+     "items": [
+      "3",
+      "6",
+      "2"
+     ],
+     "bins": [
+      "8",
+      "7",
+      "4"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Count on from each number until you reach ten."
+     ],
+     "explain": "Three needs seven, six needs four and two needs eight."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the pairs by their totals.",
+     "items": [
+      "4 + 6",
+      "3 + 6",
+      "5 + 5",
+      "2 + 7"
+     ],
+     "bins": [
+      "9",
+      "10"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Try counting on from the larger number."
+     ],
+     "explain": "Four and six make ten, as do two fives. Three and six or two and seven make nine."
+    },
+    {
+     "type": "num",
+     "q": "5 + ? = 10",
+     "answer": "5",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "10"
+     ],
+     "hints": [
+      "Double 5.",
+      "5 and 5.",
+      "5."
+     ],
+     "explain": "5 + 5 = 10."
+    },
+    {
+     "type": "num",
+     "q": "1 + ? = 10",
+     "answer": "9",
+     "options": [
+      "9",
+      "8",
+      "10",
+      "1"
+     ],
+     "hints": [
+      "Count on from 1.",
+      "Nine more steps.",
+      "9."
+     ],
+     "explain": "1 + 9 = 10."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Using my fingers",
+     "Counting on",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found pairs of numbers that make 10.",
+   "teacher": "Shows recalling number bonds to 10 and finding missing addends by counting on.",
+   "done": "Pairs that make 10: 1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "camp1-rhymes",
+   "grade": 1,
+   "title": "Rhyming words",
+   "topic": "Phonics: rhyme",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary English (0058), Stage 1: Reading (hearing and making rhymes)",
+   "intention": "Today I am finding words that rhyme.",
+   "prompt": "Do you know a song with rhyming words?",
+   "lesson": [
+    {
+     "h": "What is a rhyme?",
+     "say": "Words rhyme when they end with the same sound. Cat and hat rhyme. Dog and log rhyme.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🐱 🎩</p><p>c<b>at</b>, h<b>at</b></p>"
+    },
+    {
+     "h": "Listen for the end",
+     "say": "Say the words aloud and listen to the end. Sun, run, fun. They all end in un.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">sun</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">run</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">fun</span></div>"
+    },
+    {
+     "h": "Make your own",
+     "say": "Change the first sound to make a new rhyme. From bed you can make red and fed.",
+     "html": "<p>b<b>ed</b> → r<b>ed</b> → f<b>ed</b></p>"
+    }
+   ],
+   "example": {
+    "q": "What rhymes with 'pig'?",
+    "steps": [
+     "Pig ends with 'ig'.",
+     "Change the first sound.",
+     "Big, dig and wig all rhyme with pig."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the words that rhyme with cat or sun.",
+     "items": [
+      "hat",
+      "fun",
+      "run",
+      "mat"
+     ],
+     "bins": [
+      "sun",
+      "cat"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Listen to the end of each word."
+     ],
+     "explain": "Hat and mat rhyme with cat. Fun and run rhyme with sun."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word rhymes with 'sun'?",
+     "pics": [
+      "🏃",
+      "🌙",
+      "🐟"
+     ],
+     "options": [
+      "run",
+      "moon",
+      "fish"
+     ],
+     "answer": 0,
+     "hints": [
+      "s-un.",
+      "Which ends in 'un'?",
+      "Run."
+     ],
+     "explain": "Sun and run both end in 'un'."
+    },
+    {
+     "type": "sort",
+     "q": "Match the rhyming words to log or bee.",
+     "items": [
+      "tree",
+      "dog",
+      "frog",
+      "see"
+     ],
+     "bins": [
+      "bee",
+      "log"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Say the words aloud. Listen for the same ending."
+     ],
+     "explain": "Tree and see rhyme with bee. Dog and frog rhyme with log."
+    },
+    {
+     "type": "mcq",
+     "q": "Which two words rhyme?",
+     "options": [
+      "bed and red",
+      "bed and bat",
+      "red and run",
+      "sun and sit"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at the ends.",
+      "Same ending sound.",
+      "-ed."
+     ],
+     "explain": "Bed and red both end in 'ed'."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Saying the words aloud",
+     "Looking at the pictures",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found and made rhyming words.",
+   "teacher": "Shows recognising and generating rhymes by identifying shared word endings.",
+   "done": "Rhyming words end with the same sound."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp1-living",
+   "grade": 1,
+   "title": "Living and not living",
+   "topic": "Biology: living things",
+   "caps": "Cambridge Primary Science (0097), Stage 1: Biology (sorting living and non-living things)",
+   "intention": "Today I am sorting things into living and not living.",
+   "prompt": "Is a tree alive? How do you know?",
+   "lesson": [
+    {
+     "h": "Living things",
+     "say": "Living things grow, need food and water, and can make new living things. Plants, animals and people are living.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🌳 🐕 👧</p>"
+    },
+    {
+     "h": "Not living",
+     "say": "Things that are not living do not grow, eat or breathe. A rock, a chair and a ball are not living.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🪨 🪑 ⚽</p>"
+    },
+    {
+     "h": "Was once alive",
+     "say": "Some things were alive once, like a wooden table that came from a tree, or a dry leaf.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍂 🪵</p>"
+    }
+   ],
+   "example": {
+    "q": "Is a dog living or not living?",
+    "steps": [
+     "A dog eats and drinks.",
+     "A dog grows and can have puppies.",
+     "A dog is living."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the things you might find in a garden.",
+     "items": [
+      "Pebble",
+      "Ant",
+      "Bean plant",
+      "Metal bucket"
+     ],
+     "bins": [
+      "Living",
+      "Non-living"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which things grow and need water?"
+     ],
+     "explain": "Ants and bean plants are living things. Pebbles and buckets are not alive."
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is NOT living?",
+     "pics": [
+      "🚗",
+      "🐦",
+      "🐟"
+     ],
+     "options": [
+      "A car",
+      "A bird",
+      "A fish"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which one doesn't eat?",
+      "It doesn't grow.",
+      "The car."
+     ],
+     "explain": "A car doesn't grow, eat or breathe."
+    },
+    {
+     "type": "mcq",
+     "q": "What do all living things need?",
+     "pics": [
+      "💧",
+      "📺",
+      "🎮"
+     ],
+     "options": [
+      "Water",
+      "A TV",
+      "Games"
+     ],
+     "answer": 0,
+     "hints": [
+      "Plants and animals both need it.",
+      "We drink it.",
+      "Water."
+     ],
+     "explain": "All living things need water."
+    },
+    {
+     "type": "sort",
+     "q": "Sort them.",
+     "items": [
+      "Tree",
+      "Ball",
+      "Cat",
+      "Chair"
+     ],
+     "bins": [
+      "Living",
+      "Not living"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones grow?",
+      "Tree and cat grow.",
+      "Ball and chair don't."
+     ],
+     "explain": "The tree and cat are living; the ball and chair are not."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Asking 'does it grow?'",
+     "The pictures",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child sorted things into living and not living.",
+   "teacher": "Shows identifying characteristics of living things and classifying objects.",
+   "done": "Living things grow, need food and water, and make new living things."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m1-days",
+   "grade": 1,
+   "title": "Days of the week",
+   "topic": "Measurement: time (days and times of day)",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 1 Mathematics: Measurement: time: days of the week, and morning, afternoon and night",
+   "intention": "Today I am naming the days of the week in order.",
+   "prompt": "What day is it today?",
+   "lesson": [
+    {
+     "h": "Seven days",
+     "say": "There are 7 days in a week: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Mon</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tue</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wed</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Thu</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fri</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sat</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sun</span></div>"
+    },
+    {
+     "h": "Before and after",
+     "say": "Tuesday comes after Monday and before Wednesday.",
+     "html": "<p>Mon → <b>Tue</b> → Wed</p>"
+    },
+    {
+     "h": "Times of day",
+     "say": "We wake up in the morning, eat lunch in the afternoon and sleep at night.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🌅 ☀️ 🌙</p>"
+    }
+   ],
+   "example": {
+    "q": "What day comes after Friday?",
+    "steps": [
+     "Say the days: … Thursday, Friday…",
+     "The next one is…",
+     "Saturday."
+    ]
+   },
+   "questions": [
+    {
+     "type": "num",
+     "q": "How many days are in a week?",
+     "answer": "7",
+     "options": [
+      "7",
+      "5",
+      "10",
+      "12"
+     ],
+     "hints": [
+      "Count Monday to Sunday.",
+      "Mon, Tue, Wed, Thu, Fri, Sat, Sun.",
+      "7."
+     ],
+     "explain": "There are 7 days in a week."
+    },
+    {
+     "type": "order",
+     "q": "Start on Wednesday. Put the next four days in order.",
+     "items": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The weekend comes after Friday."
+     ],
+     "explain": "Thursday follows Wednesday. Friday comes before Saturday and Sunday."
+    },
+    {
+     "type": "order",
+     "q": "Put these in order.",
+     "items": [
+      "Morning",
+      "Afternoon",
+      "Night"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "When do you wake up?",
+      "Then lunch.",
+      "Then bed."
+     ],
+     "explain": "Morning, afternoon, night."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Saying the days",
+     "Before and after",
+     "Times of day",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child named the days of the week. Say the days together each morning.",
+   "teacher": "Shows sequencing days of the week and times of day (CAPS Grade 1 Mathematics: time).",
+   "done": "Monday to Sunday: seven days, in order."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e1-adjectives",
+   "grade": 1,
+   "title": "Describing words",
+   "topic": "Language structures: adjectives",
+   "category": "Communication",
+   "caps": "CAPS Grade 1 English Home Language: Language structures: use adjectives (describing words) to add detail",
+   "intention": "Today I am using describing words.",
+   "prompt": "How would you describe your favourite toy?",
+   "lesson": [
+    {
+     "h": "Describing words",
+     "say": "Adjectives describe things. They tell us colour, size or how something feels.",
+     "html": "<p>a <b>red</b> ball · a <b>big</b> dog</p>"
+    },
+    {
+     "h": "More detail",
+     "say": "Adjectives make sentences more interesting: The cat sat. The fluffy grey cat sat.",
+     "html": "<p>The <b>fluffy grey</b> cat sat.</p>"
+    },
+    {
+     "h": "Senses",
+     "say": "Use your senses: soft, loud, sweet, cold.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">soft</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">loud</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">sweet</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">cold</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Add an adjective: The ___ sun.",
+    "steps": [
+     "What is the sun like?",
+     "It is hot and bright.",
+     "The hot sun."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the words. Which name things and which describe them?",
+     "items": [
+      "soft",
+      "elephant",
+      "river",
+      "tall"
+     ],
+     "bins": [
+      "Naming",
+      "Describing"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Try putting the word before elephant."
+     ],
+     "explain": "Soft and tall describe things. Elephant and river name things."
+    },
+    {
+     "type": "order",
+     "q": "Build a sentence that describes the elephant.",
+     "items": [
+      "The",
+      "huge",
+      "elephant",
+      "stomped."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the describing word just before elephant."
+     ],
+     "explain": "The huge elephant stomped. Huge tells us about its size."
+    },
+    {
+     "type": "mcq",
+     "q": "Which sentence has more detail?",
+     "options": [
+      "The small brown puppy barked.",
+      "The puppy barked."
+     ],
+     "answer": 0,
+     "fixed": true,
+     "hints": [
+      "Look for describing words.",
+      "Small and brown.",
+      "The first one."
+     ],
+     "explain": "'Small' and 'brown' add detail."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Finding describing words",
+     "Using my senses",
+     "Adding detail",
+     "Not sure"
+    ]
+   },
+   "parent": "Play 'describe it': take turns describing objects with three adjectives.",
+   "teacher": "Shows identifying and using adjectives to add detail (CAPS Grade 1 English: language structures).",
+   "done": "Adjectives describe things."
+  },
+  {
+   "subject": "Life Skills",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "id": "l1-helpers",
+   "grade": 1,
+   "title": "Community helpers",
+   "topic": "Beginning knowledge: people who help us",
+   "caps": "CAPS Grade 1 Life Skills: Beginning knowledge: community helpers and how they keep us safe and healthy",
+   "intention": "Today I am naming people who help in our community.",
+   "prompt": "Who helps you when you are sick?",
+   "lesson": [
+    {
+     "h": "Helpers",
+     "say": "Nurses help sick people. Police officers keep us safe. Firefighters put out fires. Teachers help us learn.",
+     "html": "<p style=\"font-size:2rem;margin:0\">👩‍⚕️ 👮 👩‍🚒 👩‍🏫</p>"
+    },
+    {
+     "h": "Emergency",
+     "say": "In an emergency, call 10111 for the police or 10177 for an ambulance.",
+     "html": "<p>Police 10111 · Ambulance 10177</p>"
+    },
+    {
+     "h": "Thank you",
+     "say": "Community helpers work hard. We can say thank you.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🙏</p>"
+    }
+   ],
+   "example": {
+    "q": "There is a fire. Who helps?",
+    "steps": [
+     "Fires are dangerous.",
+     "Firefighters put them out.",
+     "Call for help: firefighters."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the helpers to their jobs.",
+     "items": [
+      "Nurse",
+      "Teacher",
+      "Firefighter"
+     ],
+     "bins": [
+      "Helps us learn",
+      "Puts out fires",
+      "Cares for sick people"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Who works in a classroom?"
+     ],
+     "explain": "Teachers help us learn, nurses care for sick people and firefighters put out fires."
+    },
+    {
+     "type": "mcq",
+     "q": "Which number calls the police?",
+     "options": [
+      "10111",
+      "123",
+      "999",
+      "555"
+     ],
+     "answer": 0,
+     "hints": [
+      "It starts with 10.",
+      "Five digits.",
+      "10111."
+     ],
+     "explain": "The police number in South Africa is 10111."
+    },
+    {
+     "type": "sort",
+     "q": "Match the tools to the people who use them for work.",
+     "items": [
+      "Fire hose",
+      "Chalkboard",
+      "Fire engine",
+      "Class register"
+     ],
+     "bins": [
+      "Teacher",
+      "Firefighter"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which things belong in a classroom?"
+     ],
+     "explain": "A teacher uses a board and register. A firefighter uses a hose and fire engine."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The helpers",
+     "Emergency numbers",
+     "Saying thank you",
+     "Not sure"
+    ]
+   },
+   "parent": "Learn the emergency numbers 10111 and 10177 together.",
+   "teacher": "Shows identifying community helpers and emergency numbers (CAPS Grade 1 Life Skills: beginning knowledge).",
+   "done": "Many people help us; know who to call in an emergency."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e1-sentences",
+   "grade": 1,
+   "title": "Writing a sentence",
+   "topic": "Writing: simple sentences",
+   "category": "Communication",
+   "caps": "CAPS Grade 1 English Home Language: Writing: write simple sentences with a capital letter and a full stop, using a picture as a prompt",
+   "intention": "Today I am writing a sentence about a picture.",
+   "prompt": "What is happening in your favourite picture book?",
+   "lesson": [
+    {
+     "h": "A sentence tells",
+     "say": "A sentence tells us something. It has someone or something, and what they do.",
+     "html": "<p><b>The dog</b> <i>runs</i>.</p>"
+    },
+    {
+     "h": "Capital and full stop",
+     "say": "A sentence starts with a capital letter and ends with a full stop.",
+     "html": "<p><b>T</b>he cat sleeps<b>.</b></p>"
+    },
+    {
+     "h": "Words in order",
+     "say": "The words must be in an order that makes sense. 'Runs the dog' does not sound right. 'The dog runs' does.",
+     "html": "<p>The dog runs. ✅ · Runs dog the. ❌</p>"
+    }
+   ],
+   "example": {
+    "q": "Picture: 🧒⚽. Write a sentence.",
+    "steps": [
+     "Who? The boy.",
+     "What does he do? He kicks the ball.",
+     "The boy kicks the ball."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is a correct sentence?",
+     "options": [
+      "The bird sings.",
+      "the bird sings",
+      "Sings bird the.",
+      "the bird sings."
+     ],
+     "answer": 0,
+     "hints": [
+      "Look for a capital letter at the start.",
+      "Look for a full stop at the end.",
+      "The words must make sense."
+     ],
+     "explain": "'The bird sings.' has a capital, a full stop and makes sense."
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order to make a sentence.",
+     "items": [
+      "The",
+      "cat",
+      "drinks",
+      "milk."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the capital letter.",
+      "Who? The cat.",
+      "What does it do? Drinks milk."
+     ],
+     "explain": "The cat drinks milk."
+    },
+    {
+     "type": "order",
+     "q": "Build a sentence. Put the full stop in its own place.",
+     "items": [
+      "We",
+      "play",
+      "outside",
+      "."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The full stop goes after the last word."
+     ],
+     "explain": "We play outside. A full stop finishes the sentence."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Who and what",
+     "Capital and full stop",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child wrote sentences with a capital letter and a full stop. Ask them to write one sentence about their day.",
+   "teacher": "Shows constructing simple sentences with correct word order, capital letters and full stops (CAPS Grade 1 English Home Language: writing).",
+   "done": "Capital letter, words in order, full stop."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m1-2d-shapes",
+   "grade": 1,
+   "title": "2-D shapes",
+   "topic": "Space and shape: 2-D shapes",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 1 Mathematics: Space and shape: recognise and name 2-D shapes (circles, triangles, squares and rectangles)",
+   "intention": "Today I am naming shapes by counting their sides and corners.",
+   "prompt": "What shapes can you see around you?",
+   "lesson": [
+    {
+     "h": "Sides and corners",
+     "say": "Flat shapes have sides and corners. Count them to name the shape.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Count the sides</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Count the corners</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Name the shape</span></div>"
+    },
+    {
+     "h": "Four shapes",
+     "say": "A triangle has 3 sides. A square has 4 sides that are all the same length. A rectangle has 4 sides, two long and two short. A circle is round and has no corners.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🔺 🟥 ▬ ⚪</p>"
+    },
+    {
+     "h": "Shapes around us",
+     "say": "A window may be a rectangle. A clock may be a circle. A slice of sandwich may be a triangle.",
+     "html": "<p>Look for shapes at home and at school.</p>"
+    }
+   ],
+   "example": {
+    "q": "A shape has 3 sides and 3 corners. What is it?",
+    "steps": [
+     "Count the sides: 3.",
+     "A shape with 3 sides is a triangle.",
+     "It is a triangle."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each shape to its number of straight sides.",
+     "items": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Rectangle"
+     ],
+     "bins": [
+      "0",
+      "3",
+      "4"
+     ],
+     "answer": [
+      2,
+      1,
+      0,
+      2
+     ],
+     "hints": [
+      "Trace the edge and count the straight sides."
+     ],
+     "explain": "A circle has no straight sides, a triangle has three and both a square and a rectangle have four."
+    },
+    {
+     "type": "mcq",
+     "q": "Which shape has no corners?",
+     "options": [
+      "Circle",
+      "Square",
+      "Triangle",
+      "Rectangle"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is round.",
+      "Like a coin.",
+      "Circle."
+     ],
+     "explain": "A circle is round and has no corners."
+    },
+    {
+     "type": "mcq",
+     "q": "A shape has 4 sides: two long and two short. What is it?",
+     "options": [
+      "Rectangle",
+      "Square",
+      "Triangle",
+      "Circle"
+     ],
+     "answer": 0,
+     "hints": [
+      "4 sides: square or rectangle.",
+      "The sides are not all the same.",
+      "Rectangle."
+     ],
+     "explain": "A rectangle has two long sides and two short sides."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these shapes.",
+     "items": [
+      "🔺",
+      "⚪",
+      "🟥",
+      "🔵"
+     ],
+     "bins": [
+      "Has corners",
+      "No corners"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Round shapes have no corners.",
+      "Triangles and squares have corners.",
+      "Circles go together."
+     ],
+     "explain": "The triangle and square have corners; the circles don't."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Counting sides",
+     "The shape pictures",
+     "Shapes around us",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child named circles, triangles, squares and rectangles by counting sides and corners. Go on a shape hunt at home.",
+   "teacher": "Shows recognising and naming 2-D shapes using sides and corners (CAPS Grade 1 Mathematics: space and shape).",
+   "done": "Count the sides and corners to name a shape."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "id": "sid1-hello",
+   "grade": 1,
+   "subject": "English Home Language",
+   "title": "Saying hello",
+   "topic": "Listening and speaking: greetings",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Home Language (listening and speaking: greetings in everyday situations)",
+   "intention": "Today I am learning to say hello and goodbye.",
+   "prompt": "Who do you say hello to every day?",
+   "lesson": [
+    {
+     "h": "Hello and goodbye",
+     "say": "When we meet someone, we say hello. When we leave, we say goodbye.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">👋 Hello</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">👋 Goodbye</span></div>"
+    },
+    {
+     "h": "Look and smile",
+     "say": "When you say hello, look at the person and smile. You can wave too.",
+     "html": "<p style=\"font-size:2rem;margin:0\">😊 👋</p>"
+    },
+    {
+     "h": "My name",
+     "say": "You can say: Hello, my name is. Then say your name.",
+     "html": "<p><b>Hello, my name is ___.</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Gogo comes to visit. What do you say?",
+    "steps": [
+     "Gogo has just arrived.",
+     "We are meeting her.",
+     "We say: Hello, Gogo!"
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Your teacher arrives in the morning. What do you say?",
+     "pics": [
+      "👋",
+      "😴",
+      "🍎"
+     ],
+     "options": [
+      "Hello",
+      "Goodnight",
+      "Apple"
+     ],
+     "answer": 0,
+     "hints": [
+      "You are meeting your teacher.",
+      "We greet people we meet.",
+      "Hello."
+     ],
+     "explain": "We say hello when we meet someone."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the words we use to meet and leave.",
+     "items": [
+      "Hello",
+      "Goodbye",
+      "Good morning"
+     ],
+     "bins": [
+      "Leaving",
+      "Meeting"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Think of a friend arriving."
+     ],
+     "explain": "Hello and good morning are greetings. Goodbye is for leaving."
+    },
+    {
+     "type": "order",
+     "q": "Put it in order.",
+     "items": [
+      "Look at the person",
+      "Smile",
+      "Say hello"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "First we look.",
+      "Then we smile.",
+      "Then we say hello."
+     ],
+     "explain": "Look, smile, say hello."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Practising with someone",
+     "The pictures",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised greeting people: hello, goodbye and saying their name.",
+   "teacher": "Shows using greetings in context with eye contact and gesture (functional listening and speaking).",
+   "done": "Look, smile, and say hello."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "id": "sid1-teeth",
+   "grade": 1,
+   "subject": "Life Skills",
+   "title": "Brushing my teeth",
+   "topic": "Personal and social well-being: hygiene",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life Skills (personal and social well-being: personal hygiene routines)",
+   "intention": "Today I am learning how to brush my teeth.",
+   "prompt": "When do you brush your teeth?",
+   "lesson": [
+    {
+     "h": "Why we brush",
+     "say": "We brush our teeth to keep them clean and strong. We brush in the morning and at night.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">☀️ morning</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">🌙 night</span></div>"
+    },
+    {
+     "h": "What I need",
+     "say": "You need a toothbrush, toothpaste and water. Use a little toothpaste, the size of a pea.",
+     "html": "<p>Toothbrush · toothpaste · 💧 water</p>"
+    },
+    {
+     "h": "How to brush",
+     "say": "Wet the brush. Put on toothpaste. Brush every tooth, front and back. Spit and rinse.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wet</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Toothpaste</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Brush</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Spit</span></div>"
+    }
+   ],
+   "example": {
+    "q": "It is bedtime. What do you do before you sleep?",
+    "steps": [
+     "It is night.",
+     "We brush our teeth at night.",
+     "Brush your teeth, then sleep."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "When do we brush our teeth?",
+     "pics": [
+      "🌙",
+      "🏫",
+      "⚽"
+     ],
+     "options": [
+      "At night, before bed",
+      "Only at school",
+      "When playing soccer"
+     ],
+     "answer": 0,
+     "hints": [
+      "Morning and…",
+      "…night.",
+      "Before bed."
+     ],
+     "explain": "We brush in the morning and at night."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the things you use for your teeth and your hair.",
+     "items": [
+      "Comb",
+      "Toothpaste",
+      "Toothbrush",
+      "Hairbrush"
+     ],
+     "bins": [
+      "Teeth",
+      "Hair"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which brush goes in your mouth?"
+     ],
+     "explain": "Toothpaste goes on a toothbrush. A comb and a hairbrush are for hair."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps in order.",
+     "items": [
+      "Wet the brush",
+      "Put on toothpaste",
+      "Brush every tooth",
+      "Spit and rinse"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "First we wet the brush.",
+      "Toothpaste comes next.",
+      "Spit and rinse comes last."
+     ],
+     "explain": "Wet, toothpaste, brush, spit and rinse."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Doing the steps in order",
+     "Practising at home",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt when and how to brush their teeth.",
+   "teacher": "Shows sequencing a personal hygiene routine (personal and social well-being).",
+   "done": "Brush in the morning and at night, every tooth."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "pyp1-measure",
+   "grade": 1,
+   "title": "Longer and shorter",
+   "topic": "Measurement",
+   "category": "Pattern Thinking",
+   "caps": "IB PYP Mathematics: measurement (comparing and ordering lengths; non-standard units)",
+   "intention": "Today I am comparing how long things are.",
+   "prompt": "Who is the tallest person in your family?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: We compare and measure things to describe our world. Key concept: Form. Today we are inquirers.",
+     "html": "<p><b>Central idea:</b> We compare and measure things to describe our world.</p><p>Key concept: <b>Form</b> · Learner profile: <b>Inquirers</b></p>"
+    },
+    {
+     "h": "Longer and shorter",
+     "say": "Put two things side by side, starting at the same line. The one that goes further is longer.",
+     "html": "<p style=\"font-size:2rem;margin:0\">✏️<br>🖍️</p><p>The pencil is <b>longer</b> than the crayon.</p>"
+    },
+    {
+     "h": "Measuring with hands",
+     "say": "We can measure with hand spans or paper clips. The table is 6 hand spans long.",
+     "html": "<p>Table: 🖐️🖐️🖐️🖐️🖐️🖐️ = <b>6 hand spans</b></p>"
+    }
+   ],
+   "example": {
+    "q": "A book is 4 paper clips long. A pencil is 6 paper clips long. Which is longer?",
+    "steps": [
+     "Compare the numbers: 4 and 6.",
+     "6 is more than 4.",
+     "The pencil is longer."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is longer?",
+     "pics": [
+      "🐍",
+      "🐛"
+     ],
+     "options": [
+      "The snake",
+      "The caterpillar"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which stretches further?",
+      "Snakes are long.",
+      "The snake."
+     ],
+     "explain": "The snake is longer."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps for comparing two ribbons in order.",
+     "items": [
+      "Lay the ribbons side by side",
+      "Line up the starting ends",
+      "Compare the other ends"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Make sure both ribbons start on the same line."
+     ],
+     "explain": "When both ribbons start together, the one that reaches farther is longer."
+    },
+    {
+     "type": "num",
+     "q": "A desk is 5 hand spans. A rug is 9 hand spans. How many more hand spans is the rug?",
+     "answer": "4",
+     "options": [
+      "4",
+      "14",
+      "5",
+      "9"
+     ],
+     "hints": [
+      "Find the difference.",
+      "9 − 5.",
+      "4."
+     ],
+     "explain": "9 − 5 = 4 hand spans."
+    },
+    {
+     "type": "order",
+     "q": "Put them in order, shortest first.",
+     "items": [
+      "Ant",
+      "Cat",
+      "Giraffe"
+     ],
+     "orderLabel": "shortest to longest",
+     "hints": [
+      "Which is tiny?",
+      "Which is in the middle?",
+      "Which is very tall?"
+     ],
+     "explain": "Ant, cat, giraffe."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Lining things up",
+     "Counting hand spans",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child compared and measured lengths using hands and paper clips.",
+   "teacher": "Shows comparing and ordering lengths and measuring with non-standard units (inquirer).",
+   "done": "Line things up to compare. Count units to measure."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Language",
+   "domain": "Communication and Expression",
+   "id": "pyp1-story",
+   "grade": 1,
+   "title": "Beginning, middle and end",
+   "topic": "Reading and storytelling",
+   "category": "Creativity",
+   "caps": "IB PYP Language: reading and oral language (story structure: beginning, middle and end)",
+   "intention": "Today I am finding the beginning, middle and end of a story.",
+   "prompt": "What is your favourite story?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Stories help us share ideas and feelings. Key concept: Form. Today we are communicators.",
+     "html": "<p><b>Central idea:</b> Stories help us share ideas and feelings.</p><p>Key concept: <b>Form</b> · Learner profile: <b>Communicators</b></p>"
+    },
+    {
+     "h": "Every story has three parts",
+     "say": "The beginning tells us who and where. The middle has a problem. The end tells us how it was solved.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Beginning: who and where</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Middle: a problem</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">End: solved</span></div>"
+    },
+    {
+     "h": "A little story",
+     "say": "Lindi planted a seed. The seed did not grow because there was no rain. Lindi watered it every day, and it grew into a sunflower.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🌱 🌧️ 🌻</p>"
+    }
+   ],
+   "example": {
+    "q": "What is the problem in Lindi's story?",
+    "steps": [
+     "Look at the middle.",
+     "The seed did not grow.",
+     "There was no rain."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How does Lindi's story begin?",
+     "pics": [
+      "🌱",
+      "🌻",
+      "🌧️"
+     ],
+     "options": [
+      "Lindi plants a seed",
+      "A sunflower grows",
+      "It rains"
+     ],
+     "answer": 0,
+     "hints": [
+      "What happens first?",
+      "Before the problem.",
+      "She plants a seed."
+     ],
+     "explain": "The story begins when Lindi plants a seed."
+    },
+    {
+     "type": "mcq",
+     "q": "How does the story end?",
+     "pics": [
+      "🌻",
+      "🌱",
+      "☀️"
+     ],
+     "options": [
+      "It grows into a sunflower",
+      "She plants a seed",
+      "The sun shines"
+     ],
+     "answer": 0,
+     "hints": [
+      "What happens last?",
+      "After she waters it.",
+      "A sunflower."
+     ],
+     "explain": "It ends when the seed grows into a sunflower."
+    },
+    {
+     "type": "order",
+     "q": "Put the story in order.",
+     "items": [
+      "Lindi planted a seed",
+      "It did not grow",
+      "She watered it every day",
+      "It grew into a sunflower"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with planting.",
+      "Then the problem.",
+      "Watering comes before growing."
+     ],
+     "explain": "Plant, problem, water, grow."
+    },
+    {
+     "type": "sort",
+     "q": "Match each part of Lindi’s story to its job.",
+     "items": [
+      "The seed did not grow",
+      "Lindi planted a seed",
+      "Lindi watered it and it grew"
+     ],
+     "bins": [
+      "Beginning",
+      "Problem",
+      "Solution"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
+     "hints": [
+      "Find the part that tells what went wrong for the seed."
+     ],
+     "explain": "Planting starts the story. The seed needs water. Lindi waters it and it grows."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The pictures",
+     "Retelling the story",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found the beginning, middle and end of a story.",
+   "teacher": "Shows identifying story structure and sequencing events (communicator).",
+   "done": "Beginning, middle with a problem, and an end that solves it."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Personal, Social and Physical Education",
+   "id": "pyp1-healthy",
+   "grade": 1,
+   "title": "Keeping my body healthy",
+   "topic": "Who we are: health",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "caps": "IB PYP PSPE, transdisciplinary theme 'Who we are': healthy choices: food, sleep, exercise and hygiene",
+   "intention": "Today I am finding out what my body needs to be healthy.",
+   "prompt": "What do you do to feel strong and well?",
+   "lesson": [
+    {
+     "h": "Theme: Who we are",
+     "say": "Our theme is Who we are. Central idea: The choices we make help our bodies stay healthy. Key concept: Responsibility. Today we are balanced.",
+     "html": "<p><b>Central idea:</b> The choices we make help our bodies stay healthy.</p><p>Key concept: <b>Responsibility</b> · Learner profile: <b>Balanced</b></p>"
+    },
+    {
+     "h": "What my body needs",
+     "say": "My body needs healthy food, water, sleep and exercise to grow strong.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍎 💧 😴 🏃</p>"
+    },
+    {
+     "h": "Every day",
+     "say": "Playing outside, eating fruit and vegetables, and washing my hands help me stay healthy.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Play</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Eat well</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wash hands</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sleep</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Is an apple or a packet of sweets a healthier snack?",
+    "steps": [
+     "An apple has vitamins and fibre.",
+     "Sweets have lots of sugar.",
+     "The apple is healthier."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is a healthy snack?",
+     "pics": [
+      "🍌",
+      "🍭",
+      "🍟"
+     ],
+     "options": [
+      "A banana",
+      "A lollipop",
+      "Chips"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which grows on a plant?",
+      "Fruit.",
+      "A banana."
+     ],
+     "explain": "Fruit is a healthy snack."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the activities into rest and movement.",
+     "items": [
+      "Running",
+      "Sleeping",
+      "Skipping",
+      "Sitting quietly"
+     ],
+     "bins": [
+      "Rest",
+      "Movement"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Which activities make your legs work harder?"
+     ],
+     "explain": "Running and skipping get us moving. Sleep and quiet time help us rest."
+    },
+    {
+     "type": "order",
+     "q": "Build a movement routine. Start slowly and finish slowly.",
+     "items": [
+      "Walk to warm up",
+      "Play a running game",
+      "Walk to cool down"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The running game comes between two walks."
+     ],
+     "explain": "A slow walk starts the routine. Another slow walk ends it."
+    },
+    {
+     "type": "mcq",
+     "q": "What should you drink most?",
+     "pics": [
+      "💧",
+      "🥤",
+      "🧋"
+     ],
+     "options": [
+      "Water",
+      "Fizzy drinks",
+      "Sweet tea"
+     ],
+     "answer": 0,
+     "hints": [
+      "It has no sugar.",
+      "From the tap.",
+      "Water."
+     ],
+     "explain": "Water is the best drink."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The pictures",
+     "Thinking about my day",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored food, sleep and exercise choices that keep them healthy.",
+   "teacher": "Who we are: shows identifying healthy choices and taking responsibility for wellbeing (balanced).",
+   "done": "Healthy food, water, sleep and play keep me strong."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "id": "sid1-match",
+   "grade": 1,
+   "title": "Matching pairs",
+   "topic": "Number concept: matching",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Mathematics (pre-number skills: matching identical objects)",
+   "intention": "Today I am finding things that are the same.",
+   "prompt": "Can you find two shoes that match?",
+   "lesson": [
+    {
+     "h": "The same",
+     "say": "These two are the same. They match.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🧦 🧦</p>"
+    },
+    {
+     "h": "Not the same",
+     "say": "These are not the same. A sock and a cup don't match.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🧦 ☕</p>"
+    },
+    {
+     "h": "Find the pair",
+     "say": "Look for the one that is the same.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍎 → 🍎</p>"
+    }
+   ],
+   "example": {
+    "q": "Find the same: 🚗",
+    "steps": [
+     "Look at 🚗.",
+     "Find another 🚗.",
+     "They match."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Put each shape with its twin.",
+     "items": [
+      "●",
+      "■",
+      "●",
+      "■"
+     ],
+     "bins": [
+      "■ Square",
+      "● Dot"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for the same shape."
+     ],
+     "explain": "Each round dot matches a round dot. Each square matches a square."
+    },
+    {
+     "type": "mcq",
+     "q": "Which matches 👟?",
+     "pics": [
+      "👟",
+      "🧢",
+      "👕"
+     ],
+     "options": [
+      "Shoe",
+      "Cap",
+      "Shirt"
+     ],
+     "answer": 0,
+     "hints": [
+      "You wear it on your foot.",
+      "It looks the same.",
+      "Shoe."
+     ],
+     "explain": "👟 matches 👟."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Looking carefully",
+     "The pictures",
+     "Finding pairs",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child matched identical objects. Pair socks together after washing.",
+   "teacher": "Shows matching identical objects as a pre-number skill (CAPS for SID: Mathematics).",
+   "done": "Look carefully to find the same."
+  }
+ ],
+ "words": {
+  "g1-count": {
+   "words": [
+    [
+     "⬅️",
+     "Before",
+     "one less"
+    ],
+    [
+     "➡️",
+     "After",
+     "one more"
+    ]
+   ]
+  },
+  "g1-addsub": {
+   "words": [
+    [
+     "➕",
+     "Add",
+     "put groups together"
+    ],
+    [
+     "➖",
+     "Take away",
+     "some go, so there are fewer"
+    ],
+    [
+     "🔟",
+     "Number bond",
+     "two numbers that make a total"
+    ]
+   ]
+  },
+  "g1-share": {
+   "words": [
+    [
+     "⚖️",
+     "Fair",
+     "everyone gets the same"
+    ],
+    [
+     "➕",
+     "Remainder",
+     "what is left over"
+    ]
+   ]
+  },
+  "g1-money": {
+   "words": [
+    [
+     "🪙",
+     "Coin",
+     "round metal money"
+    ],
+    [
+     "💵",
+     "Note",
+     "paper money"
+    ],
+    [
+     "🔁",
+     "Change",
+     "money you get back when you pay too much"
+    ]
+   ]
+  },
+  "g1-phonics": {
+   "words": [
+    [
+     "🔊",
+     "Blend",
+     "put sounds together to say a word"
+    ],
+    [
+     "👪",
+     "Word family",
+     "words that end the same way"
+    ]
+   ]
+  },
+  "g1-sentences": {
+   "words": [
+    [
+     "🔠",
+     "Capital letter",
+     "a big letter, like A or T"
+    ],
+    [
+     "⏺️",
+     "Full stop",
+     "a dot that ends a sentence"
+    ]
+   ]
+  },
+  "g1-story": {
+   "words": [
+    [
+     "🌱",
+     "Shoot",
+     "the first green part of a new plant"
+    ],
+    [
+     "👦",
+     "Character",
+     "a person or animal in a story"
+    ]
+   ]
+  },
+  "g1-words": {
+   "words": [
+    [
+     "🏷️",
+     "Noun",
+     "a naming word"
+    ],
+    [
+     "🏃",
+     "Verb",
+     "a doing word"
+    ]
+   ]
+  },
+  "g1-healthy": {
+   "words": [
+    [
+     "🦠",
+     "Germs",
+     "tiny living things that can make us sick"
+    ],
+    [
+     "🔁",
+     "Habit",
+     "something you do again and again"
+    ]
+   ]
+  },
+  "g1-homesafe": {
+   "words": [
+    [
+     "☠️",
+     "Poison",
+     "something that makes you very sick if you eat or drink it"
+    ],
+    [
+     "🚑",
+     "Emergency",
+     "a time when someone needs help fast"
+    ]
+   ]
+  },
+  "g1-plants": {
+   "words": [
+    [
+     "🌱",
+     "Roots",
+     "the part under the ground that drinks water"
+    ],
+    [
+     "🌿",
+     "Stem",
+     "the part that holds the plant up"
+    ]
+   ]
+  },
+  "g1-manners": {
+   "words": [
+    [
+     "🤝",
+     "Respect",
+     "treating people with care"
+    ],
+    [
+     "✅",
+     "Honest",
+     "telling the truth"
+    ]
+   ]
+  },
+  "camp1-position": {
+   "words": [
+    [
+     "⬆️",
+     "Above",
+     "higher than something"
+    ],
+    [
+     "⬇️",
+     "Under",
+     "lower than something, beneath it"
+    ],
+    [
+     "↔️",
+     "Next to",
+     "right beside something"
+    ]
+   ]
+  },
+  "camp1-retell": {
+   "words": [
+    [
+     "🔁",
+     "Retell",
+     "tell a story again in your own words"
+    ],
+    [
+     "🏁",
+     "Beginning",
+     "the start of a story"
+    ],
+    [
+     "🔚",
+     "End",
+     "the last part of a story"
+    ]
+   ]
+  },
+  "camp1-senses": {
+   "words": [
+    [
+     "👀",
+     "Sense",
+     "a way your body knows about the world"
+    ],
+    [
+     "👅",
+     "Taste",
+     "the sense your tongue uses"
+    ],
+    [
+     "✋",
+     "Touch",
+     "the sense your skin uses"
+    ]
+   ]
+  },
+  "pyp1-sci-materials": {
+   "words": [
+    [
+     "🧱",
+     "Material",
+     "what something is made of"
+    ],
+    [
+     "☔",
+     "Waterproof",
+     "doesn't let water through"
+    ],
+    [
+     "🪟",
+     "Transparent",
+     "you can see through it"
+    ]
+   ]
+  },
+  "camp1-bonds": {
+   "words": [
+    [
+     "🤝",
+     "Number bond",
+     "two numbers that make a total"
+    ],
+    [
+     "🔟",
+     "Ten",
+     "the number of fingers on two hands"
+    ],
+    [
+     "❓",
+     "Missing number",
+     "the number you need to find"
+    ]
+   ]
+  },
+  "camp1-rhymes": {
+   "words": [
+    [
+     "🎵",
+     "Rhyme",
+     "words that end with the same sound"
+    ],
+    [
+     "🔚",
+     "End",
+     "the last part"
+    ]
+   ]
+  },
+  "camp1-living": {
+   "words": [
+    [
+     "🌱",
+     "Living",
+     "it grows, eats and breathes"
+    ],
+    [
+     "🪨",
+     "Not living",
+     "it was never alive"
+    ],
+    [
+     "🍂",
+     "Once alive",
+     "it was alive before, like a dry leaf"
+    ]
+   ]
+  },
+  "m1-days": {
+   "words": [
+    [
+     "📅",
+     "Week",
+     "seven days"
+    ],
+    [
+     "🌅",
+     "Morning",
+     "the early part of the day"
+    ],
+    [
+     "🌙",
+     "Night",
+     "when it is dark and we sleep"
+    ]
+   ]
+  },
+  "e1-adjectives": {
+   "words": [
+    [
+     "🎨",
+     "Adjective",
+     "a describing word"
+    ],
+    [
+     "🔴",
+     "Colour",
+     "red, blue, green and more"
+    ],
+    [
+     "📏",
+     "Size",
+     "how big or small something is"
+    ]
+   ]
+  },
+  "l1-helpers": {
+   "words": [
+    [
+     "👩‍⚕️",
+     "Nurse",
+     "someone who cares for sick people"
+    ],
+    [
+     "👮",
+     "Police officer",
+     "someone who keeps people safe"
+    ],
+    [
+     "🚑",
+     "Emergency",
+     "a dangerous situation needing help fast"
+    ]
+   ]
+  },
+  "e1-sentences": {
+   "words": [
+    [
+     "📝",
+     "Sentence",
+     "words that tell a whole idea"
+    ],
+    [
+     "🔠",
+     "Capital letter",
+     "a big letter, like A or T"
+    ],
+    [
+     "⏺️",
+     "Full stop",
+     "the dot at the end of a sentence"
+    ]
+   ]
+  },
+  "m1-2d-shapes": {
+   "words": [
+    [
+     "📐",
+     "Side",
+     "a straight edge of a shape"
+    ],
+    [
+     "📍",
+     "Corner",
+     "where two sides meet"
+    ],
+    [
+     "🔺",
+     "Triangle",
+     "a shape with 3 sides"
+    ]
+   ]
+  },
+  "sid1-hello": {
+   "words": [
+    [
+     "👋",
+     "Hello",
+     "what we say when we meet someone"
+    ],
+    [
+     "🚪",
+     "Goodbye",
+     "what we say when we leave"
+    ],
+    [
+     "🙂",
+     "Smile",
+     "a happy face"
+    ]
+   ]
+  },
+  "sid1-teeth": {
+   "words": [
+    [
+     "🦷",
+     "Teeth",
+     "the hard white parts in your mouth for biting"
+    ],
+    [
+     "🪥",
+     "Toothbrush",
+     "a small brush for your teeth"
+    ],
+    [
+     "🧴",
+     "Toothpaste",
+     "the paste you put on the brush"
+    ]
+   ]
+  },
+  "pyp1-measure": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "📏",
+     "Longer",
+     "more long"
+    ],
+    [
+     "✋",
+     "Measure",
+     "find out how long something is"
+    ]
+   ]
+  },
+  "pyp1-story": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "🟢",
+     "Beginning",
+     "the start"
+    ],
+    [
+     "🟡",
+     "Middle",
+     "the part in between"
+    ],
+    [
+     "🔴",
+     "End",
+     "the last part"
+    ]
+   ]
+  },
+  "pyp1-healthy": {
+   "words": [
+    [
+     "🌍",
+     "Theme",
+     "the big topic we explore across subjects"
+    ],
+    [
+     "🥕",
+     "Healthy",
+     "well and strong"
+    ],
+    [
+     "😴",
+     "Rest",
+     "sleep or stay still so your body can recover"
+    ]
+   ]
+  },
+  "sid1-match": {
+   "words": [
+    [
+     "🧦",
+     "Same",
+     "looks just like the other"
+    ],
+    [
+     "👯",
+     "Pair",
+     "two that go together"
+    ],
+    [
+     "🔍",
+     "Look",
+     "use your eyes carefully"
+    ]
+   ]
+  }
+ }
+}

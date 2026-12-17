@@ -1,0 +1,4 @@
+{
+  "about": "Reviewed additions to activity records, keyed by activity ID (see packages/content/src/activities.ts and docs/learning-domains.md). Fields: secondaryDomains (learning domain IDs), accessibility, developmental, profileContributions, reviewedBy, reviewedOn. Secondary domains need reviewedBy and reviewedOn. The lesson export tool never writes this file.",
+  "activities": {}
+}

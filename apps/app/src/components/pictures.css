@@ -1,0 +1,6 @@
+.picture-grid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.5rem; width:min(100%,24rem); margin-inline:auto}
+.picture-key {width:3rem;height:3rem;max-width:100%;vertical-align:middle;filter:drop-shadow(0 2px 1px #49242b22)}
+.picture-grid button[aria-label] {display:flex;flex-direction:column;gap:.15rem;border-radius:1rem;padding:.4rem .1rem;font-size:.86rem;min-height:64px;overflow-wrap:anywhere;line-height:1.2}
+.door-list {display:grid;gap:.75rem;max-width:34rem}
+.door-list .tl-btn {min-height:64px;justify-content:start;text-align:start;border-radius:1rem;gap:.75rem;overflow-wrap:anywhere}
+.door-list .tl-symbol:last-child {margin-inline-start:auto}

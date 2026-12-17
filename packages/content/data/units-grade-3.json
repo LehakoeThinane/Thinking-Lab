@@ -1,0 +1,4462 @@
+{
+ "level": "grade-3",
+ "units": [
+  {
+   "id": "g3-place",
+   "grade": 3,
+   "subject": "Mathematics",
+   "title": "Hundreds, tens and ones",
+   "topic": "Place value to 999",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 3 Mathematics: Numbers, Operations and Relationships (place value of 3-digit numbers; compare and order to 999; add and subtract to 999)",
+   "intention": "Today I am learning what each digit is worth in a 3-digit number.",
+   "prompt": "How did knowing the hundreds help you?",
+   "lesson": [
+    {
+     "h": "Three places",
+     "say": "The number 365 has 3 hundreds, 6 tens and 5 ones. That is 300 and 60 and 5.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">300</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+ 60</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+ 5</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">= 365</span></div><p>Each <b>place</b> has a value: <b>hundreds</b>, <b>tens</b> and <b>ones</b>.</p>"
+    },
+    {
+     "h": "Zero holds a place",
+     "say": "In 407, there are no tens. The zero holds the tens place, so the 4 is still worth 400.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">400</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+ 0</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">+ 7</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">= 407</span></div><p><b>Zero</b> is a place holder.</p>"
+    },
+    {
+     "h": "Comparing numbers",
+     "say": "To compare 529 and 592, look at the hundreds first. They are the same. Then look at the tens. 9 tens is more than 2 tens, so 592 is bigger.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">529</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">&lt;</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">592</span></div><p>Compare <b>hundreds</b> first, then <b>tens</b>, then <b>ones</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "What is the value of the 8 in 283?",
+    "steps": [
+     "Find the place of the 8.",
+     "The 8 is in the tens place.",
+     "Its value is 80."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each number to the value of its 7.",
+     "items": [
+      "742",
+      "427",
+      "274"
+     ],
+     "bins": [
+      "70",
+      "700",
+      "7"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find the 7. Is it in the hundreds, tens or ones place?"
+     ],
+     "explain": "In 742 the 7 is worth 700. In 427 it is worth 7 and in 274 it is worth 70."
+    },
+    {
+     "type": "mcq",
+     "q": "Which number is 6 hundreds, 0 tens and 3 ones?",
+     "options": [
+      "603",
+      "630",
+      "63"
+     ],
+     "answer": 0,
+     "hints": [
+      "Write the hundreds first.",
+      "There are no tens, so write 0.",
+      "6, 0, 3."
+     ],
+     "explain": "600 + 0 + 3 = 603."
+    },
+    {
+     "type": "order",
+     "q": "Put the numbers in order from smallest to biggest.",
+     "items": [
+      "815",
+      "851",
+      "858",
+      "885"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "All have eight hundreds. Compare the tens before the ones."
+     ],
+     "explain": "815 has just one ten. Of the two numbers with five tens, 851 has fewer ones than 858. 885 has the most tens."
+    },
+    {
+     "type": "num",
+     "q": "What is 324 plus 152?",
+     "answer": "476",
+     "options": [
+      "476",
+      "466",
+      "172",
+      "486"
+     ],
+     "hints": [
+      "Add the hundreds: 300 + 100.",
+      "Add the tens: 20 + 50. Add the ones: 4 + 2.",
+      "400 + 70 + 6."
+     ],
+     "explain": "324 + 152 = 476."
+    },
+    {
+     "type": "num",
+     "q": "What is 10 more than 495?",
+     "answer": "505",
+     "options": [
+      "505",
+      "496",
+      "595",
+      "500"
+     ],
+     "hints": [
+      "Add one ten.",
+      "9 tens and 1 more ten makes 10 tens.",
+      "10 tens is 1 hundred: 505."
+     ],
+     "explain": "495 + 10 = 505."
+    },
+    {
+     "type": "order",
+     "q": "Put the numbers in order, smallest first.",
+     "items": [
+      "198",
+      "389",
+      "398",
+      "910"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "Look at the hundreds first.",
+      "389 and 398 have the same hundreds.",
+      "Compare their tens."
+     ],
+     "explain": "198, 389, 398, 910."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Splitting into hundreds, tens and ones",
+     "Comparing from the left",
+     "Thinking about zero",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child worked with hundreds, tens and ones and compared and added 3-digit numbers.",
+   "teacher": "Shows place value of 3-digit numbers, zero as a place holder, ordering to 999 and addition.",
+   "done": "Each digit has a value: hundreds, tens or ones."
+  },
+  {
+   "id": "g3-times",
+   "grade": 3,
+   "subject": "Mathematics",
+   "title": "Times tables and dividing",
+   "topic": "Multiplication and division by 2, 3, 4, 5 and 10",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 3 Mathematics: Numbers, Operations and Relationships (multiply and divide by 2, 3, 4, 5 and 10 to 100; grouping and sharing with remainders)",
+   "intention": "Today I am using times tables to multiply and divide.",
+   "prompt": "How did you use a times table to divide?",
+   "lesson": [
+    {
+     "h": "Arrays",
+     "say": "An array is objects in rows and columns. Three rows of four is twelve. Three times four equals twelve.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"3 rows of 4 dots\">🔵🔵🔵🔵<br>🔵🔵🔵🔵<br>🔵🔵🔵🔵</p><p>3 rows of 4: <b>3 × 4 = 12</b>.</p>"
+    },
+    {
+     "h": "Dividing is sharing",
+     "say": "Division is sharing into equal groups. Twelve shared into three groups is four. Twelve divided by three equals four.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">12 ÷ 3 = 4</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">because</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3 × 4 = 12</span></div><p><b>Division</b> undoes multiplication.</p>"
+    },
+    {
+     "h": "Remainders",
+     "say": "Sometimes there are some left over. Seventeen divided by five is three, remainder two.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">5 × 3 = 15</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">17 − 15 = 2</span></div><p>17 ÷ 5 = 3 <b>remainder 2</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "28 learners sit in groups of 4. How many groups are there?",
+    "steps": [
+     "Groups of 4 means divide by 4.",
+     "Which 4 times table fact makes 28?",
+     "4 × 7 = 28, so there are 7 groups."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Count the eggs in four boxes of six. Start with one box and add one box at a time.",
+     "items": [
+      "6",
+      "12",
+      "18",
+      "24"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Add six each time."
+     ],
+     "explain": "Four groups of six make 24 eggs."
+    },
+    {
+     "type": "sort",
+     "q": "Match each division to the number in each equal share.",
+     "items": [
+      "30 ÷ 3",
+      "24 ÷ 4",
+      "18 ÷ 3",
+      "20 ÷ 2"
+     ],
+     "bins": [
+      "6",
+      "10"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Multiply a possible share by the number of groups to check it."
+     ],
+     "explain": "Three tens make 30 and two tens make 20. Four sixes make 24 and three sixes make 18."
+    },
+    {
+     "type": "num",
+     "q": "A box holds 5 eggs. How many eggs are in 9 boxes?",
+     "answer": "45",
+     "options": [
+      "45",
+      "14",
+      "40",
+      "50"
+     ],
+     "hints": [
+      "9 groups of 5.",
+      "Count in 5s nine times.",
+      "9 × 5 = 45."
+     ],
+     "explain": "9 × 5 = 45 eggs."
+    },
+    {
+     "type": "num",
+     "q": "Share 23 sweets among 4 children. How many does each child get?",
+     "answer": "5",
+     "options": [
+      "5",
+      "6",
+      "4",
+      "19"
+     ],
+     "hints": [
+      "Which 4 times fact is close to 23?",
+      "4 × 5 = 20 and 4 × 6 = 24.",
+      "24 is too many, so each gets 5."
+     ],
+     "explain": "23 ÷ 4 = 5 remainder 3. Each child gets 5."
+    },
+    {
+     "type": "sort",
+     "q": "Group the sums that have the same total.",
+     "items": [
+      "2 × 8",
+      "6 × 2",
+      "2 × 6",
+      "8 × 2"
+     ],
+     "bins": [
+      "12",
+      "16"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Try swapping the two numbers in a multiplication."
+     ],
+     "explain": "Two eights and eight twos both make 16. Two sixes and six twos both make 12."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Arrays",
+     "Counting in groups",
+     "Using a times fact I know",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child multiplied and divided using the 2, 3, 4, 5 and 10 times tables, including remainders.",
+   "teacher": "Shows multiplication with arrays, division as the inverse of multiplication, and remainders.",
+   "done": "Times tables help you multiply and divide."
+  },
+  {
+   "id": "g3-fractions",
+   "grade": 3,
+   "subject": "Mathematics",
+   "title": "Fractions that are the same",
+   "topic": "Fractions and equivalence",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Flexible Thinking",
+   "caps": "CAPS Grade 3 Mathematics: Numbers, Operations and Relationships (halves, thirds, quarters, fifths, sixths and eighths; unitary and non-unitary fractions; equivalence)",
+   "intention": "Today I am learning that different fractions can be the same amount.",
+   "prompt": "How could you show that two fractions are the same?",
+   "lesson": [
+    {
+     "h": "More than one part",
+     "say": "Three quarters means three of four equal parts.",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"Three of four equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"76\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"226\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><p><b>3/4</b>: the bottom number shows <b>how many parts</b>, the top shows <b>how many we have</b>.</p>"
+    },
+    {
+     "h": "The same amount",
+     "say": "One half and two quarters cover the same amount. They are equal.",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"One half shaded\"><rect x=\"1\" y=\"2\" width=\"148\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"148\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"Two quarters shaded\"><rect x=\"1\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"76\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"226\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><p><b>1/2 = 2/4</b>. Same amount, different parts.</p>"
+    },
+    {
+     "h": "Eighths",
+     "say": "Four eighths is also the same as one half.",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"Four eighths shaded\"><rect x=\"1\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"38.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"76\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"113.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"188.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"226\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"263.5\" y=\"2\" width=\"35.5\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><p><b>1/2 = 2/4 = 4/8</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Kagiso ate 2 of 8 equal slices of bread. Lindi ate 1 of 4 equal slices of the same size loaf. Did they eat the same amount?",
+    "steps": [
+     "2/8 means 2 of 8 parts.",
+     "Two eighths fit into one quarter.",
+     "Yes, 2/8 = 1/4, so they ate the same amount."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What fraction is shaded?",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"2 out of 5 equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"58\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"61\" y=\"2\" width=\"58\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"121\" y=\"2\" width=\"58\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"181\" y=\"2\" width=\"58\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"241\" y=\"2\" width=\"58\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg>",
+     "options": [
+      "2/5",
+      "2/3",
+      "5/2"
+     ],
+     "answer": 0,
+     "hints": [
+      "How many equal parts are there?",
+      "There are 5 parts.",
+      "2 are shaded."
+     ],
+     "explain": "2 of 5 parts are shaded: 2/5."
+    },
+    {
+     "type": "sort",
+     "q": "Group the fractions by their size.",
+     "items": [
+      "2/4",
+      "2/8",
+      "3/6",
+      "1/4"
+     ],
+     "bins": [
+      "One quarter",
+      "One half"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "For one half the top number is half the bottom number."
+     ],
+     "explain": "Two fourths and three sixths each equal one half. Two eighths equal one quarter."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is bigger?",
+     "options": [
+      "1/3",
+      "1/6"
+     ],
+     "fixed": true,
+     "answer": 0,
+     "hints": [
+      "More parts means smaller parts.",
+      "Sixths are smaller than thirds.",
+      "1/3 is bigger."
+     ],
+     "explain": "1/3 is bigger than 1/6."
+    },
+    {
+     "type": "sort",
+     "q": "Match each number of counters to one third of it.",
+     "items": [
+      "12 counters",
+      "9 counters",
+      "15 counters"
+     ],
+     "bins": [
+      "5",
+      "4",
+      "3"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Share each set into three equal groups. Count one group."
+     ],
+     "explain": "Three groups of four make 12. A third of nine is three and a third of 15 is five."
+    },
+    {
+     "type": "order",
+     "q": "Put these in order from smallest to biggest.",
+     "items": [
+      "1/8",
+      "1/4",
+      "1/2"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "The top number is the same.",
+      "The bigger the bottom number, the smaller the part.",
+      "Eighths are smallest."
+     ],
+     "explain": "1/8, 1/4, 1/2."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you with fractions?",
+    "options": [
+     "The fraction bars",
+     "Thinking about sharing food",
+     "Dividing",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned that fractions like 1/2, 2/4 and 4/8 are the same amount.",
+   "teacher": "Shows non-unitary fractions, equivalence of halves, quarters and eighths, and fractions of a group.",
+   "done": "Different fractions can show the same amount."
+  },
+  {
+   "id": "g3-measure",
+   "grade": 3,
+   "subject": "Mathematics",
+   "title": "Metres, kilograms and litres",
+   "topic": "Length, mass and capacity",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 3 Mathematics: Measurement (length in metres and centimetres; mass in kilograms and grams; capacity in litres and millilitres)",
+   "intention": "Today I am choosing the right unit to measure things.",
+   "prompt": "How did you choose the unit?",
+   "lesson": [
+    {
+     "h": "Length",
+     "say": "We measure length in centimetres and metres. One metre is one hundred centimetres. A pencil is about fifteen centimetres long.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Ruler, pencil, door\">📏 ✏️ 🚪</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1 m = 100 cm</span></div><p>Short things in <b>cm</b>, long things in <b>m</b>.</p>"
+    },
+    {
+     "h": "Mass",
+     "say": "We measure how heavy something is in grams and kilograms. One kilogram is one thousand grams. A bag of sugar is about one kilogram.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Scale and sweet\">⚖️ 🍬</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1 kg = 1 000 g</span></div><p>Light things in <b>g</b>, heavy things in <b>kg</b>.</p>"
+    },
+    {
+     "h": "Capacity",
+     "say": "We measure how much liquid a container holds in millilitres and litres. One litre is one thousand millilitres. A teaspoon holds about five millilitres.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Spoon, juice box, bucket\">🥄 🧃 🪣</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">1 l = 1 000 ml</span></div><p>Small amounts in <b>ml</b>, big amounts in <b>l</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Which unit would you use to measure the length of a classroom?",
+    "steps": [
+     "A classroom is long.",
+     "Centimetres would be too small.",
+     "Use metres."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each measurement to a suitable unit.",
+     "items": [
+      "Mass of a watermelon",
+      "Length of a room",
+      "Water in a bucket"
+     ],
+     "bins": [
+      "Litres",
+      "Kilograms",
+      "Metres"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which one measures how much liquid a container holds?"
+     ],
+     "explain": "We can weigh a watermelon in kilograms, measure a room in metres and measure water in litres."
+    },
+    {
+     "type": "mcq",
+     "q": "How many centimetres are in one metre?",
+     "options": [
+      "100",
+      "10",
+      "1 000"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think of a metre stick.",
+      "It has many small marks.",
+      "100 cm."
+     ],
+     "explain": "1 m = 100 cm."
+    },
+    {
+     "type": "mcq",
+     "q": "About how much does a cup of tea hold?",
+     "options": [
+      "250 ml",
+      "250 l",
+      "2 ml"
+     ],
+     "answer": 0,
+     "hints": [
+      "A cup is small.",
+      "Litres are big.",
+      "250 ml."
+     ],
+     "explain": "A cup holds about 250 ml."
+    },
+    {
+     "type": "sort",
+     "q": "Match each rope length to the same length in centimetres.",
+     "items": [
+      "3 m",
+      "1 m",
+      "2 m"
+     ],
+     "bins": [
+      "100 cm",
+      "200 cm",
+      "300 cm"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Count a hundred centimetres for each metre."
+     ],
+     "explain": "One metre is 100 cm. Two metres are 200 cm and three metres are 300 cm."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the units.",
+     "items": [
+      "kg",
+      "cm",
+      "g",
+      "m"
+     ],
+     "bins": [
+      "Mass",
+      "Length"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Grams and kilograms measure mass.",
+      "Centimetres and metres measure length.",
+      "Look at the letters."
+     ],
+     "explain": "kg and g measure mass. cm and m measure length."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you choose units?",
+    "options": [
+     "Thinking of real objects",
+     "Knowing 1 m = 100 cm",
+     "Asking: how long, how heavy or how much?",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child chose units for length, mass and capacity. Look at labels on food packets together.",
+   "teacher": "Shows selecting standard units for length, mass and capacity and converting metres to centimetres.",
+   "done": "Use metres for length, kilograms for mass and litres for liquid."
+  },
+  {
+   "id": "g3-read",
+   "grade": 3,
+   "subject": "English Home Language",
+   "title": "Information text: Amazing Ants",
+   "topic": "Reading for information",
+   "domain": "Communication and Expression",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 3 English Home Language: Reading and Viewing (read an information text; identify main idea and details; use headings)",
+   "intention": "Today I am reading an information text and finding facts.",
+   "prompt": "How did the headings help you?",
+   "passage": "<div class=\"passage-text\"><p><b>Amazing Ants</b></p>\n<p><b>What is an insect?</b> An insect has six legs and three body parts: a head, a thorax and an abdomen. Ants are insects.</p>\n<p><b>Living together</b> Ants live in big groups called colonies. One colony can have thousands of ants. Each colony has a queen, who lays the eggs.</p>\n<p><b>Hard workers</b> Worker ants find food, look after the young ants and build the nest. They can carry things much heavier than their own bodies.</p>\n<p><b>Talking without words</b> Ants leave a smell on the ground called a scent trail. Other ants follow the trail to find food.</p>\n<p><b>Why ants matter</b> Ants help nature. They dig tunnels that let air and water into the soil, and they help to clean up dead plants and animals.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the text",
+     "say": "Read the text, or press Read aloud to hear it part by part.",
+     "html": "<div class=\"passage-text\"><p><b>Amazing Ants</b></p>\n<p><b>What is an insect?</b> An insect has six legs and three body parts: a head, a thorax and an abdomen. Ants are insects.</p>\n<p><b>Living together</b> Ants live in big groups called colonies. One colony can have thousands of ants. Each colony has a queen, who lays the eggs.</p>\n<p><b>Hard workers</b> Worker ants find food, look after the young ants and build the nest. They can carry things much heavier than their own bodies.</p>\n<p><b>Talking without words</b> Ants leave a smell on the ground called a scent trail. Other ants follow the trail to find food.</p>\n<p><b>Why ants matter</b> Ants help nature. They dig tunnels that let air and water into the soil, and they help to clean up dead plants and animals.</p></div>"
+    },
+    {
+     "h": "Headings",
+     "say": "An information text has headings. A heading tells you what that part is about.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">What is an insect?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Living together</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Hard workers</span></div><p>Use <b>headings</b> to find information quickly.</p>"
+    },
+    {
+     "h": "Main idea and details",
+     "say": "The main idea is what the whole text is about. This text is about how ants live and why they matter. Details are the small facts.",
+     "html": "<p><b>Main idea</b>: ants live and work together, and they help nature.</p><p><b>Details</b>: six legs, a queen, scent trails.</p>"
+    }
+   ],
+   "example": {
+    "q": "Under which heading would you find out how ants find food?",
+    "steps": [
+     "Look for a heading about finding food.",
+     "Talking without words is about scent trails.",
+     "Ants follow scent trails to food."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "How many legs does an insect have?",
+     "options": [
+      "6",
+      "8",
+      "4"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look under What is an insect?",
+      "Count the legs.",
+      "Six."
+     ],
+     "explain": "Insects have six legs."
+    },
+    {
+     "type": "sort",
+     "q": "Match each word from Amazing Ants to its meaning.",
+     "items": [
+      "Colony",
+      "Scent trail",
+      "Queen"
+     ],
+     "bins": [
+      "A smell to follow",
+      "An ant that lays eggs",
+      "A group of ants"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Look back at the parts about living together and finding food."
+     ],
+     "explain": "A colony is a group of ants. A scent trail guides ants to food. The queen lays eggs."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the jobs in the colony.",
+     "items": [
+      "Find food",
+      "Lay eggs",
+      "Build the nest",
+      "Care for young ants"
+     ],
+     "bins": [
+      "Queen",
+      "Workers"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "hints": [
+      "Read the paragraph called Hard workers."
+     ],
+     "explain": "The queen lays eggs. Workers find food, build the nest and care for the young."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the main idea of the text?",
+     "options": [
+      "Ants live together and help nature",
+      "Ants are scary",
+      "Ants have long ears"
+     ],
+     "answer": 0,
+     "hints": [
+      "What is the whole text about?",
+      "Think about every heading.",
+      "How ants live and why they matter."
+     ],
+     "explain": "The text is about how ants live together and help nature."
+    },
+    {
+     "type": "order",
+     "q": "Show how ants help the soil. Put the cause first.",
+     "items": [
+      "Ants dig underground",
+      "Tunnels form",
+      "Air and water enter the soil"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What makes a path into the soil?"
+     ],
+     "explain": "Digging makes tunnels. Air and water can pass through them."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you find the facts?",
+    "options": [
+     "The headings",
+     "Reading it twice",
+     "Listening to it",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read an information text about ants and found the main idea and details.",
+   "teacher": "Shows using headings to locate information, retrieving facts and identifying the main idea.",
+   "done": "Headings help you find facts in an information text."
+  },
+  {
+   "id": "g3-conj",
+   "grade": 3,
+   "subject": "English Home Language",
+   "title": "Joining sentences",
+   "topic": "Conjunctions and, but, because",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 3 English Home Language: Language Structure and Use (conjunctions to form compound sentences; subject and verb)",
+   "intention": "Today I am joining two sentences with and, but and because.",
+   "prompt": "Which joining word fitted best, and why?",
+   "lesson": [
+    {
+     "h": "And",
+     "say": "And joins two ideas that go together. I like soccer and I like netball.",
+     "html": "<div class=\"passage-text\"><p>I like soccer <b>and</b> I like netball.</p></div><p><b>And</b> adds another idea.</p>"
+    },
+    {
+     "h": "But",
+     "say": "But joins two ideas that are different. I wanted to play outside, but it was raining.",
+     "html": "<div class=\"passage-text\"><p>I wanted to play outside, <b>but</b> it was raining.</p></div><p><b>But</b> shows something different or surprising.</p>"
+    },
+    {
+     "h": "Because",
+     "say": "Because gives a reason. I wore a jersey because it was cold.",
+     "html": "<div class=\"passage-text\"><p>I wore a jersey <b>because</b> it was cold.</p></div><p><b>Because</b> tells us <b>why</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Join the sentences: I was hungry. I ate a sandwich.",
+    "steps": [
+     "The second part happened for a reason.",
+     "Why did I eat? I was hungry.",
+     "I ate a sandwich because I was hungry."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Start with I. Join the two actions in the order they happened. Brushing came first.",
+     "items": [
+      "I",
+      "brushed my teeth",
+      "and",
+      "went to bed."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the joining word between the actions."
+     ],
+     "explain": "I brushed my teeth and went to bed. And joins the two actions."
+    },
+    {
+     "type": "sort",
+     "q": "Match each joining word to its job.",
+     "items": [
+      "but",
+      "because",
+      "and"
+     ],
+     "bins": [
+      "Adds an idea",
+      "Shows a contrast",
+      "Gives a reason"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which word helps answer why?"
+     ],
+     "explain": "“But” shows a contrast. “Because” gives a reason. “And” adds another idea."
+    },
+    {
+     "type": "order",
+     "q": "Start with We. Build a sentence that gives the reason after the action.",
+     "items": [
+      "We",
+      "stayed inside",
+      "because",
+      "it was storming."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The part after because tells us why."
+     ],
+     "explain": "We stayed inside because it was storming. The storm explains why we stayed inside."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word gives a reason?",
+     "options": [
+      "because",
+      "and",
+      "but"
+     ],
+     "answer": 0,
+     "hints": [
+      "A reason tells why.",
+      "Which word answers why?",
+      "Because."
+     ],
+     "explain": "Because gives a reason."
+    },
+    {
+     "type": "mcq",
+     "q": "In The girl kicked the ball, which word is the verb?",
+     "options": [
+      "kicked",
+      "girl",
+      "ball"
+     ],
+     "answer": 0,
+     "hints": [
+      "The verb is the action.",
+      "What did the girl do?",
+      "Kicked."
+     ],
+     "explain": "Kicked is the verb."
+    }
+   ],
+   "reflect": {
+    "q": "Which joining word is easiest for you?",
+    "options": [
+     "and",
+     "but",
+     "because",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child joined sentences using and, but and because.",
+   "teacher": "Shows forming compound sentences with conjunctions and identifying the verb.",
+   "done": "And adds, but shows a difference, because gives a reason."
+  },
+  {
+   "id": "g3-synant",
+   "grade": 3,
+   "subject": "English Home Language",
+   "title": "Same and opposite",
+   "topic": "Synonyms and antonyms",
+   "domain": "Communication and Expression",
+   "category": "Flexible Thinking",
+   "caps": "CAPS Grade 3 English Home Language: Language Structure and Use (synonyms and antonyms; building vocabulary; using a dictionary)",
+   "intention": "Today I am finding words that mean the same and words that mean the opposite.",
+   "prompt": "Why do writers use different words that mean the same?",
+   "lesson": [
+    {
+     "h": "Synonyms",
+     "say": "Synonyms are words that mean the same or nearly the same. Big and large are synonyms.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">big = large</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">happy = glad</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">fast = quick</span></div><p><b>Synonyms</b> mean the same.</p>"
+    },
+    {
+     "h": "Antonyms",
+     "say": "Antonyms are words that mean the opposite. Hot and cold are antonyms.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">hot ↔ cold</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">up ↔ down</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">full ↔ empty</span></div><p><b>Antonyms</b> are opposites.</p>"
+    },
+    {
+     "h": "Better words",
+     "say": "Using synonyms makes writing more interesting. Instead of saying nice again and again, try kind, lovely or delicious.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">a nice friend → a kind friend</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">a nice meal → a delicious meal</span></div><p>Choose the <b>best</b> word.</p>"
+    }
+   ],
+   "example": {
+    "q": "What is the opposite of brave?",
+    "steps": [
+     "Brave means not afraid.",
+     "The opposite is being afraid.",
+     "The antonym is scared, or afraid."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each word to another word with a similar meaning.",
+     "items": [
+      "small",
+      "begin",
+      "quick"
+     ],
+     "bins": [
+      "start",
+      "fast",
+      "little"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Try swapping the word in a sentence. Does the meaning stay the same?"
+     ],
+     "explain": "Small means little, begin means start and quick means fast."
+    },
+    {
+     "type": "sort",
+     "q": "Match each word to its opposite.",
+     "items": [
+      "early",
+      "quiet",
+      "empty"
+     ],
+     "bins": [
+      "noisy",
+      "full",
+      "late"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Think of arriving before or after school starts."
+     ],
+     "explain": "Early and late are opposites. So are quiet and noisy, and empty and full."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word could replace said? Sam said loudly, Help!",
+     "options": [
+      "shouted",
+      "whispered",
+      "laughed"
+     ],
+     "answer": 0,
+     "hints": [
+      "He said it loudly.",
+      "Which word means saying loudly?",
+      "Shouted."
+     ],
+     "explain": "Shouted means said loudly."
+    },
+    {
+     "type": "sort",
+     "q": "Are these synonyms or antonyms?",
+     "items": [
+      "begin, start",
+      "open, close",
+      "shut, closed",
+      "wet, dry"
+     ],
+     "bins": [
+      "Synonyms",
+      "Antonyms"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Do they mean the same or the opposite?",
+      "Begin and start mean the same.",
+      "Open and close are opposites."
+     ],
+     "explain": "Begin, start and shut, closed are synonyms. Open, close and wet, dry are antonyms."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is the opposite of quiet?",
+     "options": [
+      "noisy",
+      "silent",
+      "calm"
+     ],
+     "answer": 0,
+     "hints": [
+      "Quiet means not much sound.",
+      "The opposite has lots of sound.",
+      "Noisy."
+     ],
+     "explain": "Quiet and noisy are antonyms."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you?",
+    "options": [
+     "Thinking of opposites",
+     "Using the word in a sentence",
+     "Picturing the word",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned synonyms (same meaning) and antonyms (opposites).",
+   "teacher": "Shows vocabulary knowledge through synonyms, antonyms and word choice in context.",
+   "done": "Synonyms mean the same. Antonyms are opposites."
+  },
+  {
+   "id": "g3-speech",
+   "grade": 3,
+   "subject": "English Home Language",
+   "title": "Talking marks and short words",
+   "topic": "Speech marks and contractions",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 3 English Home Language: Language Structure and Use (inverted commas for direct speech; apostrophes in contractions)",
+   "intention": "Today I am learning to show what people say, and to shorten words with an apostrophe.",
+   "prompt": "How do speech marks help a reader?",
+   "lesson": [
+    {
+     "h": "Speech marks",
+     "say": "Speech marks show the exact words someone says. They go around the spoken words.",
+     "html": "<div class=\"passage-text\"><p><b>\"</b>Let's go to the river,<b>\"</b> said Mpho.</p></div><p>The spoken words go <b>inside</b> the speech marks.</p>"
+    },
+    {
+     "h": "Who is speaking",
+     "say": "We often add said and the name of the speaker. The speaker can come before or after the speech.",
+     "html": "<div class=\"passage-text\"><p>Gogo asked, \"Have you eaten?\"</p><p>\"Yes, thank you,\" replied Ama.</p></div><p>Speech marks are also called <b>inverted commas</b>.</p>"
+    },
+    {
+     "h": "Short words",
+     "say": "We can join two words and use an apostrophe for missing letters. Do not becomes don't. I am becomes I'm.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">do not → don't</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">I am → I'm</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">it is → it's</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">cannot → can't</span></div><p>The <b>apostrophe</b> shows where letters are missing.</p>"
+    }
+   ],
+   "example": {
+    "q": "Add speech marks: I lost my shoe said Tumi.",
+    "steps": [
+     "What exact words did Tumi say?",
+     "I lost my shoe.",
+     "\"I lost my shoe,\" said Tumi."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Build the sentence. Start with Dad’s exact words and put the speaker last.",
+     "items": [
+      "“Come",
+      "here,”",
+      "said",
+      "Dad."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The speech marks go around the words Dad says."
+     ],
+     "explain": "“Come here,” said Dad. The words outside the speech marks tell us who spoke."
+    },
+    {
+     "type": "sort",
+     "q": "Match the short forms to the words they stand for.",
+     "items": [
+      "don’t",
+      "I’m",
+      "we’re"
+     ],
+     "bins": [
+      "we are",
+      "do not",
+      "I am"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Say each short form slowly. Which letters are missing?"
+     ],
+     "explain": "Don’t stands for do not, I’m for I am and we’re for we are."
+    },
+    {
+     "type": "mcq",
+     "q": "What does it's mean?",
+     "options": [
+      "it is",
+      "it has not",
+      "its own"
+     ],
+     "answer": 0,
+     "hints": [
+      "The apostrophe shows a missing letter.",
+      "It, apostrophe, s.",
+      "It is."
+     ],
+     "explain": "It's means it is."
+    },
+    {
+     "type": "mcq",
+     "q": "\"Where are you going?\" asked Lerato. Who is speaking?",
+     "options": [
+      "Lerato",
+      "Nobody",
+      "The reader"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look outside the speech marks.",
+      "Who asked?",
+      "Lerato."
+     ],
+     "explain": "Lerato is speaking."
+    },
+    {
+     "type": "order",
+     "q": "Spell the two words that make we’re. Put the letters of the first word before the second.",
+     "items": [
+      "w",
+      "e",
+      "a",
+      "r",
+      "e"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the word for a group that includes you."
+     ],
+     "explain": "We’re is short for we are. The apostrophe takes the place of the a."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Finding the spoken words",
+     "Finding the missing letters",
+     "Reading it out loud",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child used speech marks for spoken words and apostrophes in short forms like don't and I'm.",
+   "teacher": "Shows punctuating direct speech with inverted commas and forming contractions with apostrophes.",
+   "done": "Speech marks show what people say. Apostrophes show missing letters."
+  },
+  {
+   "id": "g3-feelings",
+   "grade": 3,
+   "subject": "Life Skills",
+   "title": "Feelings and saying sorry",
+   "topic": "Feelings",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "caps": "CAPS Grade 3 Life Skills, Personal and Social Well-being, Term 1: Feelings (things that make me happy or sad; anger, fear, worry, loneliness; good ways to express feelings; apologies)",
+   "intention": "Today I am learning to name feelings and to express them in good ways.",
+   "prompt": "What helps you when you have a big feeling?",
+   "lesson": [
+    {
+     "h": "Naming feelings",
+     "say": "Happy, sad, angry, scared, worried and lonely are all feelings. Everyone has all kinds of feelings.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Happy, sad, angry, scared, worried, lonely\">😊 😢 😠 😨 😟 😔</p><p>All feelings are <b>okay</b>. What we <b>do</b> with them matters.</p>"
+    },
+    {
+     "h": "Good ways to show feelings",
+     "say": "When we feel angry, we can take deep breaths, count to ten, walk away or talk to someone. Hurting others is not okay.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Breathe slowly</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Count to 10</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Talk about it</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Ask for help</span></div><p>Use <b>words</b>, not hands.</p>"
+    },
+    {
+     "h": "Saying sorry",
+     "say": "A good apology says what you did, says sorry, and says how you will fix it. I am sorry I took your pencil. I will give it back.",
+     "html": "<div class=\"passage-text\"><p>\"I'm sorry I took your pencil. I'll give it back now.\"</p></div><p>A real apology <b>names</b> what happened and <b>fixes</b> it.</p>"
+    }
+   ],
+   "example": {
+    "q": "Anele's tower was knocked over and he feels angry. What can he do?",
+    "steps": [
+     "Notice the feeling: angry.",
+     "Calm down: breathe slowly and count.",
+     "Use words: tell the person how he feels, or ask a grown-up for help."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the words into feelings and actions.",
+     "items": [
+      "Lonely",
+      "Talking",
+      "Counting",
+      "Worried"
+     ],
+     "bins": [
+      "Action",
+      "Feeling"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Can you say “I feel” before the word here?"
+     ],
+     "explain": "Lonely and worried name feelings. Talking and counting are things we can do."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a good way to calm down when angry?",
+     "options": [
+      "Take deep breaths",
+      "Throw things",
+      "Shout at someone"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which one does not hurt anyone?",
+      "Breathing slowly helps your body calm down.",
+      "Take deep breaths."
+     ],
+     "explain": "Deep breaths help us calm down."
+    },
+    {
+     "type": "order",
+     "q": "Build an apology. Name what happened first, then say sorry and offer to fix it.",
+     "items": [
+      "I took your pencil.",
+      "I am sorry.",
+      "I will give it back."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Which part puts things right?"
+     ],
+     "explain": "The apology names the action, says sorry and offers to return the pencil."
+    },
+    {
+     "type": "mcq",
+     "q": "You are worried about a test. Who could you talk to?",
+     "options": [
+      "A trusted grown-up",
+      "Nobody",
+      "Only your pet goldfish"
+     ],
+     "answer": 0,
+     "hints": [
+      "Talking helps.",
+      "Someone who can help you.",
+      "A trusted grown-up."
+     ],
+     "explain": "Talking to a trusted grown-up can help with worries."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into helpful and unhelpful.",
+     "items": [
+      "Counting to ten",
+      "Hitting",
+      "Talking about it",
+      "Breaking things"
+     ],
+     "bins": [
+      "Helpful",
+      "Unhelpful"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones hurt nobody?",
+      "Counting and talking are calm.",
+      "Hitting and breaking things hurt."
+     ],
+     "explain": "Counting to ten and talking about it are helpful."
+    }
+   ],
+   "reflect": {
+    "q": "What helps you calm down?",
+    "options": [
+     "Breathing slowly",
+     "Counting",
+     "Talking to someone",
+     "Moving my body"
+    ]
+   },
+   "parent": "Your child named feelings, practised calm ways to express them and learned how to say sorry well.",
+   "teacher": "Shows emotional vocabulary, self-regulation strategies and the parts of a sincere apology.",
+   "done": "All feelings are okay. Show them in ways that do not hurt anyone."
+  },
+  {
+   "id": "g3-recycle",
+   "grade": 3,
+   "subject": "Life Skills",
+   "title": "Reduce, re-use, recycle",
+   "topic": "Recycling and waste",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 3 Life Skills, Beginning Knowledge, Term 2: Recycling (what happens to waste; re-using, recycling and reducing; compost; re-using water)",
+   "intention": "Today I am learning how to make less waste.",
+   "prompt": "What could your family re-use at home?",
+   "lesson": [
+    {
+     "h": "Where waste goes",
+     "say": "Most rubbish goes to a landfill, a huge hole in the ground. Landfills fill up and can pollute the land and water.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Bin, truck, landfill\">🗑️ → 🚛 → 🏔️</p><p>Less rubbish means smaller <b>landfills</b>.</p>"
+    },
+    {
+     "h": "Reduce and re-use",
+     "say": "Reduce means use less. Take a cloth bag to the shop. Re-use means use things again. A jar can become a pencil holder.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Reduce: use less</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Re-use: use again</span></div><p class=\"pics\" role=\"img\" aria-label=\"Cloth bag, jar with pencils\">👜 🫙✏️</p>"
+    },
+    {
+     "h": "Recycle and compost",
+     "say": "Recycle means making old things into new things. Paper, glass, tins and some plastics can be recycled. Fruit and vegetable peels can become compost for the garden.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Paper</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Glass</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tins</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Plastic</span></div><p class=\"pics\" role=\"img\" aria-label=\"Peels become compost\">🍌🥕 → 🌱</p><p><b>Compost</b> feeds the soil.</p>"
+    }
+   ],
+   "example": {
+    "q": "After school, Musa has an empty plastic bottle. What could he do with it?",
+    "steps": [
+     "Can he use it again? Yes, he can refill it with water.",
+     "When it is worn out, put it in the recycling.",
+     "He should not throw it on the ground."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the ways to cut down waste.",
+     "items": [
+      "Buy less packaging",
+      "Use a jar as a vase",
+      "Write on the back of old paper",
+      "Print fewer pages"
+     ],
+     "bins": [
+      "Use again",
+      "Use less"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Is an old item getting another job or is less material used from the start?"
+     ],
+     "explain": "A jar and used paper can have another use. Less packaging and fewer printouts reduce waste at the start."
+    },
+    {
+     "type": "order",
+     "q": "Put the compost story in order.",
+     "items": [
+      "Collect fruit peels",
+      "Add them to a compost heap",
+      "The peels break down",
+      "Mix the finished compost into soil"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What must happen before the peels become compost?"
+     ],
+     "explain": "Fruit peels break down in a compost heap. The finished compost can go into soil."
+    },
+    {
+     "type": "mcq",
+     "q": "Where does most rubbish end up?",
+     "options": [
+      "A landfill",
+      "The moon",
+      "The sky"
+     ],
+     "answer": 0,
+     "hints": [
+      "A big hole in the ground.",
+      "Rubbish trucks take it there.",
+      "A landfill."
+     ],
+     "explain": "Most rubbish goes to a landfill."
+    },
+    {
+     "type": "sort",
+     "q": "Can it be recycled?",
+     "items": [
+      "Newspaper",
+      "Used tissue",
+      "Glass jar",
+      "Old food"
+     ],
+     "bins": [
+      "Recycle",
+      "Not recyclable"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Paper and glass can be recycled.",
+      "Used tissues are dirty.",
+      "Old food can go into compost, not recycling."
+     ],
+     "explain": "Newspaper and glass jars can be recycled."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is re-using water?",
+     "options": [
+      "Using bath water for the garden",
+      "Leaving the tap running",
+      "Washing a clean car"
+     ],
+     "answer": 0,
+     "hints": [
+      "Re-use means use again.",
+      "The water is used twice.",
+      "Bath water for the garden."
+     ],
+     "explain": "Using bath water on the garden re-uses it."
+    }
+   ],
+   "reflect": {
+    "q": "Which will you try?",
+    "options": [
+     "Reduce",
+     "Re-use",
+     "Recycle",
+     "Compost"
+    ]
+   },
+   "parent": "Your child learned to reduce, re-use and recycle, and how peels can become compost.",
+   "teacher": "Shows understanding of waste, landfill, the three Rs, composting and water re-use.",
+   "done": "Reduce, re-use and recycle to make less waste."
+  },
+  {
+   "id": "g3-lifecycle",
+   "grade": 3,
+   "subject": "Life Skills",
+   "title": "Life cycles",
+   "topic": "Frog, butterfly and chicken",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 3 Life Skills, Beginning Knowledge, Term 2: Life cycles (mammal, insect, amphibian and bird); Insects",
+   "intention": "Today I am learning how animals grow and change in a life cycle.",
+   "prompt": "How is a frog's life cycle different from a dog's?",
+   "lesson": [
+    {
+     "h": "A life cycle",
+     "say": "A life cycle shows how a living thing is born, grows, and has young of its own. Then the cycle starts again.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Born</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Grows</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Adult</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Has young</span></div><p>A <b>cycle</b> goes round and round.</p>"
+    },
+    {
+     "h": "Butterfly",
+     "say": "A butterfly lays an egg. A caterpillar hatches. The caterpillar makes a pupa. A butterfly comes out.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Egg, caterpillar, pupa, butterfly\">🥚 → 🐛 → 🫘 → 🦋</p><p>Egg, <b>caterpillar</b>, <b>pupa</b>, butterfly.</p>"
+    },
+    {
+     "h": "Frog and chicken",
+     "say": "A frog lays eggs in water. A tadpole hatches, grows legs and becomes a frog. A chicken lays an egg, a chick hatches and grows into a hen or a rooster.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Egg, tadpole, frog\">🥚 → 🐟 → 🐸</p><p class=\"pics\" role=\"img\" aria-label=\"Egg, chick, hen\">🥚 → 🐣 → 🐔</p>"
+    }
+   ],
+   "example": {
+    "q": "What comes after the caterpillar in a butterfly's life cycle?",
+    "steps": [
+     "Remember the order: egg, caterpillar, …",
+     "The caterpillar wraps itself up.",
+     "Next comes the pupa."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the butterfly life cycle in order.",
+     "items": [
+      "Egg",
+      "Caterpillar",
+      "Pupa",
+      "Butterfly"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "It starts small.",
+      "Then something that eats leaves.",
+      "The butterfly comes last."
+     ],
+     "explain": "Egg, caterpillar, pupa, butterfly."
+    },
+    {
+     "type": "sort",
+     "q": "Match each young animal to the adult it grows into.",
+     "items": [
+      "Tadpole",
+      "Puppy",
+      "Chick"
+     ],
+     "bins": [
+      "Dog",
+      "Chicken",
+      "Frog"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which young animal starts life swimming in water?"
+     ],
+     "explain": "A tadpole grows into a frog, a puppy into a dog and a chick into a chicken."
+    },
+    {
+     "type": "mcq",
+     "q": "What hatches from a chicken egg?",
+     "pics": [
+      "🐣",
+      "🐛",
+      "🐸"
+     ],
+     "options": [
+      "A chick",
+      "A caterpillar",
+      "A frog"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is a baby bird.",
+      "It is fluffy and yellow.",
+      "A chick."
+     ],
+     "explain": "A chick hatches from a chicken egg."
+    },
+    {
+     "type": "mcq",
+     "q": "How many legs does an insect have?",
+     "options": [
+      "6",
+      "4",
+      "8"
+     ],
+     "answer": 0,
+     "hints": [
+      "Butterflies and ants are insects.",
+      "More than four.",
+      "Six."
+     ],
+     "explain": "All insects have six legs."
+    },
+    {
+     "type": "sort",
+     "q": "Group the animals by how their young arrive.",
+     "items": [
+      "Dog",
+      "Chicken",
+      "Frog",
+      "Cat"
+     ],
+     "bins": [
+      "Hatch from eggs",
+      "Born live"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about a chick breaking out of its shell."
+     ],
+     "explain": "Chickens and frogs hatch from eggs. Dogs and cats give birth to live young."
+    }
+   ],
+   "reflect": {
+    "q": "Which life cycle did you like most?",
+    "options": [
+     "Butterfly",
+     "Frog",
+     "Chicken",
+     "Dog"
+    ]
+   },
+   "parent": "Your child learned the life cycles of a butterfly, frog and chicken.",
+   "teacher": "Shows sequencing life cycle stages for an insect, amphibian and bird, and comparing with mammals.",
+   "done": "Living things grow and change in a life cycle."
+  },
+  {
+   "id": "g3-safety",
+   "grade": 3,
+   "subject": "Life Skills",
+   "title": "Danger signs and safe places",
+   "topic": "Public safety",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 3 Life Skills, Personal and Social Well-being, Term 3: Public Safety (dangerous places to play; dangers of electricity; poisonous and flammable substances; warning signs)",
+   "intention": "Today I am learning to spot danger signs and choose safe places to play.",
+   "prompt": "Where is a safe place to play near you?",
+   "lesson": [
+    {
+     "h": "Dangerous places",
+     "say": "Railway lines, roads, rubbish dumps, building sites and deep water are dangerous places to play.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Railway, road, building site, water\">🚆 🛣️ 🏗️ 🌊</p><p>Play in <b>safe</b> places like a park or a yard, with a grown-up nearby.</p>"
+    },
+    {
+     "h": "Electricity",
+     "say": "Electricity can kill. Never touch fallen wires, climb electricity poles or play near substations.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Electricity danger\">⚡ 🚫</p><p>Stay far from <b>fallen wires</b>. Tell a grown-up.</p>"
+    },
+    {
+     "h": "Warning signs",
+     "say": "Warning signs tell us about danger. A skull means poison. A flame means it can catch fire. A lightning bolt means electricity.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Poison, flammable, electricity signs\">☠️ 🔥 ⚡</p><p><b>Learn the signs</b>. Do not touch.</p>"
+    }
+   ],
+   "example": {
+    "q": "Some children want to play soccer next to the railway line. What should they do?",
+    "steps": [
+     "A railway line is dangerous.",
+     "Trains are fast and cannot stop quickly.",
+     "They should play at the park or a safe field instead."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which is the safest place to play?",
+     "options": [
+      "A park",
+      "A building site",
+      "A railway line"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which one has no machines or trains?",
+      "Parks are made for playing.",
+      "A park."
+     ],
+     "explain": "A park is a safe place to play."
+    },
+    {
+     "type": "mcq",
+     "q": "You see a fallen electric wire. What should you do?",
+     "options": [
+      "Stay away and tell a grown-up",
+      "Pick it up",
+      "Jump over it"
+     ],
+     "answer": 0,
+     "hints": [
+      "Electricity can kill.",
+      "Do not touch.",
+      "Stay away and tell a grown-up."
+     ],
+     "explain": "Stay away and tell a grown-up."
+    },
+    {
+     "type": "sort",
+     "q": "Match the warning pictures from the lesson to their meanings.",
+     "items": [
+      "Skull",
+      "Flame",
+      "Lightning bolt"
+     ],
+     "bins": [
+      "Electricity",
+      "Poison",
+      "Can catch fire"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Think of the picture that looks like a spark in the sky."
+     ],
+     "explain": "The skull warns of poison, the flame warns of fire risk and the lightning bolt warns of electricity."
+    },
+    {
+     "type": "sort",
+     "q": "Group the words by what they describe.",
+     "items": [
+      "Flame",
+      "Poison",
+      "Skull",
+      "Electricity"
+     ],
+     "bins": [
+      "Warning picture",
+      "Danger it names"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which words name pictures on the signs in the lesson?"
+     ],
+     "explain": "The flame and skull are pictures. Poison and electricity are dangers."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into safe and dangerous places.",
+     "items": [
+      "School playground",
+      "Rubbish dump",
+      "Backyard",
+      "Busy road"
+     ],
+     "bins": [
+      "Safe",
+      "Dangerous"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Where could you get hurt?",
+      "Dumps and roads are dangerous.",
+      "Playgrounds and yards are safer."
+     ],
+     "explain": "Playgrounds and backyards are safer places to play."
+    }
+   ],
+   "reflect": {
+    "q": "What will you remember?",
+    "options": [
+     "Play in safe places",
+     "Stay away from wires",
+     "Know the warning signs",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned about dangerous places to play, electricity and warning signs.",
+   "teacher": "Shows identification of unsafe play areas, electricity dangers and common hazard symbols.",
+   "done": "Know the warning signs and play in safe places."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp3-fractions",
+   "grade": 3,
+   "title": "Halves and quarters",
+   "topic": "Number: fractions",
+   "category": "Problem Solving",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 3: Number: understand and find halves and quarters of shapes and small quantities",
+   "intention": "Today I am finding halves and quarters.",
+   "prompt": "How would you share a pizza fairly between four people?",
+   "lesson": [
+    {
+     "h": "Equal parts",
+     "say": "A fraction is an equal part of a whole. A half is one of two equal parts. A quarter is one of four equal parts.",
+     "html": "<p>½ = 1 of 2 equal parts · ¼ = 1 of 4 equal parts</p>"
+    },
+    {
+     "h": "Of a number",
+     "say": "To find a half of 8, share 8 into 2 equal groups: 4. To find a quarter of 8, share into 4 groups: 2.",
+     "html": "<p>½ of 8 = 4 · ¼ of 8 = 2</p>"
+    },
+    {
+     "h": "Equal matters",
+     "say": "Parts must be equal. Cutting a pizza into one big and one small piece isn't halves.",
+     "html": "<p>Equal parts only!</p>"
+    }
+   ],
+   "example": {
+    "q": "What is a quarter of 12?",
+    "steps": [
+     "Share 12 into 4 equal groups.",
+     "12 ÷ 4.",
+     "3."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Find half of each number.",
+     "items": [
+      "10",
+      "16",
+      "12"
+     ],
+     "bins": [
+      "6",
+      "5",
+      "8"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Double a possible answer to see where it belongs."
+     ],
+     "explain": "Two fives make 10, two eights make 16 and two sixes make 12."
+    },
+    {
+     "type": "sort",
+     "q": "Find one quarter of each number.",
+     "items": [
+      "16",
+      "8",
+      "12"
+     ],
+     "bins": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Split each number into four equal groups."
+     ],
+     "explain": "Four fours make 16. A quarter of eight is two and a quarter of 12 is three."
+    },
+    {
+     "type": "mcq",
+     "q": "How many quarters make a whole?",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+     ],
+     "answer": 0,
+     "hints": [
+      "Quarters are 4 equal parts.",
+      "All four together.",
+      "4."
+     ],
+     "explain": "4 quarters make 1 whole."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Equal parts",
+     "Sharing into groups",
+     "The pizza idea",
+     "Not sure"
+    ]
+   },
+   "parent": "Share snacks into halves and quarters together, checking the parts are equal.",
+   "teacher": "Shows finding halves and quarters of shapes and quantities, recognising equal parts (Cambridge Primary Mathematics Stage 3).",
+   "done": "Halves are 2 equal parts; quarters are 4 equal parts."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "English",
+   "domain": "Communication and Expression",
+   "id": "camp3-instructions",
+   "grade": 3,
+   "title": "Writing instructions",
+   "topic": "Writing: instructions",
+   "category": "Planning and Organisation",
+   "caps": "Cambridge Primary English (0058), Stage 3: Writing: write instructions with a goal, a list of equipment, numbered steps and command verbs",
+   "intention": "Today I am writing clear instructions.",
+   "prompt": "How would you teach a friend to make a sandwich?",
+   "lesson": [
+    {
+     "h": "The parts",
+     "say": "Instructions have a title saying the goal, a list of what you need, and numbered steps in order.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Goal</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">You will need</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Numbered steps</span></div>"
+    },
+    {
+     "h": "Command verbs",
+     "say": "Each step starts with a command verb that tells you what to do: cut, mix, pour, place.",
+     "html": "<p><b>Cut</b> the bread. <b>Spread</b> the butter.</p>"
+    },
+    {
+     "h": "Clear and short",
+     "say": "Keep each step short and in the right order.",
+     "html": "<div class=\"passage-text\"><p><b>How to plant a seed</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>You will need: a pot, soil, a seed, water.<br>1. <b>Fill</b> the pot with soil.<br>2. <b>Push</b> the seed into the soil.<br>3. <b>Water</b> it gently.</p></div>"
+    }
+   ],
+   "example": {
+    "q": "Turn 'You should maybe put water in the cup' into a command.",
+    "steps": [
+     "Start with the verb.",
+     "Remove extra words.",
+     "Pour water into the cup."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort words from a planting guide. Which tell you what to do and which name things?",
+     "items": [
+      "Mix",
+      "Seed",
+      "Pot",
+      "Pour"
+     ],
+     "bins": [
+      "Things",
+      "Commands"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Imagine the first word of a step telling you what to do."
+     ],
+     "explain": "Mix and pour are commands. Seed and pot name things in the guide."
+    },
+    {
+     "type": "order",
+     "q": "Put the seed instructions in order.",
+     "items": [
+      "Fill the pot with soil",
+      "Push the seed into the soil",
+      "Water it gently"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Soil comes first.",
+      "Then the seed.",
+      "Water last."
+     ],
+     "explain": "Fill, push, water."
+    },
+    {
+     "type": "mcq",
+     "q": "Why are instruction steps numbered?",
+     "options": [
+      "To show the order",
+      "To look pretty",
+      "To make them longer",
+      "Because of maths"
+     ],
+     "answer": 0,
+     "hints": [
+      "Order matters.",
+      "Do step 1, then step 2.",
+      "To show order."
+     ],
+     "explain": "Numbers show the order to follow."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The parts of instructions",
+     "Command verbs",
+     "Numbering",
+     "Not sure"
+    ]
+   },
+   "parent": "Ask your child to write instructions for a simple task, then follow them exactly.",
+   "teacher": "Shows writing procedural text with equipment list, numbered steps and imperative verbs (Cambridge Primary English Stage 3: writing).",
+   "done": "Goal, what you need, numbered steps that start with command verbs."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp3-plant-needs",
+   "grade": 3,
+   "title": "What plants need",
+   "topic": "Biology: plants",
+   "caps": "Cambridge Primary Science (0097), Stage 3: Biology: investigate how plants need water, light and a suitable temperature to grow well",
+   "intention": "Today I am finding out what plants need to grow well.",
+   "prompt": "What would happen to a plant kept in a dark cupboard?",
+   "lesson": [
+    {
+     "h": "Plant needs",
+     "say": "Plants need water, light, air and a suitable temperature to grow well.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Water</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Light</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Air</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Warmth</span></div>"
+    },
+    {
+     "h": "A fair test",
+     "say": "Grow two similar plants. Give one light and keep one in the dark. Keep everything else the same.",
+     "html": "<p>Change only one thing: light.</p>"
+    },
+    {
+     "h": "Results",
+     "say": "The plant in the dark grows pale and weak. The plant in the light grows green and strong.",
+     "html": "<p>Light → green and healthy</p>"
+    }
+   ],
+   "example": {
+    "q": "A plant's leaves droop. What might it need?",
+    "steps": [
+     "Drooping leaves often mean thirst.",
+     "Check the soil: is it dry?",
+     "It probably needs water."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the steps of a test about light.",
+     "items": [
+      "Choose two similar seedlings",
+      "Put one in light and one in darkness",
+      "Wait one week",
+      "Compare the leaves"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Choose the plants before changing the light."
+     ],
+     "explain": "After the same amount of time, compare the leaves of the two seedlings."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the parts of a fair test about light.",
+     "items": [
+      "Amount of water",
+      "Amount of light",
+      "Type of plant",
+      "Size of pot"
+     ],
+     "bins": [
+      "Change",
+      "Keep the same"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "hints": [
+      "Change only the thing you are investigating."
+     ],
+     "explain": "Change the light. Use the same type of plant, pot size and amount of water."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is NOT something a plant needs to grow?",
+     "options": [
+      "Music",
+      "Water",
+      "Light",
+      "Air"
+     ],
+     "answer": 0,
+     "hints": [
+      "Three are real needs.",
+      "One is just for fun.",
+      "Music."
+     ],
+     "explain": "Plants need water, light and air, not music."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The four needs",
+     "The fair test",
+     "The results",
+     "Not sure"
+    ]
+   },
+   "parent": "Do the light test at home with two seedlings: one on a sunny windowsill and one in a cupboard.",
+   "teacher": "Shows identifying plants' needs and planning a fair test changing one variable (Cambridge Primary Science Stage 3: biology).",
+   "done": "Plants need water, light, air and warmth; test one thing at a time."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "pyp3-sci-forces",
+   "grade": 3,
+   "title": "Pushes and pulls",
+   "topic": "How the world works: forces",
+   "caps": "IB PYP Science, transdisciplinary theme 'How the world works': forces are pushes and pulls that change how things move",
+   "intention": "Today I am finding pushes and pulls and what they do.",
+   "prompt": "How do you make a swing go higher?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Forces change the way objects move. Key concept: Causation. Today we are inquirers.",
+     "html": "<p><b>Central idea:</b> Forces change the way objects move.</p><p>Key concept: <b>Causation</b> · Learner profile: <b>Inquirers</b></p>"
+    },
+    {
+     "h": "Push or pull",
+     "say": "A force is a push or a pull. Kicking a ball is a push. Opening a drawer is a pull.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Push: kick a ball</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Pull: open a drawer</span></div>"
+    },
+    {
+     "h": "What forces do",
+     "say": "Forces can start something moving, stop it, speed it up, slow it down or change its direction.",
+     "html": "<p>Start · stop · speed up · slow down · turn</p>"
+    }
+   ],
+   "example": {
+    "q": "How does a goalkeeper use a force?",
+    "steps": [
+     "The ball flies towards the goal.",
+     "The goalkeeper pushes it away.",
+     "The push changes the ball's direction."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Push or pull?",
+     "items": [
+      "Kicking a ball",
+      "Opening a door towards you",
+      "Pressing a button",
+      "Tug of war"
+     ],
+     "bins": [
+      "Push",
+      "Pull"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Push moves things away.",
+      "Pull brings things closer.",
+      "Kicking and pressing are pushes."
+     ],
+     "explain": "Kicking and pressing are pushes; opening a door towards you and tug of war are pulls."
+    },
+    {
+     "type": "mcq",
+     "q": "What can a force NOT do?",
+     "options": [
+      "Change a ball's colour",
+      "Start it moving",
+      "Stop it",
+      "Change its direction"
+     ],
+     "answer": 0,
+     "hints": [
+      "Forces change movement.",
+      "Colour isn't movement.",
+      "Colour."
+     ],
+     "explain": "Forces change movement, not colour."
+    },
+    {
+     "type": "order",
+     "q": "Order the pushes on a swing from weakest to strongest.",
+     "items": [
+      "A gentle push",
+      "A medium push",
+      "A strong push"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Imagine how much effort each push takes."
+     ],
+     "explain": "With the same starting position, a stronger push can send the swing higher."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Push vs pull",
+     "What forces do",
+     "The goalkeeper example",
+     "Not sure"
+    ]
+   },
+   "parent": "Find pushes and pulls in the playground or kitchen.",
+   "teacher": "Shows identifying pushes and pulls and their effects on motion (IB PYP Science, How the world works).",
+   "done": "Forces are pushes and pulls that change how things move."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp3-time",
+   "grade": 3,
+   "title": "Telling the time",
+   "topic": "Measure: time",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 3: Geometry and measure (reading time to the quarter hour and five minutes)",
+   "intention": "Today I am reading the time on a clock.",
+   "prompt": "What time do you go to school?",
+   "lesson": [
+    {
+     "h": "The two hands",
+     "say": "A clock has a short hand for the hours and a long hand for the minutes. When the long hand points to 12, it is o'clock.",
+     "html": "<p>Long hand on 12, short hand on 3: <b>3 o'clock</b></p>"
+    },
+    {
+     "h": "Half past and quarters",
+     "say": "When the long hand points to 6, it is half past. On the 3, it is quarter past. On the 9, it is quarter to the next hour.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">On 3: quarter past</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">On 6: half past</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">On 9: quarter to</span></div>"
+    },
+    {
+     "h": "Five-minute steps",
+     "say": "Each number on the clock is 5 minutes for the long hand. Pointing to 4 means 20 minutes past.",
+     "html": "<p>Long hand on 4: 4 × 5 = <b>20 minutes past</b></p>"
+    }
+   ],
+   "example": {
+    "q": "The short hand is just past 7 and the long hand is on 6. What time is it?",
+    "steps": [
+     "The long hand on 6 means half past.",
+     "The short hand has passed 7.",
+     "It is half past 7."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "The long hand is on 12 and the short hand is on 5. What time is it?",
+     "options": [
+      "5 o'clock",
+      "12 o'clock",
+      "Half past 5",
+      "Quarter past 12"
+     ],
+     "answer": 0,
+     "hints": [
+      "Long hand on 12 means o'clock.",
+      "The short hand shows the hour.",
+      "5 o'clock."
+     ],
+     "explain": "It is 5 o'clock."
+    },
+    {
+     "type": "sort",
+     "q": "Match the long hand’s position to the time past the hour.",
+     "items": [
+      "On 6",
+      "On 3",
+      "On 12"
+     ],
+     "bins": [
+      "On the hour",
+      "Half past",
+      "Quarter past"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Count five minutes for each step around the clock."
+     ],
+     "explain": "The long hand reaches 3 at quarter past and 6 at half past. It points to 12 on the hour."
+    },
+    {
+     "type": "mcq",
+     "q": "The long hand is on 3. What does that mean?",
+     "options": [
+      "Quarter past",
+      "Quarter to",
+      "Half past",
+      "O'clock"
+     ],
+     "answer": 0,
+     "hints": [
+      "A quarter of the way round.",
+      "Past the hour.",
+      "Quarter past."
+     ],
+     "explain": "On 3, it is quarter past."
+    },
+    {
+     "type": "order",
+     "q": "Order the long hand positions as time moves from one o’clock to half past one.",
+     "items": [
+      "On 12",
+      "On 2",
+      "On 4",
+      "On 6"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start at the top and count round in fives."
+     ],
+     "explain": "The hand passes 2 at ten past and 4 at twenty past. At half past it reaches 6."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Knowing which hand is which",
+     "Counting in fives",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read the time on a clock to the quarter hour and five minutes.",
+   "teacher": "Shows reading analogue time to o'clock, half past, quarter past and to, and in five-minute intervals.",
+   "done": "Long hand for minutes (count in fives); short hand for hours."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "camp3-word-classes",
+   "grade": 3,
+   "title": "Nouns, verbs and adjectives",
+   "topic": "Grammar: word classes",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary English (0058), Stage 3: Writing (identifying and using nouns, verbs and adjectives)",
+   "intention": "Today I am finding nouns, verbs and adjectives.",
+   "prompt": "Can you describe your favourite animal in three words?",
+   "lesson": [
+    {
+     "h": "Nouns",
+     "say": "A noun is a naming word for a person, place or thing. Teacher, school and ball are nouns.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">teacher</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">school</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">ball</span></div>"
+    },
+    {
+     "h": "Verbs",
+     "say": "A verb is a doing word. Run, eat and sing are verbs.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">run</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">eat</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">sing</span></div>"
+    },
+    {
+     "h": "Adjectives",
+     "say": "An adjective describes a noun. In the big red bus, big and red are adjectives.",
+     "html": "<p>the <b>big</b>, <b>red</b> bus</p>"
+    }
+   ],
+   "example": {
+    "q": "Find the noun, verb and adjective in 'The happy dog barked.'",
+    "steps": [
+     "Noun (a thing): dog.",
+     "Verb (doing word): barked.",
+     "Adjective (describes the dog): happy."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which word is a noun?",
+     "options": [
+      "table",
+      "jump",
+      "quickly",
+      "blue"
+     ],
+     "answer": 0,
+     "hints": [
+      "A naming word.",
+      "A thing.",
+      "Table."
+     ],
+     "explain": "Table names a thing."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word is a verb?",
+     "options": [
+      "swim",
+      "fish",
+      "wet",
+      "pond"
+     ],
+     "answer": 0,
+     "hints": [
+      "A doing word.",
+      "Something you do.",
+      "Swim."
+     ],
+     "explain": "Swim is something you do."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the words in “Tall trees sway” by their jobs.",
+     "items": [
+      "Tall",
+      "trees",
+      "sway"
+     ],
+     "bins": [
+      "Verb",
+      "Adjective",
+      "Noun"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find what moves. Then find the word that describes it."
+     ],
+     "explain": "Tall describes the trees, trees names them and sway tells what they do."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the words.",
+     "items": [
+      "cat",
+      "run",
+      "school",
+      "eat"
+     ],
+     "bins": [
+      "Noun",
+      "Verb"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Naming or doing?",
+      "Cat and school are things.",
+      "Run and eat are actions."
+     ],
+     "explain": "Cat and school are nouns; run and eat are verbs."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Asking 'is it a thing or an action?'",
+     "Finding describing words",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found nouns, verbs and adjectives in sentences.",
+   "teacher": "Shows identifying and classifying nouns, verbs and adjectives in context.",
+   "done": "Nouns name, verbs do, adjectives describe."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp3-forces",
+   "grade": 3,
+   "title": "Pushes and pulls",
+   "topic": "Physics: forces",
+   "caps": "Cambridge Primary Science (0097), Stage 3: Physics (forces as pushes and pulls; how forces change movement)",
+   "intention": "Today I am finding out how pushes and pulls make things move.",
+   "prompt": "How do you open a door?",
+   "lesson": [
+    {
+     "h": "Forces",
+     "say": "A force is a push or a pull. You push a trolley. You pull a door handle.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Push: a trolley</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Pull: a door</span></div>"
+    },
+    {
+     "h": "What forces do",
+     "say": "Forces can make things start moving, stop, speed up, slow down or change direction. A kick makes a ball move.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Start</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Stop</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Speed up</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Slow down</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Change direction</span></div>"
+    },
+    {
+     "h": "Bigger force",
+     "say": "A bigger force makes a bigger change. A hard kick sends the ball further than a gentle kick.",
+     "html": "<p>Bigger push → <b>bigger change</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Is opening a drawer a push or a pull?",
+    "steps": [
+     "You hold the handle.",
+     "You move it towards you.",
+     "It is a pull."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group the movements into pushes and pulls.",
+     "items": [
+      "Kick a ball away",
+      "Draw a drawer towards you",
+      "Tug a rope towards you",
+      "Press a button"
+     ],
+     "bins": [
+      "Pull",
+      "Push"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about which way you apply the force."
+     ],
+     "explain": "A kick or a press pushes. Drawing something closer or tugging it towards you pulls."
+    },
+    {
+     "type": "mcq",
+     "q": "Opening a drawer is a…",
+     "pics": [
+      "👈",
+      "👉"
+     ],
+     "options": [
+      "Pull",
+      "Push"
+     ],
+     "answer": 0,
+     "hints": [
+      "You move it towards you.",
+      "Towards you.",
+      "Pull."
+     ],
+     "explain": "You pull a drawer towards you."
+    },
+    {
+     "type": "sort",
+     "q": "Match each force to its effect on a ball.",
+     "items": [
+      "Catch a moving ball",
+      "Kick a resting ball",
+      "Deflect a rolling ball sideways"
+     ],
+     "bins": [
+      "Starts moving",
+      "Changes direction",
+      "Stops moving"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about how the ball was moving before each action."
+     ],
+     "explain": "Catching stops the ball, kicking starts it moving and deflecting turns it."
+    },
+    {
+     "type": "mcq",
+     "q": "Which kick sends the ball furthest?",
+     "options": [
+      "A hard kick",
+      "A gentle kick",
+      "No kick",
+      "They are all the same"
+     ],
+     "answer": 0,
+     "hints": [
+      "More force…",
+      "…bigger change.",
+      "Hard kick."
+     ],
+     "explain": "A bigger force makes a bigger change."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Acting out pushes and pulls",
+     "Thinking about kicks",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learnt how pushes and pulls make things move.",
+   "teacher": "Shows identifying forces as pushes and pulls and describing their effects on movement.",
+   "done": "A force is a push or a pull. Bigger forces make bigger changes."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m3-bar-graphs",
+   "grade": 3,
+   "title": "Bar graphs",
+   "topic": "Data handling: bar graphs",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 3 Mathematics: Data handling: collect, organise and represent data in bar graphs, and answer questions about it",
+   "intention": "Today I am reading a bar graph.",
+   "prompt": "How could you show how many learners walk, take a taxi or come by car?",
+   "lesson": [
+    {
+     "h": "Bars",
+     "say": "A bar graph uses bars to show how many. The longer the bar, the more learners travel that way.",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>"
+    },
+    {
+     "h": "Axes",
+     "say": "Read the travel method on the left and the number at the end of its bar.",
+     "html": "<p>Category → number</p>"
+    },
+    {
+     "h": "Compare",
+     "say": "Six walk and two come by car, so four more walk than come by car.",
+     "html": "<p>6 − 2 = 4 more</p>"
+    }
+   ],
+   "example": {
+    "q": "How many learners are in the graph altogether?",
+    "steps": [
+     "Walk 6, taxi 4, car 2.",
+     "6 + 4 + 2.",
+     "12 learners."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Order the ways of travelling from the fewest learners to the most.",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>",
+     "items": [
+      "Car",
+      "Taxi",
+      "Walk"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Compare the lengths of the bars."
+     ],
+     "explain": "Two travel by car, four by taxi and six walk."
+    },
+    {
+     "type": "sort",
+     "q": "Match each pair of bars to the difference in learners.",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>",
+     "items": [
+      "Walk and taxi",
+      "Walk and car",
+      "Taxi and car"
+     ],
+     "bins": [
+      "4 learners",
+      "2 learners"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Subtract the smaller count from the larger count."
+     ],
+     "explain": "Six minus four and four minus two both give two. Six minus two gives four."
+    },
+    {
+     "type": "num",
+     "q": "How many come by taxi or car?",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>",
+     "answer": "6",
+     "options": [
+      "6",
+      "4",
+      "2",
+      "8"
+     ],
+     "hints": [
+      "Taxi 4, car 2.",
+      "4 + 2.",
+      "6."
+     ],
+     "explain": "4 + 2 = 6."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Reading the bars",
+     "Comparing",
+     "The total",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read a bar graph. Make one about the family's favourite foods.",
+   "teacher": "Shows interpreting bar graphs and answering comparison questions (CAPS Grade 3 Mathematics: data handling).",
+   "done": "The longer the bar, the more learners travel that way."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e3-plurals",
+   "grade": 3,
+   "title": "Plurals",
+   "topic": "Language structures: plurals",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 3 English Home Language: Language structures: regular plurals with -s, -es and -ies, and some irregular plurals",
+   "intention": "Today I am changing words from one to more than one.",
+   "prompt": "One cat, two…?",
+   "lesson": [
+    {
+     "h": "Add -s",
+     "say": "Most words add s: cat, cats; book, books.",
+     "html": "<p>cat → cat<b>s</b></p>"
+    },
+    {
+     "h": "Add -es",
+     "say": "Words ending in s, x, ch or sh add es: bus, buses; box, boxes.",
+     "html": "<p>box → box<b>es</b> · church → church<b>es</b></p>"
+    },
+    {
+     "h": "-y to -ies, and special ones",
+     "say": "A consonant before y: change y to ies: baby, babies. Some words are special: child, children; mouse, mice.",
+     "html": "<p>baby → bab<b>ies</b> · child → children</p>"
+    }
+   ],
+   "example": {
+    "q": "What is the plural of 'fox'?",
+    "steps": [
+     "Fox ends in x.",
+     "Add es.",
+     "Foxes."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the singular words to their plurals.",
+     "items": [
+      "dish",
+      "box",
+      "brush"
+     ],
+     "bins": [
+      "boxes",
+      "brushes",
+      "dishes"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for the original word before the ending es."
+     ],
+     "explain": "Add es to dish, box and brush to make dishes, boxes and brushes."
+    },
+    {
+     "type": "sort",
+     "q": "Match the words to the spelling change for more than one.",
+     "items": [
+      "story",
+      "book",
+      "baby",
+      "cat"
+     ],
+     "bins": [
+      "Add s",
+      "Change y to ies"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Look at the last letter of each word."
+     ],
+     "explain": "Story and baby become stories and babies. Book and cat just add s."
+    },
+    {
+     "type": "mcq",
+     "q": "Plural of 'child'?",
+     "options": [
+      "children",
+      "childs",
+      "childes",
+      "childies"
+     ],
+     "answer": 0,
+     "hints": [
+      "It's a special word.",
+      "Not -s.",
+      "Children."
+     ],
+     "explain": "Child is irregular: children."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The -s rule",
+     "The -es rule",
+     "Special words",
+     "Not sure"
+    ]
+   },
+   "parent": "Play a plurals game with things around the house.",
+   "teacher": "Shows forming regular and some irregular plurals (CAPS Grade 3 English: language structures).",
+   "done": "Add -s, -es or -ies, and remember the special ones."
+  },
+  {
+   "subject": "Life Skills",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "id": "l3-rights",
+   "grade": 3,
+   "title": "Children's rights and responsibilities",
+   "topic": "Personal and social well-being: rights and responsibilities",
+   "caps": "CAPS Grade 3 Life Skills: Personal and social well-being: children's rights and the responsibilities that go with them",
+   "intention": "Today I am matching rights with responsibilities.",
+   "prompt": "What do all children deserve?",
+   "lesson": [
+    {
+     "h": "Rights",
+     "say": "Every child has rights, like the right to be safe, to go to school, to have food and to be treated fairly.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Safety</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Education</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Food and shelter</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fairness</span></div>"
+    },
+    {
+     "h": "Responsibilities",
+     "say": "Rights come with responsibilities. If I have the right to learn, I have the responsibility to listen and let others learn.",
+     "html": "<p>Right to learn → responsibility to let others learn</p>"
+    },
+    {
+     "h": "Getting help",
+     "say": "If your rights aren't respected, tell a trusted adult. You can also call Childline on 116.",
+     "html": "<p>Childline: 116</p>"
+    }
+   ],
+   "example": {
+    "q": "Right: to be safe at school. Responsibility?",
+    "steps": [
+     "Others also have the right to be safe.",
+     "So I must not hurt or bully anyone.",
+     "Treat others safely and kindly."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the examples into rights and responsibilities.",
+     "items": [
+      "Access to education",
+      "Let others learn",
+      "Listen to classmates",
+      "Being heard"
+     ],
+     "bins": [
+      "Responsibility",
+      "Right"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which examples describe what you can do for others?"
+     ],
+     "explain": "Children have the right to learn and be heard. Listening and letting others learn respect those rights."
+    },
+    {
+     "type": "order",
+     "q": "Put a turn-taking conversation in order. Start when Lindi asks to speak.",
+     "items": [
+      "Lindi asks for a turn",
+      "The group gives her a turn",
+      "Lindi shares her idea",
+      "She listens to the next speaker"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What happens after Lindi finishes speaking?"
+     ],
+     "explain": "Everyone gets a chance to speak and listen."
+    },
+    {
+     "type": "mcq",
+     "q": "Which number is Childline?",
+     "options": [
+      "116",
+      "10111",
+      "112",
+      "911"
+     ],
+     "answer": 0,
+     "hints": [
+      "It's three digits.",
+      "It's free for children.",
+      "116."
+     ],
+     "explain": "Childline South Africa is 116."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Rights",
+     "Matching responsibilities",
+     "Getting help",
+     "Not sure"
+    ]
+   },
+   "parent": "Talk about rights and responsibilities at home: right to play, responsibility to tidy up.",
+   "teacher": "Shows identifying children's rights and linked responsibilities, and where to get help (CAPS Grade 3 Life Skills).",
+   "done": "Every right comes with a responsibility."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e3-invitation",
+   "passage": "<div class=\"passage-text\"><p><b>Invitation</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Dear Lerato,<br>Please come to my birthday party!<br>Date: Saturday 14 March<br>Time: 2 p.m. to 5 p.m.<br>Place: 12 Acacia Street<br>Please reply by 10 March.<br>From Sipho</p></div>",
+   "grade": 3,
+   "title": "Writing an invitation",
+   "topic": "Writing: an invitation",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 3 English Home Language: Writing: write a short message or invitation, including the necessary information",
+   "intention": "Today I am writing an invitation with all the important information.",
+   "prompt": "What do your friends need to know to come to your party?",
+   "lesson": [
+    {
+     "h": "Why invite?",
+     "say": "An invitation asks someone to come to an event. It must give all the information they need.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">What?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">When?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Where?</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Who from?</span></div>"
+    },
+    {
+     "h": "The parts",
+     "say": "Say what the event is, the date and time, the place, and who is inviting. You can also ask them to reply.",
+     "html": "<div class=\"passage-text\"><p><b>Invitation</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Dear Lerato,<br>Please come to my birthday party!<br>Date: Saturday 14 March<br>Time: 2 p.m. to 5 p.m.<br>Place: 12 Acacia Street<br>Please reply by 10 March.<br>From Sipho</p></div>"
+    },
+    {
+     "h": "Check it",
+     "say": "Read it as if you were the guest. Could you get there at the right time and place?",
+     "html": "<p>Read it as the guest.</p>"
+    }
+   ],
+   "example": {
+    "q": "What is missing? 'Come to my party on Saturday at 2 p.m. From Sipho.'",
+    "steps": [
+     "What: a party. When: Saturday, 2 p.m.",
+     "Who from: Sipho.",
+     "Missing: where the party is."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the details on Sipho’s invitation to the questions they answer.",
+     "items": [
+      "Birthday party",
+      "Saturday 14 March",
+      "12 Acacia Street"
+     ],
+     "bins": [
+      "Where?",
+      "What?",
+      "When?"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Find the event, the date and the address."
+     ],
+     "explain": "The event is a birthday party on Saturday 14 March at 12 Acacia Street."
+    },
+    {
+     "type": "mcq",
+     "q": "In the example invitation, where is the party?",
+     "options": [
+      "12 Acacia Street",
+      "Saturday",
+      "2 p.m.",
+      "Lerato's house"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look for 'Place'.",
+      "It is an address.",
+      "12 Acacia Street."
+     ],
+     "explain": "The place is 12 Acacia Street."
+    },
+    {
+     "type": "order",
+     "q": "Put the events in order. The host plans the food after the replies arrive.",
+     "items": [
+      "Sipho sends invitations",
+      "Guests reply",
+      "Sipho counts the guests",
+      "He plans the food"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "When does Sipho know how many people are coming?"
+     ],
+     "explain": "Replies tell Sipho how many guests to plan for."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "What, when, where",
+     "Reading as the guest",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child wrote an invitation with all the key information. Help them write a real one for a family event.",
+   "teacher": "Shows writing a functional text (invitation) with complete information for the reader (CAPS Grade 3 English Home Language: writing).",
+   "done": "Say what, when and where, and who it is from."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m3-symmetry",
+   "grade": 3,
+   "title": "Lines of symmetry",
+   "topic": "Space and shape: symmetry",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 3 Mathematics: Space and shape: recognise lines of symmetry in 2-D shapes and pictures",
+   "intention": "Today I am finding lines of symmetry.",
+   "prompt": "What do you notice about a butterfly's wings?",
+   "lesson": [
+    {
+     "h": "Two matching halves",
+     "say": "A shape is symmetrical if you can fold it so the two halves match exactly. The fold line is called the line of symmetry.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🦋</p>"
+    },
+    {
+     "h": "More than one line",
+     "say": "Some shapes have more than one line of symmetry. A square has four. A circle has many.",
+     "html": "<p>Square: 4 lines of symmetry.</p>"
+    },
+    {
+     "h": "No line",
+     "say": "Some shapes have no line of symmetry, because no fold makes the halves match.",
+     "html": "<p>Try folding: do the halves match?</p>"
+    }
+   ],
+   "example": {
+    "q": "Does the letter A have a line of symmetry?",
+    "steps": [
+     "Imagine folding A down the middle, top to bottom.",
+     "The left and right halves match.",
+     "Yes, it has a vertical line of symmetry."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is a line of symmetry?",
+     "options": [
+      "A fold line where both halves match",
+      "The longest side of a shape",
+      "A line that goes round the shape",
+      "Any line inside a shape"
+     ],
+     "answer": 0,
+     "hints": [
+      "Think about folding.",
+      "Both sides are the same.",
+      "Matching halves."
+     ],
+     "explain": "A line of symmetry divides a shape into two matching halves."
+    },
+    {
+     "type": "sort",
+     "q": "Match each shape to its number of lines of symmetry.",
+     "items": [
+      "Square",
+      "Non-square rectangle",
+      "Equilateral triangle"
+     ],
+     "bins": [
+      "3",
+      "4",
+      "2"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Imagine folding the shape so both halves match exactly."
+     ],
+     "explain": "A square has four matching folds, a non-square rectangle has two and an equilateral triangle has three."
+    },
+    {
+     "type": "sort",
+     "q": "Which letters have a line of symmetry?",
+     "items": [
+      "A",
+      "F",
+      "M",
+      "J"
+     ],
+     "bins": [
+      "Symmetrical",
+      "Not symmetrical"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Fold each letter down the middle.",
+      "A and M match.",
+      "F and J don't."
+     ],
+     "explain": "A and M have a line of symmetry; F and J don't."
+    },
+    {
+     "type": "mcq",
+     "q": "Which of these is symmetrical?",
+     "options": [
+      "A butterfly",
+      "A hand print of one hand",
+      "The letter G",
+      "A question mark"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at both wings.",
+      "They match.",
+      "A butterfly."
+     ],
+     "explain": "A butterfly's wings match on both sides."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Imagining the fold",
+     "The square example",
+     "Sorting the letters",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found lines of symmetry in shapes and letters. Fold paper shapes together to test them.",
+   "teacher": "Shows identifying lines of symmetry in 2-D shapes and letters (CAPS Grade 3 Mathematics: space and shape).",
+   "done": "Fold it in your mind: if both halves match, that's a line of symmetry."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "id": "sid3-signs",
+   "grade": 3,
+   "subject": "English Home Language",
+   "title": "Signs I need to know",
+   "topic": "Reading: functional signs",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Home Language (functional reading: everyday sign words and symbols)",
+   "intention": "Today I am reading important signs.",
+   "prompt": "What signs do you see on the way to school?",
+   "lesson": [
+    {
+     "h": "Signs help us",
+     "say": "Signs tell us important things. Some signs have words. Some signs have pictures.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🚻 🛑 🚪</p>"
+    },
+    {
+     "h": "Important words",
+     "say": "Stop means do not go. Toilet shows where the bathroom is. Exit shows the way out.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">STOP</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">TOILET</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">EXIT</span></div>"
+    },
+    {
+     "h": "Danger",
+     "say": "Danger means stay away. If you see a danger sign, do not touch, and tell a grown-up.",
+     "html": "<p>⚠️ <b>DANGER</b>: stay away.</p>"
+    }
+   ],
+   "example": {
+    "q": "You need the bathroom at the shops. Which sign do you look for?",
+    "steps": [
+     "You need the bathroom.",
+     "The bathroom sign says TOILET.",
+     "Look for the TOILET sign 🚻."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each sign to its message.",
+     "items": [
+      "STOP",
+      "EXIT",
+      "TOILET"
+     ],
+     "bins": [
+      "Way out",
+      "Bathroom",
+      "Do not go"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which sign tells you where to leave?"
+     ],
+     "explain": "STOP means do not go. EXIT marks the way out. TOILET marks the bathroom."
+    },
+    {
+     "type": "order",
+     "q": "Build the word on the way-out sign.",
+     "items": [
+      "E",
+      "X",
+      "I",
+      "T"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with E. Say the word EXIT."
+     ],
+     "explain": "The way-out sign reads EXIT."
+    },
+    {
+     "type": "mcq",
+     "q": "You see a ⚠️ DANGER sign. What do you do?",
+     "pics": [
+      "🙅",
+      "👉",
+      "🧗"
+     ],
+     "options": [
+      "Stay away and tell a grown-up",
+      "Touch it",
+      "Climb on it"
+     ],
+     "answer": 0,
+     "hints": [
+      "Danger means it can hurt you.",
+      "Stay away.",
+      "Tell a grown-up."
+     ],
+     "explain": "Stay away and tell a grown-up."
+    },
+    {
+     "type": "mcq",
+     "q": "Where is the bathroom?",
+     "pics": [
+      "🚻",
+      "🛑",
+      "⚠️"
+     ],
+     "options": [
+      "TOILET",
+      "STOP",
+      "DANGER"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which sign is for the bathroom?",
+      "It shows people.",
+      "TOILET."
+     ],
+     "explain": "The TOILET sign shows the bathroom."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The pictures on the signs",
+     "Saying the words aloud",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read signs that keep them safe: STOP, TOILET, EXIT and DANGER.",
+   "teacher": "Shows reading and responding to common functional sign words and symbols (functional reading).",
+   "done": "STOP, TOILET, EXIT and DANGER keep me safe."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "id": "sid3-day",
+   "grade": 3,
+   "subject": "Mathematics",
+   "title": "Morning, afternoon and night",
+   "topic": "Time: my day",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Mathematics (functional numeracy: time and daily routines)",
+   "intention": "Today I am putting my day in order.",
+   "prompt": "What do you do every morning?",
+   "lesson": [
+    {
+     "h": "Parts of the day",
+     "say": "A day has a morning, an afternoon and a night. The sun comes up in the morning. It is dark at night.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">🌅 morning</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">☀️ afternoon</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">🌙 night</span></div>"
+    },
+    {
+     "h": "What I do",
+     "say": "In the morning I wake up and eat breakfast. In the afternoon I play. At night I sleep.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Breakfast</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Play</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sleep</span></div>"
+    },
+    {
+     "h": "Before and after",
+     "say": "Breakfast comes before lunch. Supper comes after lunch.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Breakfast</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Lunch</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Supper</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Do you eat breakfast in the morning or at night?",
+    "steps": [
+     "Breakfast is the first meal.",
+     "We eat it when we wake up.",
+     "Breakfast is in the morning."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "When do we sleep?",
+     "pics": [
+      "🌙",
+      "🌅",
+      "☀️"
+     ],
+     "options": [
+      "At night",
+      "In the morning",
+      "In the afternoon"
+     ],
+     "answer": 0,
+     "hints": [
+      "It is dark.",
+      "The moon is out.",
+      "Night."
+     ],
+     "explain": "We sleep at night."
+    },
+    {
+     "type": "sort",
+     "q": "Match the routine from the story to the time of day.",
+     "items": [
+      "Eat breakfast",
+      "Play after lunch",
+      "Go to sleep"
+     ],
+     "bins": [
+      "Night",
+      "Morning",
+      "Afternoon"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Remember what happens just after waking up."
+     ],
+     "explain": "In this story breakfast is in the morning, play is in the afternoon and sleep is at night."
+    },
+    {
+     "type": "order",
+     "q": "Put the meals in order.",
+     "items": [
+      "Breakfast",
+      "Lunch",
+      "Supper"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Which meal is first?",
+      "Breakfast, then…",
+      "…lunch, then supper."
+     ],
+     "explain": "Breakfast, lunch, supper."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Thinking about my own day",
+     "The pictures",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child put the parts of the day and daily routines in order.",
+   "teacher": "Shows sequencing daily routines and using morning, afternoon and night (time, functional numeracy).",
+   "done": "Morning, afternoon, night: my day has an order."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "pyp3-shapes",
+   "grade": 3,
+   "title": "2D shapes around us",
+   "topic": "Shape and space",
+   "category": "Pattern Thinking",
+   "caps": "IB PYP Mathematics: shape and space (properties of 2D shapes; sides and corners)",
+   "intention": "Today I am describing shapes by their sides and corners.",
+   "prompt": "What shapes can you see in your classroom?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Shapes have properties that help us describe and use them. Key concept: Form. Today we are thinkers.",
+     "html": "<p><b>Central idea:</b> Shapes have properties that help us describe and use them.</p><p>Key concept: <b>Form</b> · Learner profile: <b>Thinkers</b></p>"
+    },
+    {
+     "h": "Sides and corners",
+     "say": "A triangle has 3 sides and 3 corners. A square has 4 equal sides and 4 corners. A circle has no corners.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">△ 3 sides</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">□ 4 sides</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">○ 0 corners</span></div>"
+    },
+    {
+     "h": "Shapes in our world",
+     "say": "Shapes are everywhere. A road sign might be a triangle. A window might be a rectangle. A clock is a circle.",
+     "html": "<p style=\"font-size:2rem;margin:0\">⚠️ 🪟 🕐</p>"
+    }
+   ],
+   "example": {
+    "q": "A shape has 5 sides. What is it called?",
+    "steps": [
+     "Count the sides: 5.",
+     "A 5-sided shape is a pentagon.",
+     "It also has 5 corners."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each shape to its number of straight sides.",
+     "items": [
+      "Triangle",
+      "Square",
+      "Hexagon"
+     ],
+     "bins": [
+      "6",
+      "3",
+      "4"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Trace the edges and count each side once."
+     ],
+     "explain": "A triangle has three sides, a square has four and a hexagon has six."
+    },
+    {
+     "type": "order",
+     "q": "Order the shapes from fewest corners to most.",
+     "items": [
+      "Circle",
+      "Triangle",
+      "Square",
+      "Hexagon"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the shape that has no corners."
+     ],
+     "explain": "A circle has no corners. The other shapes have three, four and six corners."
+    },
+    {
+     "type": "num",
+     "q": "How many sides does a hexagon have?",
+     "answer": "6",
+     "options": [
+      "6",
+      "5",
+      "8",
+      "4"
+     ],
+     "hints": [
+      "Like a honeycomb cell.",
+      "Hex means six.",
+      "6."
+     ],
+     "explain": "A hexagon has 6 sides."
+    },
+    {
+     "type": "mcq",
+     "q": "What makes a square different from other rectangles?",
+     "options": [
+      "All 4 sides are equal",
+      "It has 3 sides",
+      "It is round",
+      "It has no corners"
+     ],
+     "answer": 0,
+     "hints": [
+      "Both have 4 sides.",
+      "A square's sides are…",
+      "…all equal."
+     ],
+     "explain": "A square has 4 equal sides."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Counting sides and corners",
+     "Finding shapes around me",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child described shapes by their sides and corners.",
+   "teacher": "Shows identifying and describing 2D shapes by their properties (thinker).",
+   "done": "Describe shapes by counting their sides and corners."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Language",
+   "domain": "Communication and Expression",
+   "id": "pyp3-poem",
+   "passage": "<div class=\"passage-text\"><p>Rain on the roof, tap tap tap.<br>Rain on the road, slap slap slap.<br>Rain on my nose, I laugh, I clap!</p></div>",
+   "grade": 3,
+   "title": "Patterns in poems",
+   "topic": "Reading: poetry",
+   "category": "Creativity",
+   "caps": "IB PYP Language: reading and writing poetry (rhythm, repetition and rhyme)",
+   "intention": "Today I am finding patterns in a poem.",
+   "prompt": "Do you know a song you can clap along to?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Poets use patterns of sound to express ideas and feelings. Key concept: Form. Today we are communicators.",
+     "html": "<p><b>Central idea:</b> Poets use patterns of sound to express ideas and feelings.</p><p>Key concept: <b>Form</b> · Learner profile: <b>Communicators</b></p>"
+    },
+    {
+     "h": "A poem",
+     "say": "Rain on the roof, tap tap tap. Rain on the road, slap slap slap. Rain on my nose, I laugh, I clap!",
+     "html": "<div class=\"passage-text\"><p>Rain on the roof, tap tap tap.<br>Rain on the road, slap slap slap.<br>Rain on my nose, I laugh, I clap!</p></div>"
+    },
+    {
+     "h": "Repetition and rhyme",
+     "say": "The poem repeats 'Rain on the'. Tap, slap and clap rhyme. Patterns make poems fun to say aloud.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Repetition: Rain on the…</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Rhyme: tap, slap, clap</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Which words rhyme in the poem?",
+    "steps": [
+     "Look at the ends of the lines.",
+     "Tap, slap, clap.",
+     "They all end in 'ap'."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which words are repeated at the start of each line?",
+     "options": [
+      "Rain on the",
+      "I laugh",
+      "Tap tap",
+      "My nose"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at how each line starts.",
+      "The same three words.",
+      "Rain on the."
+     ],
+     "explain": "Each line begins with 'Rain on the'."
+    },
+    {
+     "type": "sort",
+     "q": "Sort words by the sound at the end.",
+     "items": [
+      "tap",
+      "rain",
+      "train",
+      "clap"
+     ],
+     "bins": [
+      "Rhymes with plain",
+      "Rhymes with slap"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Say the last part of each word aloud."
+     ],
+     "explain": "Tap and clap rhyme with slap. Rain and train rhyme with plain."
+    },
+    {
+     "type": "sort",
+     "q": "Match each part of the rain poem to its sound or action.",
+     "items": [
+      "On the roof",
+      "On the road",
+      "On my nose"
+     ],
+     "bins": [
+      "Laugh and clap",
+      "Tap tap tap",
+      "Slap slap slap"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Read each line to the end."
+     ],
+     "explain": "The roof goes tap, the road goes slap and the speaker laughs and claps."
+    },
+    {
+     "type": "mcq",
+     "q": "How does the speaker feel at the end?",
+     "options": [
+      "Happy",
+      "Scared",
+      "Angry",
+      "Bored"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at the last line.",
+      "I laugh, I clap.",
+      "Happy."
+     ],
+     "explain": "Laughing and clapping show happiness."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Saying it aloud",
+     "Clapping the rhythm",
+     "Finding the rhymes",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found repetition and rhyme in a poem.",
+   "teacher": "Shows identifying repetition, rhyme and onomatopoeia in poetry and inferring mood (communicator).",
+   "done": "Poems use patterns: repetition, rhythm and rhyme."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Arts",
+   "id": "pyp3-symbols",
+   "grade": 3,
+   "title": "Patterns and symbols in art",
+   "topic": "How we express ourselves",
+   "domain": "Creativity and Metacognition",
+   "category": "Creativity",
+   "caps": "IB PYP Arts, transdisciplinary theme 'How we express ourselves': how cultures express ideas through patterns, colours and symbols",
+   "intention": "Today I am exploring how patterns and symbols share meaning.",
+   "prompt": "Which patterns or colours are special in your family?",
+   "lesson": [
+    {
+     "h": "Theme: How we express ourselves",
+     "say": "Our theme is How we express ourselves. Central idea: People use patterns, colours and symbols to express who they are. Key concept: Perspective. Today we are open-minded.",
+     "html": "<p><b>Central idea:</b> People use patterns, colours and symbols to express who they are.</p><p>Key concept: <b>Perspective</b> · Learner profile: <b>Open-minded</b></p>"
+    },
+    {
+     "h": "Patterns with meaning",
+     "say": "Many cultures paint or bead patterns that carry meaning. Ndebele house paintings use bold shapes and colours, and beadwork colours can share messages.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🔺🔷🔺🔷</p><p>Bold repeating shapes and colours</p>"
+    },
+    {
+     "h": "Making my own",
+     "say": "You can design a pattern that tells people about you. Choose a colour you love and a shape that is special to you. Repeat them to make a pattern.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Choose colours</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Choose shapes</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Repeat</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Continue the pattern: red, blue, red, blue, …",
+    "steps": [
+     "Look at what repeats.",
+     "Red, then blue.",
+     "The next colour is red."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Build two repeats of a pattern. Start with a triangle and alternate with a diamond.",
+     "items": [
+      "Triangle",
+      "Diamond",
+      "Triangle",
+      "Diamond"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Repeat the first pair in the same order."
+     ],
+     "explain": "Triangle then diamond is the part that repeats."
+    },
+    {
+     "type": "mcq",
+     "q": "Why might people use special colours in beadwork?",
+     "options": [
+      "To share messages and show who they are",
+      "Because they ran out of other colours",
+      "To make it heavier",
+      "For no reason"
+     ],
+     "answer": 0,
+     "hints": [
+      "Colours can have meaning.",
+      "They express identity.",
+      "Messages."
+     ],
+     "explain": "Colours and patterns can carry meaning."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the rows. Which repeat a pair twice?",
+     "items": [
+      "A B A B",
+      "A B B A",
+      "X Y X Y",
+      "X Y Y X"
+     ],
+     "bins": [
+      "Repeats a pair",
+      "Changes the pair"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Check whether the last two letters match the first two in order."
+     ],
+     "explain": "A B and X Y repeat in the same order in the repeating rows."
+    },
+    {
+     "type": "mcq",
+     "q": "Which shows being open-minded about art from another culture?",
+     "options": [
+      "Asking what the patterns mean",
+      "Saying it is strange",
+      "Ignoring it",
+      "Laughing at it"
+     ],
+     "answer": 0,
+     "hints": [
+      "Open-minded means curious and respectful.",
+      "Ask questions.",
+      "The first."
+     ],
+     "explain": "Asking about meaning shows respect and curiosity."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Continuing patterns",
+     "Learning what symbols mean",
+     "Designing my own",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored how patterns and colours in art share meaning.",
+   "teacher": "How we express ourselves: shows recognising patterns and symbols in cultural art forms and creating a personal pattern (open-minded).",
+   "done": "Patterns, colours and symbols can say who we are."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "id": "sid3-shapes",
+   "grade": 3,
+   "title": "Shapes around me",
+   "topic": "Space and shape: shapes in daily life",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Mathematics (space and shape: recognise circles, squares and triangles in everyday objects)",
+   "intention": "Today I am finding shapes in things I use.",
+   "prompt": "What shape is a plate?",
+   "lesson": [
+    {
+     "h": "Circle",
+     "say": "A plate is round. It is a circle.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍽️ ⚪</p>"
+    },
+    {
+     "h": "Square",
+     "say": "A window can be a square.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🪟 🟥</p>"
+    },
+    {
+     "h": "Triangle",
+     "say": "A slice of pizza is a triangle.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍕 🔺</p>"
+    }
+   ],
+   "example": {
+    "q": "What shape is a clock?",
+    "steps": [
+     "Look at the clock.",
+     "It is round.",
+     "A circle."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group the objects by shape.",
+     "items": [
+      "Round plate",
+      "Triangular flag",
+      "Round coin",
+      "Triangular sign"
+     ],
+     "bins": [
+      "Triangle",
+      "Circle"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for an edge that curves all the way round."
+     ],
+     "explain": "The plate and coin are circles. The flag and sign have three straight sides."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a triangle?",
+     "pics": [
+      "🔺",
+      "⚪",
+      "🟥"
+     ],
+     "options": [
+      "Triangle",
+      "Circle",
+      "Square"
+     ],
+     "answer": 0,
+     "hints": [
+      "Three sides.",
+      "Like pizza.",
+      "Triangle."
+     ],
+     "explain": "🔺 is a triangle."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The pictures",
+     "Looking around",
+     "Naming shapes",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child found shapes in everyday things. Name shapes when you lay the table.",
+   "teacher": "Shows recognising basic 2-D shapes in everyday objects (CAPS for SID: space and shape).",
+   "done": "Plates are circles, windows can be squares, pizza slices are triangles."
+  }
+ ],
+ "words": {
+  "g3-place": {
+   "words": [
+    [
+     "💯",
+     "Hundreds",
+     "groups of one hundred"
+    ],
+    [
+     "0️⃣",
+     "Place holder",
+     "a zero that keeps a place empty"
+    ]
+   ]
+  },
+  "g3-times": {
+   "words": [
+    [
+     "🔲",
+     "Array",
+     "objects in rows and columns"
+    ],
+    [
+     "➗",
+     "Divide",
+     "share into equal groups"
+    ],
+    [
+     "➕",
+     "Remainder",
+     "what is left over"
+    ]
+   ]
+  },
+  "g3-fractions": {
+   "words": [
+    [
+     "🟰",
+     "Equivalent",
+     "worth the same amount"
+    ],
+    [
+     "🍰",
+     "Eighth",
+     "one of eight equal parts"
+    ]
+   ]
+  },
+  "g3-measure": {
+   "words": [
+    [
+     "📏",
+     "Length",
+     "how long something is"
+    ],
+    [
+     "⚖️",
+     "Mass",
+     "how heavy something is"
+    ],
+    [
+     "🧃",
+     "Capacity",
+     "how much a container holds"
+    ]
+   ]
+  },
+  "g3-read": {
+   "words": [
+    [
+     "🐜",
+     "Colony",
+     "a big group of ants that live together"
+    ],
+    [
+     "👃",
+     "Scent trail",
+     "a smell ants leave to show the way"
+    ],
+    [
+     "🐛",
+     "Insect",
+     "a small animal with six legs and three body parts"
+    ]
+   ]
+  },
+  "g3-conj": {
+   "words": [
+    [
+     "🔗",
+     "Conjunction",
+     "a word that joins sentences, like and, but or because"
+    ]
+   ]
+  },
+  "g3-synant": {
+   "words": [
+    [
+     "🟰",
+     "Synonym",
+     "a word that means the same"
+    ],
+    [
+     "↔️",
+     "Antonym",
+     "a word that means the opposite"
+    ]
+   ]
+  },
+  "g3-speech": {
+   "words": [
+    [
+     "💬",
+     "Speech marks",
+     "marks around the exact words someone says"
+    ],
+    [
+     "✂️",
+     "Apostrophe",
+     "shows where letters are missing"
+    ]
+   ]
+  },
+  "g3-feelings": {
+   "words": [
+    [
+     "😔",
+     "Lonely",
+     "sad because you feel alone"
+    ],
+    [
+     "🙏",
+     "Apology",
+     "saying sorry and fixing it"
+    ]
+   ]
+  },
+  "g3-recycle": {
+   "words": [
+    [
+     "🏔️",
+     "Landfill",
+     "a huge hole where rubbish is buried"
+    ],
+    [
+     "♻️",
+     "Recycle",
+     "make old things into new things"
+    ],
+    [
+     "🌱",
+     "Compost",
+     "rotted plant waste that feeds soil"
+    ]
+   ]
+  },
+  "g3-lifecycle": {
+   "words": [
+    [
+     "🔄",
+     "Life cycle",
+     "how a living thing is born, grows and has young"
+    ],
+    [
+     "🫘",
+     "Pupa",
+     "the stage where a caterpillar changes into a butterfly"
+    ],
+    [
+     "🐸",
+     "Tadpole",
+     "a baby frog"
+    ]
+   ]
+  },
+  "g3-safety": {
+   "words": [
+    [
+     "☠️",
+     "Poison",
+     "something that makes you very sick"
+    ],
+    [
+     "🔥",
+     "Flammable",
+     "catches fire easily"
+    ]
+   ]
+  },
+  "camp3-fractions": {
+   "words": [
+    [
+     "½",
+     "Half",
+     "one of two equal parts"
+    ],
+    [
+     "¼",
+     "Quarter",
+     "one of four equal parts"
+    ],
+    [
+     "⚖️",
+     "Equal",
+     "the same size"
+    ]
+   ]
+  },
+  "camp3-instructions": {
+   "words": [
+    [
+     "📋",
+     "Instructions",
+     "steps that tell you how to do something"
+    ],
+    [
+     "🏃",
+     "Command verb",
+     "a doing word that tells you what to do"
+    ],
+    [
+     "🔢",
+     "Step",
+     "one part of a set of instructions"
+    ]
+   ]
+  },
+  "camp3-plant-needs": {
+   "words": [
+    [
+     "💧",
+     "Water",
+     "what plants drink through their roots"
+    ],
+    [
+     "☀️",
+     "Light",
+     "what plants use to make food"
+    ],
+    [
+     "⚖️",
+     "Fair test",
+     "a test where you change only one thing"
+    ]
+   ]
+  },
+  "pyp3-sci-forces": {
+   "words": [
+    [
+     "👉",
+     "Force",
+     "a push or a pull"
+    ],
+    [
+     "🚪",
+     "Pull",
+     "move something towards you"
+    ],
+    [
+     "⚽",
+     "Push",
+     "move something away from you"
+    ]
+   ]
+  },
+  "camp3-time": {
+   "words": [
+    [
+     "🕐",
+     "Hour hand",
+     "the short hand on a clock"
+    ],
+    [
+     "⏱️",
+     "Minute hand",
+     "the long hand on a clock"
+    ],
+    [
+     "🕧",
+     "Half past",
+     "30 minutes after the hour"
+    ],
+    [
+     "🕒",
+     "Quarter past",
+     "15 minutes after the hour"
+    ]
+   ]
+  },
+  "camp3-word-classes": {
+   "words": [
+    [
+     "🏷️",
+     "Noun",
+     "a naming word"
+    ],
+    [
+     "🏃",
+     "Verb",
+     "a doing word"
+    ],
+    [
+     "🎨",
+     "Adjective",
+     "a describing word"
+    ]
+   ]
+  },
+  "camp3-forces": {
+   "words": [
+    [
+     "💪",
+     "Force",
+     "a push or a pull"
+    ],
+    [
+     "🫸",
+     "Push",
+     "move something away from you"
+    ],
+    [
+     "🫷",
+     "Pull",
+     "move something towards you"
+    ]
+   ]
+  },
+  "m3-bar-graphs": {
+   "words": [
+    [
+     "📊",
+     "Bar graph",
+     "a graph that uses bars to show how many"
+    ],
+    [
+     "📏",
+     "Axis",
+     "a line on a graph with labels or numbers"
+    ],
+    [
+     "🏷️",
+     "Category",
+     "a group, like walk, taxi or car"
+    ]
+   ]
+  },
+  "e3-plurals": {
+   "words": [
+    [
+     "👥",
+     "Plural",
+     "more than one"
+    ],
+    [
+     "1️⃣",
+     "Singular",
+     "just one"
+    ],
+    [
+     "✨",
+     "Irregular",
+     "doesn't follow the usual rule"
+    ]
+   ]
+  },
+  "l3-rights": {
+   "words": [
+    [
+     "⚖️",
+     "Right",
+     "something every person should have"
+    ],
+    [
+     "📋",
+     "Responsibility",
+     "something you should do"
+    ],
+    [
+     "📞",
+     "Childline",
+     "a free helpline for children: 116"
+    ]
+   ]
+  },
+  "e3-invitation": {
+   "words": [
+    [
+     "💌",
+     "Invitation",
+     "a message asking someone to come to an event"
+    ],
+    [
+     "📅",
+     "Date",
+     "the day, month and year"
+    ],
+    [
+     "↩️",
+     "Reply",
+     "an answer back"
+    ]
+   ]
+  },
+  "m3-symmetry": {
+   "words": [
+    [
+     "🦋",
+     "Symmetry",
+     "both halves match exactly"
+    ],
+    [
+     "📏",
+     "Line of symmetry",
+     "the fold line where both halves match"
+    ],
+    [
+     "🪞",
+     "Match",
+     "look exactly the same"
+    ]
+   ]
+  },
+  "sid3-signs": {
+   "words": [
+    [
+     "🚪",
+     "Exit",
+     "the way out"
+    ],
+    [
+     "⚠️",
+     "Danger",
+     "something here can hurt you"
+    ],
+    [
+     "🚻",
+     "Toilets",
+     "this way to the toilets"
+    ],
+    [
+     "🛑",
+     "Stop",
+     "do not go on"
+    ]
+   ]
+  },
+  "sid3-day": {
+   "words": [
+    [
+     "🌅",
+     "Morning",
+     "the start of the day"
+    ],
+    [
+     "🌞",
+     "Afternoon",
+     "the time after lunch"
+    ],
+    [
+     "🌙",
+     "Night",
+     "when it is dark and we sleep"
+    ],
+    [
+     "⏭️",
+     "After",
+     "later"
+    ]
+   ]
+  },
+  "pyp3-shapes": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "🔷",
+     "2D shape",
+     "a flat shape"
+    ],
+    [
+     "📐",
+     "Side",
+     "a straight edge of a shape"
+    ],
+    [
+     "📍",
+     "Corner",
+     "where two sides meet"
+    ]
+   ]
+  },
+  "pyp3-poem": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "🔁",
+     "Repetition",
+     "saying a word or line again"
+    ],
+    [
+     "🎵",
+     "Rhyme",
+     "words that end with the same sound"
+    ]
+   ]
+  },
+  "pyp3-symbols": {
+   "words": [
+    [
+     "🌍",
+     "Theme",
+     "the big topic we explore across subjects"
+    ],
+    [
+     "🔁",
+     "Pattern",
+     "something that repeats"
+    ],
+    [
+     "🔣",
+     "Symbol",
+     "a picture or sign that stands for something"
+    ]
+   ]
+  },
+  "sid3-shapes": {
+   "words": [
+    [
+     "⚪",
+     "Circle",
+     "a round shape"
+    ],
+    [
+     "🟥",
+     "Square",
+     "a shape with four same sides"
+    ],
+    [
+     "🔺",
+     "Triangle",
+     "a shape with three sides"
+    ]
+   ]
+  }
+ }
+}

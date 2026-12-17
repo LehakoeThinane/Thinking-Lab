@@ -1,0 +1,4414 @@
+{
+ "level": "grade-2",
+ "units": [
+  {
+   "id": "g2-addsub",
+   "grade": 2,
+   "subject": "Mathematics",
+   "title": "Tens and ones, adding and subtracting",
+   "topic": "Place value and calculations to 99",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 2 Mathematics: Numbers, Operations and Relationships (place value of 2-digit numbers; add and subtract to 99; word problems)",
+   "intention": "Today I am using tens and ones to add and subtract bigger numbers.",
+   "prompt": "Did you work with the tens first or the ones first?",
+   "lesson": [
+    {
+     "h": "Tens and ones",
+     "say": "The number 47 has 4 tens and 7 ones. Four tens is forty, and seven ones is seven.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"4 tens and 7 ones\">🔟 🔟 🔟 🔟 🔹 🔹 🔹 🔹 🔹 🔹 🔹</p><p>47 = <b>40</b> + <b>7</b>. The 4 is worth 40.</p>"
+    },
+    {
+     "h": "Adding tens and ones",
+     "say": "To add 32 and 25, add the tens: 30 and 20 make 50. Add the ones: 2 and 5 make 7. Together that is 57.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">30 + 20 = 50</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2 + 5 = 7</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">50 + 7 = 57</span></div><p>Break the numbers into <b>tens</b> and <b>ones</b>, then put them back together.</p>"
+    },
+    {
+     "h": "Subtracting",
+     "say": "To work out 68 take away 23, take away the tens: 60 take away 20 is 40. Take away the ones: 8 take away 3 is 5. The answer is 45.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">60 − 20 = 40</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">8 − 3 = 5</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">40 + 5 = 45</span></div><p>Subtract the tens, then the ones.</p>"
+    }
+   ],
+   "example": {
+    "q": "There are 14 children on one bus and 23 children on another bus. How many children altogether?",
+    "steps": [
+     "Altogether means add.",
+     "Tens: 10 + 20 = 30. Ones: 4 + 3 = 7.",
+     "30 + 7 = 37 children."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Group the numbers by how many tens they have.",
+     "items": [
+      "63",
+      "36",
+      "39",
+      "61"
+     ],
+     "bins": [
+      "3 tens",
+      "6 tens"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look at the digit on the left."
+     ],
+     "explain": "63 and 61 have six tens. 36 and 39 have three tens."
+    },
+    {
+     "type": "num",
+     "q": "What is 41 plus 26?",
+     "answer": "67",
+     "options": [
+      "67",
+      "15",
+      "57",
+      "66"
+     ],
+     "hints": [
+      "Add the tens: 40 + 20.",
+      "Add the ones: 1 + 6.",
+      "60 + 7."
+     ],
+     "explain": "41 + 26 = 67."
+    },
+    {
+     "type": "num",
+     "q": "What is 79 take away 35?",
+     "answer": "44",
+     "options": [
+      "44",
+      "114",
+      "34",
+      "45"
+     ],
+     "hints": [
+      "Tens: 70 − 30.",
+      "Ones: 9 − 5.",
+      "40 + 4."
+     ],
+     "explain": "79 − 35 = 44."
+    },
+    {
+     "type": "num",
+     "q": "A farmer has 58 sheep. He sells 20. How many are left?",
+     "answer": "38",
+     "options": [
+      "38",
+      "78",
+      "28",
+      "40"
+     ],
+     "hints": [
+      "Selling means fewer.",
+      "Take away 2 tens.",
+      "58 − 20 = 38."
+     ],
+     "explain": "58 − 20 = 38 sheep."
+    },
+    {
+     "type": "sort",
+     "q": "Match each number to its tens and ones.",
+     "items": [
+      "82",
+      "28",
+      "80"
+     ],
+     "bins": [
+      "8 tens and 0 ones",
+      "8 tens and 2 ones",
+      "2 tens and 8 ones"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Check the ones digit after you count the tens."
+     ],
+     "explain": "82 has eight tens and two ones. Swapping the digits gives 28. Eight tens alone make 80."
+    },
+    {
+     "type": "order",
+     "q": "Put the numbers in order, smallest first.",
+     "items": [
+      "39",
+      "54",
+      "61",
+      "95"
+     ],
+     "orderLabel": "smallest to biggest",
+     "hints": [
+      "Compare the tens.",
+      "3 tens is the least.",
+      "9 tens is the most."
+     ],
+     "explain": "39, 54, 61, 95."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Splitting into tens and ones",
+     "Counting on",
+     "Thinking about the story",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child used tens and ones to add and subtract numbers up to 99.",
+   "teacher": "Shows place value of 2-digit numbers and addition and subtraction to 99 by breaking down numbers.",
+   "done": "Split numbers into tens and ones to add and subtract."
+  },
+  {
+   "id": "g2-times",
+   "grade": 2,
+   "subject": "Mathematics",
+   "title": "Equal groups and times",
+   "topic": "Multiplication by 2, 5 and 10",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 2 Mathematics: Numbers, Operations and Relationships (repeated addition leading to multiplication; skip counting in 2s, 5s and 10s; grouping and sharing)",
+   "intention": "Today I am learning that times means equal groups.",
+   "prompt": "How did counting in groups help you?",
+   "lesson": [
+    {
+     "h": "Equal groups",
+     "say": "Three plates with four cupcakes on each. That is three groups of four, which is twelve.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Three groups of four cupcakes\">🧁🧁🧁🧁 &nbsp; 🧁🧁🧁🧁 &nbsp; 🧁🧁🧁🧁</p><p>3 groups of 4: 4 + 4 + 4 = <b>12</b>.</p>"
+    },
+    {
+     "h": "Times is a short way",
+     "say": "Three groups of four can be written as three times four. Three times four equals twelve.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">4 + 4 + 4</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">=</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">3 × 4</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">=</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">12</span></div><p>The <b>×</b> sign means <b>groups of</b>.</p>"
+    },
+    {
+     "h": "Counting in 2s, 5s and 10s",
+     "say": "Counting in twos, fives and tens helps us find answers fast. Five times two is ten. Five times five is twenty-five.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">4</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">6</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">8</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">10</span></div><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">5</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">10</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">15</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">20</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">25</span></div><p>Skip count to <b>multiply</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "A spider has 8 legs. How many legs do 2 spiders have?",
+    "steps": [
+     "2 groups of 8.",
+     "8 + 8.",
+     "2 × 8 = 16 legs."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Count the socks as you add one pair at a time. Start with one pair.",
+     "items": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Each pair adds two socks."
+     ],
+     "explain": "Four pairs make eight socks. You counted in twos."
+    },
+    {
+     "type": "sort",
+     "q": "Match each group of fives to its total.",
+     "items": [
+      "5 + 5 + 5",
+      "2 groups of 5",
+      "5 + 5",
+      "3 groups of 5"
+     ],
+     "bins": [
+      "10",
+      "15"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Count the fives in each group."
+     ],
+     "explain": "Two fives make ten and three fives make fifteen."
+    },
+    {
+     "type": "sort",
+     "q": "Match the groups of ten to their totals.",
+     "items": [
+      "10 + 10",
+      "3 groups of 10",
+      "10 + 10 + 10",
+      "2 groups of 10"
+     ],
+     "bins": [
+      "30",
+      "20"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Say ten for each group and count on."
+     ],
+     "explain": "Two tens make twenty. Three tens make thirty."
+    },
+    {
+     "type": "num",
+     "q": "Each hand has 5 fingers. How many fingers on 6 hands?",
+     "answer": "30",
+     "options": [
+      "30",
+      "11",
+      "25",
+      "35"
+     ],
+     "hints": [
+      "6 groups of 5.",
+      "Count in 5s six times.",
+      "5, 10, 15, 20, 25, 30."
+     ],
+     "explain": "6 × 5 = 30 fingers."
+    },
+    {
+     "type": "num",
+     "q": "Share 20 sweets equally into groups of 5. How many groups?",
+     "answer": "4",
+     "options": [
+      "4",
+      "5",
+      "15",
+      "25"
+     ],
+     "hints": [
+      "How many 5s make 20?",
+      "Count in 5s until 20.",
+      "5, 10, 15, 20 is four 5s."
+     ],
+     "explain": "20 shared into groups of 5 makes 4 groups."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Drawing groups",
+     "Skip counting",
+     "Adding the same number",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned that multiplying means equal groups and practised counting in 2s, 5s and 10s.",
+   "teacher": "Shows repeated addition as multiplication, skip counting in 2s, 5s and 10s, and grouping.",
+   "done": "Times means equal groups. Skip counting helps you multiply."
+  },
+  {
+   "id": "g2-fractions",
+   "grade": 2,
+   "subject": "Mathematics",
+   "title": "Halves, quarters and thirds",
+   "topic": "Fractions of shapes and groups",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 2 Mathematics: Numbers, Operations and Relationships (fractions: halves, quarters, thirds and fifths; sharing leading to fractions)",
+   "intention": "Today I am learning to share a whole into equal parts.",
+   "prompt": "How did you check the parts were equal?",
+   "lesson": [
+    {
+     "h": "A half",
+     "say": "When we cut something into two equal parts, each part is one half.",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"One of two equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"148\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"148\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><p>2 equal parts. Each part is <b>one half</b>.</p>"
+    },
+    {
+     "h": "A quarter",
+     "say": "When we cut something into four equal parts, each part is one quarter.",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"One of four equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"76\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"226\" y=\"2\" width=\"73\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><p>4 equal parts. Each part is <b>one quarter</b>.</p>"
+    },
+    {
+     "h": "A third",
+     "say": "When we cut something into three equal parts, each part is one third. The parts must be equal.",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"One of three equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"101\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"201\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg><p>3 equal parts. Each part is <b>one third</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Mum cuts a pizza into 4 equal slices. You eat 1 slice. What fraction did you eat?",
+    "steps": [
+     "The pizza has 4 equal parts.",
+     "You ate 1 part.",
+     "You ate one quarter."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What fraction is shaded?",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"1 out of 2 equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"148\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"151\" y=\"2\" width=\"148\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg>",
+     "options": [
+      "One half",
+      "One quarter",
+      "One third"
+     ],
+     "answer": 0,
+     "hints": [
+      "Count the equal parts.",
+      "There are 2 parts.",
+      "1 out of 2 is one half."
+     ],
+     "explain": "1 of 2 equal parts is one half."
+    },
+    {
+     "type": "mcq",
+     "q": "What fraction is shaded?",
+     "html": "<svg width=\"100%\" style=\"max-width:300px\" viewBox=\"0 0 300 44\" role=\"img\" aria-label=\"1 out of 3 equal parts shaded\"><rect x=\"1\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--shape-a)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"101\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/><rect x=\"201\" y=\"2\" width=\"98\" height=\"40\" rx=\"4\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-opacity=\"0.5\"/></svg>",
+     "options": [
+      "One third",
+      "One half",
+      "One quarter"
+     ],
+     "answer": 0,
+     "hints": [
+      "Count the parts.",
+      "There are 3 parts.",
+      "1 out of 3 is one third."
+     ],
+     "explain": "1 of 3 equal parts is one third."
+    },
+    {
+     "type": "sort",
+     "q": "Match each amount to half of it.",
+     "items": [
+      "10 sweets",
+      "6 sweets",
+      "8 sweets"
+     ],
+     "bins": [
+      "4 sweets",
+      "5 sweets",
+      "3 sweets"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Share each amount equally between two children."
+     ],
+     "explain": "Two lots of five make ten. Half of six is three and half of eight is four."
+    },
+    {
+     "type": "order",
+     "q": "Order the pieces of the same cake. Start with the smallest piece.",
+     "items": [
+      "One quarter",
+      "One third",
+      "One half"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "More equal pieces means each piece is smaller."
+     ],
+     "explain": "One of four equal pieces is smaller than one of three. One of two is the biggest here."
+    },
+    {
+     "type": "sort",
+     "q": "Match each amount to one quarter of it.",
+     "items": [
+      "8 apples",
+      "4 apples",
+      "12 apples"
+     ],
+     "bins": [
+      "3 apples",
+      "1 apple",
+      "2 apples"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
+     "hints": [
+      "Make four equal groups. Count just one group."
+     ],
+     "explain": "A quarter of eight is two. A quarter of four is one. A quarter of twelve is three."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you with fractions?",
+    "options": [
+     "The coloured bars",
+     "Thinking about food",
+     "Sharing into groups",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned halves, quarters and thirds, and found half and a quarter of a group.",
+   "teacher": "Shows recognition of unit fractions as equal parts of a whole and of a group.",
+   "done": "Fractions are equal parts of a whole."
+  },
+  {
+   "id": "g2-time",
+   "grade": 2,
+   "subject": "Mathematics",
+   "title": "Telling the time",
+   "topic": "O'clock and half past",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 2 Mathematics: Measurement (read 12-hour time in hours and half hours on analogue clocks; calendars and lengths of time)",
+   "intention": "Today I am learning to read o'clock and half past on a clock.",
+   "prompt": "How did the hands help you tell the time?",
+   "lesson": [
+    {
+     "h": "The clock hands",
+     "say": "A clock has a short hand and a long hand. The short hand shows the hour. The long hand shows the minutes.",
+     "html": "<svg width=\"140\" height=\"140\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"A clock showing 3 o'clock\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"50\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">12</text><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">11</text><line x1=\"50\" y1=\"50\" x2=\"72\" y2=\"50\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\" stroke=\"var(--brand)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"var(--ink)\"/></svg><p>The <b>short</b> hand shows the <b>hour</b>. The <b>long</b> hand shows the <b>minutes</b>.</p>"
+    },
+    {
+     "h": "O'clock",
+     "say": "When the long hand points to 12, it is o'clock. This clock shows three o'clock.",
+     "html": "<svg width=\"140\" height=\"140\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"A clock showing 3 o'clock\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"50\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">12</text><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">11</text><line x1=\"50\" y1=\"50\" x2=\"72\" y2=\"50\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\" stroke=\"var(--brand)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"var(--ink)\"/></svg><p>Long hand on <b>12</b> means <b>o'clock</b>. This is <b>3 o'clock</b>.</p>"
+    },
+    {
+     "h": "Half past",
+     "say": "When the long hand points to 6, it is half past. The short hand is halfway between two numbers. This clock shows half past four.",
+     "html": "<svg width=\"140\" height=\"140\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"A clock showing half past 4\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"50\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">12</text><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">11</text><line x1=\"50\" y1=\"50\" x2=\"65.55634918610404\" y2=\"65.55634918610404\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50.00000000000001\" y2=\"83\" stroke=\"var(--brand)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"var(--ink)\"/></svg><p>Long hand on <b>6</b> means <b>half past</b>. This is <b>half past 4</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "School starts at 8 o'clock. Where does the long hand point?",
+    "steps": [
+     "O'clock means the long hand is on 12.",
+     "The short hand points to 8.",
+     "The long hand points to 12."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What time does this clock show?",
+     "html": "<svg width=\"140\" height=\"140\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"A clock showing 7 o'clock\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"50\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">12</text><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">11</text><line x1=\"50\" y1=\"50\" x2=\"39\" y2=\"69.05255888325765\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\" stroke=\"var(--brand)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"var(--ink)\"/></svg>",
+     "options": [
+      "7 o'clock",
+      "12 o'clock",
+      "Half past 7"
+     ],
+     "answer": 0,
+     "hints": [
+      "Where is the long hand?",
+      "It is on 12, so it is o'clock.",
+      "The short hand is on 7."
+     ],
+     "explain": "It is 7 o'clock."
+    },
+    {
+     "type": "mcq",
+     "q": "What time does this clock show?",
+     "html": "<svg width=\"140\" height=\"140\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"A clock showing half past 2\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"var(--surface)\" stroke=\"var(--ink)\" stroke-width=\"2\"/><text x=\"50\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">12</text><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"var(--ink)\">11</text><line x1=\"50\" y1=\"50\" x2=\"71.25036817835951\" y2=\"44.30598100774454\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50.00000000000001\" y2=\"83\" stroke=\"var(--brand)\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"var(--ink)\"/></svg>",
+     "options": [
+      "Half past 2",
+      "2 o'clock",
+      "6 o'clock"
+     ],
+     "answer": 0,
+     "hints": [
+      "The long hand is on 6.",
+      "That means half past.",
+      "The short hand is just past 2."
+     ],
+     "explain": "It is half past 2."
+    },
+    {
+     "type": "sort",
+     "q": "Match each length of time to its minutes.",
+     "items": [
+      "One hour",
+      "Half an hour",
+      "Two half hours"
+     ],
+     "bins": [
+      "30 minutes",
+      "60 minutes"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Two half hours make one whole hour."
+     ],
+     "explain": "Half an hour is 30 minutes. Two halves make 60 minutes or one hour."
+    },
+    {
+     "type": "order",
+     "q": "Put the afternoon times in order. Start at one o’clock.",
+     "items": [
+      "One o’clock",
+      "Half past one",
+      "Two o’clock",
+      "Half past two"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Half past is halfway to the next hour."
+     ],
+     "explain": "Half past one comes between one and two. Half past two comes next."
+    },
+    {
+     "type": "order",
+     "q": "Put the day in order.",
+     "items": [
+      "Wake up at 6 o'clock",
+      "School at 8 o'clock",
+      "Supper at 6 in the evening"
+     ],
+     "orderLabel": "earliest to latest",
+     "hints": [
+      "What happens first in the morning?",
+      "Then school.",
+      "Supper is in the evening."
+     ],
+     "explain": "Wake up, school, then supper."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you read the clock?",
+    "options": [
+     "Looking at the long hand first",
+     "Counting in 5s",
+     "Thinking about my day",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned to read o'clock and half past on a clock. Ask them to read your kitchen clock.",
+   "teacher": "Shows reading analogue time to the hour and half hour and simple elapsed time.",
+   "done": "Long hand on 12 is o'clock. Long hand on 6 is half past."
+  },
+  {
+   "id": "g2-digraphs",
+   "grade": 2,
+   "subject": "English Home Language",
+   "title": "Two letters, one sound",
+   "topic": "Vowel digraphs ee, oo, ai, oa",
+   "domain": "Communication and Expression",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 2 English Home Language: Phonics (vowel digraphs such as ee, oo, ai, oa, ea; consonant digraphs sh, ch, th, wh)",
+   "intention": "Today I am reading words where two letters make one sound.",
+   "prompt": "Which two letters worked together?",
+   "lesson": [
+    {
+     "h": "Two letters, one sound",
+     "say": "Sometimes two letters make one sound. E and e together say ee, like in tree and see.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">tr-ee</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">s-ee</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">f-ee-t</span></div><p class=\"pics\" role=\"img\" aria-label=\"Tree, see, feet\">🌳 👀 🦶</p><p><b>ee</b> says one long sound.</p>"
+    },
+    {
+     "h": "oo and ai",
+     "say": "O and o say oo, like in moon. A and i say ai, like in rain.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">m-oo-n</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">sp-oo-n</span></div><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">r-ai-n</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">s-ai-l</span></div><p class=\"pics\" role=\"img\" aria-label=\"Moon, spoon, rain, sail\">🌙 🥄 🌧️ ⛵</p>"
+    },
+    {
+     "h": "oa and sh",
+     "say": "O and a say oa, like in boat. S and h say sh, like in ship.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">b-oa-t</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">g-oa-t</span></div><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">sh-i-p</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">f-i-sh</span></div><p class=\"pics\" role=\"img\" aria-label=\"Boat, goat, ship, fish\">🚤 🐐 🚢 🐟</p>"
+    }
+   ],
+   "example": {
+    "q": "Read the word: s, oa, p. What is it?",
+    "steps": [
+     "s says s.",
+     "oa says the long o sound.",
+     "s, oa, p makes soap."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the words by the sound in the middle.",
+     "items": [
+      "feet",
+      "moon",
+      "food",
+      "tree"
+     ],
+     "bins": [
+      "oo as in moon",
+      "ee as in see"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Say each word slowly. Listen for the long vowel."
+     ],
+     "explain": "Feet and tree have the ee sound. Moon and food have the oo sound."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word has the oo sound like moon?",
+     "pics": [
+      "🥄",
+      "🚤",
+      "🐟"
+     ],
+     "options": [
+      "spoon",
+      "boat",
+      "fish"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look for two o letters.",
+      "Sp, oo, n.",
+      "Spoon."
+     ],
+     "explain": "Spoon has the oo sound."
+    },
+    {
+     "type": "mcq",
+     "q": "Which letters make the sound in rain?",
+     "options": [
+      "ai",
+      "ee",
+      "oa"
+     ],
+     "answer": 0,
+     "hints": [
+      "Say rain slowly.",
+      "r, ai, n.",
+      "ai."
+     ],
+     "explain": "Rain has the ai sound."
+    },
+    {
+     "type": "order",
+     "q": "Build the word shop. Start with the two letters that make one sound.",
+     "items": [
+      "sh",
+      "o",
+      "p"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Say shop slowly. Keep the first two letters together."
+     ],
+     "explain": "The letters s and h make the first sound in shop."
+    },
+    {
+     "type": "sort",
+     "q": "Sort by sound.",
+     "items": [
+      "green",
+      "coat",
+      "sheep",
+      "road"
+     ],
+     "bins": [
+      "ee words",
+      "oa words"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for ee or oa.",
+      "Green and sheep have ee.",
+      "Coat and road have oa."
+     ],
+     "explain": "Green and sheep have ee. Coat and road have oa."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you read the words?",
+    "options": [
+     "Finding the letter pairs",
+     "Saying each sound",
+     "Using the picture",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read words where two letters make one sound, such as ee, oo, ai, oa and sh.",
+   "teacher": "Shows decoding of vowel digraphs ee, oo, ai, oa and the consonant digraph sh.",
+   "done": "Sometimes two letters work together to make one sound."
+  },
+  {
+   "id": "g2-punct",
+   "grade": 2,
+   "subject": "English Home Language",
+   "title": "Question marks and exclamation marks",
+   "topic": "Punctuation",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "caps": "CAPS Grade 2 English Home Language: Language Structure and Use (full stop, question mark, exclamation mark, comma in a list)",
+   "intention": "Today I am choosing the right mark to end a sentence.",
+   "prompt": "How did you know which mark to use?",
+   "lesson": [
+    {
+     "h": "Telling sentences",
+     "say": "A telling sentence gives information. It ends with a full stop. The dog is brown.",
+     "html": "<div class=\"passage-text\"><p>The dog is brown<b>.</b></p></div><p>A <b>telling</b> sentence ends with a <b>full stop</b>.</p>"
+    },
+    {
+     "h": "Asking sentences",
+     "say": "An asking sentence asks a question. It ends with a question mark. Where is my bag?",
+     "html": "<div class=\"passage-text\"><p>Where is my bag<b>?</b></p></div><p>Asking words: who, what, where, when, why, how. Use a <b>question mark</b>.</p>"
+    },
+    {
+     "h": "Strong feelings",
+     "say": "When we feel something strongly, we use an exclamation mark. Watch out! What a big fish!",
+     "html": "<div class=\"passage-text\"><p>Watch out<b>!</b></p><p>What a big fish<b>!</b></p></div><p>An <b>exclamation mark</b> shows surprise, excitement or danger.</p>"
+    }
+   ],
+   "example": {
+    "q": "Which mark ends this sentence? What is your name",
+    "steps": [
+     "It starts with what.",
+     "It is asking something.",
+     "It needs a question mark."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each sentence to its end mark.",
+     "items": [
+      "How old are you",
+      "I am eight",
+      "We live here",
+      "Where do you live"
+     ],
+     "bins": [
+      "Full stop",
+      "Question mark"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which sentences ask someone to answer?"
+     ],
+     "explain": "How old are you? and Where do you live? ask questions. The other two tell us something."
+    },
+    {
+     "type": "mcq",
+     "q": "Which mark ends this sentence? I have a red bike",
+     "options": [
+      "Full stop",
+      "Question mark",
+      "Exclamation mark"
+     ],
+     "answer": 0,
+     "hints": [
+      "Is it asking or telling?",
+      "It tells us something.",
+      "Telling sentences end with a full stop."
+     ],
+     "explain": "I have a red bike. It is a telling sentence."
+    },
+    {
+     "type": "mcq",
+     "q": "Which mark ends this sentence? Help, the house is on fire",
+     "options": [
+      "Exclamation mark",
+      "Question mark",
+      "Full stop"
+     ],
+     "answer": 0,
+     "hints": [
+      "This is very urgent.",
+      "It shows strong feeling.",
+      "An exclamation mark."
+     ],
+     "explain": "Help, the house is on fire! It shows danger."
+    },
+    {
+     "type": "order",
+     "q": "Build the list sentence. Put apples first and bananas last.",
+     "items": [
+      "I like",
+      "apples",
+      ",",
+      "pears",
+      "and bananas."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "A comma separates the first two foods."
+     ],
+     "explain": "I like apples, pears and bananas. The comma comes after apples."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the sentences.",
+     "items": [
+      "Can you swim",
+      "The sky is blue",
+      "Where do you live",
+      "We eat at six"
+     ],
+     "bins": [
+      "Needs ?",
+      "Needs ."
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones ask something?",
+      "Can and where are asking words.",
+      "The others tell."
+     ],
+     "explain": "Can you swim? Where do you live? The sky is blue. We eat at six."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you choose?",
+    "options": [
+     "Looking for asking words",
+     "Reading it in a voice",
+     "Thinking about feelings",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child chose between full stops, question marks and exclamation marks, and used commas in a list.",
+   "teacher": "Shows use of end punctuation by sentence type and commas in a list.",
+   "done": "Telling sentences end with a full stop, questions with a question mark."
+  },
+  {
+   "id": "g2-tense",
+   "grade": 2,
+   "subject": "English Home Language",
+   "title": "Yesterday, today and tomorrow",
+   "topic": "Past, present and future tense",
+   "domain": "Communication and Expression",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 2 English Home Language: Language Structure and Use (present, past and future tense)",
+   "intention": "Today I am learning how verbs change for yesterday, today and tomorrow.",
+   "prompt": "Which words told you when it happened?",
+   "lesson": [
+    {
+     "h": "Today: present",
+     "say": "Things happening now are in the present tense. Today I play.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Today</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">I play</span></div><p><b>Present</b> tense: it is happening <b>now</b>.</p>"
+    },
+    {
+     "h": "Yesterday: past",
+     "say": "Things that already happened are in the past tense. We often add e d. Yesterday I played.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Yesterday</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">I played</span></div><p><b>Past</b> tense: it already happened. Many verbs add <b>-ed</b>.</p>"
+    },
+    {
+     "h": "Tomorrow: future",
+     "say": "Things that will happen are in the future tense. We use will. Tomorrow I will play.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tomorrow</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">I will play</span></div><p><b>Future</b> tense: it <b>will</b> happen.</p>"
+    }
+   ],
+   "example": {
+    "q": "Change to the past: Today I jump.",
+    "steps": [
+     "Past means it already happened.",
+     "Add e d to jump.",
+     "Yesterday I jumped."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the actions by when they happen.",
+     "items": [
+      "I walked",
+      "I am walking",
+      "We are playing",
+      "We played"
+     ],
+     "bins": [
+      "Happening now",
+      "Already happened"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for am or are before an action ending in ing."
+     ],
+     "explain": "Walked and played tell about the past. Am walking and are playing mean now."
+    },
+    {
+     "type": "order",
+     "q": "Build a sentence about tomorrow. Start with the time word.",
+     "items": [
+      "Tomorrow",
+      "I",
+      "will visit",
+      "my granny."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the person who is going to visit before the action."
+     ],
+     "explain": "Tomorrow I will visit my granny. Will visit tells us it is still to come."
+    },
+    {
+     "type": "mcq",
+     "q": "Which sentence is happening now?",
+     "options": [
+      "She is reading.",
+      "She read.",
+      "She will read."
+     ],
+     "answer": 0,
+     "hints": [
+      "Now means present.",
+      "Is reading is happening now.",
+      "She is reading."
+     ],
+     "explain": "She is reading. It is happening now."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word shows the future?",
+     "options": [
+      "will",
+      "yesterday",
+      "jumped"
+     ],
+     "answer": 0,
+     "hints": [
+      "Future means later.",
+      "Will tells us it has not happened yet.",
+      "Will."
+     ],
+     "explain": "Will shows the future."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into past and future.",
+     "items": [
+      "I cooked",
+      "I will cook",
+      "We danced",
+      "We will dance"
+     ],
+     "bins": [
+      "Past",
+      "Future"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for e d or will.",
+      "Cooked and danced already happened.",
+      "Will cook and will dance are later."
+     ],
+     "explain": "Cooked and danced are past. Will cook and will dance are future."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you?",
+    "options": [
+     "Looking for e d",
+     "Looking for will",
+     "Thinking yesterday, today, tomorrow",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how verbs change for past, present and future.",
+   "teacher": "Shows regular past tense with -ed, present tense and future with will.",
+   "done": "Verbs change to show yesterday, today and tomorrow."
+  },
+  {
+   "id": "g2-poem",
+   "grade": 2,
+   "subject": "English Home Language",
+   "title": "Poem: The Year Goes Round",
+   "topic": "Reading a poem and rhyme",
+   "domain": "Communication and Expression",
+   "category": "Creativity",
+   "caps": "CAPS Grade 2 English Home Language: Reading and Viewing (read a poem; answer questions; identify rhyming words; make up own rhymes)",
+   "intention": "Today I am reading a poem and finding the rhyming words.",
+   "prompt": "Which season in the poem do you like best?",
+   "passage": "<div class=\"passage-text\"><p><b>The Year Goes Round</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>In summer, the sun is hot and high,<br>We swim and play below the sky.</p>\n<p>In autumn, leaves turn brown and fall,<br>The wind blows cool across the wall.</p>\n<p>In winter, nights are long and cold,<br>We wear warm jerseys, new and old.</p>\n<p>In spring, the flowers start to grow,<br>And baby birds sing soft and low.</p></div>",
+   "lesson": [
+    {
+     "h": "Read the poem",
+     "say": "Read the poem, or press Read aloud to hear it.",
+     "html": "<div class=\"passage-text\"><p><b>The Year Goes Round</b> <span class=\"muted\">(a 2to.iQ poem)</span></p>\n<p>In summer, the sun is hot and high,<br>We swim and play below the sky.</p>\n<p>In autumn, leaves turn brown and fall,<br>The wind blows cool across the wall.</p>\n<p>In winter, nights are long and cold,<br>We wear warm jerseys, new and old.</p>\n<p>In spring, the flowers start to grow,<br>And baby birds sing soft and low.</p></div>"
+    },
+    {
+     "h": "Verses",
+     "say": "A poem is written in short lines. A group of lines is called a verse. This poem has four verses, one for each season.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Summer</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Autumn</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Winter</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Spring</span></div><p>Each <b>verse</b> is about one <b>season</b>.</p>"
+    },
+    {
+     "h": "Rhyme",
+     "say": "Poems often rhyme. High rhymes with sky. Fall rhymes with wall.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">high, sky</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">fall, wall</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">cold, old</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">grow, low</span></div><p>Rhyming words <b>sound the same at the end</b>.</p>"
+    }
+   ],
+   "example": {
+    "q": "Which word rhymes with high?",
+    "steps": [
+     "Say high.",
+     "Look at the end of the next line.",
+     "Sky rhymes with high."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the clues in the poem to summer or autumn.",
+     "items": [
+      "Brown leaves",
+      "Swimming",
+      "Hot sun",
+      "Cool wind"
+     ],
+     "bins": [
+      "Summer",
+      "Autumn"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Read the first two verses again."
+     ],
+     "explain": "The summer verse has swimming and hot sun. The autumn verse has brown leaves and cool wind."
+    },
+    {
+     "type": "mcq",
+     "q": "What do we wear in winter?",
+     "options": [
+      "Warm jerseys",
+      "Swimming costumes",
+      "Sunglasses"
+     ],
+     "answer": 0,
+     "hints": [
+      "Winter is cold.",
+      "Look at verse three.",
+      "Warm jerseys."
+     ],
+     "explain": "In winter we wear warm jerseys."
+    },
+    {
+     "type": "sort",
+     "q": "Match the rhyming words from the poem.",
+     "items": [
+      "grow",
+      "fall",
+      "high",
+      "cold"
+     ],
+     "bins": [
+      "sky",
+      "low",
+      "old",
+      "wall"
+     ],
+     "answer": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "hints": [
+      "Listen to the end of each line."
+     ],
+     "explain": "Grow rhymes with low, fall with wall, high with sky and cold with old."
+    },
+    {
+     "type": "mcq",
+     "q": "How many verses does the poem have?",
+     "options": [
+      "4",
+      "2",
+      "8"
+     ],
+     "answer": 0,
+     "hints": [
+      "One verse for each season.",
+      "How many seasons are there?",
+      "4."
+     ],
+     "explain": "The poem has 4 verses, one per season."
+    },
+    {
+     "type": "order",
+     "q": "Put the seasons in the order of the poem.",
+     "items": [
+      "Summer",
+      "Autumn",
+      "Winter",
+      "Spring"
+     ],
+     "orderLabel": "first verse to last verse",
+     "hints": [
+      "The poem starts with the hot season.",
+      "Then leaves fall.",
+      "Spring is last."
+     ],
+     "explain": "Summer, autumn, winter, spring."
+    }
+   ],
+   "reflect": {
+    "q": "How did you enjoy the poem best?",
+    "options": [
+     "Reading it myself",
+     "Listening to it",
+     "Finding the rhymes",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child read a poem about the seasons and found rhyming words.",
+   "teacher": "Shows comprehension of a poem, the concept of a verse, and identification of rhyming pairs.",
+   "done": "Poems have verses, and many poems rhyme."
+  },
+  {
+   "id": "g2-bully",
+   "grade": 2,
+   "subject": "Life Skills",
+   "title": "Friends and bullying",
+   "topic": "Myself and others",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "caps": "CAPS Grade 2 Life Skills, Personal and Social Well-being, Term 1: Myself and others (qualities of friends; sharing, helping, respect; dealing with conflict and bullying)",
+   "intention": "Today I am learning what makes a good friend and what to do about bullying.",
+   "prompt": "What makes you a good friend?",
+   "lesson": [
+    {
+     "h": "A good friend",
+     "say": "A good friend is kind, shares, listens and helps you.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Kind, caring, listening\">🤝 💛 👂</p><p>Good friends are <b>kind</b>, <b>fair</b> and <b>helpful</b>.</p>"
+    },
+    {
+     "h": "What bullying is",
+     "say": "Bullying is when someone hurts or frightens another person again and again, on purpose.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"A worried child\">😟</p><p><b>Bullying</b> happens on purpose and keeps happening. It is never okay.</p>"
+    },
+    {
+     "h": "What to do",
+     "say": "If you are bullied or see bullying, tell a grown-up you trust. Telling is not tattling. It keeps people safe.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Say stop</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Walk away</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tell a grown-up</span></div><p><b>Tell a trusted grown-up</b>, like a teacher or parent.</p>"
+    }
+   ],
+   "example": {
+    "q": "Every day, a boy takes Zola's lunch and laughs at her. What should Zola do?",
+    "steps": [
+     "This keeps happening and it is on purpose.",
+     "It is bullying.",
+     "Zola should tell a grown-up she trusts."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the words people say. Which include someone and which leave someone out?",
+     "items": [
+      "Join our game",
+      "Go away",
+      "You cannot play with us",
+      "There is space for you"
+     ],
+     "bins": [
+      "Includes",
+      "Leaves out"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Imagine hearing the words when you want to join a game."
+     ],
+     "explain": "An invitation lets someone know there is room for them."
+    },
+    {
+     "type": "mcq",
+     "q": "Someone is pushing a child at break every day. What is this?",
+     "options": [
+      "Bullying",
+      "A game",
+      "Helping"
+     ],
+     "answer": 0,
+     "hints": [
+      "It happens again and again.",
+      "It hurts someone.",
+      "Bullying."
+     ],
+     "explain": "Hurting someone again and again on purpose is bullying."
+    },
+    {
+     "type": "mcq",
+     "q": "Who can you tell about bullying?",
+     "options": [
+      "A trusted grown-up",
+      "Nobody",
+      "Only the bully"
+     ],
+     "answer": 0,
+     "hints": [
+      "Grown-ups can help stop it.",
+      "Who keeps you safe?",
+      "A trusted grown-up."
+     ],
+     "explain": "Tell a teacher, parent or another grown-up you trust."
+    },
+    {
+     "type": "order",
+     "q": "Put the conversation in order. A new child is sitting alone.",
+     "items": [
+      "Would you like to join us?",
+      "Yes please. What are you playing?",
+      "We are playing a guessing game."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Look for the invitation first. Then find the reply."
+     ],
+     "explain": "The invitation comes first. The new child asks about the game and a friend explains it."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into kind and unkind.",
+     "items": [
+      "Helping someone up",
+      "Calling names",
+      "Sharing a snack",
+      "Taking someone's things"
+     ],
+     "bins": [
+      "Kind",
+      "Unkind"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "How would the other person feel?",
+      "Helping and sharing feel good.",
+      "Calling names and taking things hurt."
+     ],
+     "explain": "Helping and sharing are kind."
+    }
+   ],
+   "reflect": {
+    "q": "How do you show you are a good friend?",
+    "options": [
+     "I share",
+     "I listen",
+     "I help",
+     "I include others"
+    ]
+   },
+   "parent": "Your child talked about friendship and learned to tell a trusted adult about bullying.",
+   "teacher": "Shows understanding of friendship qualities, recognising bullying and seeking adult help.",
+   "done": "Good friends are kind. Tell a trusted grown-up about bullying."
+  },
+  {
+   "id": "g2-seasons",
+   "grade": 2,
+   "subject": "Life Skills",
+   "title": "The four seasons",
+   "topic": "Seasons and how they change things",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 2 Life Skills, Beginning Knowledge, Term 2: Seasons (the four seasons; effects on people, plants and animals)",
+   "intention": "Today I am learning about the four seasons and how they change our lives.",
+   "prompt": "Which season is it now where you live?",
+   "lesson": [
+    {
+     "h": "Four seasons",
+     "say": "There are four seasons in a year: summer, autumn, winter and spring.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Summer, autumn, winter, spring\">☀️ 🍂 ❄️ 🌸</p><div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Summer</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Autumn</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Winter</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Spring</span></div>"
+    },
+    {
+     "h": "In South Africa",
+     "say": "In South Africa, summer is in December and winter is in June and July. In parts of the country, most rain falls in summer. In the Western Cape, most rain falls in winter.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">December: summer</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">July: winter</span></div><p>Our seasons are the opposite of countries in the north.</p>"
+    },
+    {
+     "h": "Plants and animals",
+     "say": "In autumn many trees lose their leaves. In spring, plants grow new leaves and flowers, and many animals have babies.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Leaves fall, then flowers and chicks\">🍂 🌳 → 🌸 🐣</p><p>Seasons change what <b>plants</b> and <b>animals</b> do.</p>"
+    }
+   ],
+   "example": {
+    "q": "It is cold and the days are short. Which season is it?",
+    "steps": [
+     "Cold weather.",
+     "Short days and long nights.",
+     "It is winter."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the months into summer and winter in South Africa.",
+     "items": [
+      "January",
+      "June",
+      "July",
+      "December"
+     ],
+     "bins": [
+      "Winter",
+      "Summer"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Think about the weather around the end of the school year."
+     ],
+     "explain": "December and January are in summer. June and July are in winter."
+    },
+    {
+     "type": "mcq",
+     "q": "When do many trees lose their leaves?",
+     "options": [
+      "Autumn",
+      "Spring",
+      "Summer"
+     ],
+     "answer": 0,
+     "hints": [
+      "Leaves turn brown first.",
+      "It is the season before winter.",
+      "Autumn."
+     ],
+     "explain": "Many trees lose their leaves in autumn."
+    },
+    {
+     "type": "mcq",
+     "q": "When do flowers start to bloom?",
+     "pics": [
+      "🌸",
+      "❄️"
+     ],
+     "options": [
+      "Spring",
+      "Winter"
+     ],
+     "fixed": true,
+     "answer": 0,
+     "hints": [
+      "After the cold.",
+      "New life starts.",
+      "Spring."
+     ],
+     "explain": "Flowers bloom in spring."
+    },
+    {
+     "type": "order",
+     "q": "Put the seasons in order, starting with summer.",
+     "items": [
+      "Summer",
+      "Autumn",
+      "Winter",
+      "Spring"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "After summer it gets cooler.",
+      "Then cold.",
+      "Then flowers."
+     ],
+     "explain": "Summer, autumn, winter, spring."
+    },
+    {
+     "type": "sort",
+     "q": "What do we wear?",
+     "items": [
+      "Shorts",
+      "Scarf",
+      "Sun hat",
+      "Gloves"
+     ],
+     "bins": [
+      "Summer",
+      "Winter"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Summer is hot, winter is cold.",
+      "Scarves and gloves keep us warm.",
+      "Shorts and sun hats are for hot days."
+     ],
+     "explain": "Shorts and sun hats for summer. Scarf and gloves for winter."
+    }
+   ],
+   "reflect": {
+    "q": "Which season do you like best?",
+    "options": [
+     "Summer",
+     "Autumn",
+     "Winter",
+     "Spring"
+    ]
+   },
+   "parent": "Your child learned the four seasons and how they change weather, plants, animals and clothes.",
+   "teacher": "Shows naming and sequencing the seasons and describing their effects on people, plants and animals.",
+   "done": "The four seasons change our weather, plants and animals."
+  },
+  {
+   "id": "g2-animalhomes",
+   "grade": 2,
+   "subject": "Life Skills",
+   "title": "Animal homes",
+   "topic": "Where animals live",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "CAPS Grade 2 Life Skills, Beginning Knowledge, Term 2: Animal homes (creatures that build, find or carry their homes); Animals that live in water",
+   "intention": "Today I am learning how animals build, find or carry their homes.",
+   "prompt": "Which animal home surprised you?",
+   "lesson": [
+    {
+     "h": "Animals that build",
+     "say": "Some animals build their homes. Birds build nests. Weaver birds weave nests from grass. Bees build a hive.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Nest and bee\">🪺 🐝</p><p>Birds build <b>nests</b>. Bees build <b>hives</b>.</p>"
+    },
+    {
+     "h": "Animals that find",
+     "say": "Some animals find a home. A bat finds a cave. A meerkat lives in a burrow under the ground.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Bat and hole\">🦇 🕳️</p><p>Animals can find <b>caves</b>, <b>holes</b> and <b>trees</b> to live in.</p>"
+    },
+    {
+     "h": "Animals that carry",
+     "say": "Some animals carry their homes on their backs. A snail and a tortoise carry their shells.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Snail and tortoise\">🐌 🐢</p><p>A <b>shell</b> is a home you can carry.</p>"
+    }
+   ],
+   "example": {
+    "q": "A hermit crab lives in an empty shell and moves to a bigger one when it grows. Does it build, find or carry its home?",
+    "steps": [
+     "It does not make the shell.",
+     "It finds an empty shell, and takes it with it.",
+     "It finds and carries its home."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each animal to its home.",
+     "items": [
+      "Weaver bird",
+      "Bee",
+      "Bat"
+     ],
+     "bins": [
+      "Hive",
+      "Cave",
+      "Nest"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "One animal weaves grass. Another makes honey."
+     ],
+     "explain": "A weaver bird builds a nest. Bees live in a hive and a bat can shelter in a cave."
+    },
+    {
+     "type": "mcq",
+     "q": "Which animal carries its home?",
+     "pics": [
+      "🐢",
+      "🐝",
+      "🦇"
+     ],
+     "options": [
+      "Tortoise",
+      "Bee",
+      "Bat"
+     ],
+     "answer": 0,
+     "hints": [
+      "Its home is on its back.",
+      "It has a hard shell.",
+      "Tortoise."
+     ],
+     "explain": "A tortoise carries its shell."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the homes by where they are found.",
+     "items": [
+      "Meerkat burrow",
+      "Nest in a tree",
+      "Burrow in soil",
+      "Hive on a branch"
+     ],
+     "bins": [
+      "Above ground",
+      "Underground"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which homes are dug into soil?"
+     ],
+     "explain": "Meerkats live in burrows below ground. A branch holds the hive or nest above ground."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the animals.",
+     "items": [
+      "Weaver bird",
+      "Snail",
+      "Bee",
+      "Tortoise"
+     ],
+     "bins": [
+      "Builds a home",
+      "Carries a home"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones make their homes?",
+      "Weaver birds and bees build.",
+      "Snails and tortoises carry shells."
+     ],
+     "explain": "Weaver birds and bees build. Snails and tortoises carry."
+    },
+    {
+     "type": "mcq",
+     "q": "Which animal lives in the sea?",
+     "pics": [
+      "🐙",
+      "🐒",
+      "🐄"
+     ],
+     "options": [
+      "Octopus",
+      "Monkey",
+      "Cow"
+     ],
+     "answer": 0,
+     "hints": [
+      "It has eight arms.",
+      "It swims.",
+      "Octopus."
+     ],
+     "explain": "An octopus lives in the sea."
+    }
+   ],
+   "reflect": {
+    "q": "Which animal home would you like to see?",
+    "options": [
+     "A weaver nest",
+     "A beehive",
+     "A burrow",
+     "A shell"
+    ]
+   },
+   "parent": "Your child learned how animals build, find or carry their homes.",
+   "teacher": "Shows classification of animal homes as built, found or carried, and identifying a water creature.",
+   "done": "Animals build, find or carry their homes."
+  },
+  {
+   "id": "g2-road",
+   "grade": 2,
+   "subject": "Life Skills",
+   "title": "Road safety",
+   "topic": "Crossing the road and road signs",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 2 Life Skills, Personal and Social Well-being, Term 3: Road safety (rules for pedestrians and passengers; road signs; scholar patrols)",
+   "intention": "Today I am learning how to stay safe on the road.",
+   "prompt": "What will you do the next time you cross a road?",
+   "lesson": [
+    {
+     "h": "Stop, look and listen",
+     "say": "Before you cross, stop at the side of the road. Look right, look left and look right again. Listen for cars.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Stop</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Look right</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Look left</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Look right</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Listen</span></div><p>Cross only when the road is <b>clear</b>. Walk, do not run.</p>"
+    },
+    {
+     "h": "Safe places to cross",
+     "say": "Cross the road at a pedestrian crossing. Or cross at a traffic light when the green man shows. Or cross where a scholar patrol helps you.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Crossing, traffic light, walking\">🚸 🚦 🧍</p><p><b>Green man</b> means you may cross. <b>Red man</b> means wait.</p>"
+    },
+    {
+     "h": "In a car or taxi",
+     "say": "In a car, always wear your seatbelt. Get in and out on the side of the pavement, not the road.",
+     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Car and seatbelt\">🚗 🔒</p><p>Buckle your <b>seatbelt</b> every time.</p>"
+    }
+   ],
+   "example": {
+    "q": "Neo wants to cross the road to the shop. There is a pedestrian crossing a little further on. What should he do?",
+    "steps": [
+     "Crossings are safer.",
+     "Walk to the crossing.",
+     "Stop, look right, left and right again, then cross."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What should you do first before crossing?",
+     "options": [
+      "Stop at the side of the road",
+      "Run across",
+      "Close your eyes"
+     ],
+     "answer": 0,
+     "hints": [
+      "Do not rush.",
+      "First you stop.",
+      "Stop at the side of the road."
+     ],
+     "explain": "Always stop at the side of the road first."
+    },
+    {
+     "type": "mcq",
+     "q": "The traffic light shows the red man. What do you do?",
+     "options": [
+      "Wait",
+      "Cross quickly",
+      "Dance"
+     ],
+     "answer": 0,
+     "hints": [
+      "Red means stop.",
+      "Do not cross.",
+      "Wait."
+     ],
+     "explain": "Red man means wait."
+    },
+    {
+     "type": "order",
+     "q": "Put the parts of a car journey in order.",
+     "items": [
+      "Sit in your seat",
+      "Fasten your seat belt",
+      "The car sets off",
+      "Arrive at the destination"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Think about what happens before the car starts moving."
+     ],
+     "explain": "The seat belt is fastened before the trip begins."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps in order.",
+     "items": [
+      "Stop at the side",
+      "Look right, left and right again",
+      "Cross when it is clear"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What do you do first?",
+      "Then you look.",
+      "Then you cross."
+     ],
+     "explain": "Stop, look, then cross."
+    },
+    {
+     "type": "sort",
+     "q": "Sort into safe and not safe.",
+     "items": [
+      "Crossing at the green man",
+      "Playing ball in the road",
+      "Wearing a seatbelt",
+      "Crossing between parked cars"
+     ],
+     "bins": [
+      "Safe",
+      "Not safe"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which could get you hurt?",
+      "Playing in the road and crossing between cars are dangerous.",
+      "The green man and seatbelts are safe."
+     ],
+     "explain": "Crossing at the green man and wearing a seatbelt are safe."
+    }
+   ],
+   "reflect": {
+    "q": "What will you remember?",
+    "options": [
+     "Stop, look and listen",
+     "Wait for the green man",
+     "Wear my seatbelt",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child learned how to cross the road safely and to wear a seatbelt. Practise on your next walk together.",
+   "teacher": "Shows knowledge of pedestrian rules, traffic light signals and passenger safety.",
+   "done": "Stop, look and listen before you cross the road."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp2-block-graph",
+   "grade": 2,
+   "title": "Block graphs",
+   "topic": "Statistics: tally charts and block graphs",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 2: Statistics and probability: collect data in a tally chart and show it in a block graph",
+   "intention": "Today I am reading and making a block graph.",
+   "prompt": "How could you show which pet your class likes best?",
+   "lesson": [
+    {
+     "h": "Collect",
+     "say": "Ask a question and record answers with tally marks.",
+     "html": "<p>Dog |||| · Cat ||| · Fish ||</p>"
+    },
+    {
+     "h": "Block graph",
+     "say": "In a block graph, each block stands for one answer. Use one row for each pet.",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>"
+    },
+    {
+     "h": "Read it",
+     "say": "The longest row shows the most popular pet. Compare rows to see the difference.",
+     "html": "<p>Dog 4 · Cat 3 · Fish 2</p>"
+    }
+   ],
+   "example": {
+    "q": "Dog 4, fish 2. How many more chose dog?",
+    "steps": [
+     "Dog has 4 blocks.",
+     "Fish has 2 blocks.",
+     "4 − 2 = 2 more."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Each block is one vote. Put the pets in order from fewest votes to most.",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>",
+     "items": [
+      "Fish",
+      "Cat",
+      "Dog"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Count the blocks beside each pet."
+     ],
+     "explain": "Fish has two votes, cat has three and dog has four."
+    },
+    {
+     "type": "sort",
+     "q": "Match each pet to the number of votes in the graph.",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>",
+     "items": [
+      "Dog",
+      "Fish",
+      "Cat"
+     ],
+     "bins": [
+      "3",
+      "4",
+      "2"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Count each row once. Each block stands for one child."
+     ],
+     "explain": "Four chose dog, two chose fish and three chose cat."
+    },
+    {
+     "type": "num",
+     "q": "How many children were asked altogether?",
+     "html": "<div role=\"img\" aria-label=\"Pet votes. Dog has four blocks, cat has three and fish has two.\">\n    <div><span style=\"display:inline-block;width:4em\">Dog</span> ■ ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Cat</span> ■ ■ ■</div>\n    <div><span style=\"display:inline-block;width:4em\">Fish</span> ■ ■</div>\n  </div>",
+     "answer": "9",
+     "options": [
+      "9",
+      "4",
+      "8",
+      "10"
+     ],
+     "hints": [
+      "Add all the rows.",
+      "4 + 3 + 2.",
+      "9."
+     ],
+     "explain": "4 + 3 + 2 = 9 children."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Tally first",
+     "Counting blocks",
+     "Comparing rows",
+     "Not sure"
+    ]
+   },
+   "parent": "Make a block graph of family members' favourite fruits with blocks or paper squares.",
+   "teacher": "Shows recording data with tallies and interpreting block graphs (Cambridge Primary Mathematics Stage 2: statistics).",
+   "done": "Each block stands for one vote. The longest row shows the most popular pet."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "English",
+   "domain": "Communication and Expression",
+   "id": "camp2-characters",
+   "grade": 2,
+   "title": "Characters in stories",
+   "topic": "Reading: characters",
+   "category": "Communication",
+   "caps": "Cambridge Primary English (0058), Stage 2: Reading: identify characters and describe them using evidence from the text",
+   "intention": "Today I am describing a character using clues from the story.",
+   "prompt": "Who is your favourite character in a story?",
+   "lesson": [
+    {
+     "h": "Characters",
+     "say": "Characters are the people or animals in a story.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🐢 🐇</p>"
+    },
+    {
+     "h": "Clues",
+     "say": "The story gives clues about what a character is like, from what they say and do.",
+     "html": "<div class=\"passage-text\"><p><b>Tortoise and Hare</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Hare laughed at Tortoise. “You're so slow!” he said. Tortoise said nothing. He just kept walking, step by step, all day long.</p></div>"
+    },
+    {
+     "h": "Describe",
+     "say": "Hare is rude and boastful. Tortoise is patient and determined.",
+     "html": "<p>Hare: rude · Tortoise: patient</p>"
+    }
+   ],
+   "example": {
+    "q": "What clue shows Tortoise is patient?",
+    "steps": [
+     "Find what Tortoise does.",
+     "He kept walking, step by step, all day.",
+     "He doesn't give up: he is patient."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each clue to the character in the story.",
+     "items": [
+      "Laughed at the other animal",
+      "Kept walking",
+      "Said nothing",
+      "Called the other animal slow"
+     ],
+     "bins": [
+      "Tortoise",
+      "Hare"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which animal spoke? Which kept going?"
+     ],
+     "explain": "Hare laughed and spoke. Tortoise stayed quiet and kept walking."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word describes Hare?",
+     "options": [
+      "Rude",
+      "Kind",
+      "Shy",
+      "Patient"
+     ],
+     "answer": 0,
+     "hints": [
+      "He laughed at Tortoise.",
+      "That isn't nice.",
+      "Rude."
+     ],
+     "explain": "Laughing at Tortoise is rude."
+    },
+    {
+     "type": "order",
+     "q": "Put the events in order. Start with Hare laughing.",
+     "items": [
+      "Hare laughed",
+      "Hare said “You’re so slow!”",
+      "Tortoise kept walking all day"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Think about how Tortoise responded to the words."
+     ],
+     "explain": "Tortoise kept going after Hare laughed. That shows determination."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Finding clues",
+     "Describing words",
+     "The story",
+     "Not sure"
+    ]
+   },
+   "parent": "When you read together, ask: what is this character like, and how do you know?",
+   "teacher": "Shows describing characters using evidence from actions and speech (Cambridge Primary English Stage 2: reading).",
+   "done": "Use what characters say and do as clues."
+  },
+  {
+   "curriculum": "Cambridge",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp2-habitats",
+   "grade": 2,
+   "title": "Habitats",
+   "topic": "Biology: habitats",
+   "caps": "Cambridge Primary Science (0097), Stage 2: Biology: identify habitats and explain how they meet the needs of the plants and animals living there",
+   "intention": "Today I am matching animals to their habitats.",
+   "prompt": "Where would a fish live?",
+   "lesson": [
+    {
+     "h": "A habitat",
+     "say": "A habitat is the place where a plant or animal lives. It gives them food, water and shelter.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Food</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Water</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Shelter</span></div>"
+    },
+    {
+     "h": "Different habitats",
+     "say": "Fish live in water. Camels live in deserts. Monkeys live in forests.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🐟🌊 · 🐪🏜️ · 🐒🌳</p>"
+    },
+    {
+     "h": "Suited to it",
+     "say": "Animals have features that suit their habitat. A fish has gills to breathe in water.",
+     "html": "<p>Fish: gills and fins for water.</p>"
+    }
+   ],
+   "example": {
+    "q": "Why does a camel suit the desert?",
+    "steps": [
+     "The desert is hot and dry.",
+     "A camel can go a long time without water.",
+     "So it is suited to the desert."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "What is a habitat?",
+     "options": [
+      "The place where an animal or plant lives",
+      "A kind of food",
+      "A baby animal",
+      "A type of weather"
+     ],
+     "answer": 0,
+     "hints": [
+      "It's a home.",
+      "It gives food and shelter.",
+      "Where it lives."
+     ],
+     "explain": "A habitat is where a plant or animal lives."
+    },
+    {
+     "type": "sort",
+     "q": "Match each animal to its habitat.",
+     "items": [
+      "Fish",
+      "Camel",
+      "Whale",
+      "Scorpion"
+     ],
+     "bins": [
+      "Water",
+      "Desert"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones swim?",
+      "Which ones live where it's dry?",
+      "Fish and whales swim."
+     ],
+     "explain": "Fish and whales live in water; camels and scorpions live in deserts."
+    },
+    {
+     "type": "sort",
+     "q": "Match each thing a habitat gives a bird to the need it meets.",
+     "items": [
+      "Seeds to eat",
+      "A place to hide",
+      "A pool to drink from"
+     ],
+     "bins": [
+      "Shelter",
+      "Water",
+      "Food"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which one helps a thirsty bird?"
+     ],
+     "explain": "Seeds provide food. A hiding place gives shelter and a pool provides water."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Food, water, shelter",
+     "Matching animals",
+     "Special features",
+     "Not sure"
+    ]
+   },
+   "parent": "Look for habitats in your garden or park: under stones, in trees, near water.",
+   "teacher": "Shows identifying habitats and explaining how they meet living things' needs (Cambridge Primary Science Stage 2: biology).",
+   "done": "A habitat gives food, water and shelter, and animals suit their habitats."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Science",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "pyp2-sci-life-cycles",
+   "grade": 2,
+   "title": "Life cycles",
+   "topic": "Sharing the planet: life cycles",
+   "caps": "IB PYP Science, transdisciplinary theme 'Sharing the planet': living things grow and change through life cycles",
+   "intention": "Today I am putting a life cycle in order.",
+   "prompt": "Were you always as big as you are now?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Living things grow and change in a cycle. Key concept: Change. Today we are thinkers.",
+     "html": "<p><b>Central idea:</b> Living things grow and change in a cycle.</p><p>Key concept: <b>Change</b> · Learner profile: <b>Thinkers</b></p>"
+    },
+    {
+     "h": "A butterfly",
+     "say": "A butterfly starts as an egg, hatches into a caterpillar, becomes a pupa, then an adult butterfly that lays eggs.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🥚 → 🐛 → 🫘 → 🦋</p>"
+    },
+    {
+     "h": "A cycle",
+     "say": "It's called a cycle because it goes round and round: the adult lays eggs and it starts again.",
+     "html": "<p>egg → caterpillar → pupa → butterfly → egg…</p>"
+    }
+   ],
+   "example": {
+    "q": "What comes after the caterpillar?",
+    "steps": [
+     "The caterpillar eats and grows.",
+     "Then it makes a hard case.",
+     "It becomes a pupa."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the butterfly's life cycle in order.",
+     "items": [
+      "Egg",
+      "Caterpillar",
+      "Pupa",
+      "Butterfly"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "It starts tiny.",
+      "Then it eats and grows.",
+      "It ends with wings."
+     ],
+     "explain": "Egg, caterpillar, pupa, butterfly."
+    },
+    {
+     "type": "order",
+     "q": "Start with an adult butterfly. Show how the cycle begins again.",
+     "items": [
+      "The adult lays an egg",
+      "A caterpillar hatches",
+      "A pupa forms",
+      "A new butterfly emerges"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Think about what hatches from the egg."
+     ],
+     "explain": "A new butterfly can lay eggs and start the cycle again."
+    },
+    {
+     "type": "mcq",
+     "q": "A frog's life cycle starts with…",
+     "options": [
+      "eggs (frogspawn)",
+      "a tadpole with legs",
+      "an adult frog",
+      "a pupa"
+     ],
+     "answer": 0,
+     "hints": [
+      "Most animals start as eggs.",
+      "Frogs lay frogspawn.",
+      "Eggs."
+     ],
+     "explain": "Frogs start as eggs, called frogspawn."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The order",
+     "Why it's a cycle",
+     "Thinking like a thinker",
+     "Not sure"
+    ]
+   },
+   "parent": "Look at photos of your child as a baby and talk about how people grow and change.",
+   "teacher": "Shows sequencing life cycles and explaining their cyclical nature (IB PYP Science, Sharing the planet).",
+   "done": "Living things grow and change in a cycle."
+  },
+  {
+   "subject": "Mathematics",
+   "curriculum": "Cambridge",
+   "domain": "Logical and Analytical Thinking",
+   "id": "camp2-odd-even",
+   "grade": 2,
+   "title": "Odd and even numbers",
+   "topic": "Number: properties",
+   "category": "Pattern Thinking",
+   "caps": "Cambridge Primary Mathematics (0096), Stage 2: Number (recognising odd and even numbers)",
+   "intention": "Today I am sorting numbers into odd and even.",
+   "prompt": "Can you share 7 sweets fairly between 2 friends?",
+   "lesson": [
+    {
+     "h": "Even numbers",
+     "say": "An even number can be shared into two equal groups. 6 sweets make two groups of 3. Even numbers end in 0, 2, 4, 6 or 8.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍬🍬🍬 | 🍬🍬🍬</p><p>6 is <b>even</b></p>"
+    },
+    {
+     "h": "Odd numbers",
+     "say": "An odd number always has one left over. 7 sweets make two groups of 3, with 1 left over. Odd numbers end in 1, 3, 5, 7 or 9.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🍬🍬🍬 | 🍬🍬🍬 + 🍬</p><p>7 is <b>odd</b></p>"
+    },
+    {
+     "h": "The last digit",
+     "say": "To check a big number, look at the last digit. 34 ends in 4, so it is even. 57 ends in 7, so it is odd.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">34: even</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">57: odd</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Is 18 odd or even?",
+    "steps": [
+     "Look at the last digit: 8.",
+     "8 is even.",
+     "So 18 is even."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Is 9 odd or even?",
+     "options": [
+      "Odd",
+      "Even"
+     ],
+     "answer": 0,
+     "hints": [
+      "Share 9 into two groups.",
+      "4 and 4, with 1 left over.",
+      "Odd."
+     ],
+     "explain": "9 has one left over, so it is odd."
+    },
+    {
+     "type": "mcq",
+     "q": "Which number is even?",
+     "options": [
+      "12",
+      "5",
+      "11",
+      "3"
+     ],
+     "answer": 0,
+     "hints": [
+      "Look at the last digit.",
+      "Even ends in 0, 2, 4, 6 or 8.",
+      "12."
+     ],
+     "explain": "12 ends in 2, so it is even."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the numbers by the last digit. Which are odd and which are even?",
+     "items": [
+      "45",
+      "54",
+      "42",
+      "25"
+     ],
+     "bins": [
+      "Even",
+      "Odd"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Check whether the ones can all be paired."
+     ],
+     "explain": "45 and 25 end in 5 and are odd. 54 and 42 are even."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the numbers.",
+     "items": [
+      "4",
+      "7",
+      "10",
+      "13"
+     ],
+     "bins": [
+      "Even",
+      "Odd"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Check each last digit.",
+      "4 and 10 are even.",
+      "7 and 13 are odd."
+     ],
+     "explain": "4 and 10 are even; 7 and 13 are odd."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Sharing into two groups",
+     "Looking at the last digit",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child sorted numbers into odd and even.",
+   "teacher": "Shows recognising odd and even numbers by grouping and by the final digit.",
+   "done": "Even numbers share equally; odd numbers have one left over."
+  },
+  {
+   "subject": "English",
+   "curriculum": "Cambridge",
+   "domain": "Communication and Expression",
+   "id": "camp2-sentences",
+   "grade": 2,
+   "title": "Capital letters and full stops",
+   "topic": "Writing: punctuation",
+   "category": "Planning and Organisation",
+   "caps": "Cambridge Primary English (0058), Stage 2: Writing (using capital letters and full stops to mark sentences)",
+   "intention": "Today I am starting and ending sentences correctly.",
+   "prompt": "How do you know where a sentence ends?",
+   "lesson": [
+    {
+     "h": "Capital letters",
+     "say": "A sentence starts with a capital letter. Names of people and places also start with capital letters, like Thabo and Durban. The word I is always a capital.",
+     "html": "<p><b>T</b>habo lives in <b>D</b>urban.</p>"
+    },
+    {
+     "h": "Full stops",
+     "say": "A sentence ends with a full stop. It tells the reader to stop and take a breath.",
+     "html": "<p>The dog ran to the park<b>.</b></p>"
+    },
+    {
+     "h": "Questions",
+     "say": "A question ends with a question mark instead of a full stop.",
+     "html": "<p>Where is my hat<b>?</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Fix: 'my friend lerato likes apples'",
+    "steps": [
+     "Start with a capital: My.",
+     "Lerato is a name, so it needs a capital: Lerato.",
+     "End with a full stop: My friend Lerato likes apples."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which sentence is correct?",
+     "options": [
+      "The cat is sleeping.",
+      "the cat is sleeping.",
+      "The cat is sleeping",
+      "the cat is sleeping"
+     ],
+     "answer": 0,
+     "hints": [
+      "Check the start.",
+      "Check the end.",
+      "Capital and full stop."
+     ],
+     "explain": "It has a capital letter and a full stop."
+    },
+    {
+     "type": "sort",
+     "q": "Which words need capital letters even in the middle of a sentence? Sort them.",
+     "items": [
+      "sipho",
+      "school",
+      "park",
+      "durban"
+     ],
+     "bins": [
+      "Names",
+      "Common words"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for a person’s name and a city’s name."
+     ],
+     "explain": "Sipho and Durban are names. School and park are common words here."
+    },
+    {
+     "type": "order",
+     "q": "Build a question that asks for someone’s name.",
+     "items": [
+      "What",
+      "is",
+      "your",
+      "name",
+      "?"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the capital letter. Put the mark last."
+     ],
+     "explain": "What is your name? A question ends with a question mark."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is written correctly?",
+     "options": [
+      "I went to Cape Town.",
+      "i went to cape town.",
+      "I went to cape town.",
+      "i went to Cape Town"
+     ],
+     "answer": 0,
+     "hints": [
+      "'I' is always a capital.",
+      "Places need capitals.",
+      "And a full stop."
+     ],
+     "explain": "Capital I, capital place name and a full stop."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Checking the start",
+     "Checking the end",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised capital letters, full stops and question marks.",
+   "teacher": "Shows demarcating sentences with capital letters and full stops, capitalising proper nouns and using question marks.",
+   "done": "Start with a capital letter; end with a full stop or question mark."
+  },
+  {
+   "subject": "Science",
+   "curriculum": "Cambridge",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "id": "camp2-materials",
+   "grade": 2,
+   "title": "Materials and what they are like",
+   "topic": "Chemistry: materials",
+   "caps": "Cambridge Primary Science (0097), Stage 2: Chemistry (naming materials and describing their properties)",
+   "intention": "Today I am describing materials and choosing the right one for a job.",
+   "prompt": "Why are windows made of glass?",
+   "lesson": [
+    {
+     "h": "Materials",
+     "say": "Everything is made of materials, like wood, metal, plastic, glass and fabric.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Wood</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Metal</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Plastic</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Glass</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fabric</span></div>"
+    },
+    {
+     "h": "Properties",
+     "say": "Materials have properties. Glass is see-through. Metal is strong and shiny. Fabric is soft and bendy.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Glass: see-through</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Metal: strong</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fabric: soft</span></div>"
+    },
+    {
+     "h": "The right job",
+     "say": "We choose materials that suit the job. A raincoat is made of waterproof plastic, not paper.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🧥 ☔</p><p>Raincoat: <b>waterproof</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Why are spoons often made of metal?",
+    "steps": [
+     "A spoon must be strong.",
+     "It must not break when we stir.",
+     "Metal is strong, so it is a good choice."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the materials by whether you can see through them.",
+     "items": [
+      "Clear glass",
+      "Thick wood",
+      "Metal sheet",
+      "Clear plastic"
+     ],
+     "bins": [
+      "Blocks the view",
+      "See-through"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Imagine using each one for a window."
+     ],
+     "explain": "Clear glass and clear plastic let you see through them. Thick wood and metal block the view."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the best material for a raincoat?",
+     "pics": [
+      "🛍️",
+      "📄",
+      "🧶"
+     ],
+     "options": [
+      "Plastic",
+      "Paper",
+      "Wool"
+     ],
+     "answer": 0,
+     "hints": [
+      "It must keep you dry.",
+      "Waterproof.",
+      "Plastic."
+     ],
+     "explain": "Plastic is waterproof."
+    },
+    {
+     "type": "sort",
+     "q": "Group the objects by how they feel when you press them.",
+     "items": [
+      "Stone",
+      "Fluffy blanket",
+      "Cotton wool",
+      "Brick"
+     ],
+     "bins": [
+      "Soft",
+      "Hard"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which ones squash easily under your fingers?"
+     ],
+     "explain": "A blanket and cotton wool feel soft. A stone and a brick are hard."
+    },
+    {
+     "type": "mcq",
+     "q": "Why would paper be a bad material for a chair?",
+     "options": [
+      "It isn't strong enough",
+      "It is too shiny",
+      "It is see-through",
+      "It is too heavy"
+     ],
+     "answer": 0,
+     "hints": [
+      "A chair holds your weight.",
+      "Paper tears.",
+      "Not strong."
+     ],
+     "explain": "Paper isn't strong enough to hold you up."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Naming the properties",
+     "Matching materials to jobs",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child described materials and chose the right one for a job.",
+   "teacher": "Shows naming everyday materials, describing properties and relating properties to uses.",
+   "done": "Choose a material whose properties suit the job."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m2-money",
+   "grade": 2,
+   "title": "Rands and change",
+   "topic": "Measurement: money",
+   "category": "Problem Solving",
+   "caps": "CAPS Grade 2 Mathematics: Measurement: money: recognise South African coins and notes, add amounts and work out change",
+   "intention": "Today I am adding money and working out change.",
+   "prompt": "How much is a loaf of bread?",
+   "lesson": [
+    {
+     "h": "Our money",
+     "say": "South African coins include 50 cents, R1, R2 and R5. Notes include R10, R20 and R50.",
+     "html": "<p>50c · R1 · R2 · R5 · R10 · R20 · R50</p>"
+    },
+    {
+     "h": "Adding",
+     "say": "A juice costs R6 and a bun costs R5. Together they cost R11.",
+     "html": "<p>R6 + R5 = R11</p>"
+    },
+    {
+     "h": "Change",
+     "say": "If you pay R20 for something that costs R15, you get R5 change. Count on from 15 to 20.",
+     "html": "<p>R20 − R15 = R5 change</p>"
+    }
+   ],
+   "example": {
+    "q": "You buy a pen for R8 with a R10 coin and note. What change?",
+    "steps": [
+     "Count on from 8 to 10.",
+     "That's 2.",
+     "R2 change."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the groups of coins to their totals.",
+     "items": [
+      "R5 + R5 + R2",
+      "R5 + R2 + R2",
+      "R5 + R5"
+     ],
+     "bins": [
+      "R9",
+      "R10",
+      "R12"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Count the five-rand coins first and add the twos."
+     ],
+     "explain": "Two fives and a two make R12. One five and two twos make R9. Two fives make R10."
+    },
+    {
+     "type": "num",
+     "q": "You pay R10 for sweets that cost R7. How much change, in rand?",
+     "answer": "3",
+     "options": [
+      "3",
+      "7",
+      "17",
+      "2"
+     ],
+     "hints": [
+      "Count on from 7 to 10.",
+      "8, 9, 10.",
+      "3."
+     ],
+     "explain": "R10 − R7 = R3 change."
+    },
+    {
+     "type": "order",
+     "q": "Order the amounts. Start with the least money.",
+     "items": [
+      "R2",
+      "R5",
+      "R10",
+      "R20"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Compare the number of rands in each amount."
+     ],
+     "explain": "R2 is less than R5. R10 is twice R5 and R20 is twice R10."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Knowing our coins",
+     "Counting on for change",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Let your child pay for something small and check the change.",
+   "teacher": "Shows identifying South African currency, adding amounts and calculating change (CAPS Grade 2 Mathematics: money).",
+   "done": "Add the prices, and count on to find the change."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e2-comprehension",
+   "grade": 2,
+   "title": "Answering questions about a story",
+   "topic": "Reading: comprehension",
+   "category": "Communication",
+   "caps": "CAPS Grade 2 English Home Language: Reading: answer literal questions (who, what, where, when) about a short text",
+   "intention": "Today I am answering who, what and where questions about a story.",
+   "prompt": "What do you remember from your last story?",
+   "lesson": [
+    {
+     "h": "Read",
+     "say": "Read the story.",
+     "html": "<div class=\"passage-text\"><p><b>At the beach</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>On Saturday, Zinhle went to the beach with her granny. They built a big sandcastle. Then a wave washed it away! Zinhle laughed and built another one.</p></div>"
+    },
+    {
+     "h": "Question words",
+     "say": "Who asks about a person. What asks about a thing or action. Where asks about a place. When asks about time.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Who? person</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">What? thing</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Where? place</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">When? time</span></div>"
+    },
+    {
+     "h": "Look back",
+     "say": "Find the answer in the story. You can look back at the words.",
+     "html": "<p>Look back and find it.</p>"
+    }
+   ],
+   "example": {
+    "q": "Where did Zinhle go?",
+    "steps": [
+     "'Where' asks about a place.",
+     "Find the place in the story.",
+     "The beach."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each question about Zinhle’s trip to the answer in the story.",
+     "items": [
+      "Who went with her?",
+      "When did they go?",
+      "Where did they go?"
+     ],
+     "bins": [
+      "The beach",
+      "Her granny",
+      "Saturday"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Who asks for a person. When asks for a time."
+     ],
+     "explain": "Zinhle went to the beach with her granny on Saturday."
+    },
+    {
+     "type": "mcq",
+     "q": "When did they go?",
+     "options": [
+      "On Saturday",
+      "On Monday",
+      "At night",
+      "In winter"
+     ],
+     "answer": 0,
+     "hints": [
+      "When asks about time.",
+      "Look at the first words.",
+      "Saturday."
+     ],
+     "explain": "They went on Saturday."
+    },
+    {
+     "type": "order",
+     "q": "Retell the sandcastle story in order.",
+     "items": [
+      "Zinhle and Granny built a sandcastle",
+      "A wave washed it away",
+      "Zinhle laughed",
+      "She built another one"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What happened between building the two castles?"
+     ],
+     "explain": "After the wave washed away the first sandcastle, Zinhle laughed and built another."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Question words",
+     "Looking back",
+     "The story",
+     "Not sure"
+    ]
+   },
+   "parent": "After reading, ask who, what, where and when questions.",
+   "teacher": "Shows answering literal comprehension questions by locating information (CAPS Grade 2 English: reading).",
+   "done": "Who, what, where, when: look back to find it."
+  },
+  {
+   "subject": "Life Skills",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Planning and Organisation",
+   "id": "l2-healthy-eating",
+   "grade": 2,
+   "title": "Healthy eating",
+   "topic": "Personal and social well-being: healthy eating",
+   "caps": "CAPS Grade 2 Life Skills: Personal and social well-being: healthy eating and the food groups",
+   "intention": "Today I am choosing a healthy plate.",
+   "prompt": "What did you eat for breakfast?",
+   "lesson": [
+    {
+     "h": "Food groups",
+     "say": "Healthy meals include starch for energy, like pap or bread; fruit and vegetables for vitamins; and protein like beans, eggs or meat for growing.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Starch: energy</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Fruit and veg: vitamins</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Protein: growth</span></div>"
+    },
+    {
+     "h": "A healthy plate",
+     "say": "Fill half your plate with vegetables, a quarter with starch and a quarter with protein.",
+     "html": "<p>½ veg · ¼ starch · ¼ protein</p>"
+    },
+    {
+     "h": "Drink water",
+     "say": "Choose water instead of fizzy drinks.",
+     "html": "<p style=\"font-size:2rem;margin:0\">💧</p>"
+    }
+   ],
+   "example": {
+    "q": "Pap, chicken and spinach: is it a balanced plate?",
+    "steps": [
+     "Pap: starch.",
+     "Chicken: protein. Spinach: vegetable.",
+     "Yes, it's balanced."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the foods into the two groups from the lesson.",
+     "items": [
+      "Eggs",
+      "Bread",
+      "Pap",
+      "Beans"
+     ],
+     "bins": [
+      "Starch",
+      "Protein"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which foods did the lesson group with meat?"
+     ],
+     "explain": "Eggs and beans go in the protein group. Pap and bread go in the starch group."
+    },
+    {
+     "type": "sort",
+     "q": "Sort these foods.",
+     "items": [
+      "Bread",
+      "Carrot",
+      "Pap",
+      "Apple"
+     ],
+     "bins": [
+      "Starch",
+      "Fruit and vegetables"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "hints": [
+      "Starch gives energy.",
+      "Fruit and veg give vitamins.",
+      "Bread and pap are starch."
+     ],
+     "explain": "Bread and pap are starch; carrots and apples are fruit and vegetables."
+    },
+    {
+     "type": "mcq",
+     "q": "How much of your plate should be vegetables?",
+     "options": [
+      "Half",
+      "None",
+      "A tiny bit",
+      "All of it"
+     ],
+     "answer": 0,
+     "hints": [
+      "The biggest part.",
+      "Lots of veg.",
+      "Half."
+     ],
+     "explain": "Half your plate should be vegetables."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The food groups",
+     "The healthy plate",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Plan a balanced supper together using the healthy plate.",
+   "teacher": "Shows classifying foods into groups and planning a balanced meal (CAPS Grade 2 Life Skills: health).",
+   "done": "Half veg, a quarter starch, a quarter protein, and water to drink."
+  },
+  {
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "id": "e2-recount",
+   "grade": 2,
+   "title": "Writing a recount",
+   "topic": "Writing: a recount",
+   "category": "Planning and Organisation",
+   "caps": "CAPS Grade 2 English Home Language: Writing: write a recount of a personal experience using time words in the past tense",
+   "intention": "Today I am writing about something that happened, in order.",
+   "prompt": "What did you do last weekend?",
+   "lesson": [
+    {
+     "h": "What is a recount?",
+     "say": "A recount tells about something that already happened, in the order it happened.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">First</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Next</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Then</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Finally</span></div>"
+    },
+    {
+     "h": "Time words",
+     "say": "Time words like first, next, then and finally help the reader follow the order.",
+     "html": "<p><b>First</b> we packed lunch. <b>Then</b> we walked to the park.</p>"
+    },
+    {
+     "h": "Past tense",
+     "say": "A recount is written in the past tense, because it already happened: went, saw, played.",
+     "html": "<p>go → went · see → saw · play → played</p>"
+    }
+   ],
+   "example": {
+    "q": "Start a recount about a trip to the zoo.",
+    "steps": [
+     "Say when and where: On Saturday we went to the zoo.",
+     "Use a time word: First we saw the lions.",
+     "Use the past tense: saw, went."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put this recount in order.",
+     "items": [
+      "First we woke up early.",
+      "Next we ate breakfast.",
+      "Then we caught the bus.",
+      "Finally we arrived at Gran's house."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Look at the time words.",
+      "First comes first.",
+      "Finally comes last."
+     ],
+     "explain": "First, next, then, finally."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the verbs. Which tell about a trip that is over and which tell about a trip to come?",
+     "items": [
+      "went",
+      "will see",
+      "will play",
+      "saw"
+     ],
+     "bins": [
+      "Already happened",
+      "Still to come"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "hints": [
+      "Look for will before the action."
+     ],
+     "explain": "Went and saw tell about the past. Will see and will play tell about the future."
+    },
+    {
+     "type": "mcq",
+     "q": "Which is a time word?",
+     "options": [
+      "Then",
+      "Happy",
+      "Ball",
+      "Blue"
+     ],
+     "answer": 0,
+     "hints": [
+      "It tells you when.",
+      "It helps with order.",
+      "Then."
+     ],
+     "explain": "'Then' is a time word that shows order."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Time words",
+     "Past tense",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child wrote a recount in order using time words. Ask them to tell you about their day using first, next, then and finally.",
+   "teacher": "Shows sequencing a personal recount with time connectives in the past tense (CAPS Grade 2 English Home Language: writing).",
+   "done": "A recount uses time words and the past tense."
+  },
+  {
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "m2-tally",
+   "grade": 2,
+   "title": "Tallies and pictographs",
+   "topic": "Data handling: tallies and pictographs",
+   "category": "Pattern Thinking",
+   "caps": "CAPS Grade 2 Mathematics: Data handling: collect and organise data with tally marks, and read pictographs",
+   "intention": "Today I am counting with tally marks and reading a pictograph.",
+   "prompt": "How could you find out the class's favourite fruit?",
+   "lesson": [
+    {
+     "h": "Tally marks",
+     "say": "A tally mark is a short line for each thing you count. The fifth line crosses the first four, so you can count in fives.",
+     "html": "<svg role=\"img\" aria-label=\"Four upright marks crossed by a fifth, then two single marks\" viewBox=\"0 0 128 48\" width=\"160\"><path d=\"M8 6V42 M24 6V42 M40 6V42 M56 6V42 M2 38L62 10 M88 6V42 M104 6V42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/></svg><p>That is 5 + 2 = 7.</p>"
+    },
+    {
+     "h": "A pictograph",
+     "say": "A pictograph uses small pictures to show data. Each picture stands for one, or sometimes for more than one.",
+     "html": "<p>🍎🍎🍎 apple · 🍌🍌 banana</p>"
+    },
+    {
+     "h": "Reading it",
+     "say": "To read a pictograph, count the pictures in each row. The longest row is the most popular.",
+     "html": "<p>Most popular: apple (3).</p>"
+    }
+   ],
+   "example": {
+    "q": "There is one crossed tally group and three single marks. How many marks are there?",
+    "steps": [
+     "The crossed group is 5.",
+     "Then 3 more.",
+     "5 + 3 = 8."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Each full tally group is five. Match the groups to their totals.",
+     "items": [
+      "Two full groups",
+      "One full group",
+      "Three full groups"
+     ],
+     "bins": [
+      "15",
+      "10",
+      "5"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Count in fives. Say one number for each full group."
+     ],
+     "explain": "One full group is five, two make ten and three make fifteen."
+    },
+    {
+     "type": "order",
+     "q": "Put the tally counts in order. Start with the fewest marks.",
+     "items": [
+      "Four single marks",
+      "One full group of five",
+      "One full group and one more",
+      "Two full groups of five"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "A full group is worth five marks."
+     ],
+     "explain": "The counts go from four to five to six to ten."
+    },
+    {
+     "type": "mcq",
+     "q": "Pictograph: 🍊🍊🍊🍊 oranges, 🍇🍇 grapes. Which fruit is more popular?",
+     "options": [
+      "Oranges",
+      "Grapes"
+     ],
+     "answer": 0,
+     "fixed": true,
+     "hints": [
+      "Count each row.",
+      "4 and 2.",
+      "4 is more."
+     ],
+     "explain": "4 oranges is more than 2 grapes."
+    },
+    {
+     "type": "num",
+     "q": "In a pictograph, each ⭐ means 2 children. A row has ⭐⭐⭐. How many children?",
+     "answer": "6",
+     "options": [
+      "6",
+      "3",
+      "5",
+      "2"
+     ],
+     "hints": [
+      "Each star is 2.",
+      "Count in twos: 2, 4, 6.",
+      "6."
+     ],
+     "explain": "3 stars × 2 = 6 children."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Counting in fives",
+     "The pictograph",
+     "The example",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child counted with tally marks and read a pictograph. Make a tally of cars of different colours passing your home.",
+   "teacher": "Shows recording with tally marks in groups of five and interpreting pictographs, including a 1:2 key (CAPS Grade 2 Mathematics: data handling).",
+   "done": "Cross every fifth tally, and count the pictures in each row."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Logical and Analytical Thinking",
+   "category": "Problem Solving",
+   "id": "sid2-coins",
+   "grade": 2,
+   "subject": "Mathematics",
+   "title": "Coins I can use",
+   "topic": "Money",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Mathematics (functional numeracy: recognising rand coins and paying)",
+   "intention": "Today I am learning R1, R2 and R5 coins.",
+   "prompt": "What would you like to buy at the shop?",
+   "lesson": [
+    {
+     "h": "Rand coins",
+     "say": "In South Africa we use rand. These are coins: one rand, two rand and five rand.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R1</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R2</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">R5</span></div>"
+    },
+    {
+     "h": "Which is worth more?",
+     "say": "Five rand is worth more than two rand. Two rand is worth more than one rand.",
+     "html": "<p><b>R5</b> buys the most.</p>"
+    },
+    {
+     "h": "Paying",
+     "say": "To pay two rand, you can give one R2 coin, or two R1 coins.",
+     "html": "<p>R1 + R1 = <b>R2</b></p>"
+    }
+   ],
+   "example": {
+    "q": "A sweet costs R2. You have R1 and R1. Can you buy it?",
+    "steps": [
+     "Count your money: R1 and R1.",
+     "R1 + R1 = R2.",
+     "Yes, you can buy the sweet."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Put the coins in order. Start with the smallest value.",
+     "items": [
+      "R1",
+      "R2",
+      "R5"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Look at the number on each coin."
+     ],
+     "explain": "One rand is less than two rand. Five rand is worth the most here."
+    },
+    {
+     "type": "sort",
+     "q": "Match each price to the coins that pay for it.",
+     "items": [
+      "R2",
+      "R5",
+      "R1"
+     ],
+     "bins": [
+      "One R5 coin",
+      "One R1 coin",
+      "Two R1 coins"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Count the two one-rand coins together."
+     ],
+     "explain": "Two R1 coins pay R2. One R5 coin pays R5 and one R1 coin pays R1."
+    },
+    {
+     "type": "mcq",
+     "q": "An apple costs R5. Which coin pays for it?",
+     "options": [
+      "One R5 coin",
+      "One R1 coin",
+      "One R2 coin"
+     ],
+     "answer": 0,
+     "hints": [
+      "The apple costs R5.",
+      "Which coin is R5?",
+      "The R5 coin."
+     ],
+     "explain": "One R5 coin pays R5."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Looking at the numbers on coins",
+     "Adding coins together",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child recognised R1, R2 and R5 and used them to pay.",
+   "teacher": "Shows recognising South African coins, comparing their value and making simple amounts (functional numeracy: money).",
+   "done": "R5 is worth the most. R1 + R1 = R2."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "domain": "Creativity and Metacognition",
+   "category": "Emotional Readiness",
+   "id": "sid2-feelings",
+   "grade": 2,
+   "subject": "Life Skills",
+   "title": "How I feel",
+   "topic": "Personal and social well-being: feelings",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Life Skills (personal and social well-being: naming and managing feelings)",
+   "intention": "Today I am naming my feelings.",
+   "prompt": "How do you feel today?",
+   "lesson": [
+    {
+     "h": "Feelings",
+     "say": "Everyone has feelings. We can feel happy, sad, angry or scared.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">😊 happy</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">😢 sad</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">😠 angry</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">😨 scared</span></div>"
+    },
+    {
+     "h": "My body tells me",
+     "say": "When I am angry, my face gets hot and my hands make fists. When I am sad, I might cry.",
+     "html": "<p>Notice your <b>body</b>.</p>"
+    },
+    {
+     "h": "What I can do",
+     "say": "When I have a big feeling, I can breathe slowly, ask for a hug, or tell a grown-up.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Breathe slowly</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Ask for a hug</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tell a grown-up</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Sipho's tower fell down. His hands are fists and his face is red. How does he feel?",
+    "steps": [
+     "Look at the clues: fists and a red face.",
+     "These are clues for angry.",
+     "Sipho feels angry. He can breathe slowly."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match the words that mean nearly the same thing.",
+     "items": [
+      "Glad",
+      "Afraid",
+      "Cross"
+     ],
+     "bins": [
+      "Scared",
+      "Angry",
+      "Happy"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Think of another word for feeling glad."
+     ],
+     "explain": "Glad can mean happy. Afraid means scared and cross can mean angry."
+    },
+    {
+     "type": "order",
+     "q": "Listen to Thandi’s story. Put it in order.",
+     "items": [
+      "Thandi lost her toy",
+      "She told Gran she felt sad",
+      "Gran helped her look",
+      "They found the toy"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Why did Thandi ask Gran for help?"
+     ],
+     "explain": "Thandi said how she felt after losing her toy. Gran helped her look for it."
+    },
+    {
+     "type": "mcq",
+     "q": "You feel very angry. What can you do?",
+     "pics": [
+      "🌬️",
+      "👊",
+      "🏃"
+     ],
+     "options": [
+      "Breathe slowly",
+      "Hit someone",
+      "Run away from everyone"
+     ],
+     "answer": 0,
+     "hints": [
+      "Choose something safe.",
+      "Something that calms you.",
+      "Breathe slowly."
+     ],
+     "explain": "Breathing slowly helps the angry feeling get smaller."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "The faces",
+     "Thinking about my body",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child named feelings and practised a safe way to calm down.",
+   "teacher": "Shows naming four basic emotions, recognising body cues and choosing a calming strategy (personal and social well-being).",
+   "done": "I can name my feelings and ask for help."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Mathematics",
+   "domain": "Logical and Analytical Thinking",
+   "id": "pyp2-data",
+   "grade": 2,
+   "title": "Pictographs",
+   "topic": "Data handling",
+   "category": "Inquiry and Exploration",
+   "caps": "IB PYP Mathematics: data handling (collecting data; tally charts; pictographs)",
+   "intention": "Today I am showing information in a pictograph.",
+   "prompt": "What is the favourite fruit in your class?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: We collect and show information to answer questions. Key concept: Function. Today we are inquirers.",
+     "html": "<p><b>Central idea:</b> We collect and show information to answer questions.</p><p>Key concept: <b>Function</b> · Learner profile: <b>Inquirers</b></p>"
+    },
+    {
+     "h": "Tally marks",
+     "say": "We use tally marks to count. Four lines, then a fifth line across, make a group of 5.",
+     "html": "<p>𝍸 = 5</p>"
+    },
+    {
+     "h": "Pictographs",
+     "say": "A pictograph uses pictures to show numbers. Each picture stands for one vote.",
+     "html": "<p>🍎 🍎 🍎 🍎 Apples: 4</p><p>🍌 🍌 Bananas: 2</p><p>🍊 🍊 🍊 Oranges: 3</p>"
+    }
+   ],
+   "example": {
+    "q": "Which fruit is the most popular in the pictograph?",
+    "steps": [
+     "Count the pictures for each fruit.",
+     "Apples 4, bananas 2, oranges 3.",
+     "Apples are the most popular."
+    ]
+   },
+   "questions": [
+    {
+     "type": "order",
+     "q": "Four chose apples, two chose bananas and three chose oranges. Order the fruit from fewest votes to most.",
+     "items": [
+      "Bananas",
+      "Oranges",
+      "Apples"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Start with the fruit that got two votes."
+     ],
+     "explain": "Bananas got two votes, oranges three and apples four."
+    },
+    {
+     "type": "num",
+     "q": "Apples 4, bananas 2, oranges 3. How many children voted altogether?",
+     "answer": "9",
+     "options": [
+      "9",
+      "4",
+      "7",
+      "10"
+     ],
+     "hints": [
+      "Add all the votes.",
+      "4 + 2 + 3.",
+      "9."
+     ],
+     "explain": "4 + 2 + 3 = 9."
+    },
+    {
+     "type": "sort",
+     "q": "Four chose apples, two chose bananas and three chose oranges. Match each pair to the difference in votes.",
+     "items": [
+      "Apples and bananas",
+      "Oranges and bananas",
+      "Apples and oranges"
+     ],
+     "bins": [
+      "1 vote",
+      "2 votes"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
+     "hints": [
+      "Count from the smaller number up to the larger number."
+     ],
+     "explain": "Four is two more than two. Three and two differ by one, as do four and three."
+    },
+    {
+     "type": "num",
+     "q": "How many does a full tally group stand for?",
+     "answer": "5",
+     "options": [
+      "5",
+      "4",
+      "10",
+      "1"
+     ],
+     "hints": [
+      "Four lines and one across.",
+      "Count them.",
+      "5."
+     ],
+     "explain": "A tally group stands for 5."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Counting the pictures",
+     "Using tally marks",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child collected votes and showed them in a pictograph.",
+   "teacher": "Shows collecting data with tallies, representing it in a pictograph and answering comparison questions (inquirer).",
+   "done": "Count with tallies, show with pictures, then compare."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Language",
+   "domain": "Communication and Expression",
+   "id": "pyp2-describe",
+   "grade": 2,
+   "title": "Describing words",
+   "topic": "Writing: description",
+   "category": "Creativity",
+   "caps": "IB PYP Language: writing (using adjectives and the senses to describe)",
+   "intention": "Today I am using describing words to paint a picture.",
+   "prompt": "How would you describe your favourite place?",
+   "lesson": [
+    {
+     "h": "Central idea",
+     "say": "Central idea: Describing words help readers picture what we imagine. Key concept: Perspective. Today we are communicators.",
+     "html": "<p><b>Central idea:</b> Describing words help readers picture what we imagine.</p><p>Key concept: <b>Perspective</b> · Learner profile: <b>Communicators</b></p>"
+    },
+    {
+     "h": "Describing words",
+     "say": "Describing words tell us more about a thing. A dog becomes a fluffy brown dog.",
+     "html": "<p>a dog → a <b>fluffy brown</b> dog</p>"
+    },
+    {
+     "h": "Use your senses",
+     "say": "Describe how something looks, sounds, smells, feels and tastes. The crunchy, sweet apple.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Looks</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Sounds</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Smells</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Feels</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Tastes</span></div>"
+    }
+   ],
+   "example": {
+    "q": "Make this more interesting: 'I ate a mango.'",
+    "steps": [
+     "How did it taste? Sweet.",
+     "How did it feel? Juicy.",
+     "'I ate a sweet, juicy mango.'"
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Sort the words into naming words and describing words.",
+     "items": [
+      "soft",
+      "blanket",
+      "puppy",
+      "tiny"
+     ],
+     "bins": [
+      "Naming",
+      "Describing"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Which words tell you what something is like?"
+     ],
+     "explain": "Soft and tiny describe things. Blanket and puppy name things."
+    },
+    {
+     "type": "mcq",
+     "q": "Which sense does 'crunchy' use?",
+     "pics": [
+      "👂",
+      "👃",
+      "👁️"
+     ],
+     "options": [
+      "Hearing (and taste)",
+      "Smell",
+      "Sight"
+     ],
+     "answer": 0,
+     "hints": [
+      "You hear a crunch.",
+      "When you bite.",
+      "Hearing."
+     ],
+     "explain": "You hear the crunch as you bite."
+    },
+    {
+     "type": "order",
+     "q": "Build a sentence that tells us how the puppy feels. Start with The.",
+     "items": [
+      "The",
+      "tiny puppy",
+      "shivers",
+      "in the rain."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Put the puppy before the action."
+     ],
+     "explain": "The tiny puppy shivers in the rain. Tiny tells us its size and shivers helps us imagine the cold."
+    },
+    {
+     "type": "mcq",
+     "q": "Which word describes the smell of bread baking?",
+     "options": [
+      "warm",
+      "loud",
+      "blue",
+      "fast"
+     ],
+     "answer": 0,
+     "hints": [
+      "Bread smells cosy.",
+      "Fresh from the oven.",
+      "Warm."
+     ],
+     "explain": "'Warm' fits the smell of fresh bread."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Using my senses",
+     "Adding describing words",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child used describing words and the senses in their writing.",
+   "teacher": "Shows using adjectives and sensory language to enrich description (communicator).",
+   "done": "Use describing words and your senses to paint a picture."
+  },
+  {
+   "curriculum": "IB",
+   "subject": "Social Studies",
+   "id": "pyp2-then-now",
+   "grade": 2,
+   "title": "Then and now",
+   "topic": "Where we are in place and time",
+   "domain": "Inquiry and Systems Thinking",
+   "category": "Inquiry and Exploration",
+   "caps": "IB PYP Social studies, transdisciplinary theme 'Where we are in place and time': how daily life has changed over time; asking older people about the past",
+   "intention": "Today I am finding out how life has changed over time.",
+   "prompt": "What was life like when your grandparents were children?",
+   "lesson": [
+    {
+     "h": "Theme: Where we are in place and time",
+     "say": "Our theme is Where we are in place and time. Central idea: Daily life changes over time, and we can learn about the past by asking questions. Key concept: Change. Today we are inquirers.",
+     "html": "<p><b>Central idea:</b> Daily life changes over time, and we can learn about the past by asking questions.</p><p>Key concept: <b>Change</b> · Learner profile: <b>Inquirers</b></p>"
+    },
+    {
+     "h": "Then and now",
+     "say": "Long ago, people cooked on wood fires and listened to the radio. Now many people use electric stoves and watch videos on phones.",
+     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Then: wood fire, radio</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">Now: stove, phone</span></div>"
+    },
+    {
+     "h": "Asking questions",
+     "say": "We can learn about the past by asking older people: What games did you play? How did you get to school?",
+     "html": "<p>Ask: <b>What was it like when you were young?</b></p>"
+    }
+   ],
+   "example": {
+    "q": "Gogo walked 5 km to school. Many children now take a taxi or bus. What has changed?",
+    "steps": [
+     "Then: walking long distances.",
+     "Now: transport is easier to find.",
+     "How children travel to school has changed."
+    ]
+   },
+   "questions": [
+    {
+     "type": "mcq",
+     "q": "Which belongs to long ago?",
+     "pics": [
+      "📻",
+      "📱",
+      "💻"
+     ],
+     "options": [
+      "An old radio",
+      "A smartphone",
+      "A laptop"
+     ],
+     "answer": 0,
+     "hints": [
+      "Which is the oldest?",
+      "People listened to it.",
+      "The radio."
+     ],
+     "explain": "Radios were common long before phones."
+    },
+    {
+     "type": "order",
+     "q": "Put the steps for finding out about Gogo’s childhood in order.",
+     "items": [
+      "Choose a topic",
+      "Write a question about it",
+      "Ask Gogo the question",
+      "Listen to her answer"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "What do you need before you can ask your question?"
+     ],
+     "explain": "Choose what to learn about, prepare a question, ask and listen."
+    },
+    {
+     "type": "sort",
+     "q": "Sort the questions for Gogo. Do they ask about the past or about now?",
+     "items": [
+      "What did you play as a child?",
+      "What do you play today?",
+      "Where do you live now?",
+      "Where did you grow up?"
+     ],
+     "bins": [
+      "Now",
+      "Past"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "hints": [
+      "Look for did or a word like today."
+     ],
+     "explain": "Did points to the past. Today and now ask about the present."
+    },
+    {
+     "type": "mcq",
+     "q": "What is something that has stayed the same?",
+     "options": [
+      "Families eat meals together",
+      "Everyone has a phone",
+      "People cook on wood fires",
+      "Nobody walks"
+     ],
+     "answer": 0,
+     "hints": [
+      "Then and now.",
+      "Something people still do.",
+      "Eating together."
+     ],
+     "explain": "Families eating together hasn't changed."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Comparing then and now",
+     "Asking good questions",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child explored how life has changed since their grandparents were young.",
+   "teacher": "Where we are in place and time: shows comparing past and present and formulating questions about the past (inquirer).",
+   "done": "Life changes over time. Ask questions to learn about the past."
+  },
+  {
+   "curriculum": "CAPS-SID",
+   "subject": "English Home Language",
+   "domain": "Communication and Expression",
+   "category": "Communication",
+   "id": "sid2-my-name",
+   "grade": 2,
+   "title": "My name",
+   "topic": "Reading and writing: my name",
+   "caps": "CAPS for Learners with Severe Intellectual Disability (draft): Language (reading and writing: recognise and copy own name)",
+   "intention": "Today I am finding my name and the first letter of my name.",
+   "prompt": "What is your name?",
+   "lesson": [
+    {
+     "h": "My name",
+     "say": "Your name is special. It is the word for you.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🙂 = my name</p>"
+    },
+    {
+     "h": "First letter",
+     "say": "Every name starts with a letter. Thabo starts with T.",
+     "html": "<p style=\"font-size:2rem;margin:0\"><b>T</b>habo</p>"
+    },
+    {
+     "h": "Find it",
+     "say": "Look for your name on your bag, your cup and your books.",
+     "html": "<p style=\"font-size:2rem;margin:0\">🎒 ☕ 📘</p>"
+    }
+   ],
+   "example": {
+    "q": "Lerato starts with which letter?",
+    "steps": [
+     "Say Lerato.",
+     "Listen to the start: L.",
+     "L."
+    ]
+   },
+   "questions": [
+    {
+     "type": "sort",
+     "q": "Match each name to its first letter.",
+     "items": [
+      "Sipho",
+      "Thabo",
+      "Lindi"
+     ],
+     "bins": [
+      "L",
+      "S",
+      "T"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Look at the first letter of each name."
+     ],
+     "explain": "Sipho starts with S, Thabo with T and Lindi with L."
+    },
+    {
+     "type": "mcq",
+     "q": "Which one is a name?",
+     "pics": [
+      "👧 Ayanda",
+      "🐶 dog",
+      "🍎 apple"
+     ],
+     "options": [
+      "Ayanda",
+      "dog",
+      "apple"
+     ],
+     "answer": 0,
+     "hints": [
+      "A name is for a person.",
+      "Which one is a person?",
+      "Ayanda."
+     ],
+     "explain": "Ayanda is a person's name."
+    }
+   ],
+   "reflect": {
+    "q": "What helped you most?",
+    "options": [
+     "Saying the name",
+     "The first letter",
+     "The pictures",
+     "Not sure"
+    ]
+   },
+   "parent": "Your child practised recognising names and first letters. Label your child's things with their name.",
+   "teacher": "Shows recognising own name and initial letter (CAPS for SID: reading and writing).",
+   "done": "My name starts with my letter."
+  }
+ ],
+ "words": {
+  "g2-addsub": {
+   "words": [
+    [
+     "🔟",
+     "Tens",
+     "groups of ten"
+    ],
+    [
+     "🔹",
+     "Ones",
+     "single units"
+    ]
+   ]
+  },
+  "g2-times": {
+   "words": [
+    [
+     "✖️",
+     "Times",
+     "groups of"
+    ],
+    [
+     "⏭️",
+     "Skip count",
+     "count in jumps, like 2, 4, 6"
+    ]
+   ]
+  },
+  "g2-fractions": {
+   "words": [
+    [
+     "🍕",
+     "Half",
+     "one of two equal parts"
+    ],
+    [
+     "🍰",
+     "Quarter",
+     "one of four equal parts"
+    ],
+    [
+     "🥧",
+     "Third",
+     "one of three equal parts"
+    ]
+   ]
+  },
+  "g2-time": {
+   "words": [
+    [
+     "🕐",
+     "O'clock",
+     "the long hand points to 12"
+    ],
+    [
+     "🕧",
+     "Half past",
+     "the long hand points to 6"
+    ]
+   ]
+  },
+  "g2-digraphs": {
+   "words": [
+    [
+     "🔤",
+     "Digraph",
+     "two letters that make one sound"
+    ]
+   ]
+  },
+  "g2-punct": {
+   "words": [
+    [
+     "❓",
+     "Question mark",
+     "ends an asking sentence"
+    ],
+    [
+     "❗",
+     "Exclamation mark",
+     "shows strong feeling"
+    ],
+    [
+     "🔸",
+     "Comma",
+     "separates things in a list"
+    ]
+   ]
+  },
+  "g2-tense": {
+   "words": [
+    [
+     "⏪",
+     "Past",
+     "already happened"
+    ],
+    [
+     "▶️",
+     "Present",
+     "happening now"
+    ],
+    [
+     "⏩",
+     "Future",
+     "will happen"
+    ]
+   ]
+  },
+  "g2-poem": {
+   "words": [
+    [
+     "📜",
+     "Verse",
+     "a group of lines in a poem"
+    ],
+    [
+     "🧶",
+     "Jersey",
+     "a warm top, also called a jumper"
+    ]
+   ]
+  },
+  "g2-bully": {
+   "words": [
+    [
+     "😟",
+     "Bullying",
+     "hurting or frightening someone again and again on purpose"
+    ],
+    [
+     "🧑‍🏫",
+     "Trusted grown-up",
+     "a grown-up who keeps you safe and listens"
+    ]
+   ]
+  },
+  "g2-seasons": {
+   "words": [
+    [
+     "🗓️",
+     "Season",
+     "a part of the year with its own weather"
+    ]
+   ]
+  },
+  "g2-animalhomes": {
+   "words": [
+    [
+     "🕳️",
+     "Burrow",
+     "a hole in the ground where an animal lives"
+    ],
+    [
+     "🐝",
+     "Hive",
+     "a home that bees build"
+    ]
+   ]
+  },
+  "g2-road": {
+   "words": [
+    [
+     "🚶",
+     "Pedestrian",
+     "a person walking"
+    ],
+    [
+     "🚸",
+     "Scholar patrol",
+     "people who help children cross the road"
+    ]
+   ]
+  },
+  "camp2-block-graph": {
+   "words": [
+    [
+     "📊",
+     "Block graph",
+     "a graph where each block stands for one"
+    ],
+    [
+     "✏️",
+     "Tally",
+     "a mark for each thing counted"
+    ],
+    [
+     "🏆",
+     "Most popular",
+     "chosen by the most people"
+    ]
+   ]
+  },
+  "camp2-characters": {
+   "words": [
+    [
+     "🐢",
+     "Character",
+     "a person or animal in a story"
+    ],
+    [
+     "🔍",
+     "Clue",
+     "a hint that helps you work something out"
+    ],
+    [
+     "🗣️",
+     "Describe",
+     "say what something is like"
+    ]
+   ]
+  },
+  "camp2-habitats": {
+   "words": [
+    [
+     "🏡",
+     "Habitat",
+     "the place where an animal or plant lives"
+    ],
+    [
+     "⛺",
+     "Shelter",
+     "a safe place to stay"
+    ],
+    [
+     "🏜️",
+     "Desert",
+     "a very dry place"
+    ]
+   ]
+  },
+  "pyp2-sci-life-cycles": {
+   "words": [
+    [
+     "🔄",
+     "Life cycle",
+     "the stages a living thing goes through, again and again"
+    ],
+    [
+     "🐛",
+     "Caterpillar",
+     "the young stage of a butterfly"
+    ],
+    [
+     "🫘",
+     "Pupa",
+     "the resting stage before a butterfly"
+    ]
+   ]
+  },
+  "camp2-odd-even": {
+   "words": [
+    [
+     "👫",
+     "Even",
+     "can be put into pairs with none left over"
+    ],
+    [
+     "🧍",
+     "Odd",
+     "one is left over when you make pairs"
+    ],
+    [
+     "🔚",
+     "Last digit",
+     "the digit on the right"
+    ]
+   ]
+  },
+  "camp2-sentences": {
+   "words": [
+    [
+     "🔠",
+     "Capital letter",
+     "a big letter, like A"
+    ],
+    [
+     "⚫",
+     "Full stop",
+     "the dot at the end of a sentence"
+    ],
+    [
+     "❓",
+     "Question mark",
+     "the mark at the end of a question"
+    ]
+   ]
+  },
+  "camp2-materials": {
+   "words": [
+    [
+     "🪵",
+     "Material",
+     "what something is made of"
+    ],
+    [
+     "🏷️",
+     "Property",
+     "what a material is like, such as hard or soft"
+    ],
+    [
+     "💧",
+     "Waterproof",
+     "does not let water through"
+    ]
+   ]
+  },
+  "m2-money": {
+   "words": [
+    [
+     "🪙",
+     "Coin",
+     "a small round piece of money"
+    ],
+    [
+     "💵",
+     "Note",
+     "paper money"
+    ],
+    [
+     "🔁",
+     "Change",
+     "money you get back when you pay too much"
+    ]
+   ]
+  },
+  "e2-comprehension": {
+   "words": [
+    [
+     "❓",
+     "Question",
+     "something you ask to find out"
+    ],
+    [
+     "🧑",
+     "Who",
+     "asks about a person"
+    ],
+    [
+     "📍",
+     "Where",
+     "asks about a place"
+    ]
+   ]
+  },
+  "l2-healthy-eating": {
+   "words": [
+    [
+     "🍞",
+     "Starch",
+     "food that gives energy, like bread and pap"
+    ],
+    [
+     "🥚",
+     "Protein",
+     "food that helps you grow, like beans and eggs"
+    ],
+    [
+     "🥗",
+     "Balanced",
+     "having the right mix"
+    ]
+   ]
+  },
+  "e2-recount": {
+   "words": [
+    [
+     "📖",
+     "Recount",
+     "telling what happened, in order"
+    ],
+    [
+     "⏰",
+     "Time word",
+     "a word like first, next or then"
+    ],
+    [
+     "⏪",
+     "Past tense",
+     "words that show it already happened"
+    ]
+   ]
+  },
+  "m2-tally": {
+   "words": [
+    [
+     "✏️",
+     "Tally mark",
+     "a short line drawn for each thing you count"
+    ],
+    [
+     "🖼️",
+     "Pictograph",
+     "a chart that uses pictures to show how many"
+    ],
+    [
+     "🗝️",
+     "Key",
+     "tells you what each picture stands for"
+    ]
+   ]
+  },
+  "sid2-coins": {
+   "words": [
+    [
+     "🪙",
+     "Coin",
+     "round metal money"
+    ],
+    [
+     "💰",
+     "Rand",
+     "the money we use in South Africa"
+    ],
+    [
+     "⬆️",
+     "Worth more",
+     "it can buy more"
+    ]
+   ]
+  },
+  "sid2-feelings": {
+   "words": [
+    [
+     "😊",
+     "Happy",
+     "feeling good"
+    ],
+    [
+     "😢",
+     "Sad",
+     "feeling down. You may cry"
+    ],
+    [
+     "😠",
+     "Angry",
+     "feeling cross"
+    ],
+    [
+     "😨",
+     "Scared",
+     "feeling afraid"
+    ]
+   ]
+  },
+  "pyp2-data": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "✏️",
+     "Tally mark",
+     "a line for each thing you count"
+    ],
+    [
+     "🖼️",
+     "Pictograph",
+     "a graph that uses pictures"
+    ],
+    [
+     "🔑",
+     "Key",
+     "tells you what each picture stands for"
+    ]
+   ]
+  },
+  "pyp2-describe": {
+   "words": [
+    [
+     "💡",
+     "Central idea",
+     "the big idea we are learning about"
+    ],
+    [
+     "🌸",
+     "Describing word",
+     "a word that tells what something is like"
+    ],
+    [
+     "👃",
+     "Senses",
+     "see, hear, smell, taste and touch"
+    ]
+   ]
+  },
+  "pyp2-then-now": {
+   "words": [
+    [
+     "🌍",
+     "Theme",
+     "the big topic we explore across subjects"
+    ],
+    [
+     "🕰️",
+     "Then",
+     "a time in the past"
+    ],
+    [
+     "📱",
+     "Now",
+     "today"
+    ]
+   ]
+  },
+  "sid2-my-name": {
+   "words": [
+    [
+     "🙂",
+     "Name",
+     "the word for a person"
+    ],
+    [
+     "🔤",
+     "Letter",
+     "a sign we use to write words"
+    ],
+    [
+     "🥇",
+     "First",
+     "at the start"
+    ]
+   ]
+  }
+ }
+}

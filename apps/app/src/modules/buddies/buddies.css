@@ -1,0 +1,57 @@
+body:has(.buddies) .tl-page { padding-bottom: 20px; }
+.buddies { --pholo-h: 150px; --hlompho-h: 128px; --pholo-w: calc(var(--pholo-h) * 1.115); --hl-w: calc(var(--hlompho-h) * 1);
+  position: relative; width:100%; max-width:1088px; margin:0 auto; display: flex; justify-content: space-between; align-items: flex-end;
+  padding: 0 max(8px, env(safe-area-inset-right, 0px)) max(4px, env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); pointer-events: none; }
+.buddy-corner { display: flex; flex-direction: column; gap: 6px; max-width: min(380px, 100%); }
+.buddy-corner.left { align-items: flex-start; }
+.buddy-corner.right { align-items: flex-end; margin-left: auto; }
+.buddy-corner > * { pointer-events: auto; }
+.buddy-fig { position: relative; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 18px; line-height: 0; }
+.buddy-fig::before { content: ""; position: absolute; left: 16%; right: 16%; bottom: 0; height: 12px; border-radius: 50%; background: rgba(61, 22, 112, 0.18); filter: blur(3px); }
+.buddy-body { display: block; position: relative; transform-origin: 50% 100%; }
+.buddy-fig img { display: block; width: auto; filter: drop-shadow(0 3px 4px rgba(61, 22, 112, 0.22)); }
+.buddy-fig .buddy-hand { position: absolute; inset: 0; width: 100%; height: 100%; filter: none; }
+.buddy-fig.pholo img { height: var(--pholo-h); }
+.buddy-fig.hlompho img { height: var(--hlompho-h); }
+.buddy-fig:hover .buddy-body, .buddy-fig[aria-expanded="true"] .buddy-body { filter: drop-shadow(0 0 6px rgba(163, 59, 194, 0.75)); }
+.buddy-fig:focus-visible, .buddy-chip:focus-visible, .buddy-x:focus-visible { outline: 3px solid #F6B72B; outline-offset: 3px; }
+.buddy-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The part of the page Pholo is explaining. */
+.buddy-spot { outline: 4px solid #F6B72B !important; outline-offset: 6px; border-radius: 16px; box-shadow: 0 0 0 12px rgba(246, 183, 43, 0.22); }
+
+/* Speech bubbles: the tail points down at whoever is talking. */
+.buddy-peek, .buddy-panel { background: var(--surface); color: var(--ink); border: 2px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); position: relative; }
+.buddy-peek { margin: 0; display: flex; align-items: center; gap: 8px; padding: 10px 8px 10px 16px; max-width: 280px; font-family: var(--font-display); font-weight: 500; }
+.buddy-panel { width: min(360px, 100%); padding: 14px 16px 16px; display: grid; gap: 10px; }
+.buddy-peek::after, .buddy-panel::after { content: ""; position: absolute; bottom: -10px; width: 18px; height: 18px; background: var(--surface);
+  border-right: 2px solid var(--line); border-bottom: 2px solid var(--line); transform: rotate(45deg); }
+.left .buddy-peek::after, .left .buddy-panel::after { left: calc(var(--pholo-w) * 0.5 - 9px); }
+.right .buddy-peek::after, .right .buddy-panel::after { right: calc(var(--hl-w) * 0.55 - 9px); }
+.buddy-head { display: flex; align-items: center; gap: 10px; }
+.buddy-head img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
+.buddy-head h2 { font-size: 1.15rem; margin: 0; flex: 1; outline: none; }
+.buddy-x { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.buddy-says { margin: 0; font-size: 1.05rem; line-height: 1.5; }
+.buddy-replies { display: flex; flex-wrap: wrap; gap: 8px; }
+.buddy-chip { font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--ink); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.buddy-chip:hover { border-color: var(--brand); }
+.buddy-chip.go { border-color: var(--brand); background: var(--brand-soft); }
+
+/* Phones: smaller figures, and an open chat uses the whole width. */
+@media (max-width: 480px) {
+  .buddies { --pholo-h: 100px; --hlompho-h: 92px; }
+  body:has(.buddies) .tl-page { padding-bottom: 20px; }
+  .buddy-panel { width: 100%; }
+  .buddies:has(.left .buddy-panel) .right, .buddies:has(.right .buddy-panel) .left { display: none; }
+}
+/* Greyscale keeps them, desaturated like every picture. */
+:root[data-grey] .buddies img { filter: grayscale(1); }
+.buddies:has(.buddy-panel,.buddy-peek) { flex-wrap:wrap; gap:.5rem; }
+.buddy-corner:has(.buddy-panel) { width:min(100%,380px); }
+.buddy-panel { max-height:60svh; overflow:auto; }
+.buddy-head img { object-fit:contain; }
+.buddy-fig::after { display:block; content:"Ask Pholo"; color:var(--brand); font:bold 1rem/1.5 var(--font-body); }
+.buddy-fig.hlompho::after { content:"Talk to Hlompho"; }
+.buddy-fig::before { bottom:24px; }
