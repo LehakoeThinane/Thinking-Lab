@@ -64,7 +64,10 @@ function LearnerScreens({ learner, onDone, prefs, changePrefs, say }: { learner:
     if (started - asked >= BATTERY_EVERY) { setPending(() => run); setCheck("battery"); } else run();
   };
   const resume = () => { const run = pending; setPending(null); setCheck(null); run?.(); };
-  const raiseConcern = (where: ConcernRow["where"]) => { setUnsafe(true); void space?.reportConcern(where); };
+  // CR-5: pressed before the learner's space has loaded, the concern is kept and sent as soon as it has.
+  const early = useRef<ConcernRow["where"][]>([]);
+  const raiseConcern = (where: ConcernRow["where"]) => { setUnsafe(true); if (space) void space.reportConcern(where); else early.current.push(where); };
+  useEffect(() => { if (space) for (const w of early.current.splice(0)) void space.reportConcern(w); }, [space]);
   const openLesson = async (id: string) => {
     if (!space) return;
     const [{ unit, words }, past] = await Promise.all([import("@tl/content").then(c => c.loadUnit(id)), space.history()]);

@@ -125,3 +125,82 @@ jobs:
           cache: npm
       - run: npm ci
       - run: apps/app/native/build.sh ios
+
+  # Signed builds for testers on every push (Platform PRD v1.2, F1): Play internal testing and TestFlight.
+  # They need the store accounts' keys as repository secrets (see apps/app/native/release.sh). Until those are added,
+  # each job says what's missing and stops without failing the run.
+  play-internal:
+    name: Android to Play internal testing
+    needs: checks
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    env:
+      ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+      PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+    steps:
+      - name: Signing keys present?
+        id: keys
+        run: |
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ] && [ -n "$PLAY_SERVICE_ACCOUNT_JSON" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Play upload skipped: add ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD and PLAY_SERVICE_ACCOUNT_JSON as repository secrets"; fi
+      - uses: actions/checkout@v4
+        if: steps.keys.outputs.ok
+      - uses: actions/setup-node@v4
+        if: steps.keys.outputs.ok
+        with:
+          node-version: "22"
+          cache: npm
+      - uses: actions/setup-java@v4
+        if: steps.keys.outputs.ok
+        with:
+          distribution: temurin
+          java-version: "21"
+      - run: npm ci
+        if: steps.keys.outputs.ok
+      - run: apps/app/native/release.sh android
+        if: steps.keys.outputs.ok
+        env:
+          BUILD_NUMBER: ${{ github.run_number }}
+      - uses: r0adkll/upload-google-play@v1
+        if: steps.keys.outputs.ok
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: africa.pholoso.thinkinglab
+          releaseFiles: apps/app/android/app/build/outputs/bundle/release/app-release.aab
+          track: internal
+          status: completed
+
+  testflight:
+    name: iOS to TestFlight
+    needs: checks
+    if: github.event_name == 'push'
+    runs-on: macos-15
+    continue-on-error: true # GitHub's Mac runners are sometimes unavailable; check this job's own result
+    timeout-minutes: 60
+    env:
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - name: Signing keys present?
+        id: keys
+        run: |
+          if [ -n "$APPLE_TEAM_ID" ] && [ -n "$ASC_KEY_ID" ] && [ -n "$ASC_ISSUER_ID" ] && [ -n "$ASC_KEY_P8" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::TestFlight upload skipped: add APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY_P8 as repository secrets"; fi
+      - uses: actions/checkout@v4
+        if: steps.keys.outputs.ok
+      - uses: actions/setup-node@v4
+        if: steps.keys.outputs.ok
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+        if: steps.keys.outputs.ok
+      - run: apps/app/native/release.sh ios
+        if: steps.keys.outputs.ok
+        env:
+          BUILD_NUMBER: ${{ github.run_number }}
