@@ -1,70 +1,81 @@
-import { useEffect, useState } from "react";
+import { SymbolIcon, type SymbolName } from "@tl/ui";
+import "./wellbeing.css";
+import { useEffect, useRef, useState } from "react";
 
 // Check-ins and breaks (ported from js/screens/check-in.js and js/support/wellbeing.js). How a learner feels and how
 // much energy they have shape this session only: none of it is stored or sent anywhere.
 
 type Face = "happy" | "calm" | "unsure" | "tired" | "worried" | "cross";
 export const FEELINGS: [Face, string][] = [["happy", "Happy"], ["calm", "Calm"], ["unsure", "Not sure"], ["tired", "Tired"], ["worried", "Worried"], ["cross", "Cross"]];
-const MOUTHS: Record<Face, string> = {
-  happy: "M18 30 Q28 40 38 30", calm: "M19 32 Q28 36 37 32", unsure: "M19 33 Q24 30 28 33 Q32 36 37 33",
-  tired: "M21 34 L35 34", worried: "M19 36 Q28 29 37 36", cross: "M19 37 Q28 30 37 37"
-};
-export function FaceIcon({ kind }: { kind: Face }) {
-  const line = { stroke: "currentColor", strokeWidth: 3, fill: "none", strokeLinecap: "round" as const };
-  return (
-    <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" style={{ color: "var(--ink)" }}>
-      <circle cx="28" cy="28" r="25" fill="var(--gold-soft)" stroke="var(--gold)" strokeWidth="2" />
-      {kind === "tired" ? <path d="M17 23 Q21 25 25 23 M31 23 Q35 25 39 23" {...line} /> : <><circle cx="21" cy="23" r="2.6" fill="currentColor" /><circle cx="35" cy="23" r="2.6" fill="currentColor" /></>}
-      <path d={MOUTHS[kind]} {...line} />
-      {kind === "cross" ? <path d="M16 17 L24 20 M40 17 L32 20" {...line} /> : null}
-    </svg>);
+function Illustration({ name }: { name: string }) {
+  return <img className="well-picture" width="108" height="108" alt="" draggable={false} src={`/wellbeing/${name}.webp`} />;
 }
 
 export type Need = "start" | "break" | "help";
 /** At the start of a session: how are you feeling (or skip), then what would help. */
 export function Feelings({ older, say, onDone }: { older: boolean; say: (t: string) => void; onDone: (need: Need) => void }) {
-  const [asked, setAsked] = useState(false);
+  const [asked, setAsked] = useState<Face | null>(null);
+  const [lastChoice, setLastChoice] = useState<Face>("happy");
   useEffect(() => { say(asked ? (older ? "Thank you. What would help you right now? Start, a quiet break first, or help from someone?" : "Thank you for telling me. What would help you right now? Start playing, a quiet break first, or help from a grown-up?")
     : "How are you feeling? You can choose a picture, or skip this."); }, [asked, older, say]);
   if (asked) return (
-    <section className="card">
+    <section className="card wellbeing">
+      <Illustration name={asked} />
       <h1>What would help you right now?</h1>
       <div className="choices">
-        <button className="choice" autoFocus onClick={() => onDone("start")}><span className="lbl">{older ? "Start" : "Start playing"}</span></button>
-        <button className="choice" onClick={() => onDone("break")}><span className="lbl">A quiet break first</span></button>
-        <button className="choice" onClick={() => onDone("help")}><span className="lbl">{older ? "Help from someone" : "Help from a grown-up"}</span></button>
+        <button className="choice" autoFocus onClick={() => onDone("start")}><SymbolIcon name="arrow" /><span className="lbl">{older ? "Start" : "Start playing"}</span></button>
+        <button className="choice" onClick={() => onDone("break")}><SymbolIcon name="leaf" /><span className="lbl">A quiet break first</span></button>
+        <button className="choice" onClick={() => onDone("help")}><SymbolIcon name="help" /><span className="lbl">{older ? "Help from someone" : "Help from a grown-up"}</span></button>
       </div>
+      <div className="row"><button className="btn quiet" onClick={() => setAsked(null)}>Change my choice</button></div>
     </section>);
   return (
-    <section className="card">
+    <section className="card wellbeing">
       <h1>How are you feeling?</h1>
-      <p className="muted">You can choose a picture, or skip this.</p>
-      <div className="faces">{FEELINGS.map(([k, l]) => <button key={k} className="choice" onClick={() => setAsked(true)}><FaceIcon kind={k} /><span className="lbl">{l}</span></button>)}</div>
-      <div className="row"><button className="btn quiet" autoFocus onClick={() => onDone("start")}>Skip</button></div>
+      <p className="muted">Choose a picture or skip. Your answer isn’t saved.</p>
+      <div className="faces">{FEELINGS.map(([k, l]) => <button key={k} className="choice" autoFocus={k === lastChoice} onClick={() => { setLastChoice(k); setAsked(k); }}><Illustration name={k} /><span className="lbl">{l}</span></button>)}</div>
+      <div className="row"><button className="btn quiet" onClick={() => onDone("start")}>Skip</button></div>
     </section>);
 }
 
-const MOVES: [string, string, string][] = [
-  ["🙆", "Stretch up high", "Reach your arms up high, as tall as you can. Hold, then let them float down."],
-  ["👐", "Shake your hands", "Shake your hands loosely for a count of ten, then let them rest."],
-  ["🧱", "Push the wall", "Put your hands flat on a wall and push hard for five seconds. Then relax."],
-  ["🔄", "Roll your shoulders", "Roll your shoulders slowly backwards five times."],
-  ["🐢", "Slow walk", "Walk slowly around the room, feeling each foot touch the floor."],
-  ["🤲", "Squeeze and let go", "Make tight fists for three seconds, then open your hands wide."]
+export const MOVES: [string, string, string][] = [
+  ["stretch", "Stretch up high", "Reach your arms up high, as tall as you can. Hold, then let them float down."],
+  ["shake", "Shake your hands", "Shake your hands loosely for a count of ten, then let them rest."],
+  ["push", "Push the wall", "Put your hands flat on a wall and push hard for five seconds. Then relax."],
+  ["roll", "Roll your shoulders", "Roll your shoulders slowly backwards five times."],
+  ["walk", "Slow walk", "Walk slowly around the room, feeling each foot touch the floor."],
+  ["squeeze", "Squeeze and let go", "Make tight fists for three seconds, then open your hands wide."]
 ];
 /** A break for as long as the learner likes: breathing, or a movement idea. */
 export function BreakScreen({ text = "Take a break. Stay as long as you like.", say, onReady }: { text?: string; say: (t: string) => void; onReady: () => void }) {
-  const [move, setMove] = useState("");
+  const [move, setMove] = useState<typeof MOVES[number] | null>(null);
+  const [out, setOut] = useState(false);
+  const [lastIndex, setLastIndex] = useState(-1);
   useEffect(() => { say(`${text} Breathe in slowly. Breathe out slowly. Press I'm ready when you want to carry on.`); }, [text, say]);
   return (
-    <section className="card" style={{ textAlign: "center" }} aria-labelledby="bkH">
+    <section className="card wellbeing rest-space" aria-labelledby="bkH">
       <h2 id="bkH">{text}</h2>
-      <div className="breathe" aria-hidden="true">Breathe</div>
-      <p>Breathe in slowly. Breathe out slowly.</p>
-      <p className="eyebrow">Or try a movement</p>
-      <div className="choices moves">{MOVES.map(([e, t, how]) => <button key={t} className="choice" onClick={() => { setMove(how); say(how); }}><span className="em" aria-hidden="true">{e}</span><span className="lbl">{t}</span></button>)}</div>
-      <p className="move-say" role="status">{move}</p>
-      <div className="row" style={{ justifyContent: "center" }}><button className="btn primary" autoFocus onClick={onReady}>I'm ready</button></div>
+      {move ? <div className="rest-detail">
+        <Illustration name={move[0]} />
+        <h3>{move[1]}</h3>
+        <p role="status">{move[2]}</p>
+        <button className="btn" autoFocus onClick={() => setMove(null)}>Choose another movement</button>
+      </div> : <>
+        <button autoFocus={lastIndex < 0} className="rest-breath" onClick={() => {
+          setOut(!out);
+          say(out ? "Breathe in slowly." : "Breathe out slowly.");
+        }}>
+          <SymbolIcon name="leaf" /><span aria-live="polite">{out ? "Breathe out slowly" : "Breathe in slowly"}</span>
+          <small>Tap at your own pace</small>
+        </button>
+        <h3>Or try a movement</h3>
+        <div className="moves">{MOVES.map((item, i) =>
+          <button key={item[0]} autoFocus={i === lastIndex}
+            className="choice" onClick={() => { setLastIndex(i); setOut(false); setMove(item); say(item[2]); }}>
+            <Illustration name={item[0]} /><span className="lbl">{item[1]}</span>
+          </button>)}</div>
+      </>}
+      <button className="btn primary" onClick={onReady}>I'm ready</button>
     </section>);
 }
 
@@ -72,10 +83,11 @@ export function BreakScreen({ text = "Take a break. Stay as long as you like.", 
 export function HelpCard({ say, onDone }: { say: (t: string) => void; onDone: () => void }) {
   useEffect(() => { say("I would like some help, please."); }, [say]);
   return (
-    <section className="card" style={{ textAlign: "center" }}>
+    <section className="card wellbeing" style={{ textAlign: "center" }}>
+      <div className="help-mark"><SymbolIcon name="help" /></div>
       <p className="eyebrow">Show this to a grown-up</p>
       <h1>I would like some help, please.</h1>
-      <div className="row" style={{ justifyContent: "center" }}><button className="btn primary" autoFocus onClick={onDone}>Done</button></div>
+      <div className="row" style={{ justifyContent: "center" }}><button className="btn" onClick={() => say("I would like some help, please.")}>Say again</button><button className="btn primary" autoFocus onClick={onDone}>Done</button></div>
     </section>);
 }
 
@@ -94,16 +106,16 @@ export function BatteryCheck({ say, onDone }: { say: (t: string) => void; onDone
   const [low, setLow] = useState(false);
   useEffect(() => { say(low ? "Thanks for telling me. Low energy is okay. Would you like a break first?" : "How's your battery? How much energy do you have right now?"); }, [low, say]);
   if (low) return (
-    <section className="card">
+    <section className="card wellbeing">
       <h1 className="as-h2">Thanks for telling me.</h1><p>Low energy is okay. Would you like a break first?</p>
       <div className="choices">
-        <button className="choice" autoFocus onClick={() => onDone("break")}><span className="em" aria-hidden="true">🌿</span><span className="lbl">Take a break first</span></button>
-        <button className="choice" onClick={() => onDone("short")}><span className="em" aria-hidden="true">🪶</span><span className="lbl">Do a short lesson</span></button>
-        <button className="choice" onClick={() => onDone("go")}><span className="em" aria-hidden="true">➡️</span><span className="lbl">Keep going</span></button>
+        <button className="choice" autoFocus onClick={() => onDone("break")}><SymbolIcon name="leaf" /><span className="lbl">Take a break first</span></button>
+        <button className="choice" onClick={() => onDone("short")}><SymbolIcon name="book" /><span className="lbl">Do a short lesson</span></button>
+        <button className="choice" onClick={() => onDone("go")}><SymbolIcon name="arrow" /><span className="lbl">Keep going</span></button>
       </div>
     </section>);
   return (
-    <section className="card">
+    <section className="card wellbeing">
       <p className="eyebrow">Check-in</p><h1 className="as-h2">How's your battery?</h1>
       <p className="muted">How much energy do you have right now? There is no wrong answer.</p>
       <div className="choices battery">{[3, 2, 1, 0].map(l => <button key={l} className="choice" onClick={() => (l >= 2 ? onDone("go") : setLow(true))}><BatteryIcon level={l} /><span className="lbl">{BATTERY[l]}</span></button>)}</div>
@@ -117,23 +129,38 @@ export const BATTERY_EVERY = 2;
 // The talk board (ported from js/support/talk-board.js): tap a picture and the device says it. Open from every
 // learner screen, so a learner who doesn't speak can say "stop", "toilet" or "I feel unsafe" mid-lesson.
 export const UNSAFE_WORDS = "I feel unsafe";
-const TALK: [string, string][] = [["👍", "Yes"], ["👎", "No"], ["🙋", "I need help"], ["🌿", "I need a break"], ["🔁", "Again, please"], ["✋", "Stop, please"], ["🤷", "I don't know"], ["✅", "I'm finished"],
-  ["💧", "I need water"], ["🚻", "I need the toilet"], ["😊", "I like this"], ["🔊", "It's too loud"], ["🛟", UNSAFE_WORDS]];
+const TALK: [SymbolName, string][] = [
+  ["yes", "Yes"], ["no", "No"], ["help", "I need help"], ["leaf", "I need a break"],
+  ["again", "Again, please"], ["stop", "Stop, please"], ["unsure", "I don't know"], ["flag", "I'm finished"],
+  ["water", "I need water"], ["toilet", "I need the toilet"], ["heart", "I like this"], ["audio", "It's too loud"]
+];
 export function TalkBoard({ say, onUnsafe, onClose }: { say: (t: string) => void; onUnsafe: () => void; onClose: () => void }) {
   const [said, setSaid] = useState("");
+  const board = useRef<HTMLDialogElement>(null);
   useEffect(() => {
-    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
-    addEventListener("keydown", esc);
-    return () => removeEventListener("keydown", esc);
-  }, [onClose]);
+    const dialog = board.current!;
+    if (dialog.showModal) dialog.showModal();
+    else dialog.open = true;
+    dialog.querySelector("button")?.focus();
+    return () => dialog.close?.();
+  }, []);
+  const close = () => { board.current?.close?.(); onClose(); };
   return (
-    <div className="overlay" onClick={e => { if (e.target === e.currentTarget) onClose(); }}>
-      <div className="card talk" role="dialog" aria-modal="true" aria-labelledby="tkH">
-        <h2 id="tkH">Talk board</h2><p className="muted">Tap a picture to say it.</p>
-        <p className="said" role="status">{said}</p>
-        <div className="talk-grid">{TALK.map(([e, t]) => <button key={t} className="choice" onClick={() => { if (t === UNSAFE_WORDS) { onUnsafe(); return; } setSaid(t); say(t); }}>
-          <span className="em" aria-hidden="true">{e}</span><span className="lbl">{t}</span></button>)}</div>
-        <div className="row"><button className="btn primary" autoFocus onClick={onClose}>Close</button></div>
+    <dialog ref={board} className="talk-sheet" aria-labelledby="tkH" aria-modal="true"
+      onKeyDown={e => { if (e.key === "Escape") { e.preventDefault(); close(); } }}
+      onCancel={e => { e.preventDefault(); close(); }}
+      onClick={e => { if (e.target === e.currentTarget) close(); }}>
+      <div className="talk-content">
+        <div className="talk-title"><h2 id="tkH">Talk board</h2><button className="btn" onClick={close}>Close</button></div>
+        <div className="talk-message">
+          <p role="status">{said || "Tap a picture to say it."}</p>
+          <button className="btn" disabled={!said} aria-label="Say again" onClick={() => say(said)}><SymbolIcon name="again" /></button>
+        </div>
+        <div className="talk-phrases">{TALK.map(([icon, text]) =>
+          <button key={icon} className="choice" data-symbol={icon} aria-pressed={said === text} onClick={() => { setSaid(text); say(text); }}>
+            <SymbolIcon name={icon} /><span className="lbl">{text}</span>
+          </button>)}</div>
+        <button className="btn talk-urgent" onClick={onUnsafe}><SymbolIcon name="shield" />{UNSAFE_WORDS}</button>
       </div>
-    </div>);
+    </dialog>);
 }

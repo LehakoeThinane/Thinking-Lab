@@ -11,6 +11,7 @@
   "dependencies": {
     "@capacitor-community/speech-recognition": "7.0.1",
     "@capacitor/core": "7.6.10",
+    "@rive-app/canvas-advanced": "2.58.0",
     "@supabase/supabase-js": "2.118.0",
     "@tl/adaptation": "*",
     "@tl/content": "*",

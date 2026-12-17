@@ -22,8 +22,8 @@
     ],
     example: { q: "Sodium has Z = 11 and A = 23. How many neutrons does it have?", steps: ["Neutrons = A − Z.", "23 − 11.", "12 neutrons."] },
     questions: [
-      { type: "num", q: "Carbon has Z = 6 and A = 12. How many neutrons?", answer: "6", options: ["6", "12", "18", "0"], hints: ["Neutrons = A − Z.", "12 − 6.", "6."], explain: "12 − 6 = 6 neutrons." },
-      { type: "num", q: "Oxygen has Z = 8. How many electrons does a neutral oxygen atom have?", answer: "8", options: ["8", "16", "4", "0"], hints: ["Neutral means no overall charge.", "Electrons equal protons.", "8."], explain: "A neutral atom has as many electrons as protons: 8." },
+      { type: "sort", q: "Match particles in carbon-12 to their counts.", items: ["Total nucleons", "Neutrons", "Protons"], bins: ["6", "12"], answer: [1, 0, 0], hints: ["Carbon has atomic number 6."], explain: "Total nucleons → 12. Neutrons → 6. Protons → 6." },
+      { type: "sort", q: "Match oxygen isotopes to neutron counts.", items: ["Oxygen-17", "Oxygen-16", "Oxygen-18"], bins: ["8", "9", "10"], answer: [1, 0, 2], hints: ["Subtract the atomic number 8."], explain: "Oxygen-17 → 9. Oxygen-16 → 8. Oxygen-18 → 10." },
       { type: "mcq", q: "What does the atomic number tell you?", options: ["The number of protons", "The number of neutrons", "The mass of the atom", "The number of atoms"], answer: 0, hints: ["It identifies the element.", "Z counts one particle.", "Protons."], explain: "The atomic number is the number of protons." },
       { type: "sort", q: "Where is each particle found?", items: ["Proton", "Electron", "Neutron"], bins: ["In the nucleus", "Around the nucleus"], answer: [0, 1, 0], hints: ["The nucleus holds the heavy particles.", "One particle moves around it.", "Electrons are outside."], explain: "Protons and neutrons are in the nucleus; electrons are around it." },
       { type: "num", q: "Chlorine has Z = 17 and 18 neutrons. What is its mass number?", answer: "35", options: ["35", "17", "18", "1"], hints: ["A = protons + neutrons.", "17 + 18.", "35."], explain: "17 + 18 = 35." }
@@ -43,9 +43,9 @@
     ],
     example: { q: "A taxi speeds up from 0 m/s to 20 m/s in 10 s. What is its acceleration?", steps: ["Change in velocity = 20 − 0 = 20 m/s.", "Divide by time: 20 ÷ 10.", "a = 2 m/s²."] },
     questions: [
-      { type: "num", q: "A runner covers 100 m in 20 s. What is the average speed in m/s?", answer: "5", options: ["5", "2000", "0.2", "120"], hints: ["Speed = distance ÷ time.", "100 ÷ 20.", "5."], explain: "100 m ÷ 20 s = 5 m/s." },
-      { type: "num", q: "A cyclist speeds up from 4 m/s to 10 m/s in 3 s. What is the acceleration in m/s²?", answer: "2", options: ["2", "6", "3", "14"], hints: ["Change in velocity = 10 − 4.", "6 ÷ 3.", "2."], explain: "(10 − 4) ÷ 3 = 2 m/s²." },
-      { type: "mcq", q: "Which is a vector quantity?", options: ["Displacement", "Distance", "Speed", "Time"], answer: 0, hints: ["A vector has a direction.", "Which one says how far and which way?", "Displacement."], explain: "Displacement has size and direction, so it is a vector." },
+      { type: "order", q: "Order speeds from lowest to highest.", items: ["10 m in 5 s", "10 m in 2 s", "10 m in 1 s"], orderLabel: "first to last", hints: ["Divide distance by time."], explain: "10 m in 5 s → 10 m in 2 s → 10 m in 1 s." },
+      { type: "sort", q: "Match changes over 2 s to acceleration.", items: ["Gain 2 m·s⁻¹", "Gain 6 m·s⁻¹", "Gain 4 m·s⁻¹"], bins: ["2 m·s⁻²", "3 m·s⁻²", "1 m·s⁻²"], answer: [2, 1, 0], hints: ["Divide velocity change by two."], explain: "Gain 2 m·s⁻¹ → 1 m·s⁻². Gain 6 m·s⁻¹ → 3 m·s⁻². Gain 4 m·s⁻¹ → 2 m·s⁻²." },
+      { type: "sort", q: "Group quantities.", items: ["Displacement", "Velocity", "Speed", "Distance"], bins: ["Scalar", "Vector"], answer: [1, 1, 0, 0], hints: ["A vector includes direction."], explain: "Displacement → Vector. Velocity → Vector. Speed → Scalar. Distance → Scalar." },
       { type: "num", q: "You walk 5 m north, then 5 m south. What is your displacement in metres?", answer: "0", options: ["0", "10", "5", "25"], hints: ["Where do you end up?", "Back where you started.", "0."], explain: "You end where you started, so the displacement is 0 m." },
       { type: "mcq", q: "What is the unit of acceleration?", options: ["m/s²", "m/s", "m", "s"], answer: 0, hints: ["It is velocity per second.", "m/s divided by s.", "m/s²."], explain: "Acceleration is measured in metres per second squared, m/s²." }
     ],
@@ -65,9 +65,9 @@
     ],
     example: { q: "A net force of 30 N acts on a 6 kg box. What is its acceleration?", steps: ["a = F ÷ m.", "30 ÷ 6.", "a = 5 m/s²."] },
     questions: [
-      { type: "num", q: "A 2 kg ball accelerates at 4 m/s². What net force acts on it, in newtons?", answer: "8", options: ["8", "2", "6", "0.5"], hints: ["F = m × a.", "2 × 4.", "8."], explain: "F = 2 × 4 = 8 N." },
-      { type: "num", q: "A net force of 50 N acts on a 10 kg trolley. What is its acceleration in m/s²?", answer: "5", options: ["5", "500", "60", "0.2"], hints: ["a = F ÷ m.", "50 ÷ 10.", "5."], explain: "a = 50 ÷ 10 = 5 m/s²." },
-      { type: "mcq", q: "If the same force acts on a heavier object, its acceleration is…", options: ["smaller", "bigger", "the same", "zero"], answer: 0, hints: ["a = F ÷ m.", "A bigger m means dividing by more.", "Smaller."], explain: "With the same force, more mass gives less acceleration." },
+      { type: "sort", q: "Match net force for a 2 kg mass.", items: ["3 m·s⁻²", "5 m·s⁻²", "4 m·s⁻²"], bins: ["8 N", "10 N", "6 N"], answer: [2, 1, 0], hints: ["Multiply mass by acceleration."], explain: "3 m·s⁻² → 6 N. 5 m·s⁻² → 10 N. 4 m·s⁻² → 8 N." },
+      { type: "sort", q: "Match acceleration under 20 N net force.", items: ["4 kg", "5 kg", "2 kg"], bins: ["5 m·s⁻²", "10 m·s⁻²", "4 m·s⁻²"], answer: [0, 2, 1], hints: ["Divide by mass."], explain: "4 kg → 5 m·s⁻². 5 kg → 4 m·s⁻². 2 kg → 10 m·s⁻²." },
+      { type: "order", q: "Order masses by increasing acceleration under equal positive net forces.", items: ["10 kg", "5 kg", "1 kg"], orderLabel: "first to last", hints: ["Greater mass means less acceleration."], explain: "10 kg → 5 kg → 1 kg." },
       { type: "num", q: "Two people push a box: 40 N to the right and 10 N to the left. What is the net force in newtons?", answer: "30", options: ["30", "50", "10", "40"], hints: ["The forces are in opposite directions.", "Subtract.", "40 − 10."], explain: "40 N − 10 N = 30 N to the right." },
       { type: "mcq", q: "What is the unit of force?", options: ["Newton (N)", "Kilogram (kg)", "Joule (J)", "Watt (W)"], answer: 0, hints: ["It is named after the scientist.", "Isaac Newton.", "Newton."], explain: "Force is measured in newtons, N." }
     ],
@@ -86,7 +86,7 @@
     ],
     example: { q: "Why does water have a high boiling point for such a small molecule?", steps: ["Water has hydrogen bonded to oxygen.", "So water molecules form hydrogen bonds.", "These strong forces need a lot of energy to overcome."] },
     questions: [
-      { type: "mcq", q: "Which intermolecular force is the strongest?", options: ["Hydrogen bonds", "London forces", "Dipole-dipole forces", "They are all equal"], answer: 0, hints: ["Think of water.", "It needs H bonded to N, O or F.", "Hydrogen bonds."], explain: "Hydrogen bonds are the strongest of the three." },
+      { type: "sort", q: "Group pure substances by hydrogen bonding between molecules.", items: ["CH₄", "NH₃", "H₂O"], bins: ["Present", "Absent"], answer: [1, 0, 0], hints: ["Look for H bonded to N, O or F."], explain: "CH₄ → Absent. NH₃ → Present. H₂O → Present." },
       { type: "mcq", q: "Stronger intermolecular forces give a…", options: ["higher boiling point", "lower boiling point", "lower melting point", "smaller molecule"], answer: 0, hints: ["More energy is needed to separate molecules.", "So you must heat it more.", "Higher boiling point."], explain: "Stronger forces need more energy to overcome, so the boiling point is higher." },
       { type: "mcq", q: "Which molecule can form hydrogen bonds?", options: ["H₂O", "CH₄", "CO₂", "Cl₂"], answer: 0, hints: ["H must be bonded to N, O or F.", "Look for O–H.", "Water."], explain: "Water has H bonded to O, so it forms hydrogen bonds." },
       { type: "order", q: "Order these forces from weakest to strongest.", items: ["London forces", "Dipole-dipole forces", "Hydrogen bonds"], orderLabel: "weakest to strongest", hints: ["London forces act between all molecules.", "Hydrogen bonds are a strong special case.", "Dipole-dipole is in between."], explain: "London, then dipole-dipole, then hydrogen bonds." }
@@ -107,8 +107,8 @@
     ],
     example: { q: "A 1 000 kg car moves at 20 m/s. What is its momentum?", steps: ["p = m × v.", "1 000 × 20.", "p = 20 000 kg·m/s."] },
     questions: [
-      { type: "num", q: "A 5 kg ball moves at 4 m/s. What is its momentum in kg·m/s?", answer: "20", options: ["20", "9", "1.25", "45"], hints: ["p = m × v.", "5 × 4.", "20."], explain: "p = 5 × 4 = 20 kg·m/s." },
-      { type: "num", q: "A force of 200 N acts for 0.5 s. What is the impulse in N·s?", answer: "100", options: ["100", "400", "200.5", "0.0025"], hints: ["Impulse = F × Δt.", "200 × 0.5.", "100."], explain: "Impulse = 200 × 0.5 = 100 N·s." },
+      { type: "sort", q: "Match mass and velocity to momentum in kg·m·s⁻¹.", items: ["2 kg at 10 m·s⁻¹", "5 kg at 4 m·s⁻¹", "3 kg at 5 m·s⁻¹"], bins: ["20", "15"], answer: [0, 0, 1], hints: ["Multiply mass by velocity."], explain: "2 kg at 10 m·s⁻¹ → 20. 5 kg at 4 m·s⁻¹ → 20. 3 kg at 5 m·s⁻¹ → 15." },
+      { type: "sort", q: "Match impulse for a constant force of 50 N.", items: ["3 s", "2 s", "1 s"], bins: ["100 N·s", "50 N·s", "150 N·s"], answer: [2, 0, 1], hints: ["Multiply by duration."], explain: "3 s → 150 N·s. 2 s → 100 N·s. 1 s → 50 N·s." },
       { type: "mcq", q: "Why do airbags reduce injury?", options: ["They increase the time of the collision, so the force is smaller", "They increase your momentum", "They stop the car moving", "They make the car heavier"], answer: 0, hints: ["Impulse = F × Δt.", "The change in momentum is the same.", "Longer time, smaller force."], explain: "A longer stopping time means a smaller force for the same change in momentum." },
       { type: "mcq", q: "Momentum is a vector. This means it has…", options: ["size and direction", "size only", "direction only", "no unit"], answer: 0, hints: ["Vectors point somewhere.", "Like velocity.", "Size and direction."], explain: "A vector has both size and direction." }
     ],
@@ -127,7 +127,7 @@
     ],
     example: { q: "Why does powdered sugar dissolve faster than a sugar cube?", steps: ["Powder has a much bigger surface area.", "More particles are exposed to the water.", "More collisions happen per second, so it is faster."] },
     questions: [
-      { type: "mcq", q: "Why does a higher temperature increase the rate of reaction?", options: ["More particles have enough energy to react", "Particles get bigger", "The activation energy increases", "There are fewer collisions"], answer: 0, hints: ["Heat gives particles energy.", "More can pass the activation energy.", "More effective collisions."], explain: "At higher temperature, more particles have at least the activation energy." },
+      { type: "sort", q: "Group effects of raising temperature at constant activation energy.", items: ["Average kinetic energy", "Activation energy", "Fraction above barrier"], bins: ["Increases", "Unchanged"], answer: [0, 1, 0], hints: ["Separate particle energies from the barrier."], explain: "Average kinetic energy → Increases. Activation energy → Unchanged. Fraction above barrier → Increases." },
       { type: "mcq", q: "What does a catalyst do?", options: ["Lowers the activation energy", "Gets used up", "Raises the temperature", "Adds more reactants"], answer: 0, hints: ["It isn't used up.", "It provides an easier path.", "Lower activation energy."], explain: "A catalyst gives a path with a lower activation energy." },
       { type: "sort", q: "Which changes make a reaction faster, and which make it slower?", items: ["Heating it", "Cooling it", "Crushing a solid into powder", "Diluting a solution"], bins: ["Faster", "Slower"], answer: [0, 1, 0, 1], hints: ["Heat and powder increase collisions.", "Cooling and diluting reduce them.", "Heating and crushing are faster."], explain: "Heating and crushing speed it up; cooling and diluting slow it down." },
       { type: "mcq", q: "Why does food go off more slowly in the fridge?", options: ["Lower temperature slows the reactions", "The fridge adds a catalyst", "The light is off", "Food gets heavier"], answer: 0, hints: ["Spoiling is a set of reactions.", "The fridge is cold.", "Lower temperature, slower rate."], explain: "At lower temperatures, reactions that spoil food happen more slowly." }

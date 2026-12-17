@@ -102,7 +102,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .note { font-size: 0.92rem; color: var(--muted); }
 
 .obs { display: flex; flex-direction: column; gap: 10px; }
-.obs-item { border-left: 4px solid var(--brand); padding: 8px 12px; background: var(--bg); border-radius: 0 12px 12px 0; font-size: 0.95rem; }
+.obs-item { border: 1px solid var(--line); padding: 8px 12px; background: var(--bg); border-radius: 12px; font-size: 0.95rem; }
 .obs-item b { font-family: var(--font-display); font-weight: 600; }
 .status { display: inline-block; font-size: 0.78rem; padding: 2px 10px; border-radius: 999px; font-family: var(--font-display); }
 .st-alone { background: var(--ok-soft); color: var(--ok); }
@@ -345,7 +345,7 @@ ul.goal-list { list-style: none; margin: 0; padding: 0; display: flex; flex-dire
 ul.goal-list li { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 10px 12px; border: 2px solid var(--line); border-radius: 14px; }
 .goal-item > div { flex: 1 1 240px; }
 .goal-item select { font: inherit; padding: 8px 10px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); min-height: 44px; }
-.report-paper { border: 2px solid var(--line); border-radius: 12px; padding: clamp(16px, 4vw, 32px); background: var(--surface); display: flex; flex-direction: column; gap: 12px; box-shadow: 0 10px 30px rgba(30, 40, 38, 0.08); border-top: 6px solid var(--brand); }
+.report-paper { border: 2px solid var(--line); border-radius: 12px; padding: clamp(16px, 4vw, 32px); background: var(--surface); display: flex; flex-direction: column; gap: 12px; box-shadow: 0 10px 30px rgba(30, 40, 38, 0.08); }
 .report-paper h3 { font-family: var(--font-display); color: var(--brand); margin: 10px 0 6px; font-size: 1.1rem; }
 .report-paper .rp-title { margin: 0; }
 .report-paper .rp-meta th { width: 34%; color: var(--muted); font-weight: 600; }
@@ -596,7 +596,7 @@ button.di-blip { cursor: pointer; }
 .dev td { min-width: 9em; }
 .dev-bar { display: block; height: 8px; width: 100%; border-radius: 4px; margin-bottom: 4px; border: 1px solid var(--ink); background: linear-gradient(to right, var(--ok) var(--p), var(--surface) var(--p)); }
 .timeline { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
-.timeline li { display: grid; grid-template-columns: 4.5em 1.6em 1fr; gap: 8px; align-items: baseline; padding: 6px 10px; border-left: 3px solid var(--brand); background: var(--bg); border-radius: 0 10px 10px 0; }
+.timeline li { display: grid; grid-template-columns: 4.5em 1.6em 1fr; gap: 8px; align-items: baseline; padding: 6px 10px; background: var(--bg); border-radius: 10px; }
 .tl-date { font-family: var(--font-display); font-size: 0.85rem; color: var(--muted); }
 .inbox { border: 3px solid var(--gold); }
 :root[data-anim] .inbox { animation: pop 0.6s ease-out; }

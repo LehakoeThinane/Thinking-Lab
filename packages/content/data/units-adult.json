@@ -39,21 +39,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does a star (*) next to a field usually mean?",
-     "options": [
-      "The field is compulsory",
-      "The field is optional",
-      "Skip this field",
-      "It is a mistake"
+     "type": "sort",
+     "q": "Match each form label to what it requests.",
+     "items": [
+      "Surname",
+      "First name",
+      "Postal address"
      ],
-     "answer": 0,
+     "bins": [
+      "Mail destination",
+      "Family name",
+      "Given name"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Common on forms.",
-      "You must fill it in.",
-      "Compulsory."
+      "Think about where a letter goes."
      ],
-     "explain": "A star usually marks a required field."
+     "explain": "Your surname is your family name. Mail goes to your postal address."
     },
     {
      "type": "mcq",
@@ -90,38 +96,33 @@
      "explain": "A postal address is where your post is delivered."
     },
     {
-     "type": "mcq",
-     "q": "When should you sign a form?",
-     "options": [
-      "After checking that everything is correct",
-      "Before filling it in",
-      "Never",
-      "On a blank form"
+     "type": "order",
+     "q": "Put the form steps in order.",
+     "items": [
+      "Fill in the fields",
+      "Check your answers",
+      "Sign the checked form",
+      "Submit the signed form"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Your signature means you agree.",
-      "Check first.",
-      "After checking."
+      "Check before signing."
      ],
-     "explain": "Only sign after checking everything."
+     "explain": "Review the completed fields before you sign and submit."
     },
     {
-     "type": "mcq",
-     "q": "Born 21 November 2001. Write it as DD/MM/YYYY.",
-     "options": [
-      "21/11/2001",
-      "11/21/2001",
-      "2001/11/21",
-      "21/2001/11"
+     "type": "order",
+     "q": "Arrange 21 November 2001 as DD/MM/YYYY.",
+     "items": [
+      "21",
+      "11",
+      "2001"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Day first.",
-      "Then month.",
-      "Then year."
+      "DD means day."
      ],
-     "explain": "21/11/2001."
+     "explain": "November is month 11. The date is 21/11/2001."
     }
    ],
    "reflect": {
@@ -175,38 +176,44 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is the most professional greeting?",
-     "options": [
-      "Dear Mr Khumalo",
-      "Yo boss",
-      "Hey!!!",
-      "Sup"
+     "type": "sort",
+     "q": "Sort the greetings by tone.",
+     "items": [
+      "Dear Mr Khumalo,",
+      "Hey there!",
+      "Dear Hiring Manager,",
+      "Hi buddy!"
      ],
-     "answer": 0,
+     "bins": [
+      "Casual",
+      "Formal"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Formal.",
-      "Use the person's title.",
-      "Dear Mr Khumalo."
+      "Look for a title or a professional role."
      ],
-     "explain": "Dear plus title and surname is professional."
+     "explain": "A title or role makes a greeting more formal."
     },
     {
-     "type": "mcq",
-     "q": "Where should you state why you are writing?",
-     "options": [
-      "In the first sentence",
-      "At the very end",
-      "Nowhere",
-      "In the subject line only"
+     "type": "order",
+     "q": "Arrange a short work email.",
+     "items": [
+      "Dear Ms Dube,",
+      "I am writing to confirm our meeting.",
+      "See you at 10 tomorrow.",
+      "Kind regards,",
+      "Lebo"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Get to the point.",
-      "Early.",
-      "First sentence."
+      "Put the purpose immediately after the greeting."
      ],
-     "explain": "State your purpose in the first sentence."
+     "explain": "The greeting leads to the purpose and details. The closing comes before the name."
     },
     {
      "type": "mcq",
@@ -313,21 +320,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How much is the deposit?",
-     "options": [
+     "type": "sort",
+     "q": "Match the details in the sample lease.",
+     "items": [
       "R3 200",
-      "R150",
-      "R6 400",
-      "Nothing"
+      "14 days",
+      "One calendar month"
      ],
-     "answer": 0,
+     "bins": [
+      "Notice period",
+      "Deposit",
+      "Refund period"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "One month's rent.",
-      "Rent is R3 200.",
-      "R3 200."
+      "Separate the money from the two time periods."
      ],
-     "explain": "The deposit equals one month's rent: R3 200."
+     "explain": "In this example the deposit is R3 200, the refund period is 14 days and notice is one calendar month."
     },
     {
      "type": "mcq",
@@ -364,38 +377,43 @@
      "explain": "Only repair costs for damage beyond normal wear and tear."
     },
     {
-     "type": "mcq",
-     "q": "How much notice must you give to end the lease?",
-     "options": [
-      "One calendar month, in writing",
-      "One day",
-      "A phone call",
-      "None"
+     "type": "order",
+     "q": "Arrange the steps for giving notice in the example.",
+     "items": [
+      "Read the notice clause",
+      "Write the required notice",
+      "Send the written notice",
+      "File proof of sending"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Clause 4.",
-      "Written.",
-      "One month."
+      "Check the sample agreement first."
      ],
-     "explain": "One calendar month's written notice."
+     "explain": "The notice clause guides the letter. Keep a record after sending."
     },
     {
-     "type": "mcq",
-     "q": "Why take dated photos when you move in?",
-     "options": [
-      "To prove the condition if there is a dispute about damage",
-      "For social media",
-      "It is not useful",
-      "To sell the property"
+     "type": "sort",
+     "q": "Sort records by when they were made.",
+     "items": [
+      "Photos on arrival",
+      "Final inspection notes",
+      "First key handover receipt",
+      "Photos when returning keys"
      ],
-     "answer": 0,
+     "bins": [
+      "Moving out",
+      "Moving in"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Evidence.",
-      "Deposit disputes.",
-      "Proof of condition."
+      "Compare the start and end of the stay."
      ],
-     "explain": "Photos prove the property's condition at the start."
+     "explain": "Dated records help compare the original condition with the final condition."
     }
    ],
    "reflect": {
@@ -449,38 +467,51 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a fixed expense?",
-     "options": [
-      "Monthly rent",
-      "Groceries",
-      "Takeaways",
-      "Entertainment"
+     "type": "sort",
+     "q": "Sort these sample costs.",
+     "items": [
+      "Rent fixed by agreement",
+      "Groceries that change each week",
+      "Flat monthly subscription",
+      "Electricity billed by use"
      ],
-     "answer": 0,
+     "bins": [
+      "Variable",
+      "Fixed"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Same every month.",
-      "Agreed in a lease.",
-      "Rent."
+      "Look for an amount that stays the same."
      ],
-     "explain": "Rent stays the same each month."
+     "explain": "A set fee stays fixed. Usage and shopping totals can change."
     },
     {
-     "type": "num",
-     "q": "Income R8 000, expenses R7 350. How much is left?",
-     "answer": "R650",
-     "options": [
+     "type": "sort",
+     "q": "Match total expenses to the amount left from R8 000.",
+     "items": [
+      "R7 350",
+      "R7 000",
+      "R7 500"
+     ],
+     "bins": [
+      "R500",
       "R650",
-      "R750",
-      "R1 650",
-      "R15 350"
+      "R1 000"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Income minus expenses.",
-      "8 000 − 7 350.",
-      "R650."
+      "Subtract each total from R8 000."
      ],
-     "explain": "R650 left."
+     "explain": "R8 000 minus R7 350 leaves R650. Lower expenses leave more."
     },
     {
      "type": "mcq",
@@ -500,21 +531,27 @@
      "explain": "Transport to work is a need."
     },
     {
-     "type": "num",
-     "q": "You save R150 a month. How much after one year?",
-     "answer": "R1 800",
-     "options": [
-      "R1 800",
-      "R1 500",
-      "R150",
-      "R18 000"
+     "type": "sort",
+     "q": "Match the saving period to the total at R150 per month.",
+     "items": [
+      "12 months",
+      "3 months",
+      "6 months"
+     ],
+     "bins": [
+      "R450",
+      "R900",
+      "R1 800"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "12 months.",
-      "150 × 12.",
-      "R1 800."
+      "Multiply the months by R150."
      ],
-     "explain": "R150 × 12 = R1 800."
+     "explain": "Three months gives R450. Six gives R900 and twelve gives R1 800."
     },
     {
      "type": "mcq",
@@ -585,21 +622,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is net pay?",
-     "options": [
+     "type": "sort",
+     "q": "Match the pay terms to their meanings.",
+     "items": [
+      "Net pay",
+      "Gross pay",
+      "Deductions"
+     ],
+     "bins": [
+      "Amounts taken off",
       "Pay after deductions",
-      "Pay before deductions",
-      "Overtime only",
-      "Your bonus"
+      "Pay before deductions"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "What arrives in your account.",
-      "After money is taken off.",
-      "After deductions."
+      "Start with the amount before anything is taken off."
      ],
-     "explain": "Net pay is what you receive after deductions."
+     "explain": "Subtract deductions from gross pay to find net pay."
     },
     {
      "type": "num",
@@ -619,38 +662,41 @@
      "explain": "R55."
     },
     {
-     "type": "num",
-     "q": "You work 40 hours at R30 per hour. What is your gross pay?",
-     "answer": "R1 200",
-     "options": [
+     "type": "sort",
+     "q": "Match hours worked at R30 per hour to gross pay.",
+     "items": [
+      "40 hours",
+      "10 hours",
+      "20 hours"
+     ],
+     "bins": [
+      "R600",
       "R1 200",
-      "R70",
-      "R1 000",
-      "R120"
+      "R300"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Hours × rate.",
-      "40 × 30.",
-      "R1 200."
+      "Multiply hours by the rate."
      ],
-     "explain": "40 × R30 = R1 200."
+     "explain": "Ten hours earns R300, twenty earns R600 and forty earns R1 200."
     },
     {
-     "type": "num",
-     "q": "Normal rate R30 per hour. What is the overtime rate at 1,5 times?",
-     "answer": "R45",
-     "options": [
-      "R45",
-      "R31,50",
-      "R60",
-      "R33"
+     "type": "order",
+     "q": "Order the steps for finding 1.5 times R30.",
+     "items": [
+      "Start with R30",
+      "Find half of R30 to get R15",
+      "Add R15 to R30 to get R45"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "30 × 1,5.",
-      "Half of 30 is 15.",
-      "30 + 15."
+      "One and a half includes one extra half."
      ],
-     "explain": "R45 per hour."
+     "explain": "The example rate is R30 plus half of R30."
     },
     {
      "type": "mcq",
@@ -721,37 +767,41 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A 3 kg bag of maize meal costs R45. What is the price per kg?",
-     "answer": "R15",
-     "options": [
-      "R15",
-      "R135",
-      "R48",
-      "R42"
+     "type": "sort",
+     "q": "Match each bag to its price per kilogram.",
+     "items": [
+      "3 kg for R45",
+      "2 kg for R40",
+      "4 kg for R40"
+     ],
+     "bins": [
+      "R10/kg",
+      "R15/kg",
+      "R20/kg"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Price ÷ kg.",
-      "45 ÷ 3.",
-      "R15."
+      "Divide cost by kilograms."
      ],
-     "explain": "R15 per kg."
+     "explain": "R45 divided by 3 is R15. The two R40 bags contain different amounts."
     },
     {
-     "type": "mcq",
-     "q": "Which is the better buy: 1 kg for R22 or 2,5 kg for R50?",
-     "options": [
-      "2,5 kg for R50",
-      "1 kg for R22",
-      "They are the same"
+     "type": "order",
+     "q": "Order by price per kilogram from lowest to highest.",
+     "items": [
+      "3 kg for R54",
+      "2 kg for R40",
+      "1 kg for R22"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Find price per kg.",
-      "R50 ÷ 2,5 = R20.",
-      "R20 is less than R22."
+      "Calculate a price for one kilogram first."
      ],
-     "explain": "2,5 kg works out at R20/kg."
+     "explain": "The prices per kilogram are R18, R20 and R22."
     },
     {
      "type": "mcq",
@@ -771,21 +821,27 @@
      "explain": "If it spoils, you waste money."
     },
     {
-     "type": "num",
-     "q": "6 eggs cost R21. What is the price per egg?",
-     "answer": "R3,50",
-     "options": [
-      "R3,50",
-      "R3",
-      "R4",
-      "R126"
+     "type": "sort",
+     "q": "Match each pack of six eggs to the cost per egg.",
+     "items": [
+      "R21",
+      "R12",
+      "R18"
+     ],
+     "bins": [
+      "R3 per egg",
+      "R3.50 per egg",
+      "R2 per egg"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "21 ÷ 6.",
-      "6 × 3 = 18, 3 left.",
-      "R3,50."
+      "Divide each price by six."
      ],
-     "explain": "R21 ÷ 6 = R3,50."
+     "explain": "Six eggs at R3.50 each cost R21. R2 each gives R12 and R3 each gives R18."
     },
     {
      "type": "mcq",
@@ -856,21 +912,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A job advert asks you to pay R300 for training before you start. What is it likely to be?",
-     "options": [
-      "A scam",
-      "A normal job",
-      "A bursary",
-      "A learnership"
+     "type": "sort",
+     "q": "Sort the messages by what they request.",
+     "items": [
+      "Pay to secure an interview",
+      "Send your available times",
+      "Pay to join the shortlist",
+      "Confirm the meeting time"
      ],
-     "answer": 0,
+     "bins": [
+      "Scheduling",
+      "Payment demand"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Real employers pay you.",
-      "Paying to get a job is a warning sign.",
-      "A scam."
+      "Look for requests for money."
      ],
-     "explain": "Asking you to pay for a job is a classic scam."
+     "explain": "An interview fee is a warning sign. Arranging a time is a separate task."
     },
     {
      "type": "mcq",
@@ -890,21 +953,18 @@
      "explain": "Never share your OTP with anyone."
     },
     {
-     "type": "mcq",
-     "q": "Which is the safest way to check if a message from your bank is real?",
-     "options": [
-      "Call the number on your card",
-      "Reply to the SMS",
-      "Click the link",
-      "Call the number in the message"
+     "type": "order",
+     "q": "Order the steps for checking an unexpected message independently.",
+     "items": [
+      "Pause before responding",
+      "Find the contact number on your card",
+      "Call that number to check the message"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Use a number you trust.",
-      "Not from the message.",
-      "The number on your card."
+      "Use a contact you already have."
      ],
-     "explain": "Use the official number you already trust."
+     "explain": "An independent contact lets you check the message without using its links."
     },
     {
      "type": "mcq",
@@ -1018,55 +1078,65 @@
      "explain": "Formulas start with =."
     },
     {
-     "type": "mcq",
-     "q": "What is cell D5?",
-     "options": [
-      "Column D, row 5",
-      "Row D, column 5",
-      "The 5th sheet",
-      "A formula"
+     "type": "sort",
+     "q": "Match each cell to its location.",
+     "items": [
+      "D5",
+      "E4",
+      "D4"
      ],
-     "answer": 0,
+     "bins": [
+      "Column D row 4",
+      "Column D row 5",
+      "Column E row 4"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Letter is the column.",
-      "Number is the row.",
-      "Column D, row 5."
+      "The letter names the column."
      ],
-     "explain": "D5 is column D, row 5."
+     "explain": "The number after the column letter gives the row."
     },
     {
-     "type": "mcq",
-     "q": "Which formula adds A1 to A20?",
-     "options": [
-      "=SUM(A1:A20)",
-      "=A1-A20",
-      "=ADD(A1,A20)",
-      "SUM A1 A20"
+     "type": "order",
+     "q": "Build a formula to total A1 through A20.",
+     "items": [
+      "=",
+      "SUM(",
+      "A1:A20",
+      ")"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "SUM and a range.",
-      "Colon for a range.",
-      "=SUM(A1:A20)."
+      "Begin a formula with the equals sign."
      ],
-     "explain": "=SUM(A1:A20)."
+     "explain": "=SUM(A1:A20) adds the cells in the range."
     },
     {
-     "type": "mcq",
-     "q": "What does =AVERAGE(B2:B6) do?",
-     "options": [
-      "Finds the mean of those cells",
-      "Adds them",
-      "Finds the biggest",
-      "Counts them"
+     "type": "sort",
+     "q": "Match each function to its job.",
+     "items": [
+      "AVERAGE",
+      "SUM",
+      "MAX"
      ],
-     "answer": 0,
+     "bins": [
+      "Largest value",
+      "Mean",
+      "Total"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Average.",
-      "The mean.",
-      "Mean of the cells."
+      "Think of adding versus finding a typical value."
      ],
-     "explain": "It calculates the mean."
+     "explain": "SUM adds, AVERAGE finds the mean and MAX finds the largest value."
     },
     {
      "type": "mcq",
@@ -1154,55 +1224,58 @@
      "explain": "ESSA is the department's employment services system."
     },
     {
-     "type": "mcq",
-     "q": "What is networking in a job search?",
-     "options": [
-      "Telling people you know that you are looking for work",
-      "Fixing internet cables",
-      "Only using social media",
-      "Applying online only"
+     "type": "sort",
+     "q": "Match each job search action to its purpose.",
+     "items": [
+      "Ask contacts about openings",
+      "Save an application date",
+      "Check on an earlier application"
      ],
-     "answer": 0,
+     "bins": [
+      "Keep a record",
+      "Follow up",
+      "Network"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "People you know.",
-      "Word of mouth.",
-      "Telling your network."
+      "Think about who you contact and why."
      ],
-     "explain": "Networking means using your contacts."
+     "explain": "Networking uses contacts. Dates help track applications and a follow-up asks about progress."
     },
     {
-     "type": "mcq",
-     "q": "Why keep a list of applications?",
-     "options": [
-      "To follow up and stay organised",
-      "It is not useful",
-      "To show off",
-      "To apply twice"
+     "type": "order",
+     "q": "Arrange one application record in time order.",
+     "items": [
+      "Save the vacancy details",
+      "Submit the application",
+      "Record the submission date",
+      "Log the reply when it arrives"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Track progress.",
-      "Remember who to call.",
-      "Organised."
+      "The submission date comes after you apply."
      ],
-     "explain": "A list helps you follow up."
+     "explain": "A timeline helps you track each step."
     },
     {
-     "type": "mcq",
-     "q": "When should you follow up on an application?",
-     "options": [
-      "After one or two weeks, politely",
-      "Every hour",
-      "Never",
-      "Before applying"
+     "type": "order",
+     "q": "Build a polite follow-up email.",
+     "items": [
+      "Dear Hiring Manager,",
+      "I applied for the assistant role last week.",
+      "Could you share an update?",
+      "Kind regards,",
+      "Sam"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Give them time.",
-      "Be polite.",
-      "1–2 weeks."
+      "Introduce the application before asking for news."
      ],
-     "explain": "A polite follow-up after a week or two is reasonable."
+     "explain": "A short reminder gives context for the request."
     },
     {
      "type": "mcq",
@@ -1273,21 +1346,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the maximum ordinary working week?",
-     "options": [
+     "type": "sort",
+     "q": "Match five equal working days to the weekly hours.",
+     "items": [
+      "9 hours daily",
+      "7 hours daily",
+      "8 hours daily"
+     ],
+     "bins": [
+      "40 hours",
       "45 hours",
-      "60 hours",
-      "35 hours",
-      "No limit"
+      "35 hours"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Set by the BCEA.",
-      "More than 40.",
-      "45 hours."
+      "Multiply each day by five."
      ],
-     "explain": "45 ordinary hours a week."
+     "explain": "Five days of nine hours totals 45 hours. Seven gives 35 and eight gives 40."
     },
     {
      "type": "mcq",
@@ -1324,38 +1403,41 @@
      "explain": "It is reviewed and updated annually."
     },
     {
-     "type": "mcq",
-     "q": "Why keep copies of payslips?",
-     "options": [
-      "As evidence if there is a dispute",
-      "For fun",
-      "They are not important",
-      "To sell them"
+     "type": "sort",
+     "q": "Match each work record to what it shows.",
+     "items": [
+      "Payslip",
+      "Time sheet",
+      "Leave approval"
      ],
-     "answer": 0,
+     "bins": [
+      "Hours logged",
+      "Dates of approved leave",
+      "Pay and deductions"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Proof.",
-      "Disputes.",
-      "Evidence."
+      "Think about the information on each record."
      ],
-     "explain": "Payslips are evidence of what you were paid."
+     "explain": "Pay, time and approved leave have different records."
     },
     {
-     "type": "mcq",
-     "q": "What should overtime be?",
-     "options": [
-      "Agreed and paid at a higher rate",
-      "Unpaid",
-      "Forced",
-      "Paid less"
+     "type": "order",
+     "q": "Order the steps for checking recorded overtime against a payslip.",
+     "items": [
+      "Find the overtime hours recorded",
+      "Multiply those hours by the agreed rate",
+      "Compare the result with the payslip"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Extra hours.",
-      "More pay.",
-      "Agreed and paid more."
+      "Work out the amount before comparing."
      ],
-     "explain": "Overtime must be agreed and paid at a higher rate."
+     "explain": "Hours times the rate gives the amount to compare."
     }
    ],
    "reflect": {
@@ -1409,38 +1491,41 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "R250 a month for 12 months. What is the total repaid?",
-     "answer": "R3 000",
-     "options": [
+     "type": "sort",
+     "q": "Match the term to the total paid at R250 per month.",
+     "items": [
+      "12 months",
+      "4 months",
+      "8 months"
+     ],
+     "bins": [
+      "R2 000",
       "R3 000",
-      "R2 500",
-      "R262",
-      "R250"
+      "R1 000"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Payment × months.",
-      "250 × 12.",
-      "R3 000."
+      "Multiply R250 by the number of months."
      ],
-     "explain": "R3 000."
+     "explain": "Four payments total R1 000. Eight total R2 000 and twelve total R3 000."
     },
     {
-     "type": "mcq",
-     "q": "What happens if you miss payments?",
-     "options": [
-      "Your credit record is damaged",
-      "Nothing",
-      "You get a reward",
-      "The debt disappears"
+     "type": "order",
+     "q": "Order these dates from earliest to latest in the same month.",
+     "items": [
+      "Statement issued on the 2nd",
+      "Payment due on the 15th",
+      "Payment made on the 18th"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Bureaus record it.",
-      "Future borrowing is harder.",
-      "Damaged record."
+      "Compare the day numbers."
      ],
-     "explain": "Missed payments damage your credit record."
+     "explain": "In this example the payment arrives three days after the due date."
     },
     {
      "type": "mcq",
@@ -1460,21 +1545,27 @@
      "explain": "Keeping your card and PIN is illegal practice."
     },
     {
-     "type": "mcq",
-     "q": "How often can you get a free credit report from each bureau?",
-     "options": [
-      "Once a year",
-      "Never",
-      "Every day",
-      "Once in a lifetime"
+     "type": "sort",
+     "q": "Match each statement label to its meaning.",
+     "items": [
+      "Due date",
+      "Monthly instalment",
+      "Outstanding balance"
      ],
-     "answer": 0,
+     "bins": [
+      "Amount still owed",
+      "Payment deadline",
+      "Amount for the month"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It's your right.",
-      "Annual.",
-      "Once a year."
+      "Find the date first."
      ],
-     "explain": "You can get one free report a year from each bureau."
+     "explain": "The deadline tells you when, the instalment tells you how much this month and the balance shows what remains."
     },
     {
      "type": "mcq",
@@ -1545,21 +1636,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which appliance often uses the most electricity at home?",
-     "options": [
-      "The geyser",
-      "A phone charger",
-      "An LED bulb",
-      "A radio"
+     "type": "sort",
+     "q": "Match each appliance to its job.",
+     "items": [
+      "Geyser",
+      "Fridge",
+      "Kettle"
      ],
-     "answer": 0,
+     "bins": [
+      "Keeps food cold",
+      "Boils water for tea",
+      "Heats water for a bath"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Heating water.",
-      "Big and always on.",
-      "Geyser."
+      "Compare what each appliance heats or cools."
      ],
-     "explain": "Geysers use a large share of home electricity."
+     "explain": "A geyser heats household water. A kettle boils small amounts and a fridge cools food."
     },
     {
      "type": "mcq",
@@ -1579,21 +1676,19 @@
      "explain": "112 works from a cellphone."
     },
     {
-     "type": "mcq",
-     "q": "Why keep copies of your ID and documents?",
-     "options": [
-      "In case originals are lost or stolen",
-      "To sell them",
-      "No reason",
-      "To give to strangers"
+     "type": "order",
+     "q": "Put the steps for filing a backup copy in order.",
+     "items": [
+      "Find the original document",
+      "Make a copy",
+      "Check the copy is readable",
+      "Store the checked copy securely"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Backup.",
-      "Replacing documents is slow.",
-      "In case of loss."
+      "Check what you made before filing it."
      ],
-     "explain": "Copies help if originals are lost."
+     "explain": "A readable copy is useful if the original goes missing."
     },
     {
      "type": "mcq",

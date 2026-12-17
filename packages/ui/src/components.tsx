@@ -65,7 +65,7 @@ export function Field({ label, value, onChange, hint, error, multiline, required
   );
 }
 
-export interface Tab { id: string; label: string; icon?: string }
+export interface Tab { id: string; label: string; icon?: ReactNode }
 /** "pills" (default), "nav" for a page's main sections (a side menu on wide screens), "underline" for tabs inside a section. */
 export function Tabs({ tabs, current, onChange, label, variant = "pills" }: { tabs: Tab[]; current: string; onChange: (id: string) => void; label: string; variant?: "pills" | "nav" | "underline" }) {
   return (

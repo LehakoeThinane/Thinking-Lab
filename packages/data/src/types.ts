@@ -159,7 +159,12 @@ export interface IntakeTeam { id: string; data: Record<string, IntakeValue> }
 /** "How to support me": a one-page snapshot the family shares with the whole team when they agree to (intake item 4). */
 export interface SupportProfile { id: string; data: Record<string, string>; at: string; by: string }
 
+export interface Attendance { id: string; learnerId: string; day: string; mark: "present" | "late" | "absent"; by: string }
+export interface Behaviour { id: string; learnerId: string; at: string; by: string; before: string; happened: string; helped: string }
+
 export type Tables = {
+  attendance: Attendance;
+  behaviour: Behaviour;
   accounts: Account;
   learners: Learner;
   messages: Message;
@@ -179,4 +184,4 @@ export type Tables = {
   support_profiles: SupportProfile;
 };
 export type TableName = keyof Tables;
-export const TABLES: TableName[] = ["accounts", "learners", "messages", "medications", "doses", "health_log", "attempts", "concerns", "goals", "observations", "notes", "learner_settings", "rule_reviews", "school_profiles", "family_intakes", "intake_team", "support_profiles"];
+export const TABLES: TableName[] = ["attendance", "behaviour", "accounts", "learners", "messages", "medications", "doses", "health_log", "attempts", "concerns", "goals", "observations", "notes", "learner_settings", "rule_reviews", "school_profiles", "family_intakes", "intake_team", "support_profiles"];

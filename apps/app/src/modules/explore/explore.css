@@ -1,7 +1,4 @@
-/* Explore. One structure for every look: a look (.ex-playful, .ex-adventure, .ex-modern, .ex-mature) changes only
-   shapes, spacing, layout and the decorative picture. My way always wins: calm mode removes pictures and tilt, "no
-   movement" stops animation (animation runs only under :root[data-anim]), high contrast, greyscale and the colour-vision
-   palettes set the colours (tokens.css), and text size, font and spacing stay the learner's own (sizes are relative). */
+/* Domain pictures share the courtyard palette. Calm and high contrast use simple symbols. */
 .ex { position: relative; overflow: hidden; }
 .ex > :not(.ex-art) { position: relative; }
 .ex-d1 { --dom: var(--dom-1); --dom-soft: var(--dom-1-soft); }
@@ -62,27 +59,16 @@
 .ex-art-shape { fill: var(--brand-soft); } .ex-art-dot { fill: var(--accent-soft); }
 :root[data-calm] .ex-art { display: none; }
 
-/* Playful (3 to 6 by default): big, soft and rounded, a gentle sway when movement is allowed. */
-.ex-playful .ex-domains { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); } /* two big cards a row at most */
-.ex-playful .ex-domain { border-radius: 32px; background: var(--dom-soft); border-color: transparent; }
-.ex-playful .ex-open { min-height: 96px; }
-.ex-playful .ex-icon { width: 4.5rem; height: 4.5rem; }
-.ex-playful .ex-label { font-size: 1.3rem; }
-.ex-playful .ex-tile { border-radius: 24px; }
-:root[data-anim] .ex-playful .ex-domains .ex-icon { animation: ex-sway 4s ease-in-out infinite; }
-@keyframes ex-sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
-
-/* Adventure (7 to 12): places along a path, signpost-style labels with a gentle tilt (none in calm mode). */
-.ex-adventure .ex-domain { border-inline-start: 10px solid var(--dom); border-radius: 14px 26px 26px 14px; }
-.ex-adventure .ex-domains .ex-domain:nth-child(odd) { transform: rotate(-1deg); }
-.ex-adventure .ex-domains .ex-domain:nth-child(even) { transform: rotate(1deg); }
-:root[data-calm] .ex-adventure .ex-domain { transform: none; }
-.ex-adventure h1 { font-size: 2.1rem; }
-
-/* Modern (13 to 18): a clean grid, bold type, a strong colour edge. */
-.ex-modern .ex-domain { border-radius: 14px; border-top: 6px solid var(--dom); }
-.ex-modern .ex-label { font-weight: 700; letter-spacing: 0.01em; }
-.ex-modern h1 { font-size: 2.2rem; font-weight: 700; }
+/* Use the whole object as part of the labelled domain button. */
+.ex-icon img { width:100%; height:100%; object-fit:contain; }
+:root:not([data-calm],[data-contrast]) .ex .ex-icon { background:transparent; }
+:root:not([data-calm],[data-contrast]) .ex-icon svg,
+:root:is([data-calm],[data-contrast]) .ex-icon img { display:none; }
+.ex-playful .ex-open { min-height:96px; }
+.ex-playful .ex-tile { border-radius:24px; }
+.ex-modern .ex-label { font-family:var(--font-body); }
+.ex .ex-info { min-width:var(--target,44px); min-height:var(--target,44px); justify-content:center; }
+.ex-domain:has(.ex-open:hover) { background:var(--brand-soft); border-color:var(--brand); }
 
 /* Mature (19 to 25): spacious and understated, a simple list with small icons, no decorative picture. */
 .ex-mature .ex-domains { grid-template-columns: 1fr; gap: 0; }
@@ -92,53 +78,25 @@
 .ex-mature h1 { font-weight: 500; }
 :root[data-contrast="high"] .ex-mature .ex-domains .ex-domain { border-bottom-color: var(--ink); }
 
-/* Domain cards (the Explore landing page and the related domains on a domain page), at every width. Names break only
-   between words. Each card measures itself (a container): if the name's longest word ("Communication" is about 8.1
-   times the text size) fits beside the icon at the usual size, nothing changes, as on desktop. If not, the name gets a
-   little smaller, just enough to fit; and when even that would make it too small, the icon moves above the name.
-   Landing cards also hold the "i" button. Phones (480px and narrower) also get slightly smaller icons. */
-.ex .ex-domain { container: excard / inline-size; --ex-ico: 3rem; --ex-gap: 14px; }
-.ex-playful .ex-domain { --ex-ico: 4.5rem; }
-.ex-mature .ex-domain { --ex-ico: 2.25rem; }
-.ex .ex-domain .ex-open { gap: var(--ex-gap); }
-.ex .ex-domain .ex-icon { width: var(--ex-ico); height: var(--ex-ico); }
-.ex .ex-others .ex-label { font-size: min(1.1rem, calc((100cqi - 16px - var(--ex-gap) - var(--ex-ico)) / 8.3)); }
-.ex-playful .ex-others .ex-label { font-size: min(1.3rem, calc((100cqi - 16px - var(--ex-gap) - var(--ex-ico)) / 8.3)); }
-.ex .ex-domains .ex-label { font-size: min(1.1rem, calc((100cqi - 66px - var(--ex-gap) - var(--ex-ico)) / 8.3)); }
-.ex-playful .ex-domains .ex-label { font-size: min(1.3rem, calc((100cqi - 66px - var(--ex-gap) - var(--ex-ico)) / 8.3)); }
-@media (max-width: 480px) {
-  .ex .ex-domain { --ex-ico: 2.5rem; --ex-gap: 10px; }
-  .ex-playful .ex-domain { --ex-ico: 3rem; }
-  .ex-mature .ex-domain { --ex-ico: 2.25rem; }
+/* A full name remains readable on narrow devices and at the largest text setting. */
+.ex .ex-domain { container:excard / inline-size; }
+.ex .ex-domains { grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); }
+.ex .ex-domains .ex-icon { width:6rem; height:6rem; }
+.ex .ex-domains .ex-label { font-size:1.3rem; }
+.ex.ex-mature .ex-domains { grid-template-columns:1fr; }
+.ex.ex-mature .ex-domains .ex-icon { width:4rem; height:4rem; }
+.ex.ex-playful .ex-domains .ex-icon { width:7rem; height:7rem; }
+.ex .ex-label { overflow-wrap:anywhere; }
+.ex .ex-others { grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); }
+@container excard (max-width:22rem) {
+  .ex .ex-domains .ex-open { gap:.65rem; }
+  .ex.ex .ex-domains .ex-icon { width:3.4rem; height:3.4rem; }
+  .ex .ex-domains .ex-label { font-size:1.05rem; }
 }
-/* Icon above the name: only when the name would no longer fit beside the icon at its usual size. The widths below are
-   the usual icon, gaps and the longest word added up, per look (the 3-6 look has a bigger icon and text), in rem so
-   that they grow with the learner's text size. */
-/* Related-domain cards: first a slightly smaller icon beside the name (tablets, three cards across); the icon moves above
-   the name only when the name would otherwise get noticeably smaller. Widths are in rem, so they follow the text size. */
-@container excard (max-width: 14rem) {
-  .ex:not(.ex-playful) .ex-others .ex-open { gap: 10px; }
-  .ex:not(.ex-playful):not(.ex-mature) .ex-others .ex-icon { width: 2.5rem; height: 2.5rem; }
-  .ex:not(.ex-playful) .ex-others .ex-label { font-size: min(1.1rem, calc((100cqi - 26px - 2.5rem) / 8.3)); }
+@container excard (max-width:16rem) {
+  .ex .ex-open { flex-direction:column; align-items:flex-start; gap:.4rem; }
 }
-@container excard (max-width: 12rem) {
-  .ex:not(.ex-playful) .ex-others .ex-open { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .ex:not(.ex-playful) .ex-others .ex-label { font-size: min(1.1rem, calc((100cqi - 16px) / 8.3)); }
-}
-@container excard (max-width: 17.2rem) {
-  .ex-playful .ex-others .ex-open { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .ex-playful .ex-others .ex-icon { width: 3rem; height: 3rem; }
-  .ex-playful .ex-others .ex-label { font-size: min(1.3rem, calc((100cqi - 16px) / 8.3)); }
-}
-@container excard (max-width: 17.1rem) {
-  .ex .ex-domains .ex-open { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .ex .ex-domains .ex-label { font-size: min(1.1rem, calc((100cqi - 66px) / 8.3)); }
-}
-@container excard (max-width: 20.3rem) {
-  .ex-playful .ex-domains .ex-open { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .ex-playful .ex-domains .ex-icon { width: 3rem; height: 3rem; }
-  .ex-playful .ex-domains .ex-label { font-size: min(1.3rem, calc((100cqi - 66px) / 8.3)); }
-}
+:root[data-calm] .ex.ex .ex-domains .ex-icon { width:2.5rem; height:2.5rem; }
 
 /* A new Explore screen starts at the top with focus on its heading (Explore.tsx). The heading needs no focus ring: it
    isn't something to press. If a heading or subject is ever scrolled to, it stops below the floating Talk board. */

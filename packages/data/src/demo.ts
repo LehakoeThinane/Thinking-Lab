@@ -4,19 +4,20 @@ import type { Account, Learner, Medication, Message } from "./types";
 // Made-up people and records so every screen has something to show before a server is connected.
 // Ids follow the same uuid format the database uses.
 const id = (n: number) => `00000000-0000-4000-8000-${String(n).padStart(12, "0")}`;
-export const DEMO = { parent: id(1), specialist: id(3), therapist: id(4), admin: id(5), kid: id(101), teen: id(102), org: id(900) };
+export const DEMO = { parent: id(1), teacher: id(2), specialist: id(3), therapist: id(4), admin: id(5), kid: id(101), teen: id(102), org: id(900) };
 
 export const DEMO_ACCOUNTS: Account[] = [
   { id: DEMO.parent, role: "guardian", name: "Demo Parent", email: "parent@example.org", orgId: DEMO.org },
   { id: DEMO.specialist, role: "specialist", name: "Demo Specialist", email: "specialist@example.org", orgId: DEMO.org, profession: "Special-needs educator", safeguardingLead: true },
   { id: DEMO.therapist, role: "specialist", name: "Demo Therapist", email: "therapist@example.org", orgId: DEMO.org, profession: "Occupational therapist" },
+  { id: DEMO.teacher, role: "teacher", name: "Demo Teacher", email: "teacher@example.org", orgId: DEMO.org },
   { id: DEMO.admin, role: "org_admin", name: "Demo School Admin", email: "admin@example.org", orgId: DEMO.org, profession: "School administrator" }
 ];
 
 const consent = (health: boolean) => ({ guardian: true, support: true, share: true, health, law: "POPIA" as const, updatedAt: "2026-10-01T08:00:00Z" });
 export const DEMO_LEARNERS: Learner[] = [
   { id: DEMO.kid, orgId: DEMO.org, nickname: "Brave Meerkat", cohort: "child", curriculum: "D-CAPS", level: "Foundation level", guardianIds: [DEMO.parent],
-    team: [{ userId: DEMO.specialist, healthAccess: true }, { userId: DEMO.therapist, healthAccess: false }], consent: consent(true) },
+    team: [{ userId: DEMO.specialist, healthAccess: true }, { userId: DEMO.therapist, healthAccess: false }, { userId: DEMO.teacher, healthAccess: false }], consent: consent(true) },
   { id: DEMO.teen, orgId: DEMO.org, nickname: "Quiet River", cohort: "teen", curriculum: "CAPS", level: "Grade 9", guardianIds: [DEMO.parent],
     team: [], consent: consent(false) }
 ];

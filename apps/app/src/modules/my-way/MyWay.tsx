@@ -1,5 +1,8 @@
+import "./my-way.css";
+import { signs } from "../../locales/en";
+import { signedLines, signFor } from "../../locales/sasl";
 import type { Kv } from "@tl/data";
-import { applyPrefs, DEFAULT_PREFS, More, type Prefs } from "@tl/ui";
+import { applyPrefs, type ExploreLook, DEFAULT_PREFS, SymbolIcon, More, type Prefs } from "@tl/ui";
 import { speak, stopSpeaking } from "@tl/voice";
 import { useVoice } from "@tl/voice/react";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -32,22 +35,38 @@ export function usePrefs(kv: Kv, learnerId: string) {
 /** Reads text aloud when the learner wants it, and shows it as a caption when they want captions. */
 export function useSay(prefs: Prefs) {
   const [caption, setCaption] = useState("");
-  useEffect(() => () => stopSpeaking(), []);
+  const generation = useRef(0);
+  useEffect(() => () => { generation.current++; stopSpeaking(); }, []);
   const say = useCallback((text: string) => {
-    if (prefs.captions) setCaption(text);
-    if (prefs.speak) void speak(text, "en-ZA", prefs.rate === "slow" ? 0.8 : 0.95).then(() => setCaption(c => (c === text ? "" : c)));
-  }, [prefs.captions, prefs.speak, prefs.rate]);
-  return { say, caption: prefs.captions ? caption : "" };
+    const id = ++generation.current;
+    const signed = prefs.sign && signFor(text);
+    setCaption(prefs.captions || signed ? text : "");
+    if (prefs.speak) void speak(text, "en-ZA", prefs.rate === "slow" ? 0.8 : 0.95).then(() => {
+      if (id === generation.current && !signed) setCaption("");
+    });
+  }, [prefs.captions, prefs.sign, prefs.speak, prefs.rate]);
+  const video = prefs.sign ? signFor(caption) : undefined;
+  return { say, caption: prefs.captions || video ? caption : "", video, dismiss: () => setCaption("") };
 }
-/** Captions for what is read aloud, along the bottom of the screen. */
-export const CaptionBar = ({ text }: { text: string }) => (text ? <div className="captions" role="status" aria-live="polite">{text}</div> : null);
+
+export function CaptionBar({ text, video, dismiss }: { text: string; video?: string; dismiss?: () => void }) {
+  const [failed, setFailed] = useState("");
+  if (!text) return null;
+  if (!video) return <div className="captions" role="status" aria-live="polite">{text}</div>;
+  return <div className="captions signed-caption">
+    <span role="status">{text}</span>
+    {failed === video ? <span>{signs.unavailable}</span> :
+      <video key={video} aria-label={signs.video} src={video} controls muted playsInline preload="none" onError={() => setFailed(video)} />}
+    <button className="btn" onClick={dismiss}>{signs.dismiss}</button>
+  </div>;
+}
 
 type Choice<K extends keyof Prefs> = [Prefs[K], string];
 function Group<K extends keyof Prefs>({ label, k, prefs, change, options }: { label: string; k: K; prefs: Prefs; change: (p: Partial<Prefs>) => void; options: Choice<K>[] }) {
   return (
     <fieldset className="tl-stack" style={{ border: 0, padding: 0, margin: 0 }}>
       <legend className="eyebrow">{label}</legend>
-      <div className="choices">{options.map(([v, l]) => <button key={String(v)} className="choice" aria-pressed={prefs[k] === v} onClick={() => change({ [k]: v } as Partial<Prefs>)}><span className="lbl">{l}</span></button>)}</div>
+      <div className="my-options">{options.map(([v, l]) => <button key={String(v)} className="btn" aria-pressed={prefs[k] === v} onClick={() => change({ [k]: v } as Partial<Prefs>)}><span className="lbl">{l}</span></button>)}</div>
     </fieldset>
   );
 }
@@ -55,19 +74,38 @@ function Toggle({ k, label, prefs, change }: { k: keyof Prefs; label: string; pr
   return <label className="consent"><input type="checkbox" checked={!!prefs[k]} onChange={e => change({ [k]: e.target.checked } as Partial<Prefs>)} /><span>{label}</span></label>;
 }
 
+const sections = [
+  ["Hearing", "audio"], ["Seeing", "eye"], ["Feeling calm", "leaf"],
+  ["Understanding", "book"], ["Choosing", "keyboard"]
+] as const;
+
 /** The My way screen. Every change shows straight away. */
-export function MyWay({ prefs, change, onDone }: { prefs: Prefs; change: (p: Partial<Prefs>) => void; onDone: () => void }) {
+export function MyWay({ looks, prefs, change, onDone }: { looks: readonly ExploreLook[]; prefs: Prefs; change: (p: Partial<Prefs>) => void; onDone: () => void }) {
   const t = { prefs, change };
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => { heading.current?.focus(); }, []);
+  const section = (i: number) => <h2 id={sections[i]![1]} tabIndex={-1}><SymbolIcon name={sections[i]![1]} />{sections[i]![0]}</h2>;
   return (
-    <section className="card">
-      <p className="eyebrow">My way</p>
-      <h1>How I like it</h1>
-      <h2>Hearing</h2>
+    <section className="my-way">
+      <header className="tl-row">
+        <div><p className="eyebrow">My way</p>
+          <h1 tabIndex={-1} ref={heading}>How I like it</h1></div>
+        <button className="btn primary" onClick={onDone}>Done</button>
+      </header>
+      <nav aria-label="Go to a setting">{sections.map(([label, icon]) =>
+        <button key={icon} className="btn" onClick={() => {
+          const target = document.getElementById(icon);
+          target?.focus();
+          target?.scrollIntoView?.({ block: "start" });
+        }}><SymbolIcon name={icon}/>{label}</button>)}</nav>
+      <section className="tl-stack">{section(0)}
       <Toggle k="speak" label="Read things aloud to me" {...t} />
+      {signedLines.size > 0 && <Toggle k="sign" label={signs.choice} {...t} />}
       <Toggle k="captions" label="Show the words when it talks" {...t} />
       <Group label="Voice speed" k="rate" options={[["normal", "Usual speed"], ["slow", "Slower"]]} {...t} />
       <div className="tl-row"><button className="btn" onClick={() => void speak("This is how I sound.", "en-ZA", prefs.rate === "slow" ? 0.8 : 0.95)}>Try the voice</button></div>
-      <h2>Seeing</h2>
+      </section>
+      <section className="tl-stack">{section(1)}
       <Group label="Colours" k="theme" options={[["system", "Like my device"], ["light", "Light"], ["dark", "Dark"]]} {...t} />
       <Group label="Colour help" k="palette" options={[["standard", "Usual colours"], ["redgreen", "Red-green safe colours"], ["blueyellow", "Blue-yellow safe colours"]]} {...t} />
       <Toggle k="contrast" label="Strong contrast" {...t} />
@@ -75,23 +113,27 @@ export function MyWay({ prefs, change, onDone }: { prefs: Prefs; change: (p: Par
       <Group label="Text size" k="size" options={[["normal", "Usual"], ["large", "Bigger"], ["larger", "Biggest"]]} {...t} />
       <Group label="Letters" k="font" options={[["atkinson", "Easy-to-read letters"], ["lexend", "Rounder letters"]]} {...t} />
       <Toggle k="spacing" label="More space between letters and lines" {...t} />
-      <Group label="Explore look" k="look" options={[["auto", "Match my age group"], ["playful", "Playful"], ["adventure", "Adventure"], ["modern", "Modern"], ["mature", "Mature"]]} {...t} />
+      <Group label="Explore look" k="look" options={[["auto", "Match my age group"], ...looks.map(v => [v, v.charAt(0).toUpperCase() + v.slice(1)] as [ExploreLook, string])]} {...t} />
       <div className="note"><More label="About Explore look">How Explore looks. It doesn't change what you can do or how you take part.</More></div>
-      <h2>Feeling calm</h2>
+      </section>
+      <section className="tl-stack">{section(2)}
       <Toggle k="calm" label="Calm mode: fewer things on the screen" {...t} />
       <Toggle k="motion" label="No movement" {...t} />
       <Toggle k="buddies" label="Show Pholo and Hlompho" {...t} />
-      <h2>Understanding</h2>
+      </section>
+      <section className="tl-stack">{section(3)}
       <Toggle k="plain" label="Plain words for tricky phrases" {...t} />
       <Toggle k="pictures" label="Pictures with key words" {...t} />
-      <h2>Choosing</h2>
+      </section>
+      <section className="tl-stack">{section(4)}
       <Toggle k="scan" label="Switch scanning: the highlight moves by itself, and I press my switch to choose" {...t} />
       {prefs.scan ? <Group label="Scanning speed" k="scanSpeed" options={[["slow", "Slow"], ["medium", "Medium"], ["fast", "Fast"]]} {...t} /> : null}
       <Toggle k="dwell" label="Choose by resting the pointer (for eye-gaze and head pointers)" {...t} />
       {prefs.dwell ? <Group label="How long to rest" k="dwellSpeed" options={[["slow", "Longer"], ["medium", "Medium"], ["fast", "Shorter"]]} {...t} /> : null}
       <p className="note">A switch that sends Space or Enter works with scanning. Touch screens aren't affected by resting: a tap still chooses.</p>
       <VoiceAnswers {...t} />
-      <div className="row"><button className="btn primary" autoFocus onClick={onDone}>Done</button></div>
+      </section>
+      <button className="btn" onClick={() => heading.current?.focus()}>Back to the top</button>
     </section>
   );
 }

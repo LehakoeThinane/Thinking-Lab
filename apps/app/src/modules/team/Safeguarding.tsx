@@ -1,5 +1,5 @@
 import type { Account, ConcernRecord } from "@tl/data";
-import { Button, Card } from "@tl/ui";
+import { SymbolIcon, Button, Card } from "@tl/ui";
 import { useState } from "react";
 import { useServices } from "../../platform";
 import { useLoad } from "./use-load";
@@ -18,7 +18,7 @@ export function SafeguardingPanel({ me }: { me: Account }) {
   const open = (list ?? []).filter(c => c.status === "open"), done = (list ?? []).filter(c => c.status !== "open");
   return (
     <section className={open.length ? "safety-alert" : "tl-card"} role={open.length ? "alert" : undefined} aria-labelledby="sgTitle">
-      <h2 id="sgTitle"><span aria-hidden="true">🛟</span> {open.length ? `Safeguarding: ${open.length} concern${open.length > 1 ? "s" : ""} to follow up` : "Safeguarding: nothing open"}</h2>
+      <h2 id="sgTitle"><SymbolIcon name="shield" /> {open.length ? `Safeguarding: ${open.length} concern${open.length > 1 ? "s" : ""} to follow up` : "Safeguarding: nothing open"}</h2>
       <p>You see these because you are a designated safeguarding lead. Stay calm and listen. Don't ask leading questions or promise to keep a secret. Follow your organisation's child protection policy. The family isn't told automatically.</p>
       {open.map(c => <FollowUp key={c.id} c={c} onDone={async action => { await api.followUp(c.id, action); reload(); }} />)}
       {done.length ? <details><summary>Followed up ({done.length})</summary><ul className="plain">{done.map(c => <li key={c.id}>{c.nickname}, {when(c.raisedAt)}: {c.action || "No note"}</li>)}</ul></details> : null}

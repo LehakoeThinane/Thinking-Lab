@@ -19,9 +19,9 @@ const UNITS_G3 = [
     ],
     example: { q: "What is the value of the 8 in 283?", steps: ["Find the place of the 8.", "The 8 is in the tens place.", "Its value is 80."] },
     questions: [
-      { type: "mcq", q: "What is the value of the 7 in 742?", options: ["700", "70", "7"], answer: 0, hints: ["Which place is the 7 in?", "It is the first of three digits.", "That is the hundreds place."], explain: "The 7 is in the hundreds place, so it is worth 700." },
+      { type: "sort", q: "Match each number to the value of its 7.", items: ["742", "427", "274"], bins: ["70", "700", "7"], answer: [1, 2, 0], hints: ["Find the 7. Is it in the hundreds, tens or ones place?"], explain: "In 742 the 7 is worth 700. In 427 it is worth 7 and in 274 it is worth 70." },
       { type: "mcq", q: "Which number is 6 hundreds, 0 tens and 3 ones?", options: ["603", "630", "63"], answer: 0, hints: ["Write the hundreds first.", "There are no tens, so write 0.", "6, 0, 3."], explain: "600 + 0 + 3 = 603." },
-      { type: "mcq", q: "Which number is bigger?", options: ["815", "851"], fixed: true, answer: 1, hints: ["The hundreds are the same.", "Compare the tens.", "5 tens is more than 1 ten."], explain: "851 is bigger because 5 tens is more than 1 ten." },
+      { type: "order", q: "Put the numbers in order from smallest to biggest.", items: ["815", "851", "858", "885"], orderLabel: "first to last", hints: ["All have eight hundreds. Compare the tens before the ones."], explain: "815 has just one ten. Of the two numbers with five tens, 851 has fewer ones than 858. 885 has the most tens." },
       { type: "num", q: "What is 324 plus 152?", answer: "476", options: ["476", "466", "172", "486"], hints: ["Add the hundreds: 300 + 100.", "Add the tens: 20 + 50. Add the ones: 4 + 2.", "400 + 70 + 6."], explain: "324 + 152 = 476." },
       { type: "num", q: "What is 10 more than 495?", answer: "505", options: ["505", "496", "595", "500"], hints: ["Add one ten.", "9 tens and 1 more ten makes 10 tens.", "10 tens is 1 hundred: 505."], explain: "495 + 10 = 505." },
       { type: "order", q: "Put the numbers in order, smallest first.", items: ["198", "389", "398", "910"], orderLabel: "smallest to biggest", hints: ["Look at the hundreds first.", "389 and 398 have the same hundreds.", "Compare their tens."], explain: "198, 389, 398, 910." }
@@ -41,11 +41,11 @@ const UNITS_G3 = [
     ],
     example: { q: "28 learners sit in groups of 4. How many groups are there?", steps: ["Groups of 4 means divide by 4.", "Which 4 times table fact makes 28?", "4 × 7 = 28, so there are 7 groups."] },
     questions: [
-      { type: "mcq", q: "What is 4 times 6?", options: ["24", "10", "20"], answer: 0, hints: ["6 groups of 4.", "Count in 4s six times.", "4, 8, 12, 16, 20, 24."], explain: "4 × 6 = 24." },
-      { type: "mcq", q: "What is 30 divided by 3?", options: ["10", "3", "27"], answer: 0, hints: ["How many 3s make 30?", "3 × what = 30?", "3 × 10 = 30."], explain: "30 ÷ 3 = 10." },
+      { type: "order", q: "Count the eggs in four boxes of six. Start with one box and add one box at a time.", items: ["6", "12", "18", "24"], orderLabel: "first to last", hints: ["Add six each time."], explain: "Four groups of six make 24 eggs." },
+      { type: "sort", q: "Match each division to the number in each equal share.", items: ["30 ÷ 3", "24 ÷ 4", "18 ÷ 3", "20 ÷ 2"], bins: ["6", "10"], answer: [1, 0, 0, 1], hints: ["Multiply a possible share by the number of groups to check it."], explain: "Three tens make 30 and two tens make 20. Four sixes make 24 and three sixes make 18." },
       { type: "num", q: "A box holds 5 eggs. How many eggs are in 9 boxes?", answer: "45", options: ["45", "14", "40", "50"], hints: ["9 groups of 5.", "Count in 5s nine times.", "9 × 5 = 45."], explain: "9 × 5 = 45 eggs." },
       { type: "num", q: "Share 23 sweets among 4 children. How many does each child get?", answer: "5", options: ["5", "6", "4", "19"], hints: ["Which 4 times fact is close to 23?", "4 × 5 = 20 and 4 × 6 = 24.", "24 is too many, so each gets 5."], explain: "23 ÷ 4 = 5 remainder 3. Each child gets 5." },
-      { type: "mcq", q: "Which is the same as 2 × 8?", options: ["8 × 2", "2 + 8", "8 − 2"], answer: 0, hints: ["You can swap the numbers when you multiply.", "2 groups of 8 is the same as 8 groups of 2.", "8 × 2."], explain: "2 × 8 = 8 × 2 = 16." }
+      { type: "sort", q: "Group the sums that have the same total.", items: ["2 × 8", "6 × 2", "2 × 6", "8 × 2"], bins: ["12", "16"], answer: [1, 0, 0, 1], hints: ["Try swapping the two numbers in a multiplication."], explain: "Two eights and eight twos both make 16. Two sixes and six twos both make 12." }
     ],
     reflect: { q: "What helped you most?", options: ["Arrays", "Counting in groups", "Using a times fact I know", "Not sure"] },
     parent: "Your child multiplied and divided using the 2, 3, 4, 5 and 10 times tables, including remainders.",
@@ -63,9 +63,9 @@ const UNITS_G3 = [
     example: { q: "Kagiso ate 2 of 8 equal slices of bread. Lindi ate 1 of 4 equal slices of the same size loaf. Did they eat the same amount?", steps: ["2/8 means 2 of 8 parts.", "Two eighths fit into one quarter.", "Yes, 2/8 = 1/4, so they ate the same amount."] },
     questions: [
       { type: "mcq", q: "What fraction is shaded?", html: fracBar(5, 2), options: ["2/5", "2/3", "5/2"], answer: 0, hints: ["How many equal parts are there?", "There are 5 parts.", "2 are shaded."], explain: "2 of 5 parts are shaded: 2/5." },
-      { type: "mcq", q: "Which fraction is the same as one half?", options: ["2/4", "1/4", "2/3"], answer: 0, hints: ["Half of 4 parts is …", "2 parts.", "2/4."], explain: "2/4 = 1/2." },
+      { type: "sort", q: "Group the fractions by their size.", items: ["2/4", "2/8", "3/6", "1/4"], bins: ["One quarter", "One half"], answer: [1, 0, 1, 0], hints: ["For one half the top number is half the bottom number."], explain: "Two fourths and three sixths each equal one half. Two eighths equal one quarter." },
       { type: "mcq", q: "Which is bigger?", options: ["1/3", "1/6"], fixed: true, answer: 0, hints: ["More parts means smaller parts.", "Sixths are smaller than thirds.", "1/3 is bigger."], explain: "1/3 is bigger than 1/6." },
-      { type: "num", q: "What is one third of 12?", answer: "4", options: ["4", "3", "9", "6"], hints: ["Share 12 into 3 equal groups.", "12 ÷ 3.", "3 × 4 = 12."], explain: "One third of 12 is 4." },
+      { type: "sort", q: "Match each number of counters to one third of it.", items: ["12 counters", "9 counters", "15 counters"], bins: ["5", "4", "3"], answer: [1, 2, 0], hints: ["Share each set into three equal groups. Count one group."], explain: "Three groups of four make 12. A third of nine is three and a third of 15 is five." },
       { type: "order", q: "Put these in order from smallest to biggest.", items: ["1/8", "1/4", "1/2"], orderLabel: "smallest to biggest", hints: ["The top number is the same.", "The bigger the bottom number, the smaller the part.", "Eighths are smallest."], explain: "1/8, 1/4, 1/2." }
     ],
     reflect: { q: "What helped you with fractions?", options: ["The fraction bars", "Thinking about sharing food", "Dividing", "Not sure"] },
@@ -83,10 +83,10 @@ const UNITS_G3 = [
     ],
     example: { q: "Which unit would you use to measure the length of a classroom?", steps: ["A classroom is long.", "Centimetres would be too small.", "Use metres."] },
     questions: [
-      { type: "mcq", q: "Which unit would you use for the mass of a watermelon?", options: ["kilograms", "millilitres", "centimetres"], answer: 0, hints: ["Mass means how heavy.", "A watermelon is heavy.", "Kilograms."], explain: "A watermelon's mass is measured in kilograms." },
+      { type: "sort", q: "Match each measurement to a suitable unit.", items: ["Mass of a watermelon", "Length of a room", "Water in a bucket"], bins: ["Litres", "Kilograms", "Metres"], answer: [1, 2, 0], hints: ["Which one measures how much liquid a container holds?"], explain: "We can weigh a watermelon in kilograms, measure a room in metres and measure water in litres." },
       { type: "mcq", q: "How many centimetres are in one metre?", options: ["100", "10", "1 000"], answer: 0, hints: ["Think of a metre stick.", "It has many small marks.", "100 cm."], explain: "1 m = 100 cm." },
       { type: "mcq", q: "About how much does a cup of tea hold?", options: ["250 ml", "250 l", "2 ml"], answer: 0, hints: ["A cup is small.", "Litres are big.", "250 ml."], explain: "A cup holds about 250 ml." },
-      { type: "num", q: "A rope is 3 metres long. How many centimetres is that?", answer: "300", options: ["300", "30", "3", "103"], hints: ["1 metre is 100 cm.", "3 metres is 3 × 100.", "300 cm."], explain: "3 m = 300 cm." },
+      { type: "sort", q: "Match each rope length to the same length in centimetres.", items: ["3 m", "1 m", "2 m"], bins: ["100 cm", "200 cm", "300 cm"], answer: [2, 0, 1], hints: ["Count a hundred centimetres for each metre."], explain: "One metre is 100 cm. Two metres are 200 cm and three metres are 300 cm." },
       { type: "sort", q: "Sort the units.", items: ["kg", "cm", "g", "m"], bins: ["Mass", "Length"], answer: [0, 1, 0, 1], hints: ["Grams and kilograms measure mass.", "Centimetres and metres measure length.", "Look at the letters."], explain: "kg and g measure mass. cm and m measure length." }
     ],
     reflect: { q: "What helped you choose units?", options: ["Thinking of real objects", "Knowing 1 m = 100 cm", "Asking: how long, how heavy or how much?", "Not sure"] },
@@ -107,10 +107,10 @@ const UNITS_G3 = [
     example: { q: "Under which heading would you find out how ants find food?", steps: ["Look for a heading about finding food.", "Talking without words is about scent trails.", "Ants follow scent trails to food."] },
     questions: [
       { type: "mcq", q: "How many legs does an insect have?", options: ["6", "8", "4"], answer: 0, hints: ["Look under What is an insect?", "Count the legs.", "Six."], explain: "Insects have six legs." },
-      { type: "mcq", q: "What is a big group of ants called?", options: ["A colony", "A herd", "A flock"], answer: 0, hints: ["Look under Living together.", "It starts with c.", "A colony."], explain: "A group of ants is a colony." },
-      { type: "mcq", q: "Who lays the eggs?", options: ["The queen", "The worker ants", "The soldiers"], answer: 0, hints: ["Look under Living together.", "Each colony has one.", "The queen."], explain: "The queen lays the eggs." },
+      { type: "sort", q: "Match each word from Amazing Ants to its meaning.", items: ["Colony", "Scent trail", "Queen"], bins: ["A smell to follow", "An ant that lays eggs", "A group of ants"], answer: [2, 0, 1], hints: ["Look back at the parts about living together and finding food."], explain: "A colony is a group of ants. A scent trail guides ants to food. The queen lays eggs." },
+      { type: "sort", q: "Sort the jobs in the colony.", items: ["Find food", "Lay eggs", "Build the nest", "Care for young ants"], bins: ["Queen", "Workers"], answer: [1, 0, 1, 1], hints: ["Read the paragraph called Hard workers."], explain: "The queen lays eggs. Workers find food, build the nest and care for the young." },
       { type: "mcq", q: "What is the main idea of the text?", options: ["Ants live together and help nature", "Ants are scary", "Ants have long ears"], answer: 0, hints: ["What is the whole text about?", "Think about every heading.", "How ants live and why they matter."], explain: "The text is about how ants live together and help nature." },
-      { type: "mcq", q: "How do ants help the soil?", options: ["They dig tunnels that let in air and water", "They eat the soil", "They make it hot"], answer: 0, hints: ["Look under Why ants matter.", "Tunnels.", "Air and water get in."], explain: "Ant tunnels let air and water into the soil." }
+      { type: "order", q: "Show how ants help the soil. Put the cause first.", items: ["Ants dig underground", "Tunnels form", "Air and water enter the soil"], orderLabel: "first to last", hints: ["What makes a path into the soil?"], explain: "Digging makes tunnels. Air and water can pass through them." }
     ],
     reflect: { q: "What helped you find the facts?", options: ["The headings", "Reading it twice", "Listening to it", "Not sure"] },
     parent: "Your child read an information text about ants and found the main idea and details.",
@@ -127,9 +127,9 @@ const UNITS_G3 = [
     ],
     example: { q: "Join the sentences: I was hungry. I ate a sandwich.", steps: ["The second part happened for a reason.", "Why did I eat? I was hungry.", "I ate a sandwich because I was hungry."] },
     questions: [
-      { type: "mcq", q: "I brushed my teeth … I went to bed.", options: ["and", "but", "because"], answer: 0, hints: ["Both things happened.", "One idea is added to the other.", "And."], explain: "I brushed my teeth and I went to bed." },
-      { type: "mcq", q: "The shop was open, … it had no bread.", options: ["but", "and", "because"], answer: 0, hints: ["Is the second part a surprise?", "Open, but no bread.", "But."], explain: "The shop was open, but it had no bread." },
-      { type: "mcq", q: "We stayed inside … it was storming.", options: ["because", "but", "and"], answer: 0, hints: ["Why did we stay inside?", "It gives a reason.", "Because."], explain: "We stayed inside because it was storming." },
+      { type: "order", q: "Start with I. Join the two actions in the order they happened. Brushing came first.", items: ["I", "brushed my teeth", "and", "went to bed."], orderLabel: "first to last", hints: ["Put the joining word between the actions."], explain: "I brushed my teeth and went to bed. And joins the two actions." },
+      { type: "sort", q: "Match each joining word to its job.", items: ["but", "because", "and"], bins: ["Adds an idea", "Shows a contrast", "Gives a reason"], answer: [1, 2, 0], hints: ["Which word helps answer why?"], explain: "“But” shows a contrast. “Because” gives a reason. “And” adds another idea." },
+      { type: "order", q: "Start with We. Build a sentence that gives the reason after the action.", items: ["We", "stayed inside", "because", "it was storming."], orderLabel: "first to last", hints: ["The part after because tells us why."], explain: "We stayed inside because it was storming. The storm explains why we stayed inside." },
       { type: "mcq", q: "Which word gives a reason?", options: ["because", "and", "but"], answer: 0, hints: ["A reason tells why.", "Which word answers why?", "Because."], explain: "Because gives a reason." },
       { type: "mcq", q: "In The girl kicked the ball, which word is the verb?", options: ["kicked", "girl", "ball"], answer: 0, hints: ["The verb is the action.", "What did the girl do?", "Kicked."], explain: "Kicked is the verb." }
     ],
@@ -148,8 +148,8 @@ const UNITS_G3 = [
     ],
     example: { q: "What is the opposite of brave?", steps: ["Brave means not afraid.", "The opposite is being afraid.", "The antonym is scared, or afraid."] },
     questions: [
-      { type: "mcq", q: "Which word means the same as small?", options: ["little", "huge", "tall"], answer: 0, hints: ["Synonym means same.", "Small means not big.", "Little."], explain: "Small and little are synonyms." },
-      { type: "mcq", q: "Which word is the opposite of early?", options: ["late", "soon", "first"], answer: 0, hints: ["Antonym means opposite.", "If you are not early, you are …", "Late."], explain: "Early and late are antonyms." },
+      { type: "sort", q: "Match each word to another word with a similar meaning.", items: ["small", "begin", "quick"], bins: ["start", "fast", "little"], answer: [2, 0, 1], hints: ["Try swapping the word in a sentence. Does the meaning stay the same?"], explain: "Small means little, begin means start and quick means fast." },
+      { type: "sort", q: "Match each word to its opposite.", items: ["early", "quiet", "empty"], bins: ["noisy", "full", "late"], answer: [2, 0, 1], hints: ["Think of arriving before or after school starts."], explain: "Early and late are opposites. So are quiet and noisy, and empty and full." },
       { type: "mcq", q: "Which word could replace said? Sam said loudly, Help!", options: ["shouted", "whispered", "laughed"], answer: 0, hints: ["He said it loudly.", "Which word means saying loudly?", "Shouted."], explain: "Shouted means said loudly." },
       { type: "sort", q: "Are these synonyms or antonyms?", items: ["begin, start", "open, close", "shut, closed", "wet, dry"], bins: ["Synonyms", "Antonyms"], answer: [0, 1, 0, 1], hints: ["Do they mean the same or the opposite?", "Begin and start mean the same.", "Open and close are opposites."], explain: "Begin, start and shut, closed are synonyms. Open, close and wet, dry are antonyms." },
       { type: "mcq", q: "Which is the opposite of quiet?", options: ["noisy", "silent", "calm"], answer: 0, hints: ["Quiet means not much sound.", "The opposite has lots of sound.", "Noisy."], explain: "Quiet and noisy are antonyms." }
@@ -169,11 +169,11 @@ const UNITS_G3 = [
     ],
     example: { q: "Add speech marks: I lost my shoe said Tumi.", steps: ["What exact words did Tumi say?", "I lost my shoe.", "\"I lost my shoe,\" said Tumi."] },
     questions: [
-      { type: "mcq", q: "Which sentence uses speech marks correctly?", options: ["\"Come here,\" said Dad.", "Come \"here, said\" Dad.", "\"Come here, said Dad.\""], answer: 0, hints: ["Only the spoken words go inside.", "What did Dad say?", "Come here."], explain: "\"Come here,\" said Dad. Only Dad's words are inside." },
-      { type: "mcq", q: "What is the short way to write do not?", options: ["don't", "dont", "do'nt"], answer: 0, hints: ["The o in not is missing.", "Put the apostrophe where the letter is missing.", "Don't."], explain: "Do not becomes don't." },
+      { type: "order", q: "Build the sentence. Start with Dad’s exact words and put the speaker last.", items: ["“Come", "here,”", "said", "Dad."], orderLabel: "first to last", hints: ["The speech marks go around the words Dad says."], explain: "“Come here,” said Dad. The words outside the speech marks tell us who spoke." },
+      { type: "sort", q: "Match the short forms to the words they stand for.", items: ["don’t", "I’m", "we’re"], bins: ["we are", "do not", "I am"], answer: [1, 2, 0], hints: ["Say each short form slowly. Which letters are missing?"], explain: "Don’t stands for do not, I’m for I am and we’re for we are." },
       { type: "mcq", q: "What does it's mean?", options: ["it is", "it has not", "its own"], answer: 0, hints: ["The apostrophe shows a missing letter.", "It, apostrophe, s.", "It is."], explain: "It's means it is." },
       { type: "mcq", q: "\"Where are you going?\" asked Lerato. Who is speaking?", options: ["Lerato", "Nobody", "The reader"], answer: 0, hints: ["Look outside the speech marks.", "Who asked?", "Lerato."], explain: "Lerato is speaking." },
-      { type: "mcq", q: "What is the long way to write we're?", options: ["we are", "we were", "were"], answer: 0, hints: ["The apostrophe hides a letter.", "We, are.", "We are."], explain: "We're means we are." }
+      { type: "order", q: "Spell the two words that make we’re. Put the letters of the first word before the second.", items: ["w", "e", "a", "r", "e"], orderLabel: "first to last", hints: ["Start with the word for a group that includes you."], explain: "We’re is short for we are. The apostrophe takes the place of the a." }
     ],
     reflect: { q: "What helped you most?", options: ["Finding the spoken words", "Finding the missing letters", "Reading it out loud", "Not sure"] },
     parent: "Your child used speech marks for spoken words and apostrophes in short forms like don't and I'm.",
@@ -191,9 +191,9 @@ const UNITS_G3 = [
     ],
     example: { q: "Anele's tower was knocked over and he feels angry. What can he do?", steps: ["Notice the feeling: angry.", "Calm down: breathe slowly and count.", "Use words: tell the person how he feels, or ask a grown-up for help."] },
     questions: [
-      { type: "mcq", q: "Your friend moves away. You miss her. How might you feel?", options: ["Sad or lonely", "Excited", "Angry at her"], answer: 0, hints: ["Missing someone.", "It is not a happy feeling.", "Sad or lonely."], explain: "Missing someone can make us sad or lonely." },
+      { type: "sort", q: "Sort the words into feelings and actions.", items: ["Lonely", "Talking", "Counting", "Worried"], bins: ["Action", "Feeling"], answer: [1, 0, 0, 1], hints: ["Can you say “I feel” before the word here?"], explain: "Lonely and worried name feelings. Talking and counting are things we can do." },
       { type: "mcq", q: "Which is a good way to calm down when angry?", options: ["Take deep breaths", "Throw things", "Shout at someone"], answer: 0, hints: ["Which one does not hurt anyone?", "Breathing slowly helps your body calm down.", "Take deep breaths."], explain: "Deep breaths help us calm down." },
-      { type: "mcq", q: "Which is the best apology?", options: ["I'm sorry I pushed you. I'll be more careful.", "Sorry, whatever.", "It wasn't my fault."], answer: 0, hints: ["A good apology names what happened.", "It also says how to fix it.", "The first one."], explain: "A good apology names what happened and how to fix it." },
+      { type: "order", q: "Build an apology. Name what happened first, then say sorry and offer to fix it.", items: ["I took your pencil.", "I am sorry.", "I will give it back."], orderLabel: "first to last", hints: ["Which part puts things right?"], explain: "The apology names the action, says sorry and offers to return the pencil." },
       { type: "mcq", q: "You are worried about a test. Who could you talk to?", options: ["A trusted grown-up", "Nobody", "Only your pet goldfish"], answer: 0, hints: ["Talking helps.", "Someone who can help you.", "A trusted grown-up."], explain: "Talking to a trusted grown-up can help with worries." },
       { type: "sort", q: "Sort into helpful and unhelpful.", items: ["Counting to ten", "Hitting", "Talking about it", "Breaking things"], bins: ["Helpful", "Unhelpful"], answer: [0, 1, 0, 1], hints: ["Which ones hurt nobody?", "Counting and talking are calm.", "Hitting and breaking things hurt."], explain: "Counting to ten and talking about it are helpful." }
     ],
@@ -212,8 +212,8 @@ const UNITS_G3 = [
     ],
     example: { q: "After school, Musa has an empty plastic bottle. What could he do with it?", steps: ["Can he use it again? Yes, he can refill it with water.", "When it is worn out, put it in the recycling.", "He should not throw it on the ground."] },
     questions: [
-      { type: "mcq", q: "Which is an example of reducing?", options: ["Taking a cloth bag to the shop", "Buying lots of plastic bags", "Throwing food away"], answer: 0, hints: ["Reduce means use less.", "A cloth bag can be used many times.", "Taking a cloth bag."], explain: "A cloth bag means fewer plastic bags." },
-      { type: "mcq", q: "What can fruit peels become?", options: ["Compost", "Glass", "Plastic"], answer: 0, hints: ["Peels rot.", "Rotting food feeds the soil.", "Compost."], explain: "Peels can become compost." },
+      { type: "sort", q: "Sort the ways to cut down waste.", items: ["Buy less packaging", "Use a jar as a vase", "Write on the back of old paper", "Print fewer pages"], bins: ["Use again", "Use less"], answer: [1, 0, 0, 1], hints: ["Is an old item getting another job or is less material used from the start?"], explain: "A jar and used paper can have another use. Less packaging and fewer printouts reduce waste at the start." },
+      { type: "order", q: "Put the compost story in order.", items: ["Collect fruit peels", "Add them to a compost heap", "The peels break down", "Mix the finished compost into soil"], orderLabel: "first to last", hints: ["What must happen before the peels become compost?"], explain: "Fruit peels break down in a compost heap. The finished compost can go into soil." },
       { type: "mcq", q: "Where does most rubbish end up?", options: ["A landfill", "The moon", "The sky"], answer: 0, hints: ["A big hole in the ground.", "Rubbish trucks take it there.", "A landfill."], explain: "Most rubbish goes to a landfill." },
       { type: "sort", q: "Can it be recycled?", items: ["Newspaper", "Used tissue", "Glass jar", "Old food"], bins: ["Recycle", "Not recyclable"], answer: [0, 1, 0, 1], hints: ["Paper and glass can be recycled.", "Used tissues are dirty.", "Old food can go into compost, not recycling."], explain: "Newspaper and glass jars can be recycled." },
       { type: "mcq", q: "Which is re-using water?", options: ["Using bath water for the garden", "Leaving the tap running", "Washing a clean car"], answer: 0, hints: ["Re-use means use again.", "The water is used twice.", "Bath water for the garden."], explain: "Using bath water on the garden re-uses it." }
@@ -234,10 +234,10 @@ const UNITS_G3 = [
     example: { q: "What comes after the caterpillar in a butterfly's life cycle?", steps: ["Remember the order: egg, caterpillar, …", "The caterpillar wraps itself up.", "Next comes the pupa."] },
     questions: [
       { type: "order", q: "Put the butterfly life cycle in order.", items: ["Egg", "Caterpillar", "Pupa", "Butterfly"], orderLabel: "first to last", hints: ["It starts small.", "Then something that eats leaves.", "The butterfly comes last."], explain: "Egg, caterpillar, pupa, butterfly." },
-      { type: "mcq", q: "What is a baby frog called?", options: ["A tadpole", "A chick", "A puppy"], answer: 0, hints: ["It lives in water.", "It has a tail and no legs at first.", "A tadpole."], explain: "A baby frog is a tadpole." },
+      { type: "sort", q: "Match each young animal to the adult it grows into.", items: ["Tadpole", "Puppy", "Chick"], bins: ["Dog", "Chicken", "Frog"], answer: [2, 0, 1], hints: ["Which young animal starts life swimming in water?"], explain: "A tadpole grows into a frog, a puppy into a dog and a chick into a chicken." },
       { type: "mcq", q: "What hatches from a chicken egg?", pics: ["🐣", "🐛", "🐸"], options: ["A chick", "A caterpillar", "A frog"], answer: 0, hints: ["It is a baby bird.", "It is fluffy and yellow.", "A chick."], explain: "A chick hatches from a chicken egg." },
       { type: "mcq", q: "How many legs does an insect have?", options: ["6", "4", "8"], answer: 0, hints: ["Butterflies and ants are insects.", "More than four.", "Six."], explain: "All insects have six legs." },
-      { type: "mcq", q: "A puppy is born alive, not from an egg. Which animal is this like?", options: ["A dog, a mammal", "A frog", "A chicken"], answer: 0, hints: ["Frogs and chickens lay eggs.", "Mammals are born alive.", "A dog."], explain: "Dogs are mammals. Puppies are born alive." }
+      { type: "sort", q: "Group the animals by how their young arrive.", items: ["Dog", "Chicken", "Frog", "Cat"], bins: ["Hatch from eggs", "Born live"], answer: [1, 0, 0, 1], hints: ["Think about a chick breaking out of its shell."], explain: "Chickens and frogs hatch from eggs. Dogs and cats give birth to live young." }
     ],
     reflect: { q: "Which life cycle did you like most?", options: ["Butterfly", "Frog", "Chicken", "Dog"] },
     parent: "Your child learned the life cycles of a butterfly, frog and chicken.",
@@ -256,8 +256,8 @@ const UNITS_G3 = [
     questions: [
       { type: "mcq", q: "Which is the safest place to play?", options: ["A park", "A building site", "A railway line"], answer: 0, hints: ["Which one has no machines or trains?", "Parks are made for playing.", "A park."], explain: "A park is a safe place to play." },
       { type: "mcq", q: "You see a fallen electric wire. What should you do?", options: ["Stay away and tell a grown-up", "Pick it up", "Jump over it"], answer: 0, hints: ["Electricity can kill.", "Do not touch.", "Stay away and tell a grown-up."], explain: "Stay away and tell a grown-up." },
-      { type: "mcq", q: "What does a skull sign on a bottle mean?", pics: ["☠️", "🍬", "💧"], options: ["Poison", "Sweets", "Water"], answer: 0, hints: ["It is a warning.", "It can make you very sick.", "Poison."], explain: "A skull means poison." },
-      { type: "mcq", q: "What does a flame sign mean?", options: ["It can catch fire", "It is cold", "It is food"], answer: 0, hints: ["A flame is fire.", "Keep it away from heat.", "It can catch fire."], explain: "A flame sign means flammable: it can catch fire." },
+      { type: "sort", q: "Match the warning pictures from the lesson to their meanings.", items: ["Skull", "Flame", "Lightning bolt"], bins: ["Electricity", "Poison", "Can catch fire"], answer: [1, 2, 0], hints: ["Think of the picture that looks like a spark in the sky."], explain: "The skull warns of poison, the flame warns of fire risk and the lightning bolt warns of electricity." },
+      { type: "sort", q: "Group the words by what they describe.", items: ["Flame", "Poison", "Skull", "Electricity"], bins: ["Warning picture", "Danger it names"], answer: [0, 1, 0, 1], hints: ["Which words name pictures on the signs in the lesson?"], explain: "The flame and skull are pictures. Poison and electricity are dangers." },
       { type: "sort", q: "Sort into safe and dangerous places.", items: ["School playground", "Rubbish dump", "Backyard", "Busy road"], bins: ["Safe", "Dangerous"], answer: [0, 1, 0, 1], hints: ["Where could you get hurt?", "Dumps and roads are dangerous.", "Playgrounds and yards are safer."], explain: "Playgrounds and backyards are safer places to play." }
     ],
     reflect: { q: "What will you remember?", options: ["Play in safe places", "Stay away from wires", "Know the warning signs", "Not sure"] },

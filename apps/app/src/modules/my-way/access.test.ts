@@ -70,3 +70,13 @@ describe("choosing by resting the pointer", () => {
     stop();
   });
 });
+
+it("cancels a pending dwell when a drag starts and ignores movement with a button held", () => {
+  const stop = startDwell("fast");
+  point("a");
+  document.dispatchEvent(new MouseEvent("pointerdown", { bubbles: true }));
+  document.getElementById("b")!.dispatchEvent(new MouseEvent("pointermove", { bubbles: true, buttons: 1 }));
+  vi.advanceTimersByTime(DWELL_MS.fast);
+  expect(clicks).toEqual([]);
+  stop();
+});

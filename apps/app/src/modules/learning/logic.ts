@@ -6,10 +6,22 @@ import type { Learner } from "@tl/data";
 /** Answers compare without spaces, case, a leading "R" for rand, or the decimal sign used. */
 export const norm = (v: string | number | null | undefined) => String(v ?? "").toLowerCase().replace(/\s+/g, "").replace(/^r/, "").replace(/\./g, ",");
 
-/** Shorter lessons: the first, middle and last question. */
-export function pickQuestions<T>(qs: T[], short: boolean): T[] {
+/** Keep at most one choice in three whenever the lesson has enough hands-on tasks. */
+export function pickQuestions<T extends Question>(qs: T[], short: boolean): T[] {
   if (!short || qs.length <= 3) return qs;
-  return [0, Math.floor(qs.length / 2), qs.length - 1].map(i => qs[i]!);
+  const preferred = [0, Math.floor(qs.length / 2), qs.length - 1];
+  // Keep the usual spread where possible. Replace extra choices in lesson order.
+  const choice = (i: number) => {
+    const q = qs[i]!;
+    return q.type === "mcq" || (q.type === "num" && !!q.options);
+  };
+  const firstChoice = preferred.find(choice);
+  const selected = preferred.filter(i => !choice(i) || i === firstChoice);
+  for (let i = 0; i < qs.length && selected.length < 3; i++) {
+    if (!choice(i) && !selected.includes(i)) selected.push(i);
+  }
+  if (selected.length < 3) return preferred.map(i => qs[i]!);
+  return selected.sort((a, b) => a - b).map(i => qs[i]!);
 }
 
 export const shuffle = <T,>(a: readonly T[]): T[] => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j]!, b[i]!]; } return b; };
@@ -35,7 +47,7 @@ export function check(q: Question, a: Answer, typing: boolean): { missing: strin
     if (a.order.length < q.items.length) return { missing: "Put all of them in order first." };
     return { ok: a.order.every((v, k) => q.items[v] === q.items[k]) }; // by wording, so two identical steps can go either way
   }
-  if (a.sortPlace.some(v => v === null)) return { missing: "Sort all of them first." };
+  if (a.sortPlace.length !== q.items.length || a.sortPlace.some(v => v === null)) return { missing: "Sort all of them first." };
   return { ok: a.sortPlace.every((v, i) => v === q.answer[i]) };
 }
 

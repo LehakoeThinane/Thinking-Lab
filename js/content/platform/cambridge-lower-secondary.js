@@ -32,9 +32,9 @@
     ],
     example: { q: "The temperature is −4 °C and rises by 9 degrees. What is the new temperature?", steps: ["Start at −4.", "Rise by 9: −4 + 9.", "= 5 °C."] },
     questions: [
-      { type: "num", q: "Work out −6 + 10.", answer: "4", options: ["4", "−16", "16", "−4"], hints: ["Start at −6.", "Move 10 to the right.", "4."], explain: "−6 + 10 = 4." },
-      { type: "num", q: "Work out 5 − (−2).", answer: "7", options: ["7", "3", "−7", "−3"], hints: ["Subtracting a negative is adding.", "5 + 2.", "7."], explain: "5 − (−2) = 5 + 2 = 7." },
-      { type: "num", q: "Work out −3 × −4.", answer: "12", options: ["12", "−12", "−7", "7"], hints: ["Same signs give positive.", "3 × 4 = 12.", "Positive 12."], explain: "Two negatives multiply to a positive: 12." },
+      { type: "sort", q: "Match each sum to its value.", items: ["−6 + 10", "−6 + 3", "−6 + 5"], bins: ["−3", "−1", "4"], answer: [2, 0, 1], hints: ["Move right from −6."], explain: "Adding 10 passes zero. Adding 3 or 5 leaves a negative value." },
+      { type: "order", q: "Put the calculation in order.", items: ["5 − (−2)", "5 + 2", "7"], orderLabel: "first to last", hints: ["Subtracting a negative means adding."], explain: "Moving two steps right from 5 gives 7." },
+      { type: "sort", q: "Sort products by their sign.", items: ["−3 × −4", "3 × −4", "−3 × 4", "3 × 4"], bins: ["Negative", "Positive"], answer: [1, 0, 0, 1], hints: ["Compare the signs of the factors."], explain: "Equal signs give a positive product. Different signs give a negative product." },
       { type: "num", q: "Work out −20 ÷ 5.", answer: "−4", options: ["−4", "4", "−15", "−100"], hints: ["Different signs give negative.", "20 ÷ 5 = 4.", "−4."], explain: "Different signs give a negative: −4." },
       { type: "mcq", q: "Which is the coldest temperature?", options: ["−8 °C", "−3 °C", "0 °C", "2 °C"], answer: 0, hints: ["Coldest is lowest.", "Furthest left on the number line.", "−8."], explain: "−8 is the lowest temperature." }
     ],
@@ -53,10 +53,10 @@
     ],
     example: { q: "Simplify 5x + 3 + 2x − 1, then find its value when x = 2.", steps: ["Collect x terms: 5x + 2x = 7x. Numbers: 3 − 1 = 2.", "7x + 2.", "When x = 2: 7 × 2 + 2 = 16."] },
     questions: [
-      { type: "mcq", q: "Which expression means 'five less than y'?", options: ["y − 5", "5 − y", "5y", "y + 5"], answer: 0, hints: ["Start with y.", "Take 5 away.", "y − 5."], explain: "Five less than y is y − 5." },
-      { type: "mcq", q: "Simplify 4a + 3a.", options: ["7a", "12a", "7a²", "4a3a"], answer: 0, hints: ["Like terms.", "4 + 3.", "7a."], explain: "4a + 3a = 7a." },
+      { type: "sort", q: "Match the words to the expression.", items: ["Five less than y", "Five times y", "Five more than y"], bins: ["5y", "y + 5", "y − 5"], answer: [2, 0, 1], hints: ["Less than means subtract here."], explain: "Start with y, then subtract, multiply or add as directed." },
+      { type: "sort", q: "Match like terms to their sum.", items: ["4a + 3a", "4a + a", "4a + 2a"], bins: ["5a", "7a", "6a"], answer: [1, 0, 2], hints: ["Add the numbers in front of a."], explain: "Four plus three gives seven lots of a. A single a counts as one." },
       { type: "mcq", q: "Simplify 2x + 5y + 3x.", options: ["5x + 5y", "10xy", "5x + 8y", "10x"], answer: 0, hints: ["Collect the x terms.", "2x + 3x = 5x.", "Keep 5y."], explain: "5x + 5y." },
-      { type: "num", q: "Find 3n − 2 when n = 5.", answer: "13", options: ["13", "15", "17", "11"], hints: ["Replace n with 5.", "3 × 5 − 2.", "13."], explain: "15 − 2 = 13." },
+      { type: "order", q: "Find 3n − 2 when n = 5. Put the steps in order.", items: ["3 × 5 − 2", "15 − 2", "13"], orderLabel: "first to last", hints: ["Replace n first."], explain: "Multiply before subtracting." },
       { type: "num", q: "Find a + b when a = 7 and b = −3.", answer: "4", options: ["4", "10", "−4", "−10"], hints: ["7 + (−3).", "7 − 3.", "4."], explain: "7 + (−3) = 4." }
     ],
     reflect: R("Writing words as algebra", "Collecting like terms", "Substituting carefully"),
@@ -75,11 +75,11 @@
     ],
     example: { q: "What does 'every day it had been locked' tell us about Ayanda?", steps: ["She noticed the gate every single day.", "That suggests she has wondered about it for a long time.", "She is curious about what is behind it."] },
     questions: [
-      { type: "mcq", q: "Why does Ayanda check the street behind her?", options: ["She doesn't want to be seen", "She is lost", "She is waiting for a taxi", "She hears music"], answer: 0, hints: ["The street is empty.", "Why would that matter?", "She doesn't want to be seen."], explain: "Checking for watchers suggests she feels it might not be allowed." },
+      { type: "sort", q: "Match each clue to the idea it supports.", items: ["Checks behind her", "Padlock like a loose tooth", "Acts before deciding"], bins: ["Unsteady lock", "Curiosity takes over", "Worries about being seen"], answer: [2, 0, 1], hints: ["Link a movement or comparison to its likely meaning."], explain: "Looking back suggests caution. A loose tooth wobbles. Acting quickly suggests curiosity." },
       { type: "mcq", q: "What does the simile 'like a loose tooth' suggest about the padlock?", options: ["It is about to come off", "It is new and strong", "It is made of teeth", "It is painful"], answer: 0, hints: ["What happens to a loose tooth?", "It falls out soon.", "About to come off."], explain: "A loose tooth will soon fall out, like the padlock." },
       { type: "mcq", q: "What does 'before she had decided anything at all' suggest?", options: ["Her curiosity acts before her caution", "She is very careful", "She doesn't want to go in", "She is asleep"], answer: 0, hints: ["Her hand moves first.", "Thinking comes later.", "Curiosity wins."], explain: "She acts on curiosity before thinking it through." },
-      { type: "mcq", q: "Which is an inference rather than a fact from the text?", options: ["Ayanda is curious about the gate", "The gate was open", "The padlock hung from the chain", "The street was empty"], answer: 0, hints: ["Three are stated.", "One is worked out from clues.", "Her curiosity."], explain: "Her curiosity is inferred; the others are stated." },
-      { type: "mcq", q: "What is the best way to support an inference?", options: ["Quote the words that led to it", "Say 'I just know'", "Retell the whole story", "Use a dictionary"], answer: 0, hints: ["Use evidence.", "From the text.", "Quote it."], explain: "Quoting the clue shows how you reached your inference." }
+      { type: "sort", q: "Sort details from the story and ideas a reader adds.", items: ["Ayanda checks the street", "Ayanda is curious", "She wants to avoid being seen"], bins: ["Inference", "Stated action"], answer: [1, 0, 0], hints: ["Which detail could a camera record directly?"], explain: "Checking the street is visible. Her feelings and motives are inferred." },
+      { type: "order", q: "Build a sentence that supports an inference.", items: ["I think the lock is loose", "because the writer compares it", "to a loose tooth."], orderLabel: "first to last", hints: ["Give the idea before the reason."], explain: "A detail from the text supports the interpretation." }
     ],
     reflect: R("Finding clues", "Quoting the words", "Explaining what they suggest"),
     parent: "Your child worked out what a story suggests about a character, using clues.",
@@ -97,9 +97,9 @@
     example: { q: "Write a topic sentence for a paragraph about why exercise helps learning.", steps: ["Decide the main idea: exercise helps learning.", "Make it a clear, general sentence.", "'Regular exercise can help learners concentrate in class.'"] },
     questions: [
       { type: "mcq", q: "When should you start a new paragraph?", options: ["When you move to a new idea", "After every sentence", "Only at the end", "When the page is full"], answer: 0, hints: ["Paragraphs group ideas.", "A new idea needs…", "…a new paragraph."], explain: "A new idea, time, place or speaker starts a new paragraph." },
-      { type: "mcq", q: "What does a topic sentence do?", options: ["Tells the reader what the paragraph is about", "Ends the story", "Asks a question", "Lists every detail"], answer: 0, hints: ["It introduces.", "The main idea.", "Usually first."], explain: "It states the paragraph's main idea." },
-      { type: "mcq", q: "Which connective shows contrast?", options: ["However", "Firstly", "As a result", "Next"], answer: 0, hints: ["Contrast means a difference.", "Not order or cause.", "However."], explain: "'However' introduces a contrasting idea." },
-      { type: "mcq", q: "Which connective shows cause and effect?", options: ["As a result", "However", "Firstly", "Meanwhile"], answer: 0, hints: ["Something happens because of something else.", "Result.", "As a result."], explain: "'As a result' links a cause to its effect." },
+      { type: "order", q: "Arrange this paragraph from its main idea to its conclusion.", items: ["Litter can harm wildlife.", "For example, birds may swallow plastic.", "That is why we collect litter."], orderLabel: "first to last", hints: ["Start with the broad claim."], explain: "The example supports the topic sentence and leads to the closing line." },
+      { type: "sort", q: "Sort the linking words by their purpose.", items: ["However", "Therefore", "In contrast", "As a result"], bins: ["Result", "Contrast"], answer: [1, 0, 1, 0], hints: ["Does the next idea differ or follow from the first?"], explain: "However and in contrast signal a difference. Therefore and as a result introduce effects." },
+      { type: "order", q: "Put the cause before its result.", items: ["It rained all night.", "As a result, the river rose.", "By noon it had flooded the path."], orderLabel: "first to last", hints: ["Follow the time clues."], explain: "Overnight rain raises the river before it reaches the path." },
       { type: "mcq", q: "Which is the best topic sentence for a paragraph about the dangers of litter?", options: ["Litter harms animals, rivers and our health.", "I saw a packet.", "Litter.", "Have you ever wondered?"], answer: 0, hints: ["Clear and general.", "Sets up the paragraph.", "The first."], explain: "It clearly states the paragraph's main idea." }
     ],
     reflect: R("One idea per paragraph", "Writing the topic sentence first", "Choosing connectives"),
@@ -117,11 +117,11 @@
     ],
     example: { q: "Explain how a root hair cell is adapted to its job.", steps: ["Its job is to absorb water from the soil.", "It has a long, thin extension.", "This gives a large surface area for absorbing water."] },
     questions: [
-      { type: "mcq", q: "What is the job of a red blood cell?", options: ["Carrying oxygen", "Absorbing water", "Carrying messages", "Making food"], answer: 0, hints: ["It is in the blood.", "It contains haemoglobin.", "Oxygen."], explain: "Red blood cells carry oxygen." },
-      { type: "mcq", q: "Why are nerve cells long?", options: ["To carry messages over long distances in the body", "To store fat", "To absorb water", "To make the body taller"], answer: 0, hints: ["They connect parts of the body.", "Messages travel along them.", "Long distances."], explain: "Their length lets them carry signals across the body." },
+      { type: "sort", q: "Match each cell to its job.", items: ["Red blood cell", "Root hair cell", "Nerve cell"], bins: ["Carries messages", "Carries oxygen", "Absorbs water"], answer: [1, 2, 0], hints: ["Think about where the cell lives."], explain: "Blood transports oxygen, roots take up water and nerves carry signals." },
+      { type: "sort", q: "Match each feature to what it helps a cell do.", items: ["Long nerve fibre", "Large root hair surface", "Haemoglobin in red cells"], bins: ["Bind oxygen", "Send signals far", "Take up more water"], answer: [1, 2, 0], hints: ["Compare length, surface area and the oxygen carrier."], explain: "Long fibres carry signals over distance. More surface helps absorption. Haemoglobin carries oxygen." },
       { type: "mcq", q: "What is formed when similar cells work together?", options: ["A tissue", "An organ system", "An organism", "A nucleus"], answer: 0, hints: ["The next level up from cells.", "Before organs.", "A tissue."], explain: "Groups of similar cells form tissues." },
       { type: "mcq", q: "Why does a root hair cell have a large surface area?", options: ["To absorb more water", "To look nice", "To make it heavier", "To photosynthesise"], answer: 0, hints: ["More surface…", "…more contact with the soil.", "More water absorbed."], explain: "A larger surface absorbs more water." },
-      { type: "mcq", q: "Which is the correct order, from smallest?", options: ["Cell, tissue, organ, organ system", "Organ, cell, tissue, system", "Tissue, cell, organ, system", "System, organ, tissue, cell"], answer: 0, hints: ["Start with the smallest unit.", "Cells form tissues.", "Then organs, then systems."], explain: "Cell → tissue → organ → organ system." }
+      { type: "order", q: "Order the levels of organisation from smallest to largest.", items: ["Cell", "Tissue", "Organ", "Organ system"], orderLabel: "first to last", hints: ["Similar cells work together."], explain: "Tissues form organs, which work together in systems." }
     ],
     reflect: R("Linking shape to job", "The examples", "The levels of organisation"),
     parent: "Your child learnt how cells are specially shaped for their jobs.",
@@ -138,11 +138,11 @@
     ],
     example: { q: "10 g of salt dissolves in 100 g of water. What is the mass of the solution?", steps: ["Mass is conserved when dissolving.", "10 g + 100 g.", "110 g."] },
     questions: [
-      { type: "mcq", q: "In salty water, what is the solvent?", options: ["Water", "Salt", "Salty water", "Air"], answer: 0, hints: ["The solvent does the dissolving.", "The liquid.", "Water."], explain: "Water is the solvent." },
-      { type: "num", q: "5 g of sugar dissolves in 200 g of water. What is the mass of the solution, in grams?", answer: "205", options: ["205", "200", "195", "5"], hints: ["Mass is conserved.", "5 + 200.", "205."], explain: "5 + 200 = 205 g." },
+      { type: "sort", q: "Match each part of salty water to its role.", items: ["Water", "Salt", "Salty water"], bins: ["Solute", "Solution", "Solvent"], answer: [2, 0, 1], hints: ["Which part does the dissolving?"], explain: "Salt is the solute. Water is the solvent. Together they form the solution." },
+      { type: "sort", q: "Match each mass of sugar added to 200 g of water to the total mass.", items: ["5 g", "10 g", "2 g"], bins: ["210 g", "202 g", "205 g"], answer: [2, 0, 1], hints: ["Add each mass to 200 g separately."], explain: "Dissolving keeps the mass of both ingredients." },
       { type: "mcq", q: "Where does sugar go when it dissolves?", options: ["Its particles spread between the water particles", "It disappears completely", "It turns into water", "It sinks and hides"], answer: 0, hints: ["It is still there.", "Too small to see.", "Spread out."], explain: "The particles spread out among the water particles." },
       { type: "mcq", q: "Which makes sugar dissolve faster?", options: ["Stirring", "Using cold water", "Using bigger lumps", "Waiting without stirring"], answer: 0, hints: ["Movement helps.", "It mixes the particles.", "Stirring."], explain: "Stirring helps the particles spread out faster." },
-      { type: "mcq", q: "A substance that does not dissolve is…", options: ["insoluble", "a solvent", "a solution", "soluble"], answer: 0, hints: ["Soluble means it dissolves.", "The opposite…", "…insoluble."], explain: "Insoluble substances don't dissolve." }
+      { type: "sort", q: "Sort the solids by whether they dissolve in water.", items: ["Sugar", "Sand", "Salt", "Small stones"], bins: ["Insoluble", "Soluble"], answer: [1, 0, 1, 0], hints: ["Which solids would leave grains behind?"], explain: "Sugar and salt dissolve. Sand and stones remain separate." }
     ],
     reflect: R("Picturing the particles", "Solute, solvent, solution", "Mass is conserved"),
     parent: "Your child explained dissolving using particles.",
@@ -160,9 +160,9 @@
     ],
     example: { q: "Solve 4x − 7 = 2x + 5.", steps: ["Subtract 2x from both sides: 2x − 7 = 5.", "Add 7: 2x = 12.", "Divide by 2: x = 6."] },
     questions: [
-      { type: "num", q: "Solve 2x + 5 = 17.", answer: "6", options: ["6", "11", "12", "8.5"], hints: ["Subtract 5.", "2x = 12.", "x = 6."], explain: "2x = 12, so x = 6." },
-      { type: "num", q: "Solve 4(x − 1) = 20.", answer: "6", options: ["6", "5", "4", "21"], hints: ["Expand: 4x − 4 = 20.", "4x = 24.", "x = 6."], explain: "4x = 24, so x = 6." },
-      { type: "num", q: "Solve 7x + 2 = 3x + 18.", answer: "4", options: ["4", "5", "2", "20"], hints: ["Subtract 3x: 4x + 2 = 18.", "4x = 16.", "x = 4."], explain: "4x = 16, so x = 4." },
+      { type: "sort", q: "Match each equation to x.", items: ["3x = 12", "x − 2 = 4", "2x + 4 = 16"], bins: ["6", "4"], answer: [1, 0, 0], hints: ["Undo addition before dividing."], explain: "3x = 12 → 4. x − 2 = 4 → 6. 2x + 4 = 16 → 6." },
+      { type: "order", q: "Solve 3x − 6 = 12 in steps.", items: ["Add 6 to both sides", "Divide 18 by 3", "Check that 3 × 6 − 6 gives 12"], orderLabel: "first to last", hints: ["Undo subtraction first."], explain: "Add 6 to both sides → Divide 18 by 3 → Check that 3 × 6 − 6 gives 12." },
+      { type: "order", q: "Order by the value of x, smallest first.", items: ["x + 1 = 3", "2x = 8", "x − 1 = 6"], orderLabel: "first to last", hints: ["Solve each equation."], explain: "The solutions are 2, 4 and 7." },
       { type: "num", q: "Solve x ÷ 3 = 9.", answer: "27", options: ["27", "3", "12", "6"], hints: ["Undo dividing by 3.", "Multiply by 3.", "27."], explain: "x = 9 × 3 = 27." },
       { type: "mcq", q: "Check: is x = 5 a solution of 3x − 4 = 11?", options: ["Yes, because 15 − 4 = 11", "No", "Only if x is negative", "You can't check"], answer: 0, hints: ["Substitute x = 5.", "3 × 5 − 4.", "11."], explain: "3(5) − 4 = 11, so yes." }
     ],
@@ -181,9 +181,9 @@
     ],
     example: { q: "A $60 jacket is reduced by 15%. What is the new price?", steps: ["Multiplier for a 15% decrease: 0.85.", "60 × 0.85.", "= $51."] },
     questions: [
-      { type: "num", q: "Find 30% of 80.", answer: "24", options: ["24", "30", "50", "2.4"], hints: ["0.3 × 80.", "Or 10% is 8.", "3 × 8."], explain: "0.3 × 80 = 24." },
-      { type: "mcq", q: "Which multiplier increases an amount by 5%?", options: ["1.05", "0.95", "1.5", "5"], answer: 0, hints: ["100% + 5% = 105%.", "As a decimal…", "1.05."], explain: "105% = 1.05." },
-      { type: "num", q: "A $200 bike is reduced by 25%. What is the new price, in dollars?", answer: "150", options: ["150", "175", "50", "225"], hints: ["Multiplier 0.75.", "200 × 0.75.", "150."], explain: "200 × 0.75 = $150." },
+      { type: "order", q: "Order the discounts on R120 from smallest to largest.", items: ["5% off", "10% off", "20% off"], orderLabel: "first to last", hints: ["One tenth is R12."], explain: "The discounts are R6, R12 and R24." },
+      { type: "sort", q: "Match the change to its multiplier.", items: ["5% rise", "5% fall", "50% rise"], bins: ["1.05", "0.95", "1.5"], answer: [0, 1, 2], hints: ["Start at 1 for the original amount."], explain: "5% rise → 1.05. 5% fall → 0.95. 50% rise → 1.5." },
+      { type: "order", q: "Recover the original price after a 20% cut to R120.", items: ["Find the percentage left", "Divide R120 by 80 to find 1%", "Multiply by 100"], orderLabel: "first to last", hints: ["The new price represents 80%."], explain: "The original price was R150." },
       { type: "num", q: "A price rises from $40 to $46. What is the percentage increase? (Type the number only.)", answer: "15", options: ["15", "6", "13", "46"], hints: ["Change: 6.", "6 ÷ 40 = 0.15.", "15%."], explain: "6 ÷ 40 × 100 = 15%." },
       { type: "mcq", q: "A price goes up 10%, then down 10%. Is it back to the original?", options: ["No, it is 1% lower", "Yes", "No, it is 1% higher", "It doubles"], answer: 0, hints: ["Try $100.", "100 → 110 → 99.", "Lower."], explain: "1.1 × 0.9 = 0.99, so it ends 1% lower." }
     ],
@@ -203,10 +203,10 @@
     ],
     example: { q: "What does 'his shoulders dropped' reveal?", steps: ["Dropping shoulders show tension leaving the body.", "It happens when the last boat returns.", "He had been worried, and now he is relieved."] },
     questions: [
-      { type: "mcq", q: "Why does Uncle Sizwe count the boats?", options: ["He is worried that one might not return", "He is selling them", "He is bored", "He is learning to count"], answer: 0, hints: ["Watch his reaction.", "Relief when the last one arrives.", "Worry."], explain: "He is anxious until every boat is safely back." },
-      { type: "mcq", q: "What does 'the way other men count money' suggest?", options: ["The boats are as precious to him as money", "He is greedy", "He is a banker", "The boats are cheap"], answer: 0, hints: ["People count money carefully.", "It matters to them.", "Precious."], explain: "The comparison shows how much the boats matter." },
+      { type: "sort", q: "Match behaviour to the likely feeling.", items: ["Scans for a missing boat", "Shoulders relax", "Checks again and again"], bins: ["Worry", "Relief"], answer: [0, 1, 0], hints: ["Notice whether the tension is growing or easing."], explain: "Scans for a missing boat → Worry. Shoulders relax → Relief. Checks again and again → Worry." },
+      { type: "sort", q: "Separate observation from inference.", items: ["He looks towards the water.", "He counts the boats.", "He treasures the boats."], bins: ["Action", "Inference"], answer: [0, 0, 1], hints: ["Could a camera show this directly?"], explain: "He looks towards the water. → Action. He counts the boats. → Action. He treasures the boats. → Inference." },
       { type: "mcq", q: "Why does he laugh 'too loudly'?", options: ["His relief bursts out after the tension", "Something is funny", "He is angry", "He can't hear"], answer: 0, hints: ["When does he laugh?", "After the last boat.", "Relief."], explain: "The loud laugh releases his built-up worry." },
-      { type: "mcq", q: "What mood does the setting create at the start?", options: ["Quiet and tense", "Loud and joyful", "Frightening and violent", "Bored"], answer: 0, hints: ["Dawn, boats low in the water.", "Waiting.", "Quiet tension."], explain: "The quiet harbour and waiting create tension." },
+      { type: "order", q: "Order the sounds from quietest to loudest.", items: ["A faint whisper", "An ordinary conversation", "A shout"], orderLabel: "first to last", hints: ["Imagine the change in volume."], explain: "A faint whisper → An ordinary conversation → A shout." },
       { type: "mcq", q: "Which is the best analysis?", options: ["The writer shows Uncle Sizwe's worry through his folded arms and careful counting.", "Uncle Sizwe is a man.", "There are boats.", "I like the story."], answer: 0, hints: ["Analysis explains how.", "Refer to details.", "The first."], explain: "It links details to what they reveal." }
     ],
     reflect: R("Watching actions", "Body language", "Linking setting to mood"),
@@ -225,9 +225,9 @@
     ],
     example: { q: "What does the writer conclude, and why?", steps: ["The writer suggests a charge for each bag.", "This avoids the problems of a full ban.", "It still encourages reusable bags, as other places have shown."] },
     questions: [
-      { type: "mcq", q: "Which is an argument FOR a ban?", options: ["Volunteers removed over 3 000 bags from the river", "Paper bags cost shops more", "Families reuse bags as bin liners", "Bags are light"], answer: 0, hints: ["Which shows harm from bags?", "The river.", "3 000 bags."], explain: "The river pollution supports a ban." },
-      { type: "mcq", q: "Which is an argument AGAINST a ban?", options: ["Paper bags cost small shops five times as much", "Bags pollute rivers", "Bags are used for minutes", "Bags are thrown away"], answer: 0, hints: ["Who would be harmed by a ban?", "Small shops.", "Cost."], explain: "The cost to small shops argues against a ban." },
-      { type: "mcq", q: "Which word signals the move to the other side?", options: ["However", "Plastic", "Volunteers", "Exactly"], answer: 0, hints: ["Look at the start of paragraph 2.", "A contrast word.", "However."], explain: "'However' introduces the opposing view." },
+      { type: "sort", q: "Sort the evidence by topic.", items: ["Litter collected", "Plastic waste", "Cost per bag"], bins: ["Environment", "Expense"], answer: [0, 0, 1], hints: ["Look for money or waste."], explain: "Litter collected → Environment. Plastic waste → Environment. Cost per bag → Expense." },
+      { type: "sort", q: "Group claims about paper bags.", items: ["Higher shop costs", "Tear when wet", "Less plastic litter"], bins: ["Drawback", "Benefit"], answer: [0, 0, 1], hints: ["Consider the effect on shoppers and streets."], explain: "Higher shop costs → Drawback. Tear when wet → Drawback. Less plastic litter → Benefit." },
+      { type: "sort", q: "Match the linking words.", items: ["Furthermore", "However", "Also", "Yet"], bins: ["Contrast", "Addition"], answer: [1, 0, 1, 0], hints: ["Does the argument change direction?"], explain: "Furthermore → Addition. However → Contrast. Also → Addition. Yet → Contrast." },
       { type: "mcq", q: "What is the writer's conclusion?", options: ["A charge for each bag may be a fairer first step", "Ban all plastic immediately", "Do nothing", "Ban paper bags"], answer: 0, hints: ["Look at the last paragraph.", "A middle way.", "A charge."], explain: "The writer suggests charging for bags." },
       { type: "mcq", q: "What makes the argument balanced?", options: ["It fairly presents both sides before concluding", "It is very short", "It uses only one side", "It has a title"], answer: 0, hints: ["Balance means fairness.", "Both sides.", "Then a conclusion."], explain: "It gives both sides fairly." }
     ],
@@ -246,10 +246,10 @@
     ],
     example: { q: "Why must large food molecules be broken down?", steps: ["Large molecules are too big to pass through the gut wall.", "Enzymes break them into small, soluble molecules.", "These can be absorbed into the blood."] },
     questions: [
-      { type: "mcq", q: "Where does food go after the mouth?", options: ["The oesophagus", "The large intestine", "The lungs", "The heart"], answer: 0, hints: ["The tube you swallow into.", "It leads to the stomach.", "Oesophagus."], explain: "Food is swallowed down the oesophagus." },
-      { type: "mcq", q: "Where are most nutrients absorbed into the blood?", options: ["Small intestine", "Stomach", "Mouth", "Large intestine"], answer: 0, hints: ["It is long and folded.", "Close to the blood.", "Small intestine."], explain: "Most absorption happens in the small intestine." },
+      { type: "order", q: "Trace food through the digestive tract.", items: ["Mouth", "Oesophagus", "Stomach", "Small intestine", "Large intestine"], orderLabel: "first to last", hints: ["Start where chewing happens."], explain: "Mouth → Oesophagus → Stomach → Small intestine → Large intestine." },
+      { type: "sort", q: "Match each structure to its role.", items: ["Digestive enzymes", "Villi", "Teeth"], bins: ["Absorption", "Breakdown"], answer: [1, 0, 1], hints: ["Villi increase surface area."], explain: "Digestive enzymes → Breakdown. Villi → Absorption. Teeth → Breakdown." },
       { type: "mcq", q: "What do digestive enzymes do?", options: ["Break large molecules into small ones", "Make food bigger", "Carry oxygen", "Absorb water"], answer: 0, hints: ["They are chemical helpers.", "Large to small.", "Break down."], explain: "Enzymes break large molecules into smaller ones." },
-      { type: "mcq", q: "What is the main job of the large intestine?", options: ["Absorbing water", "Chewing", "Making acid", "Absorbing oxygen"], answer: 0, hints: ["Near the end of the gut.", "It takes back something important.", "Water."], explain: "The large intestine absorbs water." },
+      { type: "order", q: "Order these stages after food leaves the stomach.", items: ["Most nutrients enter the blood in the small intestine", "The large intestine absorbs more water", "Faeces leave the body"], orderLabel: "first to last", hints: ["Follow the gut towards its end."], explain: "Most nutrients enter the blood in the small intestine → The large intestine absorbs more water → Faeces leave the body." },
       { type: "mcq", q: "Why does the stomach contain acid?", options: ["It kills bacteria and helps stomach enzymes work", "To dissolve teeth", "To make food colder", "To absorb water"], answer: 0, hints: ["It protects us.", "And helps digestion.", "Two jobs."], explain: "Acid kills bacteria and provides the right pH for stomach enzymes." }
     ],
     reflect: R("Following the journey", "Physical versus chemical digestion", "Where absorption happens"),
@@ -267,9 +267,9 @@
     ],
     example: { q: "A ray hits a mirror at 35° to the normal. What is the angle of reflection?", steps: ["The angle of incidence is 35°.", "The angle of reflection equals the angle of incidence.", "35°."] },
     questions: [
-      { type: "num", q: "The angle of incidence is 50°. What is the angle of reflection, in degrees?", answer: "50", options: ["50", "40", "100", "130"], hints: ["They are equal.", "The law of reflection.", "50."], explain: "The angles are equal: 50°." },
-      { type: "mcq", q: "What is the normal?", options: ["A line at right angles to the surface", "The mirror itself", "The reflected ray", "A type of light"], answer: 0, hints: ["Angles are measured from it.", "It is perpendicular.", "At 90°."], explain: "The normal is perpendicular to the surface." },
-      { type: "mcq", q: "Why does a straw look bent in water?", options: ["Light refracts as it passes from water into air", "The straw really bends", "Water is a mirror", "Light stops in water"], answer: 0, hints: ["Light changes material.", "It changes speed.", "Refraction."], explain: "Light changes direction as it leaves the water." },
+      { type: "sort", q: "Match incidence and reflection angles at a mirror.", items: ["70° in", "20° in", "50° in"], bins: ["20° out", "50° out", "70° out"], answer: [2, 0, 1], hints: ["Measure both angles from the normal."], explain: "70° in → 70° out. 20° in → 20° out. 50° in → 50° out." },
+      { type: "order", q: "Order by angle to the normal, smallest first.", items: ["Along the normal", "At 45° to the normal", "Almost parallel to the mirror"], orderLabel: "first to last", hints: ["The normal meets the mirror at 90°."], explain: "Along the normal → At 45° to the normal → Almost parallel to the mirror." },
+      { type: "sort", q: "Group the light effects.", items: ["Light bouncing off a wall", "Bent-looking straw in water", "Mirror image"], bins: ["Reflection", "Refraction"], answer: [0, 1, 0], hints: ["Does light bounce back or bend as it enters another material?"], explain: "Light bouncing off a wall → Reflection. Bent-looking straw in water → Refraction. Mirror image → Reflection." },
       { type: "mcq", q: "What causes refraction?", options: ["Light changing speed between materials", "Light getting brighter", "A mirror", "Sound waves"], answer: 0, hints: ["Speed changes.", "Between materials.", "That bends the ray."], explain: "Changing speed causes a change in direction." },
       { type: "mcq", q: "How do we see a book on a table?", options: ["Light reflected from the book enters our eyes", "Our eyes send out light", "The book makes its own light", "Sound bounces off it"], answer: 0, hints: ["Books don't glow.", "Light bounces off them.", "Into our eyes."], explain: "Light from a source reflects off the book into our eyes." }
     ],
@@ -289,9 +289,9 @@
     ],
     example: { q: "A ladder 10 m long leans against a wall with its foot 6 m from the wall. How high up the wall does it reach?", steps: ["The ladder is the hypotenuse: 10 m.", "h² = 10² − 6² = 100 − 36 = 64.", "h = 8 m."] },
     questions: [
-      { type: "num", q: "The two shorter sides are 6 and 8. Find the hypotenuse.", answer: "10", options: ["10", "14", "100", "48"], hints: ["36 + 64.", "= 100.", "√100."], explain: "√100 = 10." },
-      { type: "num", q: "The hypotenuse is 13 and one side is 12. Find the other side.", answer: "5", options: ["5", "25", "1", "17.7"], hints: ["Subtract the squares.", "169 − 144 = 25.", "√25."], explain: "√25 = 5." },
-      { type: "mcq", q: "Which side is the hypotenuse?", options: ["The longest side, opposite the right angle", "The shortest side", "Any side", "The bottom side"], answer: 0, hints: ["Find the right angle.", "Look across from it.", "Longest."], explain: "It is opposite the right angle and is the longest side." },
+      { type: "sort", q: "Match the legs to the hypotenuse.", items: ["8 and 15", "6 and 8", "3 and 4"], bins: ["10", "5", "17"], answer: [2, 0, 1], hints: ["Add the squared legs."], explain: "8 and 15 → 17. 6 and 8 → 10. 3 and 4 → 5." },
+      { type: "order", q: "Find a missing leg given hypotenuse 13 and leg 12.", items: ["Square 13", "Subtract 12² from 169", "Take the square root of 25"], orderLabel: "first to last", hints: ["Rearrange the theorem."], explain: "The missing leg is 5." },
+      { type: "sort", q: "Group the descriptions of a right triangle.", items: ["Forms the right angle", "Opposite the right angle", "Longest side"], bins: ["Hypotenuse", "Leg"], answer: [1, 0, 0], hints: ["Find the square corner."], explain: "Forms the right angle → Leg. Opposite the right angle → Hypotenuse. Longest side → Hypotenuse." },
       { type: "mcq", q: "Do the sides 5, 12 and 13 make a right-angled triangle?", options: ["Yes, because 25 + 144 = 169", "No", "Only if it is drawn", "You can't tell"], answer: 0, hints: ["Check a² + b² = c².", "25 + 144.", "169 = 13²."], explain: "25 + 144 = 169 = 13², so yes." },
       { type: "num", q: "A rectangle is 9 cm by 12 cm. How long is its diagonal, in cm?", answer: "15", options: ["15", "21", "225", "10.5"], hints: ["The diagonal is the hypotenuse.", "81 + 144 = 225.", "√225."], explain: "√225 = 15 cm." }
     ],
@@ -310,9 +310,9 @@
     ],
     example: { q: "A spinner has P(red) = 0.25. It is spun 200 times. How many reds do you expect?", steps: ["Expected = P × trials.", "0.25 × 200.", "= 50 reds."] },
     questions: [
-      { type: "num", q: "A coin is tossed 80 times. How many heads do you expect?", answer: "40", options: ["40", "80", "20", "50"], hints: ["P(heads) = 0.5.", "0.5 × 80.", "40."], explain: "0.5 × 80 = 40." },
-      { type: "num", q: "A dice is rolled 120 times. How many 3s do you expect?", answer: "20", options: ["20", "40", "3", "60"], hints: ["P(3) = 1/6.", "120 ÷ 6.", "20."], explain: "1/6 × 120 = 20." },
-      { type: "num", q: "A drawing pin lands point-up 30 times in 50 throws. What is the relative frequency of point-up?", answer: "0.6", options: ["0.6", "30", "0.3", "1.6"], hints: ["Times ÷ trials.", "30 ÷ 50.", "0.6."], explain: "30 ÷ 50 = 0.6." },
+      { type: "sort", q: "Match expected counts in 100 trials.", items: ["Probability 0.4", "Probability 0.6", "Probability 0.2"], bins: ["40", "20", "60"], answer: [0, 2, 1], hints: ["Multiply by 100."], explain: "Probability 0.4 → 40. Probability 0.6 → 60. Probability 0.2 → 20." },
+      { type: "order", q: "Order by expected heads on a fair coin, fewest first.", items: ["10 tosses", "40 tosses", "100 tosses"], orderLabel: "first to last", hints: ["Halve each total."], explain: "Expect 5, 20 and 50 heads respectively." },
+      { type: "sort", q: "Group equivalent frequencies.", items: ["4 in 10", "6 in 10", "30 in 50"], bins: ["0.6", "0.4"], answer: [1, 0, 0], hints: ["Divide successes by trials."], explain: "4 in 10 → 0.4. 6 in 10 → 0.6. 30 in 50 → 0.6." },
       { type: "mcq", q: "A dice lands on 6 in 300 of 600 rolls. What might this suggest?", options: ["The dice may be biased", "The dice is fair", "Nothing at all", "Sixes are impossible"], answer: 0, hints: ["Expected about 100.", "300 is far more.", "Possibly biased."], explain: "300 is far more than the expected 100, so it may be biased." },
       { type: "mcq", q: "Why is a relative frequency from 1 000 trials more reliable than from 10?", options: ["More trials give a better estimate of the true probability", "Bigger numbers are always right", "10 trials are illegal", "It isn't more reliable"], answer: 0, hints: ["Small samples vary a lot.", "Large samples settle down.", "Better estimate."], explain: "With more trials, results get closer to the true probability." }
     ],
@@ -332,10 +332,10 @@
     ],
     example: { q: "Why does the writer put the river statistic in the first paragraph?", steps: ["It gives evidence of the problem early.", "A concrete number makes the problem real.", "It hooks the reader before the complications."] },
     questions: [
-      { type: "mcq", q: "How does the article begin?", options: ["With a surprising statement about why bags are a problem", "With the solution", "With a story about a shop", "With a question"], answer: 0, hints: ["Look at the first sentence.", "'Which is exactly the problem.'", "A surprising statement."], explain: "It opens by turning the bags' usefulness into the problem." },
-      { type: "mcq", q: "What is the purpose of the second paragraph?", options: ["To present complications with a ban", "To repeat the first paragraph", "To end the article", "To tell a joke"], answer: 0, hints: ["It starts with 'However'.", "The other side.", "Complications."], explain: "It shows why a ban is not simple." },
+      { type: "sort", q: "Match openings to techniques.", items: ["Who turned off the lights?", "Can a city sleep?", "The city went dark at noon."], bins: ["Question", "Surprise"], answer: [0, 0, 1], hints: ["Look at punctuation."], explain: "Who turned off the lights? → Question. Can a city sleep? → Question. The city went dark at noon. → Surprise." },
+      { type: "sort", q: "Sort developments in a flood story.", items: ["Rescue boats arrive.", "The bridge collapses.", "The river rises again."], bins: ["Complication", "Solution"], answer: [1, 0, 0], hints: ["Does the event help or hinder?"], explain: "Rescue boats arrive. → Solution. The bridge collapses. → Complication. The river rises again. → Complication." },
       { type: "mcq", q: "Why does the writer end with a possible solution?", options: ["To leave the reader with a way forward", "Because they ran out of words", "To confuse the reader", "To start a new topic"], answer: 0, hints: ["After problem and complication…", "…comes a resolution.", "A way forward."], explain: "It resolves the tension the article built up." },
-      { type: "mcq", q: "Which structure does the article follow?", options: ["Problem, complication, solution", "Solution, problem, question", "Story, list, poem", "Question, answer, question"], answer: 0, hints: ["Look at each paragraph's job.", "Problem first.", "Then complication, then solution."], explain: "Problem → complication → solution." },
+      { type: "order", q: "Arrange the plot.", items: ["A bus breaks down", "The spare tyre is missing", "A neighbour offers a lift"], orderLabel: "first to last", hints: ["Follow the problem, complication and solution."], explain: "A bus breaks down → The spare tyre is missing → A neighbour offers a lift." },
       { type: "mcq", q: "Which is the best comment on structure?", options: ["By moving from problem to complication to solution, the writer guides the reader towards the bag charge.", "The article has three paragraphs.", "The article is about bags.", "It is well written."], answer: 0, hints: ["Explain the effect.", "On the reader.", "The first."], explain: "It explains how the structure guides the reader." }
     ],
     reflect: R("Finding each paragraph's job", "Looking at the opening and ending", "Explaining the effect"),
@@ -353,9 +353,9 @@
     ],
     example: { q: "Write an opening line for a speech about saving water.", steps: ["Hook the audience directly.", "Use a question or a striking fact.", "'What would you do if you turned on the tap tomorrow and nothing came out?'"] },
     questions: [
-      { type: "mcq", q: "Why do speeches use 'you' and 'we'?", options: ["To involve the audience directly", "To make them longer", "Because it is formal", "To avoid facts"], answer: 0, hints: ["Speeches talk to people.", "Direct address.", "Involves them."], explain: "Direct address makes the audience feel involved." },
-      { type: "mcq", q: "'We can recycle, we can reuse, we can refuse' uses…", options: ["the rule of three and repetition", "a statistic", "a simile", "a counter-argument"], answer: 0, hints: ["Count the ideas.", "Notice what repeats.", "Three, repeated."], explain: "Three parallel ideas with a repeated phrase." },
-      { type: "mcq", q: "Which is a rhetorical question?", options: ["'Do we really want our children to inherit a dirty river?'", "'What time is it?'", "'The river is dirty.'", "'Recycle now.'"], answer: 0, hints: ["It doesn't expect an answer.", "It makes a point.", "The first."], explain: "It makes a point rather than asking for information." },
+      { type: "sort", q: "Group ways to address listeners.", items: ["You can help", "Your voice counts", "They can help"], bins: ["Direct", "Indirect"], answer: [0, 0, 1], hints: ["Who is being spoken to?"], explain: "You can help → Direct. Your voice counts → Direct. They can help → Indirect." },
+      { type: "order", q: "Build a three-part appeal from the smallest group to the largest.", items: ["Help a friend,", "help a class,", "help a community."], orderLabel: "first to last", hints: ["Expand the audience at each step."], explain: "Help a friend, → help a class, → help a community.." },
+      { type: "sort", q: "Sort the speech devices.", items: ["Act today.", "Bring a bottle.", "Do we want more litter?"], bins: ["Question", "Command"], answer: [1, 1, 0], hints: ["Look for instructions."], explain: "Act today. → Command. Bring a bottle. → Command. Do we want more litter? → Question." },
       { type: "mcq", q: "Which ending is a clear call to action?", options: ["'Bring one reusable bag tomorrow.'", "'Thank you.'", "'That's my speech.'", "'Bags exist.'"], answer: 0, hints: ["What should the audience do?", "Something specific.", "Bring a bag."], explain: "It tells the audience exactly what to do." },
       { type: "mcq", q: "Why are short sentences useful in a speech?", options: ["They are easier for listeners to follow", "They are required by law", "They hide the meaning", "They make the speech longer"], answer: 0, hints: ["Listeners can't re-read.", "Keep it clear.", "Easy to follow."], explain: "Listeners follow short sentences more easily." }
     ],
@@ -374,10 +374,10 @@
     ],
     example: { q: "Will zinc displace copper from copper sulfate solution?", steps: ["Zinc is above copper in the reactivity series.", "A more reactive metal displaces a less reactive one.", "Yes: zinc sulfate and copper are formed."] },
     questions: [
-      { type: "mcq", q: "Which metal is most reactive?", options: ["Potassium", "Iron", "Copper", "Gold"], answer: 0, hints: ["The top of the series.", "It reacts violently with water.", "Potassium."], explain: "Potassium is at the top of the series." },
+      { type: "order", q: "Order the metals from most to least reactive.", items: ["Potassium", "Magnesium", "Copper", "Gold"], orderLabel: "first to last", hints: ["Use the reactivity series."], explain: "Potassium → Magnesium → Copper → Gold." },
       { type: "mcq", q: "What gas is given off when magnesium reacts with acid?", options: ["Hydrogen", "Oxygen", "Carbon dioxide", "Nitrogen"], answer: 0, hints: ["Metal + acid → salt + …", "It makes a squeaky pop.", "Hydrogen."], explain: "Metals and acids produce hydrogen." },
-      { type: "mcq", q: "Will copper displace iron from iron sulfate?", options: ["No, copper is less reactive than iron", "Yes", "Only when hot", "Only in water"], answer: 0, hints: ["Compare their positions.", "Copper is below iron.", "No."], explain: "A less reactive metal can't displace a more reactive one." },
-      { type: "mcq", q: "Why is gold used for jewellery?", options: ["It is very unreactive, so it doesn't tarnish", "It is very reactive", "It is cheap", "It fizzes in water"], answer: 0, hints: ["Gold rings stay shiny.", "It hardly reacts.", "Unreactive."], explain: "Gold's low reactivity keeps it shiny." },
+      { type: "sort", q: "Can these metals displace copper from copper sulfate?", items: ["Iron", "Silver", "Zinc"], bins: ["Yes", "No"], answer: [0, 1, 0], hints: ["A more reactive metal can displace a less reactive one."], explain: "Iron → Yes. Silver → No. Zinc → Yes." },
+      { type: "sort", q: "Group metals relative to hydrogen in the reactivity series.", items: ["Copper", "Gold", "Magnesium"], bins: ["Below", "Above"], answer: [0, 0, 1], hints: ["Compare their tendency to lose electrons."], explain: "Copper → Below. Gold → Below. Magnesium → Above." },
       { type: "mcq", q: "Iron is placed in copper sulfate solution. What do you see?", options: ["Copper forms on the iron", "Nothing happens", "The iron turns to gold", "The solution freezes"], answer: 0, hints: ["Iron is more reactive.", "It displaces copper.", "Copper appears."], explain: "Iron displaces copper, which coats the iron." }
     ],
     reflect: R("Learning the series", "Comparing positions", "Predicting displacement"),
@@ -395,9 +395,9 @@
     ],
     example: { q: "Explain how cutting down forests increases carbon dioxide in the air.", steps: ["Trees remove carbon dioxide by photosynthesis.", "Fewer trees means less carbon dioxide is removed.", "If the trees are burnt, their stored carbon is released too."] },
     questions: [
-      { type: "mcq", q: "Which process removes carbon dioxide from the air?", options: ["Photosynthesis", "Respiration", "Burning", "Decay"], answer: 0, hints: ["Plants do it.", "They use CO₂ to make glucose.", "Photosynthesis."], explain: "Photosynthesis takes carbon dioxide in." },
-      { type: "mcq", q: "Which process releases carbon dioxide?", options: ["Burning fuels", "Photosynthesis", "Dissolving in rain only", "Freezing"], answer: 0, hints: ["Combustion.", "Fossil fuels.", "Burning."], explain: "Burning releases carbon dioxide." },
-      { type: "mcq", q: "What does the greenhouse effect do?", options: ["Traps heat in the atmosphere", "Cools the Earth down", "Removes all CO₂", "Makes plants grow faster only"], answer: 0, hints: ["Like a blanket.", "Heat stays in.", "Traps heat."], explain: "Greenhouse gases trap heat." },
+      { type: "sort", q: "Group processes by their effect on atmospheric carbon dioxide.", items: ["Respiration", "Photosynthesis", "Combustion"], bins: ["Removes", "Releases"], answer: [1, 0, 1], hints: ["Which process builds sugars using carbon dioxide?"], explain: "Respiration → Releases. Photosynthesis → Removes. Combustion → Releases." },
+      { type: "order", q: "Trace carbon through a food chain and back to the air.", items: ["A leaf takes up carbon dioxide", "A caterpillar eats the leaf", "The caterpillar exhales carbon dioxide"], orderLabel: "first to last", hints: ["Follow carbon from plant to animal."], explain: "A leaf takes up carbon dioxide → A caterpillar eats the leaf → The caterpillar exhales carbon dioxide." },
+      { type: "sort", q: "Group the gases.", items: ["Methane", "Nitrogen", "Carbon dioxide"], bins: ["Greenhouse gas", "Other"], answer: [0, 1, 0], hints: ["Which gases absorb outgoing infrared radiation strongly?"], explain: "Methane → Greenhouse gas. Nitrogen → Other. Carbon dioxide → Greenhouse gas." },
       { type: "mcq", q: "Why is the greenhouse effect needed for life?", options: ["Without it, Earth would be too cold", "It makes oxygen", "It stops rain", "It isn't needed"], answer: 0, hints: ["Earth needs some warmth.", "Without any trapped heat…", "…too cold."], explain: "Some trapped heat keeps Earth warm enough for life." },
       { type: "mcq", q: "Which action would reduce carbon dioxide in the air?", options: ["Planting trees", "Burning more coal", "Cutting down forests", "Driving more"], answer: 0, hints: ["Which removes CO₂?", "Photosynthesis.", "Plant trees."], explain: "More trees remove more carbon dioxide." }
     ],

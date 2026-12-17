@@ -1,0 +1,33 @@
+.yard-welcome {
+  display:grid; grid-template-columns: 39% 61%; grid-template-areas:"title scene" "actions scene" "chat scene";
+  color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:24px;
+  overflow:hidden; box-shadow:var(--shadow);
+}
+.yard-heading,.yard-actions,.yard-chat { padding-inline:9%; }
+.yard-heading { grid-area:title; align-self:end; padding-top:2rem; }
+.yard-heading h1 { font-size:clamp(2.4rem,5.2vw,4.5rem); line-height:1.07; margin:0; }
+.yard-heading p { margin:.6rem 0 1.5rem; }
+.yard-actions { grid-area:actions; display:grid; gap:.7rem; align-content:start; }
+.yard-welcome button { font:inherit; font-weight:bold; min-height:64px; color:var(--brand); background:var(--surface); border:1.5px solid; border-radius:3rem; padding:.5rem 1rem; }
+.yard-welcome .yard-enter { background:var(--brand); color:var(--brand-ink); border-color:var(--brand); }
+.yard-chat { grid-area:chat; padding-block:1.5rem; font-size:1rem; align-self:start; }
+.yard-chat b { color:var(--ok); }
+.yard-chat p { margin:.4rem 0; }
+.yard-scene {
+  grid-area:scene; position:relative; aspect-ratio:4/3; width:100%; align-self:center;
+  background:var(--courtyard) center / 100% 100%; border-radius:32% 0 0 12% / 55% 0 0 20%;
+}
+.yard-scene button { position:absolute; width:21%; min-width:64px; height:35%; padding:0; border:0; background:transparent; display:grid; align-items:end; justify-items:center; }
+.yard-scene span { display:grid; place-items:center; width:2rem; height:2rem; color:var(--brand); background:var(--surface); border-radius:50%; border:2px solid var(--brand); box-shadow:0 3px 8px #28122445; }
+.yard-scene button:focus-visible span,.yard-scene button:hover span { outline:4px solid #ebb335; }
+.yard-scene .pholo { left:25%; top:54%; }
+.yard-scene .hlompho { left:49%; top:49%; }
+.yard-scene .tree { left:14%; top:3%; }
+.yard-scene .arch { left:76%; top:24%; }
+@media(max-width:760px) {
+  .yard-welcome { grid-template-columns:100%; grid-template-areas:"title" "scene" "actions" "chat"; }
+  .yard-heading,.yard-chat { padding:1rem 6%; }
+  .yard-heading p { margin:.25rem 0 0; }
+  .yard-actions { padding:1rem 5% 0; gap:.5rem; }
+  .yard-scene { border-radius:0; }
+}

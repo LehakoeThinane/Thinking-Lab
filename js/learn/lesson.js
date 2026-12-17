@@ -61,7 +61,19 @@ function wireWordHelp(u) { const b = document.getElementById("wordHelp"); if (b)
 const adaptShort = () => !(S.adaptSkip || {}).shorter && !!adaptLive().shorter;
 function pickQuestions(u) {
   const qs = u.questions; if ((S.lessonLen !== "short" && !adaptShort()) || qs.length <= 3) return qs;
-  return [0, Math.floor(qs.length / 2), qs.length - 1].map(i => qs[i]);
+  const preferred = [0, Math.floor(qs.length / 2), qs.length - 1];
+  // Keep the usual spread where possible. Replace extra choices in lesson order.
+  const choice = (i) => {
+    const q = qs[i];
+    return q.type === "mcq" || (q.type === "num" && !!q.options);
+  };
+  const firstChoice = preferred.find(choice);
+  const selected = preferred.filter(i => !choice(i) || i === firstChoice);
+  for (let i = 0; i < qs.length && selected.length < 3; i++) {
+    if (!choice(i) && !selected.includes(i)) selected.push(i);
+  }
+  if (selected.length < 3) return preferred.map(i => qs[i]);
+  return selected.sort((a, b) => a - b).map(i => qs[i]);
 }
 const unitClipsLoaded = new Set();
 function loadUnitClips(id) {
@@ -158,7 +170,7 @@ function unitQuestion(u, run, qi) {
   // Adaptation (js/core/adapt.js): what the learner did earlier shapes how this question starts.
   const ad = adaptLive(run.recs, u.id), fewerKey = "fewer:" + areaOf(u.subject); let shownAt = Date.now();
   const qTok = run.curQ = {}, choosing = () => q.type === "mcq" || (q.type === "num" && (!buildMode || easier));
-  if (ad.fewer[areaOf(u.subject)] && !S.adaptSkip[fewerKey] && optsShown.length > 2) { optsShown = twoChoices(q, optsShown); easier = rec.easier = rec.autoEasier = true; }
+  if (!q.open && ad.fewer[areaOf(u.subject)] && !S.adaptSkip[fewerKey] && optsShown.length > 2) { optsShown = twoChoices(q, optsShown); easier = rec.easier = rec.autoEasier = true; }
   if (ad.breaks && qi > 0 && qi % ADAPT.breakEvery === 0) offer = `You have done ${qi} questions. Would a break help?`;
   const sayQ = questionLines(q, optsShown);
   const say = (lines) => speakSeq(lines, true);
@@ -190,15 +202,15 @@ function unitQuestion(u, run, qi) {
           ${offer ? `<div class="checkin" role="group" aria-labelledby="ciTitle"><p id="ciTitle"><b>${esc(offer)}</b></p><div class="row">
               <button class="btn small" data-ci="break">${icon("🌿")}<span>Take a break</span></button>
               <button class="btn small" data-ci="easier">${icon("🪶")}<span>Make it easier</span></button>
-              <button class="btn small" data-ci="hint"${hint >= 3 ? " disabled" : ""}>${icon("💡")}<span>Show me a hint</span></button>
+              <button class="btn small" data-ci="hint"${hint >= q.hints.length ? " disabled" : ""}>${icon("💡")}<span>Show me a hint</span></button>
               <button class="btn small" data-ci="keep">${icon("➡️")}<span>Keep going</span></button></div></div>` : ""}
-          ${hint ? `<div class="hint"><b>Hint ${hint} of 3.</b> ${esc(q.hints[hint - 1])}</div>` : ""}
+          ${hint ? `<div class="hint"><b>Hint ${hint} of ${q.hints.length}.</b> ${esc(q.hints[hint - 1])}</div>` : ""}
           ${fb ? `<div class="feedback${done ? "" : " gentle"}">${esc(fb)}</div>` : ""}
           <div class="row">
             ${done ? `<button class="btn primary" id="qNext" data-focus>${qi + 1 < QS.length ? "Next question" : "Finish"}</button>`
             : `<button class="btn primary" id="qCheck">Check my answer</button>
                  ${canListen() && (q.type === "mcq" || q.type === "num") ? `<button class="btn" id="qSay">${icon("🎤")}<span>Say my answer</span></button>` : ""}
-                 <button class="btn" id="qHint"${hint >= 3 ? " disabled" : ""}>${hint ? "Another hint" : "Use a hint"}</button>
+                 <button class="btn" id="qHint"${hint >= q.hints.length ? " disabled" : ""}>${hint ? "Another hint" : "Use a hint"}</button>
                  <button class="btn quiet" id="qSkip">Move on without an answer</button>`}
             ${wordHelpButton(u)}
           </div>
@@ -210,7 +222,7 @@ function unitQuestion(u, run, qi) {
       const c = b.dataset.ci; rec.adapt = c; S.voice.push({ kind: "chose when stuck", what: { break: "a break", easier: "an easier version", hint: "a hint", keep: "to keep going" }[c], where: u.title + ", question " + (qi + 1), at: new Date() });
       offer = null;
       if (c === "break") { draw(); breakScreen("Take a break. Stay as long as you like."); return; }
-      if (c === "hint") { hint = Math.min(3, hint + 1); rec.hints = hint; draw(); say([q.hints[hint - 1]]); return; }
+      if (c === "hint") { hint = Math.min(q.hints.length, hint + 1); rec.hints = hint; draw(); say([q.hints[hint - 1]]); return; }
       if (c === "easier") makeEasier();
       draw();
     }));
@@ -232,7 +244,7 @@ function unitQuestion(u, run, qi) {
     on("[data-si]", e => { sortPick = +e.currentTarget.dataset.si; draw(); });
     on("[data-bin]", e => { if (sortPick === null) return; sortPlace[sortPick] = +e.currentTarget.dataset.bin; sortPick = null; rec.moves = (rec.moves || 0) + 1; fb = ""; draw(); });
     on("[data-back]", e => { sortPlace[+e.currentTarget.dataset.back] = null; draw(); });
-    on("#qHint", () => { hint = Math.min(3, hint + 1); rec.hints = hint; fb = ""; fbLines = null; draw(); say([q.hints[hint - 1]]); });
+    on("#qHint", () => { hint = Math.min(q.hints.length, hint + 1); rec.hints = hint; fb = ""; fbLines = null; draw(); say([q.hints[hint - 1]]); });
     on("#qSkip", () => { clearTimeout(idleTimer); rec.movedOn = true; run.recs.push(rec); nextQ(); });
     on("#qNext", () => { run.recs.push(rec); nextQ(); });
     const makeEasier = () => {
@@ -255,7 +267,7 @@ function unitQuestion(u, run, qi) {
       if (quick) rec.quick = (rec.quick || 0) + 1; // a wrong answer within seconds of seeing the question
       if (ok) { clearTimeout(idleTimer); tell([L.yes, q.explain], true); }
       else if (quick && S.adaptAuto && !(S.adaptOff || {}).slow && !run.slowTold && quickToday(run.recs.concat([rec])) >= ADAPT.quickMin) { wrongs++; run.slowTold = true; tell([L.slow], false); }
-      else { wrongs++; if (wrongs >= (ad.sooner ? 1 : 2) && !offered) { offered = true; offer = "This one is tricky. What would help?"; fbLines = null; fb = ""; draw(); say([offer]); } else tell([hint >= 3 ? L.wrong3 : L.wrong], false); }
+      else { wrongs++; if (wrongs >= (ad.sooner ? 1 : 2) && !offered) { offered = true; offer = "This one is tricky. What would help?"; fbLines = null; fb = ""; draw(); say([offer]); } else tell([hint >= q.hints.length ? L.wrong3 : L.wrong], false); }
     });
   };
   const nextQ = () => { if (qi + 1 < QS.length) unitQuestion(u, run, qi + 1); else unitFinish(u, run); };

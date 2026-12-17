@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { AREAS, CATALOGUE, lessonsIn, type Area, type Question } from "@tl/content";
+import { AREAS, CATALOGUE, lessonsIn, loadPack, type Area, type Question } from "@tl/content";
 import type { Learner } from "@tl/data";
 import { check, lessonsFor, levelFromName, norm, passageParts, pickQuestions, twoChoices } from "./logic";
 
@@ -22,9 +22,43 @@ describe("lesson rules", () => {
     const sort: Question = { type: "sort", q: "?", items: ["a", "b"], bins: ["x", "y"], answer: [0, 1], hints: [], explain: "" };
     expect(check(sort, { ...empty, sortPlace: [0, null] }, false)).toEqual({ missing: "Sort all of them first." });
     expect(check(sort, { ...empty, sortPlace: [0, 1] }, false)).toEqual({ ok: true });
-    expect(pickQuestions([1, 2, 3, 4, 5, 6], true)).toEqual([1, 4, 6]);
+    const tasks = Array.from({ length: 6 }, (_, i) => ({ ...sort, q: String(i + 1) }));
+    expect(pickQuestions(tasks, true).map(q => q.q)).toEqual(["1", "4", "6"]);
     const mcq: Question = { type: "mcq", q: "?", options: ["a", "b", "c", "d"], answer: 2, hints: [], explain: "" };
     for (let k = 0; k < 20; k++) { const two = twoChoices(mcq, [0, 1, 2, 3]); expect(two).toHaveLength(2); expect(two).toContain(2); }
+  });
+  it.each([...new Set(CATALOGUE.map(u => u.pack))])("balances shortened %s lessons in their original order", async pack => {
+    const { units } = await loadPack(pack);
+    for (const { id, questions } of units) {
+      const short = pickQuestions(questions, true);
+      expect(short, id).toHaveLength(Math.min(3, questions.length));
+      expect(short, id).toEqual(questions.filter(q => short.includes(q)));
+      const choices = short.filter(q => q.type === "mcq" || (q.type === "num" && q.options));
+      expect(choices.length * 2, id).toBeLessThanOrEqual(short.length);
+      expect(pickQuestions(questions, false)).toBe(questions);
+    }
+  });
+  it.each([...new Set(CATALOGUE.map(u => u.pack))])("checks complete, incomplete and incorrect %s tasks", async pack => {
+    const { units } = await loadPack(pack);
+    for (const { id, questions } of units) {
+      for (const q of questions) {
+        if (q.type !== "sort" && q.type !== "order") continue;
+        expect(check(q, empty, false), id).toHaveProperty("missing");
+        if (q.type === "sort") {
+          const sortPlace = [...q.answer];
+          expect(check(q, { ...empty, sortPlace }, false), id).toEqual({ ok: true });
+          sortPlace[0] = (sortPlace[0]! + 1) % q.bins.length;
+          expect(check(q, { ...empty, sortPlace }, false), id).toEqual({ ok: false });
+        } else {
+          const order = q.items.map((_, i) => i);
+          expect(check(q, { ...empty, order }, false), id).toEqual({ ok: true });
+          const other = q.items.findIndex(item => item !== q.items[0]);
+          order[0] = other;
+          order[other] = 0;
+          expect(check(q, { ...empty, order }, false), id).toEqual({ ok: false });
+        }
+      }
+    }
   });
   it("splits a passage into parts and reads level names", () => {
     expect(passageParts('<div class="passage-text"><p>One.</p><p>Two.</p></div>').map(p => p.text)).toEqual(["One.", "Two."]);

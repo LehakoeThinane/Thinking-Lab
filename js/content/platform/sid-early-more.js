@@ -27,7 +27,7 @@
     example: { q: "Stand up.", steps: ["Listen: stand up.", "Do it: stand.", "Well done!"] },
     questions: [
       { type: "mcq", q: "Touch your nose. Which picture?", pics: ["👃", "👂", "👟"], options: ["Nose", "Ear", "Shoe"], answer: 0, hints: ["Your nose is on your face.", "You smell with it.", "Nose."], explain: "👃 is a nose." },
-      { type: "mcq", q: "Wave hello. Which picture?", pics: ["👋", "👏", "🦶"], options: ["Wave", "Clap", "Foot"], answer: 0, hints: ["Move your hand.", "Hello!", "Wave."], explain: "👋 is a wave." }
+      { type: "order", q: "Copy my actions. Wave, clap, wave.", items: ["Wave", "Clap", "Wave"], orderLabel: "first to last", hints: ["Start with a wave."], explain: "Wave once, clap, then wave again." }
     ],
     reflect: R("Looking at the person", "The pictures", "Doing it"),
     parent: "Your child practised following one instruction. Give one clear instruction at a time and praise them.",
@@ -44,7 +44,7 @@
     ],
     example: { q: "Find the same: 🚗", steps: ["Look at 🚗.", "Find another 🚗.", "They match."] },
     questions: [
-      { type: "mcq", q: "Which matches 🍌?", pics: ["🍌", "🍎", "🥕"], options: ["Banana", "Apple", "Carrot"], answer: 0, hints: ["Look at the shape.", "It is yellow.", "Banana."], explain: "🍌 matches 🍌." },
+      { type: "sort", q: "Put each shape with its twin.", items: ["●", "■", "●", "■"], bins: ["■ Square", "● Dot"], answer: [1, 0, 1, 0], hints: ["Look for the same shape."], explain: "Each round dot matches a round dot. Each square matches a square." },
       { type: "mcq", q: "Which matches 👟?", pics: ["👟", "🧢", "👕"], options: ["Shoe", "Cap", "Shirt"], answer: 0, hints: ["You wear it on your foot.", "It looks the same.", "Shoe."], explain: "👟 matches 👟." }
     ],
     reflect: R("Looking carefully", "The pictures", "Finding pairs"),
@@ -62,7 +62,7 @@
     ],
     example: { q: "Lerato starts with which letter?", steps: ["Say Lerato.", "Listen to the start: L.", "L."] },
     questions: [
-      { type: "mcq", q: "Sipho starts with…", pics: ["S", "M", "T"], options: ["S", "M", "T"], answer: 0, hints: ["Say Sipho.", "Sss.", "S."], explain: "Sipho starts with S." },
+      { type: "sort", q: "Match each name to its first letter.", items: ["Sipho", "Thabo", "Lindi"], bins: ["L", "S", "T"], answer: [1, 2, 0], hints: ["Look at the first letter of each name."], explain: "Sipho starts with S, Thabo with T and Lindi with L." },
       { type: "mcq", q: "Which one is a name?", pics: ["👧 Ayanda", "🐶 dog", "🍎 apple"], options: ["Ayanda", "dog", "apple"], answer: 0, hints: ["A name is for a person.", "Which one is a person?", "Ayanda."], explain: "Ayanda is a person's name." }
     ],
     reflect: R("Saying the name", "The first letter", "The pictures"),
@@ -80,7 +80,7 @@
     ],
     example: { q: "What shape is a clock?", steps: ["Look at the clock.", "It is round.", "A circle."] },
     questions: [
-      { type: "mcq", q: "Which is round like a circle?", pics: ["🍽️", "🍕", "🪟"], options: ["Plate", "Pizza slice", "Window"], answer: 0, hints: ["Round, no corners.", "You eat from it.", "Plate."], explain: "A plate is round like a circle." },
+      { type: "sort", q: "Group the objects by shape.", items: ["Round plate", "Triangular flag", "Round coin", "Triangular sign"], bins: ["Triangle", "Circle"], answer: [1, 0, 1, 0], hints: ["Look for an edge that curves all the way round."], explain: "The plate and coin are circles. The flag and sign have three straight sides." },
       { type: "mcq", q: "Which is a triangle?", pics: ["🔺", "⚪", "🟥"], options: ["Triangle", "Circle", "Square"], answer: 0, hints: ["Three sides.", "Like pizza.", "Triangle."], explain: "🔺 is a triangle." }
     ],
     reflect: R("The pictures", "Looking around", "Naming shapes"),
@@ -98,7 +98,7 @@
     ],
     example: { q: "A police officer asks, 'Where do you live?' What do you say?", steps: ["Stay calm.", "Say your house number and street.", "Say who to phone."] },
     questions: [
-      { type: "mcq", q: "What is an address?", pics: ["🏠", "🍎", "⚽"], options: ["Where I live", "My lunch", "A game"], answer: 0, hints: ["It is about your home.", "Your street.", "Where I live."], explain: "An address tells where you live." },
+      { type: "sort", q: "Match the made-up details to their labels.", items: ["Milo", "7 Example Road", "Blue Town"], bins: ["Town", "Name", "Street address"], answer: [1, 2, 0], hints: ["Look for the road number."], explain: "Milo is a name. The street address has a number and a road name. Blue Town is the town." },
       { type: "mcq", q: "You are lost. Who can you ask for help?", pics: ["👮", "🐕", "🚗"], options: ["A police officer", "A dog", "A car"], answer: 0, hints: ["Find a safe person.", "They wear a uniform.", "Police officer."], explain: "A police officer is a safe person to ask." }
     ],
     reflect: R("Practising my address", "The safe person", "The pictures"),
@@ -116,7 +116,7 @@
     ],
     example: { q: "The recipe says 3 cups of water.", steps: ["Fill the cup.", "Pour it in. Count: 1.", "Do it again: 2, 3."] },
     questions: [
-      { type: "mcq", q: "2 cups of water. Which picture?", pics: ["🥛🥛", "🥛", "🥛🥛🥛"], options: ["Two cups", "One cup", "Three cups"], answer: 0, hints: ["Count the cups.", "One, two.", "Two cups."], explain: "🥛🥛 shows 2 cups." },
+      { type: "order", q: "Put the amounts in order. Start with the least water.", items: ["Half a cup", "One cup", "Two cups"], orderLabel: "first to last", hints: ["Imagine pouring the same cup each time."], explain: "Two half cups fill one cup. Two full cups hold the most here." },
       { type: "mcq", q: "What do we use for a little bit of salt?", pics: ["🥄", "🪣", "🥛"], options: ["Spoon", "Bucket", "Cup"], answer: 0, hints: ["A little bit.", "It is small.", "Spoon."], explain: "A spoon measures small amounts." }
     ],
     reflect: R("Counting cups", "The pictures", "Cooking"),
@@ -152,7 +152,7 @@
     ],
     example: { q: "List: bread, milk. You have bread.", steps: ["Tick bread.", "Look for milk.", "Then pay."] },
     questions: [
-      { type: "mcq", q: "List: 🍞 🥛. What is still needed if you have 🍞?", pics: ["🥛", "🍞", "🍬"], options: ["Milk", "Bread", "Sweets"], answer: 0, hints: ["Look at the list.", "Bread is done.", "Milk."], explain: "You still need milk." },
+      { type: "sort", q: "Your list says bread, milk and eggs. You have bread and eggs. Sort the list.", items: ["Bread", "Milk", "Eggs"], bins: ["Still needed", "In basket"], answer: [1, 0, 1], hints: ["Check the basket one item at a time."], explain: "Bread and eggs are in the basket. Milk is still needed." },
       { type: "mcq", q: "Who do you pay at the shop?", pics: ["🧑‍💼", "🐱", "🚌"], options: ["The cashier", "A cat", "The bus"], answer: 0, hints: ["They work at the till.", "They take the money.", "The cashier."], explain: "You pay the cashier." }
     ],
     reflect: R("Ticking the list", "Paying", "The pictures"),
@@ -173,7 +173,7 @@
     example: { q: "You ate porridge. What do you say?", steps: ["Think: porridge.", "Say: I ate porridge.", "Well done!"] },
     questions: [
       { type: "mcq", q: "Which picture shows playing?", pics: ["🛝", "🛏️", "🛁"], options: ["Slide", "Bed", "Bath"], answer: 0, hints: ["Where do you play?", "You slide down it.", "Slide."], explain: "🛝 is a slide for playing." },
-      { type: "mcq", q: "Which comes first in the day?", pics: ["🌅", "🌙"], options: ["Morning", "Night"], answer: 0, fixed: true, hints: ["When do you wake up?", "The sun comes up.", "Morning."], explain: "Morning comes before night." }
+      { type: "order", q: "Tell your day from morning to night.", items: ["Wake up", "Have lunch", "Go to bed"], orderLabel: "first to last", hints: ["What do you do in the morning?"], explain: "We wake up before lunch and go to bed at night." }
     ],
     reflect: R("Thinking about my day", "Saying a sentence", "Listening"),
     parent: "At dinner, ask your child to tell you one thing they did today.",
@@ -192,7 +192,7 @@
     example: { q: "Build a house.", steps: ["Make walls.", "Add a roof.", "Show someone!"] },
     questions: [
       { type: "mcq", q: "What can you build with?", pics: ["🧱", "🍦", "🌧️"], options: ["Blocks", "Ice cream", "Rain"], answer: 0, hints: ["Something you can stack.", "Hard and square.", "Blocks."], explain: "You can build with blocks." },
-      { type: "mcq", q: "Which tower is taller?", pics: ["🧱🧱🧱", "🧱"], options: ["Three blocks", "One block"], answer: 0, fixed: true, hints: ["Count the blocks.", "More blocks are taller.", "Three."], explain: "Three blocks make a taller tower." }
+      { type: "order", q: "Build up a tower. Start with one block.", items: ["■", "■ ■", "■ ■ ■"], orderLabel: "first to last", hints: ["Count the blocks in each group."], explain: "One more block each time makes a taller tower." }
     ],
     reflect: R("Stacking", "My own idea", "Showing someone"),
     parent: "Keep boxes and bottle tops for building. Ask your child to tell you about what they made.",
@@ -211,7 +211,7 @@
     example: { q: "Which is bigger: a ball or a house?", steps: ["Look at both.", "The house is very big.", "The house is bigger."] },
     questions: [
       { type: "mcq", q: "Which is big?", pics: ["🐘", "🐜"], options: ["Elephant", "Ant"], answer: 0, fixed: true, hints: ["Which is huge?", "It has a trunk.", "Elephant."], explain: "The elephant is big." },
-      { type: "mcq", q: "Which is small?", pics: ["🐭", "🦒"], options: ["Mouse", "Giraffe"], answer: 0, fixed: true, hints: ["Which is tiny?", "It squeaks.", "Mouse."], explain: "The mouse is small." }
+      { type: "order", q: "Put the animals in order. Start with the smallest.", items: ["Ant", "Cat", "Elephant"], orderLabel: "first to last", hints: ["Which animal can sit on a leaf?"], explain: "An ant is smaller than a cat. An elephant is the biggest." }
     ],
     reflect: R("Looking at both", "The pictures", "Saying bigger"),
     parent: "Compare sizes at home: a big spoon and a small spoon, a big shoe and a small shoe.",
@@ -229,7 +229,7 @@
     ],
     example: { q: "🍎🍌🍎🍌… what comes next?", steps: ["Say it: apple, banana, apple, banana.", "After banana comes apple.", "🍎."] },
     questions: [
-      { type: "mcq", q: "⭐🌙⭐🌙… what comes next?", pics: ["⭐", "🌙", "☀️"], options: ["Star", "Moon", "Sun"], answer: 0, hints: ["Say it: star, moon, star, moon.", "After moon comes…", "Star."], explain: "After moon comes star." },
+      { type: "order", q: "Start with a star. Take turns with the moon.", items: ["Star", "Moon", "Star", "Moon"], orderLabel: "first to last", hints: ["A moon comes after each star."], explain: "Star and moon repeat twice." },
       { type: "mcq", q: "🐶🐱🐶🐱… what comes next?", pics: ["🐶", "🐱", "🐭"], options: ["Dog", "Cat", "Mouse"], answer: 0, hints: ["Dog, cat, dog, cat.", "After cat comes…", "Dog."], explain: "After cat comes dog." }
     ],
     reflect: R("Saying it out loud", "The pictures", "Clapping patterns"),
@@ -249,7 +249,7 @@
     example: { q: "Your toy broke. How might you feel?", steps: ["Think about it.", "You might feel sad.", "You can tell a grown-up."] },
     questions: [
       { type: "mcq", q: "Which face is happy?", pics: ["😊", "😢", "😠"], options: ["Happy", "Sad", "Angry"], answer: 0, hints: ["Look for a smile.", "The mouth goes up.", "Happy."], explain: "😊 is a happy face." },
-      { type: "mcq", q: "You feel scared. What can you do?", pics: ["🧑‍🤝‍🧑", "🙈", "🏃"], options: ["Tell a grown-up", "Hide alone", "Run away"], answer: 0, hints: ["Who keeps you safe?", "A grown-up can help.", "Tell a grown-up."], explain: "Telling a grown-up helps when you feel scared." }
+      { type: "order", q: "Tell the story. You feel scared and ask for help.", items: ["Feel scared", "Ask for help", "A trusted adult listens"], orderLabel: "first to last", hints: ["Who can listen when you ask for help?"], explain: "When you feel scared, you can tell a trusted adult." }
     ],
     reflect: R("The faces", "Breathing", "Telling a grown-up"),
     parent: "Name feelings together during the day: 'You look happy!' or 'Are you feeling sad?'",
@@ -286,7 +286,7 @@
     ],
     example: { q: "Apple or sweets for a snack?", steps: ["The apple helps you grow.", "Sweets are a treat.", "Choose the apple."] },
     questions: [
-      { type: "mcq", q: "Which food helps you grow strong?", pics: ["🥕", "🍬", "🍟"], options: ["Carrot", "Sweets", "Chips"], answer: 0, hints: ["It is a vegetable.", "Rabbits like it.", "Carrot."], explain: "A carrot is a healthy vegetable." },
+      { type: "sort", q: "Sort foods and drinks.", items: ["Water", "Carrot", "Apple", "Milk"], bins: ["Eat", "Drink"], answer: [1, 0, 0, 1], hints: ["What could you pour into a cup?"], explain: "We eat carrots and apples. We drink water and milk." },
       { type: "mcq", q: "What is the best drink?", pics: ["💧", "🥤"], options: ["Water", "Fizzy drink"], answer: 0, fixed: true, hints: ["It has no sugar.", "It comes from the tap.", "Water."], explain: "Water is the best drink." }
     ],
     reflect: R("The food pictures", "Everyday and sometimes food", "Water"),

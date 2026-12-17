@@ -39,21 +39,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How many apples?",
-     "html": "<p class=\"pics\" role=\"img\" aria-label=\"6 apples\">🍎 🍎 🍎 🍎 🍎 🍎</p>",
-     "options": [
-      "6",
-      "5",
-      "8"
+     "type": "sort",
+     "q": "Count the dots and match them to numbers.",
+     "items": [
+      "● ● ● ●",
+      "● ●",
+      "● ● ●"
      ],
-     "answer": 0,
+     "bins": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Touch each apple.",
-      "Count slowly.",
-      "1, 2, 3, 4, 5, 6."
+      "Touch one dot for each number you say."
      ],
-     "explain": "There are 6 apples."
+     "explain": "The groups have four, two and three dots."
     },
     {
      "type": "mcq",
@@ -73,21 +79,19 @@
      "explain": "There are 9 balloons."
     },
     {
-     "type": "mcq",
-     "q": "What number comes after 7?",
-     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">5</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">6</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">7</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">?</span></div>",
-     "options": [
+     "type": "order",
+     "q": "Count on from six.",
+     "items": [
+      "7",
       "8",
-      "6",
-      "9"
+      "9",
+      "10"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Count on from 7.",
-      "Seven, …",
-      "Seven, eight."
+      "Say six. What comes next?"
      ],
-     "explain": "8 comes after 7."
+     "explain": "Seven, eight, nine and ten follow six."
     },
     {
      "type": "mcq",
@@ -194,47 +198,36 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What comes next?",
-     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Red, yellow, red, yellow, red, what next\">🔴 🟡 🔴 🟡 🔴 ?</p>",
-     "pics": [
-      "🟡",
-      "🔴",
-      "🔵"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Build a repeating pattern. Start with red and change colour each time.",
+     "items": [
+      "Red",
       "Yellow",
       "Red",
-      "Blue"
+      "Yellow"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Red, yellow repeats.",
-      "After red comes…",
-      "Yellow."
+      "The first pair is red then yellow."
      ],
-     "explain": "Red, yellow, red, yellow, red, yellow."
+     "explain": "Red and yellow repeat in the same order."
     },
     {
-     "type": "mcq",
-     "q": "What comes next?",
-     "html": "<p class=\"pics\" role=\"img\" aria-label=\"Dog, cat, cat, dog, cat, cat, dog, what next\">🐶 🐱 🐱 🐶 🐱 🐱 🐶 ?</p>",
-     "pics": [
-      "🐱",
-      "🐶"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Start with a dog. Put two cats after each dog.",
+     "items": [
+      "Dog",
       "Cat",
-      "Dog"
+      "Cat",
+      "Dog",
+      "Cat",
+      "Cat"
      ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The part is dog, cat, cat.",
-      "After dog comes…",
-      "Cat."
+      "Make the first group of three, then copy it."
      ],
-     "explain": "Dog, cat, cat repeats, so cat comes next."
+     "explain": "Dog, cat, cat is the part that repeats."
     },
     {
      "type": "mcq",
@@ -258,24 +251,19 @@
      "explain": "Black, white, black, white."
     },
     {
-     "type": "mcq",
-     "q": "Clap, stamp, clap, stamp, clap … what next?",
-     "pics": [
-      "🦶",
-      "👏"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Copy this rhythm twice. Clap, stamp.",
+     "items": [
+      "Clap",
       "Stamp",
-      "Clap"
+      "Clap",
+      "Stamp"
      ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Clap and stamp take turns.",
-      "The last one was clap.",
-      "Stamp comes next."
+      "Start with a clap."
      ],
-     "explain": "After clap comes stamp."
+     "explain": "Each clap is followed by a stamp."
     },
     {
      "type": "mcq",
@@ -370,25 +358,28 @@
      "explain": "A ball is round, so it rolls."
     },
     {
-     "type": "mcq",
-     "q": "Which is a box shape?",
-     "pics": [
-      "📦",
-      "🍊",
-      "🌍"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Group objects by shape.",
+     "items": [
       "Gift box",
       "Orange",
-      "Globe"
+      "Globe",
+      "Brick"
      ],
-     "answer": 0,
+     "bins": [
+      "Ball shape",
+      "Box shape"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Box shapes have flat sides.",
-      "An orange and a globe are round.",
-      "The gift box is a box shape."
+      "Look for flat faces."
      ],
-     "explain": "A gift box has flat sides."
+     "explain": "A brick and a gift box have flat faces. An orange and globe are round."
     },
     {
      "type": "sort",
@@ -417,24 +408,28 @@
      "explain": "Ball and orange roll. Box and brick slide."
     },
     {
-     "type": "mcq",
-     "q": "The bird is above the tree. Where is the bird?",
-     "pics": [
-      "⬆️",
-      "⬇️"
+     "type": "sort",
+     "q": "Sort these by where you see them when you stand outside.",
+     "items": [
+      "Clouds",
+      "Grass underfoot",
+      "Sun",
+      "Path underfoot"
      ],
-     "options": [
-      "Above the tree",
-      "Under the tree"
+     "bins": [
+      "Above you",
+      "Below you"
      ],
-     "fixed": true,
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Listen to the question.",
-      "Above means higher up.",
-      "Above the tree."
+      "What do you see when you look down?"
      ],
-     "explain": "The bird is above the tree."
+     "explain": "The sun and clouds are above you. The path and grass are below."
     },
     {
      "type": "mcq",
@@ -528,44 +523,32 @@
      "explain": "A giraffe is taller than a mouse."
     },
     {
-     "type": "mcq",
-     "q": "Which is lighter?",
-     "pics": [
-      "🪶",
-      "🧱"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Put these in order from lightest to heaviest.",
+     "items": [
       "Feather",
-      "Brick"
+      "School bag",
+      "Car"
      ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Lighter means easier to lift.",
-      "A brick is heavy.",
-      "A feather is light."
+      "Which could float in the air?"
      ],
-     "explain": "A feather is lighter than a brick."
+     "explain": "A feather is lighter than a school bag. The car is heaviest."
     },
     {
-     "type": "mcq",
-     "q": "Which bottle holds no water?",
-     "pics": [
-      "🫙",
-      "🍶"
+     "type": "order",
+     "q": "Fill the bottle. Start with no water.",
+     "items": [
+      "Empty",
+      "Half full",
+      "Full"
      ],
-     "options": [
-      "The empty one",
-      "The full one"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "No water means…",
-      "Empty.",
-      "The empty one."
+      "Each step adds water."
      ],
-     "explain": "An empty bottle has no water."
+     "explain": "An empty bottle has no water. Half full is between empty and full."
     },
     {
      "type": "mcq",
@@ -655,46 +638,52 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word rhymes with cat?",
-     "pics": [
-      "🎩",
-      "🐕",
-      "🍎"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Match words that rhyme with cat or sun.",
+     "items": [
       "Hat",
-      "Dog",
-      "Apple"
+      "Run",
+      "Fun",
+      "Mat"
      ],
-     "answer": 0,
+     "bins": [
+      "Cat",
+      "Sun"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Cat ends with at.",
-      "Which one ends with at too?",
-      "Hat."
+      "Say each word and listen to the end."
      ],
-     "explain": "Cat and hat rhyme."
+     "explain": "Hat and mat rhyme with cat. Run and fun rhyme with sun."
     },
     {
-     "type": "mcq",
-     "q": "Which word rhymes with bee?",
-     "pics": [
-      "🌳",
-      "🐄",
-      "🚗"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort the rhyming words.",
+     "items": [
       "Tree",
-      "Cow",
-      "Car"
+      "Boat",
+      "Goat",
+      "See"
      ],
-     "answer": 0,
+     "bins": [
+      "Coat",
+      "Bee"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Bee ends with ee.",
-      "Say each word.",
-      "Tree ends with ee."
+      "Listen for the long ee sound."
      ],
-     "explain": "Bee and tree rhyme."
+     "explain": "Tree and see rhyme with bee. Boat and goat rhyme with coat."
     },
     {
      "type": "mcq",
@@ -718,24 +707,28 @@
      "explain": "Sun and bun rhyme."
     },
     {
-     "type": "mcq",
-     "q": "Do fish and dish rhyme?",
-     "pics": [
-      "👍",
-      "👎"
+     "type": "sort",
+     "q": "Match the words that end like fish or bell.",
+     "items": [
+      "Dish",
+      "Shell",
+      "Wish",
+      "Well"
      ],
-     "options": [
-      "Yes",
-      "No"
+     "bins": [
+      "Bell",
+      "Fish"
      ],
-     "fixed": true,
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Say fish. Say dish.",
-      "Both end with ish.",
-      "They rhyme."
+      "Listen for ish at the end."
      ],
-     "explain": "Fish and dish both end in -ish, so they rhyme."
+     "explain": "Dish and wish rhyme with fish. Shell and well rhyme with bell."
     },
     {
      "type": "mcq",
@@ -810,46 +803,52 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which starts with the same sound as sun?",
-     "pics": [
-      "🧦",
-      "🐕",
-      "🍎"
+     "type": "sort",
+     "q": "Group words that start like sun or moon.",
+     "items": [
+      "Milk",
+      "Soap",
+      "Mat",
+      "Sock"
      ],
-     "options": [
-      "Sock",
-      "Dog",
-      "Apple"
+     "bins": [
+      "Sun",
+      "Moon"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Sun starts with s.",
-      "Say each word slowly.",
-      "Sock starts with s."
+      "Stretch the first sound of each word."
      ],
-     "explain": "Sun and sock both start with s."
+     "explain": "Milk and mat start like moon. Soap and sock start like sun."
     },
     {
-     "type": "mcq",
-     "q": "Which starts with b?",
-     "pics": [
-      "⚽",
-      "🐈",
-      "🐟"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort by the first sound.",
+     "items": [
       "Ball",
-      "Cat",
-      "Fish"
+      "Dog",
+      "Duck",
+      "Bag"
      ],
-     "answer": 0,
+     "bins": [
+      "B",
+      "D"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "b, b, b.",
-      "Say ball, cat, fish.",
-      "Ball starts with b."
+      "Say the start of ball slowly."
      ],
-     "explain": "Ball starts with b."
+     "explain": "Ball and bag begin with b. Dog and duck begin with d."
     },
     {
      "type": "mcq",
@@ -893,25 +892,28 @@
      "explain": "Fish and frog both start with f."
     },
     {
-     "type": "mcq",
-     "q": "Which word starts with a?",
-     "pics": [
-      "🍎",
-      "🍌",
-      "🍊"
+     "type": "sort",
+     "q": "Which words start like apple or fish? Sort them.",
+     "items": [
+      "Ant",
+      "Fan",
+      "Fig",
+      "Axe"
      ],
-     "options": [
-      "Apple",
-      "Banana",
-      "Orange"
+     "bins": [
+      "Fish",
+      "Apple"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "a, a, a.",
-      "Say each fruit name slowly.",
-      "Apple starts with a."
+      "Say the first sound in apple."
      ],
-     "explain": "Apple starts with a."
+     "explain": "Ant and axe start like apple. Fan and fig start like fish."
     }
    ],
    "reflect": {
@@ -965,25 +967,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How many claps in dog?",
-     "pics": [
-      "👏",
-      "👏👏",
-      "👏👏👏"
+     "type": "sort",
+     "q": "Sort the words by claps.",
+     "items": [
+      "Dog",
+      "Tiger",
+      "Rabbit",
+      "Cat"
      ],
-     "options": [
-      "1",
-      "2",
-      "3"
+     "bins": [
+      "One clap",
+      "Two claps"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Say dog slowly.",
-      "Is it one part or more?",
-      "Dog has one part."
+      "Clap once for each word part."
      ],
-     "explain": "Dog has 1 syllable."
+     "explain": "Dog and cat have one clap. Tiger and rabbit have two."
     },
     {
      "type": "mcq",
@@ -1007,25 +1012,18 @@
      "explain": "Ti-ger has 2 syllables."
     },
     {
-     "type": "mcq",
-     "q": "How many claps in butterfly?",
-     "pics": [
-      "👏👏👏",
-      "👏👏",
-      "👏"
+     "type": "order",
+     "q": "Put the words in order. Start with one clap.",
+     "items": [
+      "Fish",
+      "Apple",
+      "Butterfly"
      ],
-     "options": [
-      "3",
-      "2",
-      "1"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Say but-ter-fly.",
-      "Clap each part.",
-      "But-ter-fly: 3."
+      "Clap each word slowly."
      ],
-     "explain": "But-ter-fly has 3 syllables."
+     "explain": "Fish has one clap, apple two and butterfly three."
     },
     {
      "type": "mcq",
@@ -1117,25 +1115,18 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What made Lulu's hat fly away?",
-     "pics": [
-      "💨",
-      "🌧️",
-      "🐶"
+     "type": "order",
+     "q": "Tell how Lulu lost her hat.",
+     "items": [
+      "Lulu wore her hat",
+      "The wind blew",
+      "The hat flew away"
      ],
-     "options": [
-      "The wind",
-      "The rain",
-      "The puppy"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It was a windy morning.",
-      "Something blew the hat.",
-      "The wind."
+      "What was on Lulu’s head at the start?"
      ],
-     "explain": "The wind blew Lulu's hat away."
+     "explain": "The wind blew Lulu’s hat away."
     },
     {
      "type": "mcq",
@@ -1175,24 +1166,28 @@
      "explain": "The hat blew away, Lulu looked, then Kofi brought it back."
     },
     {
-     "type": "mcq",
-     "q": "Where did Lulu look first?",
-     "pics": [
-      "🪑",
-      "🌳"
+     "type": "sort",
+     "q": "Sort the places Lulu searched and the things that moved.",
+     "items": [
+      "Bench",
+      "Hat",
+      "Tree",
+      "Puppy"
      ],
-     "options": [
-      "Under the bench",
-      "Behind the tree"
+     "bins": [
+      "Search places",
+      "Things that moved"
      ],
-     "fixed": true,
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Listen to the middle of the story again.",
-      "She looked in two places.",
-      "She looked under the bench first."
+      "Where did Lulu look for the hat?"
      ],
-     "explain": "She looked under the bench first, then behind the tree."
+     "explain": "Lulu searched by the bench and tree. The hat flew and the puppy ran."
     },
     {
      "type": "mcq",
@@ -1266,46 +1261,52 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What do we see with?",
-     "pics": [
-      "👀",
-      "👂",
-      "👃"
+     "type": "sort",
+     "q": "Match each job to a body part.",
+     "items": [
+      "Hear a bell",
+      "See a bird",
+      "See a star",
+      "Hear music"
      ],
-     "options": [
+     "bins": [
       "Eyes",
-      "Ears",
-      "Nose"
+      "Ears"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Close them and you cannot see.",
-      "Ears are for hearing.",
-      "Eyes."
+      "Listen for the jobs that use sound."
      ],
-     "explain": "We see with our eyes."
+     "explain": "We use our eyes to see and our ears to hear."
     },
     {
-     "type": "mcq",
-     "q": "How many hands do you have?",
-     "pics": [
-      "✋✋",
-      "✋",
-      "✋✋✋"
+     "type": "sort",
+     "q": "Group the body parts by how many most people have.",
+     "items": [
+      "Nose",
+      "Hands",
+      "Feet",
+      "Mouth"
      ],
-     "options": [
-      "2",
-      "1",
-      "3"
+     "bins": [
+      "Two",
+      "One"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Hold them up.",
-      "Count them.",
-      "One, two."
+      "Think about pairs."
      ],
-     "explain": "We have 2 hands."
+     "explain": "Most people have two hands and two feet, one nose and one mouth."
     },
     {
      "type": "mcq",
@@ -1348,24 +1349,28 @@
      "explain": "Say no, go away and tell a trusted grown-up. It is never your fault."
     },
     {
-     "type": "mcq",
-     "q": "What keeps your body healthy?",
-     "pics": [
-      "🥕",
-      "🍭"
+     "type": "sort",
+     "q": "Sort these routines by what they help you do.",
+     "items": [
+      "Brush teeth",
+      "Run",
+      "Wash hands",
+      "Dance"
      ],
-     "options": [
-      "Fruit and vegetables",
-      "Only sweets"
+     "bins": [
+      "Move",
+      "Keep clean"
      ],
-     "fixed": true,
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Some food helps us grow.",
-      "Sweets are for sometimes.",
-      "Fruit and vegetables."
+      "Which ones wash away dirt or food?"
      ],
-     "explain": "Fruit and vegetables help our bodies stay healthy."
+     "explain": "Brushing and washing keep us clean. Running and dancing get us moving."
     }
    ],
    "reflect": {
@@ -1435,34 +1440,40 @@
      "explain": "There are 7 days in a week."
     },
     {
-     "type": "mcq",
-     "q": "Which day comes after Monday?",
-     "options": [
+     "type": "order",
+     "q": "Start on Monday. Put the next three days in order.",
+     "items": [
       "Tuesday",
-      "Sunday",
-      "Friday"
+      "Wednesday",
+      "Thursday"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Say the days in order.",
-      "Monday, …",
-      "Monday, Tuesday."
+      "Say the days from Monday."
      ],
-     "explain": "Tuesday comes after Monday."
+     "explain": "Tuesday comes after Monday, then Wednesday and Thursday."
     },
     {
-     "type": "mcq",
-     "q": "Which days are the weekend?",
-     "options": [
-      "Saturday and Sunday",
-      "Monday and Tuesday",
-      "Wednesday and Thursday"
+     "type": "sort",
+     "q": "Sort the days into weekdays and weekends.",
+     "items": [
+      "Saturday",
+      "Tuesday",
+      "Friday",
+      "Sunday"
      ],
-     "answer": 0,
+     "bins": [
+      "Weekday",
+      "Weekend"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Most children do not go to school then.",
-      "They are the last two days.",
-      "Saturday and Sunday."
+      "The weekend starts after Friday."
      ],
      "explain": "Saturday and Sunday are the weekend."
     },
@@ -1550,25 +1561,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which one flies?",
-     "pics": [
-      "✈️",
-      "🚌",
-      "⛵"
-     ],
-     "options": [
-      "Aeroplane",
+     "type": "sort",
+     "q": "Group the vehicles by where they travel.",
+     "items": [
+      "Plane",
+      "Car",
       "Bus",
-      "Boat"
+      "Helicopter"
      ],
-     "answer": 0,
+     "bins": [
+      "Road",
+      "Air"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It goes up in the sky.",
-      "A bus drives and a boat floats.",
-      "An aeroplane flies."
+      "Which ones can fly?"
      ],
-     "explain": "An aeroplane flies in the air."
+     "explain": "Planes and helicopters fly. Cars and buses travel on roads."
     },
     {
      "type": "mcq",
@@ -1638,24 +1652,18 @@
      "explain": "Long ago people rode horses or used ox-wagons."
     },
     {
-     "type": "mcq",
-     "q": "What should you wear in a car?",
-     "pics": [
-      "🔒",
-      "🕶️"
+     "type": "order",
+     "q": "Put a safe car trip in order.",
+     "items": [
+      "Sit in your seat",
+      "Fasten your seat belt",
+      "Start the trip"
      ],
-     "options": [
-      "A seat belt",
-      "Sunglasses"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It keeps you safe if the car stops fast.",
-      "It clicks.",
-      "A seat belt."
+      "What keeps you secure before the car moves?"
      ],
-     "explain": "A seat belt keeps us safe in a car."
+     "explain": "Sit down and buckle up before the car moves."
     }
    ],
    "reflect": {
@@ -1709,25 +1717,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a wild animal?",
-     "pics": [
-      "🦁",
-      "🐕",
-      "🐔"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort wild animals and common pets.",
+     "items": [
       "Lion",
       "Dog",
-      "Chicken"
+      "Cat",
+      "Elephant"
      ],
-     "answer": 0,
+     "bins": [
+      "Pet",
+      "Wild"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Which one is not a pet or farm animal?",
-      "Dogs and chickens live with people.",
-      "A lion is wild."
+      "Which animals might you see at a game reserve?"
      ],
-     "explain": "A lion is a wild animal."
+     "explain": "Lions and elephants are wild animals. Cats and dogs are common pets."
     },
     {
      "type": "mcq",
@@ -1751,24 +1762,18 @@
      "explain": "Hippos live in rivers and lakes."
     },
     {
-     "type": "mcq",
-     "q": "What does an elephant use to drink?",
-     "pics": [
-      "🐘",
-      "🦶"
+     "type": "order",
+     "q": "Put the elephant’s drink in order.",
+     "items": [
+      "Lower trunk to water",
+      "Draw water into trunk",
+      "Squirt water into mouth"
      ],
-     "options": [
-      "Its trunk",
-      "Its feet"
-     ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It has a long nose.",
-      "It sucks up water.",
-      "Its trunk."
+      "Where does the trunk go first?"
      ],
-     "explain": "An elephant drinks with its trunk."
+     "explain": "An elephant uses its trunk to lift water to its mouth."
     },
     {
      "type": "sort",
@@ -1886,36 +1891,30 @@
      "explain": "The beat is a steady pulse, like a heartbeat."
     },
     {
-     "type": "num",
-     "q": "How many claps for 'ba-na-na'?",
-     "answer": "3",
-     "options": [
-      "3",
-      "2",
-      "1",
-      "6"
+     "type": "order",
+     "q": "Clap the words. Start with the fewest claps.",
+     "items": [
+      "Drum",
+      "Music",
+      "Banana"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Clap each part.",
-      "ba · na · na.",
-      "3."
+      "Say one part for each clap."
      ],
-     "explain": "Ba-na-na has 3 syllables: 3 claps."
+     "explain": "Drum has one clap, music two and banana three."
     },
     {
-     "type": "mcq",
-     "q": "Echoing a rhythm means…",
-     "options": [
-      "clapping it back exactly",
-      "clapping something different",
-      "being quiet",
-      "singing loudly"
+     "type": "order",
+     "q": "Echo this rhythm. Tap, clap, tap.",
+     "items": [
+      "Tap",
+      "Clap",
+      "Tap"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Think of an echo in a cave.",
-      "It repeats what it hears.",
-      "Clap it back."
+      "Listen for the sound in the middle."
      ],
      "explain": "An echo copies the rhythm exactly."
     }
@@ -1971,21 +1970,18 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "2 cats and 2 more cats. How many cats?",
-     "answer": "4",
-     "options": [
-      "4",
-      "2",
-      "3",
-      "5"
+     "type": "order",
+     "q": "Tell the story of two cats getting two more friends.",
+     "items": [
+      "Two cats sit down",
+      "Two more arrive",
+      "Four cats play"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Put them together.",
-      "Count: 1, 2, 3, 4.",
-      "4."
+      "Start with the cats already there."
      ],
-     "explain": "2 and 2 more makes 4."
+     "explain": "Two cats and two more make four."
     },
     {
      "type": "num",
@@ -2005,20 +2001,28 @@
      "explain": "5 take away 1 leaves 4."
     },
     {
-     "type": "mcq",
-     "q": "Does 'gets more' mean add or take away?",
-     "options": [
-      "Add",
-      "Take away"
+     "type": "sort",
+     "q": "Sort the stories. Does the group grow or get smaller?",
+     "items": [
+      "Two birds join",
+      "One flies away",
+      "Three leave",
+      "One arrives"
      ],
-     "answer": 0,
-     "fixed": true,
+     "bins": [
+      "More",
+      "Fewer"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "More means bigger.",
-      "The number grows.",
-      "Add."
+      "Does joining put birds into the group?"
      ],
-     "explain": "Getting more means adding."
+     "explain": "Joining adds birds. Leaving takes birds away."
     }
    ],
    "reflect": {
@@ -2089,21 +2093,19 @@
      "explain": "We read from left to right."
     },
     {
-     "type": "mcq",
-     "q": "Where is the title of a book?",
-     "options": [
-      "On the front cover",
-      "On the last page only",
-      "On the spine only",
-      "Nowhere"
+     "type": "order",
+     "q": "Look through a book from front to back.",
+     "items": [
+      "Front cover",
+      "First page",
+      "Last page",
+      "Back cover"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the front.",
-      "Big letters and a picture.",
-      "The front cover."
+      "Start with the cover that shows the title."
      ],
-     "explain": "The title is on the front cover."
+     "explain": "The pages come between the front and back covers."
     }
    ],
    "reflect": {
@@ -2174,25 +2176,28 @@
      "explain": "A family is the people who love and care for you."
     },
     {
-     "type": "mcq",
-     "q": "Which is a way to help at home?",
-     "pics": [
-      "🧸",
-      "😠",
-      "🛌"
+     "type": "sort",
+     "q": "Sort the jobs by what you are helping with.",
+     "items": [
+      "Put out spoons",
+      "Fold shirts",
+      "Pair socks",
+      "Put out plates"
      ],
-     "options": [
-      "Pack away toys",
-      "Shout",
-      "Stay in bed all day"
+     "bins": [
+      "Clothes",
+      "Set the table"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Which one is helpful?",
-      "Tidying up.",
-      "Pack away toys."
+      "What do you use when you eat?"
      ],
-     "explain": "Packing away toys helps your family."
+     "explain": "Spoons and plates go on the table. Shirts and socks are clothes."
     }
    ],
    "reflect": {
@@ -2246,21 +2251,18 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "🐱 Which label goes with this picture?",
-     "options": [
-      "cat",
-      "dog",
-      "sun",
-      "bus"
+     "type": "order",
+     "q": "Build the label for a cat. Start with c.",
+     "items": [
+      "c",
+      "a",
+      "t"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "What animal is it?",
-      "It says meow.",
-      "Cat."
+      "Say cat slowly."
      ],
-     "explain": "The picture shows a cat."
+     "explain": "The letters c, a and t spell cat."
     },
     {
      "type": "mcq",
@@ -2280,21 +2282,28 @@
      "explain": "A label is a word that names what is in the picture."
     },
     {
-     "type": "mcq",
-     "q": "☀️ What is the first sound of this word?",
-     "options": [
-      "s",
-      "m",
-      "b",
-      "t"
+     "type": "sort",
+     "q": "Match labels by the first sound.",
+     "items": [
+      "Sun",
+      "Cat",
+      "Cup",
+      "Sock"
      ],
-     "answer": 0,
+     "bins": [
+      "C",
+      "S"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Say 'sun' slowly.",
-      "Ssss-un.",
-      "s."
+      "Listen for the s sound in sun."
      ],
-     "explain": "Sun starts with the sound s."
+     "explain": "Sun and sock start with s. Cat and cup start with c."
     }
    ],
    "reflect": {
@@ -2391,20 +2400,26 @@
      "explain": "The round ones are circles; the ones with corners are squares."
     },
     {
-     "type": "mcq",
-     "q": "🐶🐶🐱: which group has more?",
-     "options": [
-      "Dogs",
-      "Cats"
+     "type": "sort",
+     "q": "Sort the animals. Then count each group.",
+     "items": [
+      "Puppy",
+      "Kitten",
+      "Dog"
      ],
-     "answer": 0,
-     "fixed": true,
+     "bins": [
+      "Cats",
+      "Dogs"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Count the dogs.",
-      "Count the cats.",
-      "2 is more than 1."
+      "A puppy is a young dog."
      ],
-     "explain": "There are 2 dogs and 1 cat, so there are more dogs."
+     "explain": "There are two in the dog group and one in the cat group."
     }
    ],
    "reflect": {
@@ -2459,25 +2474,18 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How many stars? ⭐ ⭐ ⭐",
-     "pics": [
-      "3️⃣",
-      "1️⃣",
-      "2️⃣"
-     ],
-     "options": [
-      "3",
+     "type": "order",
+     "q": "Count from one to three.",
+     "items": [
       "1",
-      "2"
+      "2",
+      "3"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Touch each star.",
-      "One, two, three.",
-      "3."
+      "Start with one."
      ],
-     "explain": "There are 3 stars."
+     "explain": "One, two, three."
     },
     {
      "type": "mcq",
@@ -2501,25 +2509,27 @@
      "explain": "There is 1 cup."
     },
     {
-     "type": "mcq",
-     "q": "Which picture shows 2 dogs?",
-     "pics": [
-      "🐶🐶",
-      "🐶",
-      "🐶🐶🐶"
+     "type": "sort",
+     "q": "Match dots to numbers.",
+     "items": [
+      "● ●",
+      "● ● ●",
+      "●"
      ],
-     "options": [
-      "Two dogs",
-      "One dog",
-      "Three dogs"
+     "bins": [
+      "1",
+      "2",
+      "3"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Count the dogs in each picture.",
-      "One, two.",
-      "Two dogs."
+      "Touch each dot once."
      ],
-     "explain": "🐶🐶 shows 2 dogs."
+     "explain": "The groups have two, three and one dot."
     }
    ],
    "reflect": {
@@ -2573,46 +2583,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which one is red?",
-     "pics": [
-      "🔴",
-      "🟡",
-      "🔵"
+     "type": "sort",
+     "q": "Put the matching colours together.",
+     "items": [
+      "Red ball",
+      "Blue cup",
+      "Red hat"
      ],
-     "options": [
-      "Red",
-      "Yellow",
-      "Blue"
+     "bins": [
+      "Blue",
+      "Red"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Red is like a tomato.",
-      "🍅",
-      "The first one."
+      "Find the two red things."
      ],
-     "explain": "🔴 is red."
+     "explain": "The ball and hat are red. The cup is blue."
     },
     {
-     "type": "mcq",
-     "q": "What colour is a banana? 🍌",
-     "pics": [
-      "🟡",
-      "🔴",
-      "🔵"
+     "type": "sort",
+     "q": "Match each thing to its colour.",
+     "items": [
+      "Ripe yellow banana",
+      "Red tomato",
+      "Yellow lemon"
      ],
-     "options": [
-      "Yellow",
+     "bins": [
       "Red",
-      "Blue"
+      "Yellow"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Look at the banana.",
-      "Like the sun.",
-      "Yellow."
+      "Look for yellow."
      ],
-     "explain": "A banana is yellow."
+     "explain": "The banana and lemon are yellow. The tomato is red."
     },
     {
      "type": "mcq",
@@ -2708,25 +2720,18 @@
      "explain": "👃 is a nose."
     },
     {
-     "type": "mcq",
-     "q": "Wave hello. Which picture?",
-     "pics": [
-      "👋",
-      "👏",
-      "🦶"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Copy my actions. Wave, clap, wave.",
+     "items": [
       "Wave",
       "Clap",
-      "Foot"
+      "Wave"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Move your hand.",
-      "Hello!",
-      "Wave."
+      "Start with a wave."
      ],
-     "explain": "👋 is a wave."
+     "explain": "Wave once, clap, then wave again."
     }
    ],
    "reflect": {

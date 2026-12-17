@@ -9,6 +9,8 @@
   const caps = (grade, focus) => `CAPS Grade ${grade === 0 ? "R" : grade} English Home Language: ${focus}`;
   const TXT = (title, body) => `<div class="passage-text"><p><b>${title}</b> <span class="muted">(a 2to.iQ text)</span></p>${body}</div>`;
 
+  const invitation = TXT("Invitation", "<p>Dear Lerato,<br>Please come to my birthday party!<br>Date: Saturday 14 March<br>Time: 2 p.m. to 5 p.m.<br>Place: 12 Acacia Street<br>Please reply by 10 March.<br>From Sipho</p>");
+
   PLATFORM_UNITS.push(
   { ...EN, id: "er-draw-label", grade: 0, title: "Drawing and labelling", topic: "Emergent writing: drawing and labelling",
     category: "Communication", caps: caps(0, "Emergent writing: draw pictures to convey a message and 'write' labels"),
@@ -20,9 +22,9 @@
     ],
     example: { q: "You drew a sun. What label could you write?", steps: ["Say the word: sun.", "Listen to the first sound: s.", "Write 's', or the whole word 'sun'."] },
     questions: [
-      { type: "mcq", q: "🐱 Which label goes with this picture?", options: ["cat", "dog", "sun", "bus"], answer: 0, hints: ["What animal is it?", "It says meow.", "Cat."], explain: "The picture shows a cat." },
+      { type: "order", q: "Build the label for a cat. Start with c.", items: ["c", "a", "t"], orderLabel: "first to last", hints: ["Say cat slowly."], explain: "The letters c, a and t spell cat." },
       { type: "mcq", q: "What is a label?", options: ["A word that says what a picture is", "A colour", "A song", "A shape"], answer: 0, hints: ["It goes next to a picture.", "It is a word.", "It names the picture."], explain: "A label is a word that names what is in the picture." },
-      { type: "mcq", q: "☀️ What is the first sound of this word?", options: ["s", "m", "b", "t"], answer: 0, hints: ["Say 'sun' slowly.", "Ssss-un.", "s."], explain: "Sun starts with the sound s." }
+      { type: "sort", q: "Match labels by the first sound.", items: ["Sun", "Cat", "Cup", "Sock"], bins: ["C", "S"], answer: [1, 0, 0, 1], hints: ["Listen for the s sound in sun."], explain: "Sun and sock start with s. Cat and cup start with c." }
     ],
     reflect: R("Saying the word", "Listening for the first sound", "Drawing"),
     parent: "Your child practised drawing and writing labels. Let them label drawings, even with one letter.",
@@ -41,7 +43,7 @@
     questions: [
       { type: "mcq", q: "Which is a correct sentence?", options: ["The bird sings.", "the bird sings", "Sings bird the.", "the bird sings."], answer: 0, hints: ["Look for a capital letter at the start.", "Look for a full stop at the end.", "The words must make sense."], explain: "'The bird sings.' has a capital, a full stop and makes sense." },
       { type: "order", q: "Put the words in order to make a sentence.", items: ["The", "cat", "drinks", "milk."], orderLabel: "first to last", hints: ["Start with the capital letter.", "Who? The cat.", "What does it do? Drinks milk."], explain: "The cat drinks milk." },
-      { type: "mcq", q: "What goes at the end of a sentence?", options: ["A full stop", "A capital letter", "A picture", "A number"], answer: 0, hints: ["It is a small dot.", "It shows the sentence is finished.", "A full stop."], explain: "A sentence ends with a full stop." }
+      { type: "order", q: "Build a sentence. Put the full stop in its own place.", items: ["We", "play", "outside", "."], orderLabel: "first to last", hints: ["The full stop goes after the last word."], explain: "We play outside. A full stop finishes the sentence." }
     ],
     reflect: R("Who and what", "Capital and full stop", "The example"),
     parent: "Your child wrote sentences with a capital letter and a full stop. Ask them to write one sentence about their day.",
@@ -59,7 +61,7 @@
     example: { q: "Start a recount about a trip to the zoo.", steps: ["Say when and where: On Saturday we went to the zoo.", "Use a time word: First we saw the lions.", "Use the past tense: saw, went."] },
     questions: [
       { type: "order", q: "Put this recount in order.", items: ["First we woke up early.", "Next we ate breakfast.", "Then we caught the bus.", "Finally we arrived at Gran's house."], orderLabel: "first to last", hints: ["Look at the time words.", "First comes first.", "Finally comes last."], explain: "First, next, then, finally." },
-      { type: "mcq", q: "Which sentence is in the past tense?", options: ["We played soccer.", "We play soccer.", "We will play soccer.", "Let's play soccer."], answer: 0, hints: ["It already happened.", "Look for -ed.", "Played."], explain: "'We played soccer' happened already, so it is past tense." },
+      { type: "sort", q: "Sort the verbs. Which tell about a trip that is over and which tell about a trip to come?", items: ["went", "will see", "will play", "saw"], bins: ["Already happened", "Still to come"], answer: [0, 1, 1, 0], hints: ["Look for will before the action."], explain: "Went and saw tell about the past. Will see and will play tell about the future." },
       { type: "mcq", q: "Which is a time word?", options: ["Then", "Happy", "Ball", "Blue"], answer: 0, hints: ["It tells you when.", "It helps with order.", "Then."], explain: "'Then' is a time word that shows order." }
     ],
     reflect: R("Time words", "Past tense", "The example"),
@@ -67,19 +69,19 @@
     teacher: "Shows sequencing a personal recount with time connectives in the past tense (CAPS Grade 2 English Home Language: writing).",
     done: "A recount uses time words and the past tense." },
 
-  { ...EN, id: "e3-invitation", grade: 3, title: "Writing an invitation", topic: "Writing: an invitation",
+  { ...EN, id: "e3-invitation", passage: invitation, grade: 3, title: "Writing an invitation", topic: "Writing: an invitation",
     category: "Planning and Organisation", caps: caps(3, "Writing: write a short message or invitation, including the necessary information"),
     intention: "Today I am writing an invitation with all the important information.", prompt: "What do your friends need to know to come to your party?",
     lesson: [
       { h: "Why invite?", say: "An invitation asks someone to come to an event. It must give all the information they need.", html: chainRow(["What?", "When?", "Where?", "Who from?"]) },
-      { h: "The parts", say: "Say what the event is, the date and time, the place, and who is inviting. You can also ask them to reply.", html: TXT("Invitation", "<p>Dear Lerato,<br>Please come to my birthday party!<br>Date: Saturday 14 March<br>Time: 2 p.m. to 5 p.m.<br>Place: 12 Acacia Street<br>Please reply by 10 March.<br>From Sipho</p>") },
+      { h: "The parts", say: "Say what the event is, the date and time, the place, and who is inviting. You can also ask them to reply.", html: invitation },
       { h: "Check it", say: "Read it as if you were the guest. Could you get there at the right time and place?", html: P("Read it as the guest.") }
     ],
     example: { q: "What is missing? 'Come to my party on Saturday at 2 p.m. From Sipho.'", steps: ["What: a party. When: Saturday, 2 p.m.", "Who from: Sipho.", "Missing: where the party is."] },
     questions: [
-      { type: "mcq", q: "Which information must an invitation have?", options: ["What, when and where", "Your favourite food", "A long story", "Your shoe size"], answer: 0, hints: ["What does the guest need to know?", "The event, the time and the place.", "What, when, where."], explain: "Guests need to know what the event is, when it is and where it is." },
+      { type: "sort", q: "Match the details on Sipho’s invitation to the questions they answer.", items: ["Birthday party", "Saturday 14 March", "12 Acacia Street"], bins: ["Where?", "What?", "When?"], answer: [1, 2, 0], hints: ["Find the event, the date and the address."], explain: "The event is a birthday party on Saturday 14 March at 12 Acacia Street." },
       { type: "mcq", q: "In the example invitation, where is the party?", options: ["12 Acacia Street", "Saturday", "2 p.m.", "Lerato's house"], answer: 0, hints: ["Look for 'Place'.", "It is an address.", "12 Acacia Street."], explain: "The place is 12 Acacia Street." },
-      { type: "mcq", q: "Why does the invitation say 'Please reply by 10 March'?", options: ["So Sipho knows who is coming", "Because it's a rule for all letters", "To make it longer", "So Lerato can buy a gift"], answer: 0, hints: ["Sipho is planning the party.", "He needs to know numbers.", "Who is coming."], explain: "A reply tells the host who is coming, so they can plan." }
+      { type: "order", q: "Put the events in order. The host plans the food after the replies arrive.", items: ["Sipho sends invitations", "Guests reply", "Sipho counts the guests", "He plans the food"], orderLabel: "first to last", hints: ["When does Sipho know how many people are coming?"], explain: "Replies tell Sipho how many guests to plan for." }
     ],
     reflect: R("What, when, where", "Reading as the guest", "The example"),
     parent: "Your child wrote an invitation with all the key information. Help them write a real one for a family event.",
@@ -116,7 +118,7 @@
     example: { q: "How do you begin a letter to your cousin Thabo?", steps: ["Write your address and the date at the top right.", "Write the greeting: Dear Thabo,", "Start the body on a new line."] },
     questions: [
       { type: "mcq", q: "Where do you write the date in a friendly letter?", options: ["At the top right, under your address", "At the very end", "In the greeting", "Nowhere"], answer: 0, hints: ["It goes with your address.", "At the top.", "Top right."], explain: "The date goes at the top right, under your address." },
-      { type: "mcq", q: "Which greeting suits a friendly letter?", options: ["Dear Aunt Nomsa,", "To whom it may concern,", "Sir/Madam,", "Attention: Manager"], answer: 0, hints: ["You know this person well.", "It is warm and personal.", "Dear Aunt Nomsa."], explain: "'Dear Aunt Nomsa,' is warm and personal." },
+      { type: "sort", q: "Match the part of the letter to its example.", items: ["Greeting", "Closing", "Date"], bins: ["14 March", "Dear Zola", "Your friend"], answer: [1, 2, 0], hints: ["Find the words that welcome the reader."], explain: "Dear Zola opens a letter. Your friend closes it and 14 March gives the date." },
       { type: "order", q: "Put the parts of a friendly letter in order.", items: ["Address and date", "Greeting", "Body", "Ending and name"], orderLabel: "top to bottom", hints: ["Start at the top right.", "Greet before you write news.", "Sign at the end."], explain: "Address and date, greeting, body, ending and name." }
     ],
     reflect: R("The format", "Informal language", "The example"),
@@ -134,9 +136,9 @@
     ],
     example: { q: "Which sentence about honeybees is a detail, not a main idea?", steps: ["Main ideas: colonies, the queen, workers' jobs, pollination.", "'Worker bees are all female' adds detail.", "It could be left out of a short summary."] },
     questions: [
-      { type: "mcq", q: "What does a summary include?", options: ["Only the main ideas", "Every detail", "Your opinion", "Copied sentences"], answer: 0, hints: ["It is shorter than the text.", "Leave out details.", "Main ideas."], explain: "A summary keeps only the main ideas." },
+      { type: "sort", q: "Sort the planning notes for a summary about how bees help plants.", items: ["Bees carry pollen.", "The garden gate is blue.", "Pollination helps seeds form.", "The path is narrow."], bins: ["Side detail", "Main idea"], answer: [1, 0, 1, 0], hints: ["Which notes explain how bees help plants?"], explain: "The pollen and seed facts explain the topic. The gate and path do not." },
       { type: "mcq", q: "Which is a main idea of the honeybee text?", options: ["Bees pollinate plants, which helps farmers", "Bees are small", "Honey is sticky", "Bees are yellow and black"], answer: 0, hints: ["Which one is in the text?", "It explains why bees matter.", "Pollination."], explain: "Pollination is one of the text's main ideas." },
-      { type: "mcq", q: "Why should a summary be in your own words?", options: ["It shows you understood the text", "It makes it longer", "Copying is faster", "Teachers like big words"], answer: 0, hints: ["Rewriting needs understanding.", "Copying doesn't prove you understood.", "Understanding."], explain: "Using your own words shows you understood the ideas." }
+      { type: "order", q: "Order the steps for writing a summary in your own words.", items: ["Read the whole text", "Select its main ideas", "Rewrite those ideas briefly", "Check the draft against the text"], orderLabel: "first to last", hints: ["You need a draft before checking it."], explain: "Choose important ideas, restate them and check that their meaning is still accurate." }
     ],
     reflect: R("Underlining main ideas", "Rewriting", "The example"),
     parent: "Your child practised summarising a text. Ask them to summarise a news story in three sentences.",
@@ -154,7 +156,7 @@
     example: { q: "Write a subject line for a complaint about a broken school bag.", steps: ["Keep it short and specific.", "Begin with RE:", "RE: Faulty school bag bought on 3 May"] },
     questions: [
       { type: "mcq", q: "Which ending suits a formal letter that begins 'Dear Sir/Madam'?", options: ["Yours faithfully", "Love", "Cheers", "See you soon"], answer: 0, hints: ["It is formal.", "You don't know the person's name.", "Yours faithfully."], explain: "Use 'Yours faithfully' when you begin with 'Dear Sir/Madam'." },
-      { type: "mcq", q: "Which sentence uses a formal register?", options: ["I would appreciate a full refund.", "Give me my money back now!", "This is so lame.", "Can't believe you did this."], answer: 0, hints: ["Polite and calm.", "No slang or contractions.", "I would appreciate…"], explain: "'I would appreciate a full refund' is polite and formal." },
+      { type: "sort", q: "Sort these requests by tone.", items: ["Please arrange a refund.", "Give me my cash back!", "I would appreciate a reply.", "Hey, get back to me!"], bins: ["Casual", "Formal"], answer: [1, 0, 1, 0], hints: ["Look for polite phrasing suitable for a business."], explain: "Formal requests use respectful wording and avoid slang." },
       { type: "order", q: "Put the body paragraphs in order.", items: ["Why I am writing", "What happened", "What I would like you to do"], orderLabel: "first to last", hints: ["Start with the reason.", "Then the facts.", "End with your request."], explain: "Reason, facts, request." }
     ],
     reflect: R("The format chain", "Formal language", "Reason, facts, request"),
@@ -172,8 +174,8 @@
     ],
     example: { q: "Change to passive: The dog chased the cat.", steps: ["The object 'the cat' becomes the subject.", "Use 'was' plus the past participle: was chased.", "The cat was chased by the dog."] },
     questions: [
-      { type: "mcq", q: "Which sentence is in the passive voice?", options: ["The match was won by our team.", "Our team won the match.", "Our team is winning.", "We will win."], answer: 0, hints: ["Look for 'was' plus a past participle.", "Look for 'by'.", "Was won by."], explain: "'The match was won by our team' is passive." },
-      { type: "mcq", q: "Change to passive: The chef cooked the meal.", options: ["The meal was cooked by the chef.", "The chef was cooked by the meal.", "The meal cooks the chef.", "The chef is cooking the meal."], answer: 0, hints: ["The meal becomes the subject.", "Use 'was cooked'.", "Add 'by the chef'."], explain: "The meal was cooked by the chef." },
+      { type: "order", q: "Build a passive sentence about our team winning.", items: ["The match", "was won", "by our team."], orderLabel: "first to last", hints: ["Start with the match."], explain: "The match → was won → by our team.." },
+      { type: "sort", q: "Match the verb to its passive tense.", items: ["is cooked", "were cooked", "was cooked"], bins: ["Past", "Present"], answer: [1, 0, 0], hints: ["Check the helping verb."], explain: "is cooked → Present. were cooked → Past. was cooked → Past." },
       { type: "mcq", q: "Change to active: The song was sung by the choir.", options: ["The choir sang the song.", "The song sang the choir.", "The choir was singing.", "The song is sung."], answer: 0, hints: ["Who did the action?", "The choir.", "The choir sang the song."], explain: "The choir sang the song." },
       { type: "mcq", q: "When is the passive voice most useful?", options: ["When the doer is unknown or unimportant", "In every sentence", "Only in poems", "When you want to be informal"], answer: 0, hints: ["Think of 'The window was broken.'", "We may not know who.", "Unknown doer."], explain: "The passive is useful when the doer is unknown or not important." }
     ],
@@ -192,7 +194,7 @@
     ],
     example: { q: "Turn 'The book was boring' into a supported opinion.", steps: ["Say what was weak.", "Give a reason or example.", "“The book's slow opening, with three chapters of description, may lose some readers.”"] },
     questions: [
-      { type: "mcq", q: "What must a good review include?", options: ["An opinion supported by reasons and examples", "The whole plot, including the ending", "Only the title", "A list of the actors"], answer: 0, hints: ["Opinions need support.", "Avoid spoilers.", "Reasons and examples."], explain: "A review gives an opinion with reasons and examples." },
+      { type: "sort", q: "Separate judgements from evidence.", items: ["Three scenes repeat the same dialogue.", "The middle drags.", "The ending is brilliant."], bins: ["Judgement", "Evidence"], answer: [1, 0, 0], hints: ["Which detail can another viewer check?"], explain: "Three scenes repeat the same dialogue. → Evidence. The middle drags. → Judgement. The ending is brilliant. → Judgement." },
       { type: "mcq", q: "In the extract, which is a weakness of the film?", options: ["The middle drags a little", "The grandmother is funny", "It is set in the Karoo", "It is a family film"], answer: 0, hints: ["Look for a criticism.", "'though' introduces it.", "The middle drags."], explain: "'The middle drags a little' is a weakness." },
       { type: "mcq", q: "Why should a review avoid spoilers?", options: ["So readers can still enjoy the story", "Because endings are boring", "To make the review longer", "Because reviewers don't know the ending"], answer: 0, hints: ["Think of the reader.", "They haven't seen it yet.", "Keep the surprise."], explain: "Avoiding spoilers lets readers enjoy the story themselves." },
       { type: "order", q: "Put the parts of a review in order.", items: ["Introduce the title and type", "Give a brief summary", "Discuss strengths and weaknesses", "Make a recommendation"], orderLabel: "first to last", hints: ["Start by introducing it.", "Summarise before judging.", "Recommend at the end."], explain: "Introduce, summarise, evaluate, recommend." }

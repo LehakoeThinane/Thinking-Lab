@@ -1,4 +1,4 @@
-import { Button, Field, Notice } from "@tl/ui";
+import { SymbolIcon, Button, Field, Notice } from "@tl/ui";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { pickEngine, speak, type SpeechEngine } from "./engines";
 import { command, digits, forField, soundAlikes, type FieldKind } from "./parse";
@@ -91,7 +91,7 @@ export function VoiceField({ label, value, onChange, kind = "text", hint, error,
     <Button className="tl-mic" aria-pressed={state === "listening"} aria-describedby={id}
       aria-label={state === "listening" ? `Stop listening` : `Speak instead of typing: ${label}`}
       onClick={() => state === "listening" ? abort.current?.abort() : voice.consent ? void listen() : setState("asking")}>
-      <span aria-hidden="true">🎤</span>{state === "listening" ? "Stop" : "Speak"}
+      <SymbolIcon name="mic" />{state === "listening" ? "Stop" : "Speak"}
     </Button>) : undefined;
 
   return (
@@ -164,7 +164,7 @@ export function VoiceFormGuide({ fields, values, onChange, onSave }: { fields: V
       <div className="tl-row">
         {running
           ? <Button onClick={() => abort.current?.abort()}><span aria-hidden="true">⏹</span>Stop speaking the form</Button>
-          : <Button onClick={() => voice.consent ? void run() : setAsking(true)}><span aria-hidden="true">🎤</span>Fill this form by speaking</Button>}
+          : <Button onClick={() => voice.consent ? void run() : setAsking(true)}><SymbolIcon name="mic" />Fill this form by speaking</Button>}
       </div>
       {asking ? <VoiceConsent onAgree={() => { voice.agree(); setAsking(false); void run(); }} onCancel={() => setAsking(false)} /> : null}
       <p role="status" className="tl-muted">{running ? <span className="tl-listening">{line}</span> : line}</p>

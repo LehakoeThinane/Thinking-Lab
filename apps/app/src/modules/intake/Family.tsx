@@ -1,5 +1,5 @@
 import type { Account, IntakeValue, Learner, SupportProfile } from "@tl/data";
-import { Button, More, Notice, TabPanel, Tabs } from "@tl/ui";
+import { SymbolIcon, Button, More, Notice, TabPanel, Tabs } from "@tl/ui";
 import { useState } from "react";
 import { useServices } from "../../platform";
 import * as B from "./bank";
@@ -195,7 +195,7 @@ function Share({ me, learner, data, support, onChange }: { me: Account; learner:
       <div className="tl-row pf-noprint">
         {may ? <Button variant="primary" onClick={() => share(snap)}>{support ? "Update the copy the team sees" : `Share with ${learner.nickname}'s team`}</Button> : null}
         {support ? <Button variant="quiet" onClick={() => share({})}>Stop sharing</Button> : null}
-        <Button onClick={() => window.print()}><span aria-hidden="true">🖨️</span>Print</Button>
+        <Button onClick={() => window.print()}><SymbolIcon name="print" />Print</Button>
       </div>
       {!may ? <Notice>To share this with {learner.nickname}'s teachers, first agree to item 4 in Consent: relevant information may be shared with the school.</Notice> : null}
       <p className="tl-muted" role="status">{support ? `The team sees the copy you shared on ${new Date(support.at).toLocaleDateString("en-ZA")}. Press Update after changing your answers.` : "Not shared with the team."}</p>

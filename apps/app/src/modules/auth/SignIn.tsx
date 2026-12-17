@@ -1,20 +1,25 @@
+import { PictureGrid } from "../../components/PictureGrid";
 import { DEMO, type Account } from "@tl/data";
-import { Button, Card, Field, More, Notice, Wordmark } from "@tl/ui";
-import { useEffect, useState, type ReactNode } from "react";
+import { Button, Card, Field, More, Notice, SymbolIcon } from "@tl/ui";
+import { useEffect, useState, useRef } from "react";
 import { PrivacyNotice } from "../privacy";
-import { checkPassword, checkPictures, DEMO_CODE, deviceLearners, PASSWORD_RULE, PICTURES, useServices, type DeviceLearner } from "../../platform";
+import { checkPassword, checkPictures, DEMO_CODE, deviceLearners, PASSWORD_RULE, useServices, type DeviceLearner } from "../../platform";
+
+import { Courtyard } from "./Courtyard";
 
 type Door = "guardian" | "specialist";
-type Step = { at: "doors" } | { at: "adult"; door: Door } | { at: "code"; door: Door; email: string } | { at: "register"; door: Door | null } | { at: "learners" } | { at: "pictures"; learner: DeviceLearner };
+type Step = { at: "doors" } | { at: "roles" } | { at: "adult"; door: Door } | { at: "code"; door: Door; email: string } | { at: "register"; door: Door | null } | { at: "learners" } | { at: "pictures"; learner: DeviceLearner };
 
 const DOOR_TEXT: Record<Door, [string, string]> = {
-  guardian: ["Parents and guardians", "See how your child is doing, talk with their teachers and therapists, and keep track of medicines."],
-  specialist: ["Specialists and teachers", "Follow your learners, set support goals, keep notes and talk with families."]
+  guardian: ["Parents and guardians", "Follow your child’s progress, message their team and manage medicines."],
+  specialist: ["Specialists and teachers", "Plan support, record observations and stay in touch with families."]
 };
 
 export function SignIn({ onAdult, onLearner, registering, onStep }: { onAdult: (a: Account) => void; onLearner: (l: DeviceLearner) => void; registering?: boolean; onStep?: (at: Step["at"]) => void }) {
   const { mode, store } = useServices();
   const [step, setStep] = useState<Step>(registering ? { at: "register", door: null } : { at: "doors" });
+  const title = useRef<HTMLHeadingElement>(null);
+  useEffect(() => { if (step.at === "roles") title.current?.focus(); }, [step.at]);
   const [learners, setLearners] = useState<DeviceLearner[]>([]);
   useEffect(() => { void deviceLearners(store.kv).then(setLearners); }, [store, step]);
   useEffect(() => { onStep?.(step.at); }, [step.at, onStep]);
@@ -24,32 +29,36 @@ export function SignIn({ onAdult, onLearner, registering, onStep }: { onAdult: (
   if (step.at === "learners") return (
     <Card>
       <h1>Who is learning?</h1>
-      {learners.length ? <div className="tl-row">{learners.map(l => <Button key={l.learnerId} onClick={() => setStep({ at: "pictures", learner: l })}>{l.nickname}</Button>)}</div>
-        : <p>No learners use this device yet. Grown-ups: sign in, then press <b>Hand over</b> next to the learner's name.</p>}
+      {learners.length ? <div className="door-list">{learners.map(l => <Button key={l.learnerId} onClick={() => setStep({ at: "pictures", learner: l })}><SymbolIcon name="key"/>{l.nickname}<SymbolIcon name="arrow"/></Button>)}</div>
+        : <div className="tl-stack">
+          <p>Ask a grown-up to sign in and choose <b>Hand over</b> next to your name.</p>
+          <Button onClick={() => setStep({ at: "roles" })}>Grown-ups: sign in</Button>
+        </div>}
       <div className="tl-row"><Button variant="quiet" onClick={() => setStep({ at: "doors" })}>Back</Button></div>
     </Card>);
   if (step.at === "pictures") return <PicturePassword learner={step.learner} onOk={() => onLearner(step.learner)} onBack={() => setStep({ at: "learners" })} />;
 
-  const door = (icon: string, tone: string, title: string, text: string, action: ReactNode) => (
-    <Card as="div">
-      <span className={`tl-tile-icon ${tone}`} aria-hidden="true">{icon}</span>
-      <h2>{title}</h2><p className="tl-muted">{text}</p>
-      <div className="tl-row" style={{ marginTop: "auto" }}>{action}</div>
-    </Card>);
   return (
-    <div className="tl-stack" style={{ gap: 24 }}>
-      <section className="tl-welcome tl-hero" style={{ alignItems: "flex-start" }}>
-        <div className="tl-stack" style={{ gap: 10, flex: 1, minWidth: 240 }}>
-          <Wordmark />
-          <h1>Welcome</h1>
-          <p className="tl-muted">Calm, accessible thinking activities for learners aged 3 to 25, with their families, teachers and therapists.</p>
-        </div>
-      </section>
-      <div className="tl-cards">
-        {door("👪", "tl-tile-icon--sun", DOOR_TEXT.guardian[0], DOOR_TEXT.guardian[1], <Button variant="primary" onClick={() => setStep({ at: "adult", door: "guardian" })}>Sign in or register</Button>)}
-        {door("🧑‍🏫", "", DOOR_TEXT.specialist[0], DOOR_TEXT.specialist[1], <Button variant="primary" onClick={() => setStep({ at: "adult", door: "specialist" })}>Sign in or register</Button>)}
-        {door("🧒", "tl-tile-icon--coral", "Learners", "Go to your own learning space with your picture password.", <Button onClick={() => setStep({ at: "learners" })}>I'm a learner</Button>)}
-      </div>
+    <div className="tl-stack access-page">
+      {step.at === "doors" ? <Courtyard enter={() => setStep({ at: "learners" })} adults={() => setStep({ at: "roles" })} /> :
+        <section className="role-entry" aria-labelledby="role-title">
+          <div className="role-copy">
+            <Button variant="quiet" onClick={() => setStep({ at: "doors" })}><SymbolIcon name="back" />Back to the courtyard</Button>
+            <h1 id="role-title" tabIndex={-1} ref={title}>Grown-ups</h1>
+            {(["guardian", "specialist"] as const).map(door => (
+              <section key={door} className="role-option" aria-labelledby={door}>
+                <SymbolIcon name={door === "guardian" ? "family" : "book"} />
+                <div>
+                  <h2 id={door}>{DOOR_TEXT[door][0]}</h2>
+                  <p className="tl-muted">{DOOR_TEXT[door][1]}</p>
+                  <button type="button" aria-describedby={door} onClick={() => setStep({ at: "adult", door })}>
+                    Sign in or register <SymbolIcon name="arrow" />
+                  </button>
+                </div>
+              </section>
+            ))}
+          </div>
+        </section>}
       {mode === "demo" ? <DemoAccounts onAdult={onAdult} /> : null}
       <div className="tl-muted"><More label="School and organisation admins">Your account is set up with us when your organisation joins.</More></div>
       <details className="privacy-box"><summary>Privacy: how we look after your information</summary><PrivacyNotice /></details>
@@ -61,17 +70,16 @@ function DemoAccounts({ onAdult }: { onAdult: (a: Account) => void }) {
   const { auth } = useServices();
   const demo = (id: string) => void auth.signInDemo(id).then(onAdult);
   return (
-    <Notice>
-      <div className="tl-stack">
-        <p><b>Demo mode.</b> The app isn't connected to its server yet, so everything is made up and stays on this device.</p>
+    <aside className="demo-access" aria-label="Demo accounts">
+        <p><b>Demo mode</b> · Sample data stays on this device. No server is connected.</p>
         <div className="tl-row">
           <Button small onClick={() => demo(DEMO.parent)}>Demo parent</Button>
+          <Button small onClick={() => demo(DEMO.teacher)}>Demo teacher</Button>
           <Button small onClick={() => demo(DEMO.specialist)}>Demo specialist</Button>
           <Button small onClick={() => demo(DEMO.therapist)}>Demo therapist</Button>
           <Button small onClick={() => demo(DEMO.admin)}>Demo school admin</Button>
         </div>
-      </div>
-    </Notice>);
+    </aside>);
 }
 
 function AdultSignIn({ step, setStep, onAdult }: { step: Extract<Step, { at: "adult" | "code" }>; setStep: (s: Step) => void; onAdult: (a: Account) => void }) {
@@ -79,7 +87,7 @@ function AdultSignIn({ step, setStep, onAdult }: { step: Extract<Step, { at: "ad
   const [email, setEmail] = useState(step.at === "code" ? step.email : ""), [password, setPassword] = useState(""), [code, setCode] = useState(""), [error, setError] = useState(""), [busy, setBusy] = useState(false);
   const attempt = async (fn: () => Promise<void>) => { setBusy(true); setError(""); try { await fn(); } catch (e) { setError((e as Error).message); } finally { setBusy(false); } };
   return (
-    <Card>
+    <div className="sign-in-page"><Card>
       <h1>{DOOR_TEXT[step.door][0]}</h1>
       {auth.methods.google && step.at === "adult" ? <>
         <Button variant="primary" disabled={busy} onClick={() => void attempt(() => auth.signInWithGoogle())}>Continue with Google</Button>
@@ -107,8 +115,8 @@ function AdultSignIn({ step, setStep, onAdult }: { step: Extract<Step, { at: "ad
         <div className="tl-row"><Button type="submit" variant="primary" disabled={busy || !code.trim()}>Sign in</Button></div>
       </form>}
       {error ? <p className="tl-error" role="alert">{error}</p> : null}
-      <div className="tl-row"><Button variant="quiet" onClick={() => setStep({ at: "doors" })}>Back</Button></div>
-    </Card>
+      <div className="tl-row"><Button variant="quiet" onClick={() => setStep({ at: "roles" })}>Back</Button></div>
+    </Card></div>
   );
 }
 
@@ -118,7 +126,7 @@ function Register({ door: given, onDone, onBack }: { door: Door | null; onDone: 
   if (!door) return (
     <Card>
       <h1>Welcome! Who are you?</h1>
-      <div className="tl-row">{(Object.keys(DOOR_TEXT) as Door[]).map(d => <Button key={d} variant="primary" onClick={() => setDoor(d)}>{DOOR_TEXT[d][0]}</Button>)}</div>
+      <div className="door-list">{(Object.keys(DOOR_TEXT) as Door[]).map(d => <Button key={d} onClick={() => setDoor(d)}><SymbolIcon name={d === "guardian" ? "family" : "school"}/>{DOOR_TEXT[d][0]}<SymbolIcon name="arrow"/></Button>)}</div>
     </Card>);
   return <RegisterAs door={door} onDone={onDone} onBack={onBack} />;
 }
@@ -132,17 +140,17 @@ function RegisterAs({ door, onDone, onBack }: { door: Door; onDone: (a: Account)
     return me;
   };
   return (
-    <Card>
+    <div className="sign-in-page"><Card>
       <h1>Welcome! Tell us who you are</h1>
       <form className="tl-stack" onSubmit={e => { e.preventDefault(); save().then(onDone, (err: Error) => setError(err.message)); }}>
         <Field label="Your name" value={name} onChange={setName} autoComplete="name" required />
         {door === "specialist" ? <div className="tl-field"><label htmlFor="prof">Your work</label>
           <select id="prof" value={profession} onChange={e => setProfession(e.target.value)}>{PROFESSIONS.map(p => <option key={p}>{p}</option>)}</select></div> : null}
-        {auth.methods.password ? <Field label="Create a password" type="password" value={password} onChange={setPassword} autoComplete="new-password" hint={`${PASSWORD_RULE} Next time, sign in with your email and this password: no email needed.`} /> : null}
+        {auth.methods.password ? <Field label="Create a password" type="password" value={password} onChange={setPassword} autoComplete="new-password" hint={`${PASSWORD_RULE} Next time, sign in with your email and this password.`} /> : null}
         <div className="tl-row"><Button type="submit" variant="primary" disabled={!name.trim() || (auth.methods.password && !password)}>Continue</Button><Button variant="quiet" onClick={onBack}>Back</Button></div>
       </form>
       {error ? <p className="tl-error" role="alert">{error}</p> : null}
-    </Card>
+    </Card></div>
   );
 }
 
@@ -162,9 +170,8 @@ function PicturePassword({ learner, onOk, onBack }: { learner: DeviceLearner; on
       <h1>Hello, {learner.nickname}</h1>
       <p>Choose your three pictures, in order.</p>
       <p role="status" aria-live="polite">{picked.length ? `${picked.length} of 3 chosen.` : msg}</p>
-      <div className="tl-row" role="group" aria-label="Pictures">
-        {PICTURES.map(([em, name], i) => <Button key={name} aria-label={name} onClick={() => void choose(i)}><span aria-hidden="true" style={{ fontSize: "2rem" }}>{em}</span></Button>)}
-      </div>
+      <PictureGrid pick={choose} />
+      {picked.length > 0 && <Button variant="quiet" onClick={() => { setPicked([]); setMsg(""); }}>Start again</Button>}
       <div className="tl-row"><Button variant="quiet" onClick={onBack}>Back</Button></div>
     </Card>
   );

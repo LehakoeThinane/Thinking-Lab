@@ -22,6 +22,12 @@
   const BIG = t => `<p style="font-size:2rem;margin:0">${t}</p>`;
   const TXT = (title, body) => `<div class="passage-text"><p><b>${title}</b> <span class="muted">(a 2to.iQ text)</span></p>${body}</div>`;
 
+  const petGraph = `<div role="img" aria-label="Pet votes. Dog has four blocks, cat has three and fish has two.">
+    <div><span style="display:inline-block;width:4em">Dog</span> ■ ■ ■ ■</div>
+    <div><span style="display:inline-block;width:4em">Cat</span> ■ ■ ■</div>
+    <div><span style="display:inline-block;width:4em">Fish</span> ■ ■</div>
+  </div>`;
+
   PLATFORM_UNITS.push(
   // ===================== CAMBRIDGE STAGE 1 =====================
   { ...M, id: "camp1-position", grade: 1, title: "Where is it?", topic: "Geometry: position and direction", category: "Pattern Thinking",
@@ -34,8 +40,8 @@
     ],
     example: { q: "The dog is in the kennel. Where is the dog?", steps: ["Look at the dog.", "It is inside the kennel.", "The dog is in the kennel."] },
     questions: [
-      { type: "mcq", q: "The bird is ___ the tree (higher than it).", options: ["above", "under", "behind", "in"], answer: 0, hints: ["Higher means up.", "Over the top.", "Above."], explain: "Higher than the tree means above it." },
-      { type: "mcq", q: "Which word means the opposite of 'in front of'?", options: ["behind", "on", "under", "next to"], answer: 0, hints: ["Front and…", "Back.", "Behind."], explain: "The opposite of in front of is behind." },
+      { type: "sort", q: "Where is each thing compared with the top of the tree?", items: ["Bird high over the top", "Roots in the ground", "Kite higher than the top"], bins: ["Below", "Above"], answer: [1, 0, 1], hints: ["Compare each thing with the top of the tree."], explain: "The bird and kite are above the top of the tree. The roots are below it." },
+      { type: "order", q: "The line starts with a dog. The cat is behind the dog. The duck is behind the cat. Build the line.", items: ["Dog", "Cat", "Duck"], orderLabel: "first to last", hints: ["Find the animal in front first."], explain: "The cat stands between the dog and the duck." },
       { type: "mcq", q: "Your shoes are on the floor, below the bed. They are ___ the bed.", options: ["under", "on", "above", "inside"], answer: 0, hints: ["Below means lower.", "Beneath it.", "Under."], explain: "Below the bed means under it." }
     ],
     reflect: R("The position words", "The pictures", "Saying sentences"),
@@ -55,7 +61,7 @@
     questions: [
       { type: "order", q: "Put the story in order.", items: ["Tumi planted a seed", "She watered it every day", "A green shoot came up"], orderLabel: "first to last", hints: ["What happened first?", "Then she looked after it.", "The shoot came last."], explain: "Planted, watered, shoot came up." },
       { type: "mcq", q: "How did Tumi feel at the end?", options: ["Happy", "Angry", "Scared", "Sleepy"], answer: 0, hints: ["What did she do?", "She smiled.", "Happy."], explain: "She smiled, so she felt happy." },
-      { type: "mcq", q: "Which word helps you start retelling?", options: ["First", "Blue", "Table", "Jump"], answer: 0, hints: ["It tells you the order.", "It means at the start.", "First."], explain: "'First' is a good word to begin retelling." }
+      { type: "order", q: "Put the story words in the order you would use them.", items: ["First", "Then", "At the end"], orderLabel: "first to last", hints: ["Start with the word that introduces the beginning."], explain: "First starts the story. Then links the next event. At the end tells how it finishes." }
     ],
     reflect: R("Listening", "Beginning, middle, end", "Using order words"),
     parent: "After a bedtime story, ask your child to retell it with first, then and at the end.",
@@ -72,8 +78,8 @@
     ],
     example: { q: "Which sense tells you a cake is baking before you see it?", steps: ["You can't see it yet.", "You notice a lovely smell.", "Smell, using your nose."] },
     questions: [
-      { type: "mcq", q: "Which body part do you hear with?", options: ["Ears", "Eyes", "Nose", "Tongue"], answer: 0, hints: ["Sound goes in here.", "On the sides of your head.", "Ears."], explain: "We hear with our ears." },
-      { type: "mcq", q: "You touch ice. Which sense tells you it is cold?", options: ["Touch", "Sight", "Hearing", "Taste"], answer: 0, hints: ["You feel it with your skin.", "Feeling.", "Touch."], explain: "Touch, through your skin, tells you it is cold." },
+      { type: "sort", q: "Match each job to a body part.", items: ["Hear a bell", "See a bird", "See a rainbow", "Hear a drum"], bins: ["Eyes", "Ears"], answer: [1, 0, 0, 1], hints: ["Which jobs use sound?"], explain: "Eyes see the bird and rainbow. Ears hear the bell and drum." },
+      { type: "sort", q: "Match each clue to a sense.", items: ["Cold ice in your hand", "Sweet mango on your tongue", "Soft cloth on your arm", "Salty soup on your tongue"], bins: ["Touch", "Taste"], answer: [0, 1, 0, 1], hints: ["Which clues come from your skin?"], explain: "Skin feels the cold and the softness. Your tongue tastes sweet and salty." },
       { type: "num", q: "How many senses do we have?", answer: "5", options: ["5", "3", "2", "10"], hints: ["Count them: sight, hearing…", "…smell, taste, touch.", "5."], explain: "We have 5 senses." }
     ],
     reflect: R("The five senses", "Matching body parts", "Staying safe"),
@@ -87,19 +93,19 @@
     intention: "Today I am reading and making a block graph.", prompt: "How could you show which pet your class likes best?",
     lesson: [
       { h: "Collect", say: "Ask a question and record answers with tally marks.", html: P("Dog |||| · Cat ||| · Fish ||") },
-      { h: "Block graph", say: "In a block graph, each block stands for one answer. Stack the blocks for each choice.", html: BIG("🟦🟦🟦🟦<br>🟧🟧🟧<br>🟩🟩") },
-      { h: "Read it", say: "The tallest column is the most popular. Compare columns to see the difference.", html: P("Dog 4 · Cat 3 · Fish 2") }
+      { h: "Block graph", say: "In a block graph, each block stands for one answer. Use one row for each pet.", html: petGraph },
+      { h: "Read it", say: "The longest row shows the most popular pet. Compare rows to see the difference.", html: P("Dog 4 · Cat 3 · Fish 2") }
     ],
     example: { q: "Dog 4, fish 2. How many more chose dog?", steps: ["Dog has 4 blocks.", "Fish has 2 blocks.", "4 − 2 = 2 more."] },
     questions: [
-      { type: "mcq", q: "In the graph, which pet is most popular?", options: ["Dog", "Cat", "Fish"], answer: 0, fixed: true, hints: ["Find the tallest column.", "Dog has 4.", "Dog."], explain: "Dog has the most blocks (4)." },
-      { type: "num", q: "How many children chose cat?", answer: "3", options: ["3", "4", "2", "9"], hints: ["Count the cat blocks.", "|||.", "3."], explain: "3 children chose cat." },
-      { type: "num", q: "How many children were asked altogether?", answer: "9", options: ["9", "4", "8", "10"], hints: ["Add all the columns.", "4 + 3 + 2.", "9."], explain: "4 + 3 + 2 = 9 children." }
+      { type: "order", q: "Each block is one vote. Put the pets in order from fewest votes to most.", html: petGraph, items: ["Fish", "Cat", "Dog"], orderLabel: "first to last", hints: ["Count the blocks beside each pet."], explain: "Fish has two votes, cat has three and dog has four." },
+      { type: "sort", q: "Match each pet to the number of votes in the graph.", html: petGraph, items: ["Dog", "Fish", "Cat"], bins: ["3", "4", "2"], answer: [1, 2, 0], hints: ["Count each row once. Each block stands for one child."], explain: "Four chose dog, two chose fish and three chose cat." },
+      { type: "num", q: "How many children were asked altogether?", html: petGraph, answer: "9", options: ["9", "4", "8", "10"], hints: ["Add all the rows.", "4 + 3 + 2.", "9."], explain: "4 + 3 + 2 = 9 children." }
     ],
-    reflect: R("Tally first", "Stacking blocks", "Comparing columns"),
+    reflect: R("Tally first", "Counting blocks", "Comparing rows"),
     parent: "Make a block graph of family members' favourite fruits with blocks or paper squares.",
     teacher: "Shows recording data with tallies and interpreting block graphs (Cambridge Primary Mathematics Stage 2: statistics).",
-    done: "One block for each answer; the tallest column is the most popular." },
+    done: "Each block stands for one vote. The longest row shows the most popular pet." },
 
   { ...E, id: "camp2-characters", grade: 2, title: "Characters in stories", topic: "Reading: characters", category: "Communication",
     caps: ce(2, "Reading: identify characters and describe them using evidence from the text"),
@@ -111,9 +117,9 @@
     ],
     example: { q: "What clue shows Tortoise is patient?", steps: ["Find what Tortoise does.", "He kept walking, step by step, all day.", "He doesn't give up: he is patient."] },
     questions: [
-      { type: "mcq", q: "Who are the characters?", options: ["Tortoise and Hare", "A boy and a dog", "A teacher", "The Sun"], answer: 0, hints: ["Who is in the story?", "Two animals.", "Tortoise and Hare."], explain: "Tortoise and Hare are the characters." },
+      { type: "sort", q: "Match each clue to the character in the story.", items: ["Laughed at the other animal", "Kept walking", "Said nothing", "Called the other animal slow"], bins: ["Tortoise", "Hare"], answer: [1, 0, 0, 1], hints: ["Which animal spoke? Which kept going?"], explain: "Hare laughed and spoke. Tortoise stayed quiet and kept walking." },
       { type: "mcq", q: "Which word describes Hare?", options: ["Rude", "Kind", "Shy", "Patient"], answer: 0, hints: ["He laughed at Tortoise.", "That isn't nice.", "Rude."], explain: "Laughing at Tortoise is rude." },
-      { type: "mcq", q: "Which clue shows Tortoise doesn't give up?", options: ["He kept walking all day", "He laughed", "He ran fast", "He went to sleep"], answer: 0, hints: ["What did Tortoise do?", "He kept going.", "Walking all day."], explain: "He kept walking all day, so he doesn't give up." }
+      { type: "order", q: "Put the events in order. Start with Hare laughing.", items: ["Hare laughed", "Hare said “You’re so slow!”", "Tortoise kept walking all day"], orderLabel: "first to last", hints: ["Think about how Tortoise responded to the words."], explain: "Tortoise kept going after Hare laughed. That shows determination." }
     ],
     reflect: R("Finding clues", "Describing words", "The story"),
     parent: "When you read together, ask: what is this character like, and how do you know?",
@@ -132,7 +138,7 @@
     questions: [
       { type: "mcq", q: "What is a habitat?", options: ["The place where an animal or plant lives", "A kind of food", "A baby animal", "A type of weather"], answer: 0, hints: ["It's a home.", "It gives food and shelter.", "Where it lives."], explain: "A habitat is where a plant or animal lives." },
       { type: "sort", q: "Match each animal to its habitat.", items: ["Fish", "Camel", "Whale", "Scorpion"], bins: ["Water", "Desert"], answer: [0, 1, 0, 1], hints: ["Which ones swim?", "Which ones live where it's dry?", "Fish and whales swim."], explain: "Fish and whales live in water; camels and scorpions live in deserts." },
-      { type: "mcq", q: "What three things does a habitat give an animal?", options: ["Food, water and shelter", "Toys, games and books", "Money, cars and phones", "Only sunshine"], answer: 0, hints: ["What does an animal need to live?", "Eat, drink and hide.", "Food, water, shelter."], explain: "A habitat provides food, water and shelter." }
+      { type: "sort", q: "Match each thing a habitat gives a bird to the need it meets.", items: ["Seeds to eat", "A place to hide", "A pool to drink from"], bins: ["Shelter", "Water", "Food"], answer: [2, 0, 1], hints: ["Which one helps a thirsty bird?"], explain: "Seeds provide food. A hiding place gives shelter and a pool provides water." }
     ],
     reflect: R("Food, water, shelter", "Matching animals", "Special features"),
     parent: "Look for habitats in your garden or park: under stones, in trees, near water.",
@@ -150,8 +156,8 @@
     ],
     example: { q: "What is a quarter of 12?", steps: ["Share 12 into 4 equal groups.", "12 ÷ 4.", "3."] },
     questions: [
-      { type: "num", q: "What is half of 10?", answer: "5", options: ["5", "2", "20", "10"], hints: ["Share into 2 groups.", "10 ÷ 2.", "5."], explain: "Half of 10 is 5." },
-      { type: "num", q: "What is a quarter of 16?", answer: "4", options: ["4", "8", "2", "12"], hints: ["Share into 4 groups.", "16 ÷ 4.", "4."], explain: "A quarter of 16 is 4." },
+      { type: "sort", q: "Find half of each number.", items: ["10", "16", "12"], bins: ["6", "5", "8"], answer: [1, 2, 0], hints: ["Double a possible answer to see where it belongs."], explain: "Two fives make 10, two eights make 16 and two sixes make 12." },
+      { type: "sort", q: "Find one quarter of each number.", items: ["16", "8", "12"], bins: ["2", "3", "4"], answer: [2, 0, 1], hints: ["Split each number into four equal groups."], explain: "Four fours make 16. A quarter of eight is two and a quarter of 12 is three." },
       { type: "mcq", q: "How many quarters make a whole?", options: ["4", "2", "3", "1"], answer: 0, hints: ["Quarters are 4 equal parts.", "All four together.", "4."], explain: "4 quarters make 1 whole." }
     ],
     reflect: R("Equal parts", "Sharing into groups", "The pizza idea"),
@@ -169,7 +175,7 @@
     ],
     example: { q: "Turn 'You should maybe put water in the cup' into a command.", steps: ["Start with the verb.", "Remove extra words.", "Pour water into the cup."] },
     questions: [
-      { type: "mcq", q: "Which is a command verb?", options: ["Mix", "Happy", "Bowl", "Slowly"], answer: 0, hints: ["It tells you to do something.", "An action word.", "Mix."], explain: "'Mix' is a command verb." },
+      { type: "sort", q: "Sort words from a planting guide. Which tell you what to do and which name things?", items: ["Mix", "Seed", "Pot", "Pour"], bins: ["Things", "Commands"], answer: [1, 0, 0, 1], hints: ["Imagine the first word of a step telling you what to do."], explain: "Mix and pour are commands. Seed and pot name things in the guide." },
       { type: "order", q: "Put the seed instructions in order.", items: ["Fill the pot with soil", "Push the seed into the soil", "Water it gently"], orderLabel: "first to last", hints: ["Soil comes first.", "Then the seed.", "Water last."], explain: "Fill, push, water." },
       { type: "mcq", q: "Why are instruction steps numbered?", options: ["To show the order", "To look pretty", "To make them longer", "Because of maths"], answer: 0, hints: ["Order matters.", "Do step 1, then step 2.", "To show order."], explain: "Numbers show the order to follow." }
     ],
@@ -188,8 +194,8 @@
     ],
     example: { q: "A plant's leaves droop. What might it need?", steps: ["Drooping leaves often mean thirst.", "Check the soil: is it dry?", "It probably needs water."] },
     questions: [
-      { type: "mcq", q: "A plant kept in the dark will…", options: ["grow pale and weak", "grow faster and greener", "turn into a flower", "not change"], answer: 0, hints: ["Plants need light.", "Without it they can't make food well.", "Pale and weak."], explain: "Without light, a plant grows pale and weak." },
-      { type: "mcq", q: "In a fair test about light, what should you change?", options: ["Only the light", "The water, soil and light", "Nothing", "The type of plant"], answer: 0, hints: ["Change one thing only.", "We are testing light.", "Only light."], explain: "Change only the light so the test is fair." },
+      { type: "order", q: "Order the steps of a test about light.", items: ["Choose two similar seedlings", "Put one in light and one in darkness", "Wait one week", "Compare the leaves"], orderLabel: "first to last", hints: ["Choose the plants before changing the light."], explain: "After the same amount of time, compare the leaves of the two seedlings." },
+      { type: "sort", q: "Sort the parts of a fair test about light.", items: ["Amount of water", "Amount of light", "Type of plant", "Size of pot"], bins: ["Change", "Keep the same"], answer: [1, 0, 1, 1], hints: ["Change only the thing you are investigating."], explain: "Change the light. Use the same type of plant, pot size and amount of water." },
       { type: "mcq", q: "Which is NOT something a plant needs to grow?", options: ["Music", "Water", "Light", "Air"], answer: 0, hints: ["Three are real needs.", "One is just for fun.", "Music."], explain: "Plants need water, light and air, not music." }
     ],
     reflect: R("The four needs", "The fair test", "The results"),
@@ -208,8 +214,8 @@
     ],
     example: { q: "A rectangle is 7 cm by 3 cm. Find its perimeter.", steps: ["7 + 3 = 10.", "Double it: 2 × 10.", "20 cm."] },
     questions: [
-      { type: "num", q: "A rectangle is 5 m by 2 m. What is its perimeter in m?", answer: "14", options: ["14", "10", "7", "20"], hints: ["5 + 2 = 7.", "Double it.", "14."], explain: "2 × (5 + 2) = 14 m." },
-      { type: "num", q: "A square has sides of 6 cm. What is its perimeter in cm?", answer: "24", options: ["24", "36", "12", "6"], hints: ["A square has 4 equal sides.", "4 × 6.", "24."], explain: "4 × 6 = 24 cm." },
+      { type: "order", q: "Order the rectangles by perimeter, shortest first. All sides are in metres.", items: ["2 by 3", "2 by 5", "3 by 5", "4 by 6"], orderLabel: "first to last", hints: ["Add the length and width and double the result."], explain: "The perimeters are 10, 14, 16 and 20 metres." },
+      { type: "sort", q: "Match each square to its perimeter.", items: ["Side 6 cm", "Side 4 cm", "Side 5 cm"], bins: ["20 cm", "24 cm", "16 cm"], answer: [1, 2, 0], hints: ["A square has four equal sides."], explain: "Multiply each side by four to get 24 cm, 16 cm and 20 cm respectively." },
       { type: "mcq", q: "Which unit could you use for perimeter?", options: ["Metres", "Litres", "Kilograms", "Seconds"], answer: 0, hints: ["Perimeter is a length.", "Length is measured in…", "Metres."], explain: "Perimeter is a length, measured in metres or centimetres." }
     ],
     reflect: R("Adding then doubling", "Squares", "The example"),
@@ -227,9 +233,9 @@
     ],
     example: { q: "Why compare the sky to a hungry lion?", steps: ["Lions roar loudly.", "A hungry lion is fierce.", "It makes the thunder sound loud and scary."] },
     questions: [
-      { type: "mcq", q: "'The sky growls like a hungry lion' is a…", options: ["simile", "fact", "question", "list"], answer: 0, hints: ["It uses 'like'.", "It compares two things.", "Simile."], explain: "It compares using 'like', so it's a simile." },
+      { type: "sort", q: "Sort the lines by how they describe a storm.", items: ["The sky growls like a lion", "The rain falls", "The wind blows", "Clouds drift like ships"], bins: ["Literal description", "Simile"], answer: [1, 0, 0, 1], hints: ["Look for a comparison using like."], explain: "The lion and ship comparisons are similes. The other lines describe events directly." },
       { type: "mcq", q: "Why does the poet repeat 'drums'?", options: ["To copy the sound of rain hitting the roof", "Because the poet forgot", "To make it shorter", "To show it is sunny"], answer: 0, hints: ["Listen to the repeated word.", "Rain hits again and again.", "It copies the sound."], explain: "Repeating 'drums' echoes the steady sound of rain." },
-      { type: "mcq", q: "What mood does the poem create?", options: ["Wild and dramatic", "Calm and sleepy", "Silly and funny", "Sad and lonely"], answer: 0, hints: ["Growling, drumming, cracking.", "Strong, loud words.", "Dramatic."], explain: "The loud, strong images create a wild, dramatic mood." }
+      { type: "sort", q: "Group the words by the mood they suggest.", items: ["thunders", "whispers", "roars", "murmurs"], bins: ["Gentle", "Dramatic"], answer: [1, 0, 1, 0], hints: ["Imagine the volume of each sound."], explain: "Thunder and roaring suggest drama. Whispers and murmurs sound gentle." }
     ],
     reflect: R("Spotting similes", "Hearing sound effects", "Thinking about mood"),
     parent: "Read a poem aloud together and talk about the pictures it puts in your head.",
@@ -246,8 +252,8 @@
     ],
     example: { q: "Which bones protect the heart?", steps: ["The heart is in the chest.", "The chest is protected by a cage of bones.", "The ribs."] },
     questions: [
-      { type: "mcq", q: "What does the skull protect?", options: ["The brain", "The heart", "The stomach", "The lungs"], answer: 0, hints: ["It's in your head.", "You think with it.", "The brain."], explain: "The skull protects the brain." },
-      { type: "mcq", q: "Muscles move bones by…", options: ["pulling", "pushing", "spinning", "melting"], answer: 0, hints: ["They contract and get shorter.", "They can't push.", "Pulling."], explain: "Muscles can only pull." },
+      { type: "sort", q: "Match each body part to the bones that protect it.", items: ["Brain", "Lungs", "Heart"], bins: ["Rib cage", "Skull"], answer: [1, 0, 0], hints: ["Which organ is in the head?"], explain: "The skull protects the brain. The rib cage protects the heart and lungs." },
+      { type: "order", q: "Order the events as a muscle moves a bone.", items: ["The muscle contracts", "It pulls on the bone", "The bone moves at the joint"], orderLabel: "first to last", hints: ["What produces the pull?"], explain: "A contracting muscle pulls a bone and moves it at a joint." },
       { type: "mcq", q: "Which muscle contracts to bend your arm?", options: ["Biceps", "Triceps", "Heart", "Calf"], answer: 0, hints: ["It's at the front of the upper arm.", "Flex your arm and feel it.", "Biceps."], explain: "The biceps contracts to bend the arm." }
     ],
     reflect: R("The three jobs", "Muscles in pairs", "Feeling my own arm"),
@@ -267,8 +273,8 @@
     example: { q: "A bag has 9 red balls and 1 blue. You pick one without looking. Is red likely?", steps: ["Most balls are red.", "Blue is only 1 out of 10.", "Picking red is likely."] },
     questions: [
       { type: "mcq", q: "The sun will rise tomorrow. How likely?", options: ["Certain", "Impossible", "Unlikely", "Even chance"], answer: 0, hints: ["Does it happen every day?", "Yes.", "Certain."], explain: "The sun rising is certain." },
-      { type: "mcq", q: "Rolling a 7 on a normal six-sided dice is…", options: ["impossible", "likely", "certain", "even chance"], answer: 0, hints: ["The highest number is 6.", "There's no 7.", "Impossible."], explain: "A normal dice has no 7, so it's impossible." },
-      { type: "mcq", q: "Rolling an even number on a dice is…", options: ["even chance", "certain", "impossible", "unlikely"], answer: 0, hints: ["Even numbers: 2, 4, 6.", "Odd: 1, 3, 5.", "3 out of 6."], explain: "3 out of 6 numbers are even, so it's an even chance." }
+      { type: "order", q: "Order the chances on a fair six-sided die from least to most likely.", items: ["Rolling 7", "Rolling 6", "Rolling an even number", "Rolling less than 7"], orderLabel: "first to last", hints: ["Count the faces that work for each event."], explain: "The events match zero, one, three and six faces." },
+      { type: "sort", q: "Match each event on a fair six-sided die to its chance.", items: ["Roll an odd number", "Roll 8", "Roll 1 to 6"], bins: ["Certain", "Even chance", "Impossible"], answer: [1, 2, 0], hints: ["There are three odd faces out of six."], explain: "Odd numbers cover half the faces. Eight is impossible and every face is between one and six." }
     ],
     reflect: R("The chance scale", "Giving reasons", "The bag example"),
     parent: "Talk about chance during the day: is it likely to rain? Is it certain we'll eat supper?",
@@ -286,7 +292,7 @@
     example: { q: "Plan a story about a lost dog.", steps: ["Opening: Zola walks her dog in the park. Build-up: the dog chases a ball.", "Problem: the dog disappears.", "Resolution: Zola follows barking and finds him. Ending: they walk home happily."] },
     questions: [
       { type: "order", q: "Put the parts of the story mountain in order.", items: ["Opening", "Build-up", "Problem", "Resolution", "Ending"], orderLabel: "first to last", hints: ["Start at the beginning.", "The problem is at the top.", "The ending is last."], explain: "Opening, build-up, problem, resolution, ending." },
-      { type: "mcq", q: "In the lost-dog story, what is the problem?", options: ["The dog disappears", "Zola walks in the park", "They walk home", "The dog chases a ball"], answer: 0, hints: ["What goes wrong?", "Something is lost.", "The dog disappears."], explain: "The dog going missing is the problem." },
+      { type: "sort", q: "Match the story events to their roles.", items: ["The dog disappears", "The family searches nearby streets", "The dog is found"], bins: ["Search", "Resolution", "Problem"], answer: [2, 0, 1], hints: ["Find the event that solves the problem."], explain: "The disappearance creates the problem. Finding the dog resolves it." },
       { type: "mcq", q: "What is a resolution?", options: ["How the problem is solved", "The first sentence", "The title", "A character's name"], answer: 0, hints: ["It resolves something.", "It fixes the problem.", "The solution."], explain: "The resolution is how the problem gets solved." }
     ],
     reflect: R("The story mountain", "Planning first", "The example"),
@@ -304,8 +310,8 @@
     ],
     example: { q: "Why does the Sun seem to move across the sky?", steps: ["The Sun doesn't move around us.", "The Earth spins.", "So the Sun appears to rise and set."] },
     questions: [
-      { type: "num", q: "How many hours does the Earth take to spin once?", answer: "24", options: ["24", "12", "365", "7"], hints: ["One day and one night.", "A full day.", "24."], explain: "The Earth spins once every 24 hours." },
-      { type: "mcq", q: "What causes day and night?", options: ["The Earth spinning on its axis", "The Sun switching off", "The Moon blocking the Sun", "Clouds"], answer: 0, hints: ["The Sun is always shining.", "The Earth turns.", "Spinning."], explain: "As the Earth spins, places turn towards and away from the Sun." },
+      { type: "order", q: "Order these durations from shortest to longest.", items: ["One hour", "Half a day", "One day", "Two days"], orderLabel: "first to last", hints: ["Express each duration in hours."], explain: "The durations are 1, 12, 24 and 48 hours." },
+      { type: "order", q: "Follow one place through a full turn of Earth. Start at sunrise.", items: ["Sunrise", "Midday", "Sunset", "Midnight", "Next sunrise"], orderLabel: "first to last", hints: ["Trace the move into daylight and back into darkness."], explain: "Earth rotates, carrying the place through daylight and night to another sunrise." },
       { type: "mcq", q: "Why does the Moon shine?", options: ["It reflects light from the Sun", "It is on fire", "It has lamps", "It is a star"], answer: 0, hints: ["It makes no light of its own.", "Light bounces off it.", "Reflects sunlight."], explain: "The Moon reflects sunlight." }
     ],
     reflect: R("Spin vs orbit", "The Moon", "The example"),
@@ -324,8 +330,8 @@
     ],
     example: { q: "Plot (2, −4).", steps: ["Start at the origin.", "Move 2 right.", "Move 4 down."] },
     questions: [
-      { type: "mcq", q: "Which point is 3 left and 1 up from the origin?", options: ["(−3, 1)", "(3, −1)", "(1, −3)", "(3, 1)"], answer: 0, hints: ["Left is negative x.", "Up is positive y.", "(−3, 1)."], explain: "3 left is x = −3; 1 up is y = 1." },
-      { type: "mcq", q: "Which comes first in a coordinate pair?", options: ["x (along)", "y (up)"], answer: 0, fixed: true, hints: ["Along the corridor…", "…then up the stairs.", "x first."], explain: "The x-coordinate comes first." },
+      { type: "sort", q: "Match each point to a move from the origin.", items: ["(−3, 1)", "(3, −1)", "(−3, −1)"], bins: ["3 left and 1 down", "3 left and 1 up", "3 right and 1 down"], answer: [1, 2, 0], hints: ["Read the horizontal coordinate first."], explain: "Negative x goes left and negative y goes down. Positive x goes right and positive y goes up." },
+      { type: "order", q: "Plot (2; 3) by moving horizontally first. Order the steps.", items: ["Start at the origin", "Move two units right", "Move three units up", "Mark the endpoint"], orderLabel: "first to last", hints: ["Use the first coordinate for the first move."], explain: "The x-coordinate gives the horizontal move and the y-coordinate gives the vertical move." },
       { type: "mcq", q: "The point (−2, −5) is…", options: ["left and down from the origin", "right and up", "left and up", "right and down"], answer: 0, hints: ["Negative x is left.", "Negative y is down.", "Left and down."], explain: "Both negative: left and down." }
     ],
     reflect: R("Along then up", "Negative directions", "The example"),
@@ -343,9 +349,9 @@
     ],
     example: { q: "What does 'said he wasn't hungry' suggest?", steps: ["He usually eats supper.", "Worry can take away appetite.", "He is probably upset about the report."] },
     questions: [
-      { type: "mcq", q: "How is Musa probably feeling?", options: ["Worried about his report", "Excited about supper", "Bored", "Angry at his sister"], answer: 0, hints: ["Look at what he does with the report.", "He hides it.", "Worried."], explain: "Hiding the report and losing his appetite suggest he is worried." },
+      { type: "sort", q: "Sort what the story says and what a reader might infer.", items: ["Musa folded his report.", "He may feel worried.", "He said he was not hungry.", "He may want to hide his marks."], bins: ["Inference", "Stated detail"], answer: [1, 0, 1, 0], hints: ["Could you point to the exact action in the story?"], explain: "The folding and the words at supper are details. The possible feelings and motives are inferences." },
       { type: "mcq", q: "Which clue suggests he wants to hide the report?", options: ["He folded it until it fit in his fist", "He stared at it", "He ate supper", "He laughed"], answer: 0, hints: ["What did he do to the paper?", "Made it very small.", "Folded into his fist."], explain: "Folding it small enough to hide in his fist suggests hiding it." },
-      { type: "mcq", q: "What is an inference?", options: ["A conclusion based on clues", "A word copied from the text", "A spelling rule", "The title of a story"], answer: 0, hints: ["Reading between the lines.", "Using evidence.", "A conclusion."], explain: "An inference is a conclusion drawn from clues." }
+      { type: "order", q: "Order the reasoning from observation to inference.", items: ["Notice Musa folding the report", "Notice it fits inside his fist", "Link the small size to hiding something", "Suggest he may want to hide it"], orderLabel: "first to last", hints: ["Start with the action the writer describes."], explain: "The conclusion is a possibility supported by details about the report." }
     ],
     reflect: R("Finding clues", "Point, evidence, explanation", "The example"),
     parent: "While reading together, ask: how do you think this character feels, and what tells you?",
@@ -363,7 +369,7 @@
     example: { q: "Is making toast reversible?", steps: ["Heat changes the bread.", "Toast can't become bread again.", "Irreversible."] },
     questions: [
       { type: "sort", q: "Sort these changes.", items: ["Melting chocolate", "Burning paper", "Freezing juice", "Frying an egg"], bins: ["Reversible", "Irreversible"], answer: [0, 1, 0, 1], hints: ["Can you get it back?", "Chocolate and juice can change back.", "Burning and frying can't."], explain: "Melting and freezing are reversible; burning and frying are irreversible." },
-      { type: "mcq", q: "How can you get salt back from salty water?", options: ["Let the water evaporate", "Freeze it", "Stir it", "Add sugar"], answer: 0, hints: ["Remove the water.", "Heat or sunshine dries it.", "Evaporation."], explain: "Evaporating the water leaves the salt behind." },
+      { type: "order", q: "Order what happens as salt water evaporates.", items: ["Salt is dissolved in water", "Some water becomes vapour", "The remaining solution gets more concentrated", "Salt crystals remain after the water is gone"], orderLabel: "first to last", hints: ["Which part of the solution leaves as vapour?"], explain: "Water evaporates and salt stays behind. The salt can be recovered." },
       { type: "mcq", q: "Rusting is irreversible because…", options: ["a new material forms", "it is cold", "it is slow", "iron is heavy"], answer: 0, hints: ["Rust isn't iron any more.", "It's something new.", "A new material."], explain: "Rusting forms a new material, so it can't easily be reversed." }
     ],
     reflect: R("Can I get it back?", "Sorting", "The toast example"),
@@ -384,7 +390,7 @@
     questions: [
       { type: "mcq", q: "Which material is waterproof?", options: ["Plastic", "Paper", "Cotton", "Bread"], answer: 0, hints: ["Water runs off it.", "Raincoats use it.", "Plastic."], explain: "Plastic is waterproof." },
       { type: "sort", q: "Hard or soft?", items: ["Rock", "Pillow", "Metal spoon", "Wool"], bins: ["Hard", "Soft"], answer: [0, 1, 0, 1], hints: ["Press it in your mind.", "Rocks and spoons don't squash.", "Pillows and wool do."], explain: "Rock and metal are hard; pillows and wool are soft." },
-      { type: "mcq", q: "Why are windows made of glass?", options: ["We can see through it", "It is soft", "It is bendy", "It is warm"], answer: 0, hints: ["Look through a window.", "Light comes through.", "See-through."], explain: "Glass is transparent, so we can see through it." }
+      { type: "sort", q: "Sort the materials. Can you see through them?", items: ["Clear glass", "Thick wood", "Cardboard", "Clear plastic"], bins: ["Can see through", "Cannot see through"], answer: [0, 1, 1, 0], hints: ["Think of looking through a window."], explain: "Clear glass and clear plastic let you see through them. Thick wood and cardboard block the view." }
     ],
     reflect: R("Feeling materials", "Matching to jobs", "Being an inquirer"),
     parent: "Go on a materials hunt at home: find something hard, soft, bendy and waterproof.",
@@ -402,7 +408,7 @@
     example: { q: "What comes after the caterpillar?", steps: ["The caterpillar eats and grows.", "Then it makes a hard case.", "It becomes a pupa."] },
     questions: [
       { type: "order", q: "Put the butterfly's life cycle in order.", items: ["Egg", "Caterpillar", "Pupa", "Butterfly"], orderLabel: "first to last", hints: ["It starts tiny.", "Then it eats and grows.", "It ends with wings."], explain: "Egg, caterpillar, pupa, butterfly." },
-      { type: "mcq", q: "Why is it called a cycle?", options: ["It starts again when the adult lays eggs", "It has wheels", "It's very fast", "It only happens once"], answer: 0, hints: ["Round and round.", "The butterfly lays eggs.", "It repeats."], explain: "It repeats: adults lay eggs and the cycle starts again." },
+      { type: "order", q: "Start with an adult butterfly. Show how the cycle begins again.", items: ["The adult lays an egg", "A caterpillar hatches", "A pupa forms", "A new butterfly emerges"], orderLabel: "first to last", hints: ["Think about what hatches from the egg."], explain: "A new butterfly can lay eggs and start the cycle again." },
       { type: "mcq", q: "A frog's life cycle starts with…", options: ["eggs (frogspawn)", "a tadpole with legs", "an adult frog", "a pupa"], answer: 0, hints: ["Most animals start as eggs.", "Frogs lay frogspawn.", "Eggs."], explain: "Frogs start as eggs, called frogspawn." }
     ],
     reflect: R("The order", "Why it's a cycle", "Thinking like a thinker"),
@@ -422,7 +428,7 @@
     questions: [
       { type: "sort", q: "Push or pull?", items: ["Kicking a ball", "Opening a door towards you", "Pressing a button", "Tug of war"], bins: ["Push", "Pull"], answer: [0, 1, 0, 1], hints: ["Push moves things away.", "Pull brings things closer.", "Kicking and pressing are pushes."], explain: "Kicking and pressing are pushes; opening a door towards you and tug of war are pulls." },
       { type: "mcq", q: "What can a force NOT do?", options: ["Change a ball's colour", "Start it moving", "Stop it", "Change its direction"], answer: 0, hints: ["Forces change movement.", "Colour isn't movement.", "Colour."], explain: "Forces change movement, not colour." },
-      { type: "mcq", q: "To make a swing go higher, you…", options: ["push harder", "push more gently", "stop pushing", "pull it backwards and let go only once"], answer: 0, hints: ["A bigger force…", "…makes a bigger change.", "Push harder."], explain: "A bigger push gives the swing more speed, so it goes higher." }
+      { type: "order", q: "Order the pushes on a swing from weakest to strongest.", items: ["A gentle push", "A medium push", "A strong push"], orderLabel: "first to last", hints: ["Imagine how much effort each push takes."], explain: "With the same starting position, a stronger push can send the swing higher." }
     ],
     reflect: R("Push vs pull", "What forces do", "The goalkeeper example"),
     parent: "Find pushes and pulls in the playground or kitchen.",
@@ -441,8 +447,8 @@
     ],
     example: { q: "Price rises 10%; quantity demanded falls 5%. Find PED and comment.", steps: ["PED = −5% ÷ 10% = −0.5.", "|PED| = 0.5 < 1, so demand is inelastic.", "Raising the price increases revenue."] },
     questions: [
-      { type: "mcq", q: "Price rises 20%; quantity demanded falls 40%. What is PED?", options: ["−2", "−0.5", "2.5", "−20"], answer: 0, hints: ["%ΔQd ÷ %ΔP.", "−40 ÷ 20.", "−2."], explain: "−40% ÷ 20% = −2: elastic demand." },
-      { type: "mcq", q: "Which good is likely to have inelastic demand?", options: ["Insulin", "A particular brand of crisps", "Cinema tickets", "Designer sneakers"], answer: 0, hints: ["Think necessity and few substitutes.", "People need it to live.", "Insulin."], explain: "Insulin is a necessity with no close substitutes, so demand is inelastic." },
+      { type: "sort", q: "Match percentage changes in quantity and price to signed elasticity.", items: ["−10% and +5%", "−5% and +10%", "−20% and +10%"], bins: ["−2", "−0.5"], answer: [0, 1, 0], hints: ["Divide the first change by the second."], explain: "−10% and +5% → −2. −5% and +10% → −0.5. −20% and +10% → −2." },
+      { type: "sort", q: "Group demand by absolute elasticity.", items: ["0.3", "2.0", "0.8"], bins: ["Inelastic", "Elastic"], answer: [0, 1, 0], hints: ["Compare with one."], explain: "0.3 → Inelastic. 2.0 → Elastic. 0.8 → Inelastic." },
       { type: "mcq", q: "Demand is elastic. A firm raises its price. Total revenue will…", options: ["fall", "rise", "stay the same", "double"], answer: 0, hints: ["Elastic: quantity falls a lot.", "The fall in quantity outweighs the higher price.", "Fall."], explain: "With elastic demand, quantity falls proportionally more, so revenue falls." }
     ],
     reflect: R("The formula", "Elastic vs inelastic", "Revenue effects"),
@@ -461,7 +467,7 @@
     ],
     example: { q: "Give one limitation of Source A.", steps: ["Origin: the government, the day after.", "Purpose: to justify the police and calm the public.", "Limitation: it is likely to omit or distort evidence that the crowd was largely peaceful."] },
     questions: [
-      { type: "mcq", q: "What is the purpose of Source A most likely to be?", options: ["To justify the police's actions", "To criticise the police", "To record weather", "To entertain readers"], answer: 0, hints: ["Who wrote it?", "The government.", "Justify."], explain: "As a government statement, its purpose is to justify the police's actions." },
+      { type: "sort", q: "Match source evaluation questions.", items: ["What is missing?", "Who created it?", "Why publish it?"], bins: ["Origin", "Purpose", "Limitation"], answer: [2, 0, 1], hints: ["Consider author, motive and omissions."], explain: "What is missing? → Limitation. Who created it? → Origin. Why publish it? → Purpose." },
       { type: "mcq", q: "What is a value of Source A to a historian?", options: ["It shows the official government position at the time", "It proves exactly what happened", "It is neutral", "It gives victims' views"], answer: 0, hints: ["What can we learn from who wrote it?", "The government's view.", "Official position."], explain: "It is valuable as evidence of how the government presented events." },
       { type: "sort", q: "Origin/purpose or value/limitation?", items: ["Written by the government on 22 March 1960", "Likely one-sided", "Intended to restore public confidence", "Shows the official response"], bins: ["Origin or purpose", "Value or limitation"], answer: [0, 1, 0, 1], hints: ["Origin and purpose describe the source.", "Value and limitation evaluate it.", "Dates and intentions are O/P."], explain: "Who, when and intention are origin and purpose; one-sidedness and showing the official view are limitation and value." }
     ],
@@ -481,8 +487,8 @@
     ],
     example: { q: "Analyse the use of colour.", steps: ["Bold reds and yellows are warm and energetic.", "They create a joyful, hopeful mood.", "This suits a celebration of a new beginning."] },
     questions: [
-      { type: "mcq", q: "Which is a formal quality?", options: ["Colour", "The artist's salary", "The wall's owner", "The weather that day"], answer: 0, hints: ["Formal qualities are visual.", "Colour, line, shape.", "Colour."], explain: "Colour is a formal, visual quality." },
-      { type: "mcq", q: "What does the dove most likely symbolise?", options: ["Peace", "War", "Wealth", "Winter"], answer: 0, hints: ["A common symbol.", "Often with an olive branch.", "Peace."], explain: "A white dove commonly symbolises peace." },
+      { type: "sort", q: "Classify visual elements.", items: ["Curved outline", "Blue", "Ochre"], bins: ["Colour", "Line"], answer: [1, 0, 0], hints: ["Separate hue from contour."], explain: "Curved outline → Line. Blue → Colour. Ochre → Colour." },
+      { type: "sort", q: "Separate description from interpretation.", items: ["Peace", "A white dove", "An olive branch"], bins: ["Image", "Meaning"], answer: [1, 0, 0], hints: ["What is directly visible?"], explain: "Peace → Meaning. A white dove → Image. An olive branch → Image." },
       { type: "mcq", q: "Why does the date, 1994, matter to the analysis?", options: ["It links the mural to South Africa's first democratic election", "It shows the paint was cheap", "It means the artist was young", "It doesn't matter"], answer: 0, hints: ["What happened in South Africa in 1994?", "A historic election.", "Cultural context."], explain: "1994 connects the mural's themes to South Africa's transition to democracy." }
     ],
     reflect: R("The three lenses", "Linking form to meaning", "Context"),

@@ -17,7 +17,7 @@ describe("choosing a game's challenge", () => {
   it("asks the learner when no adult has set it: three options, each with a picture, read aloud", async () => {
     const say = vi.fn();
     render(<Exercise setup={setupOf("light", null, false, say)} onSave={vi.fn()} onBack={() => {}} />);
-    for (const name of ["Easier start", "More of a challenge", "Ask my grown-up"]) expect(btn(name).querySelector(".em")).not.toBeNull();
+    for (const name of ["Easier start", "More of a challenge", "Ask my grown-up"]) expect(btn(name).querySelector("img[src]")).toHaveAttribute("alt", "");
     expect(say).toHaveBeenCalledOnce();
     expect(say.mock.calls[0]![0]).toMatch(/Easier start\. More of a challenge\. Ask my grown-up\./);
     await userEvent.setup().click(btn("Easier start"));

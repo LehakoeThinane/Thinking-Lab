@@ -14,6 +14,8 @@
     html: P(`<b>Central idea:</b> ${idea}`) + P(`Key concept: <b>${concept}</b> · Learner profile: <b>${profile}</b>`) });
   const pyp = (subject, focus, theme) => `IB PYP ${subject}${theme ? `, transdisciplinary theme '${theme}'` : ""}: ${focus}`;
 
+  const rainPoem = `<div class="passage-text"><p>Rain on the roof, tap tap tap.<br>Rain on the road, slap slap slap.<br>Rain on my nose, I laugh, I clap!</p></div>`;
+
   PLATFORM_UNITS.push(
   // ===================== GRADE 1 =====================
   { ...MA, id: "pyp1-measure", grade: 1, title: "Longer and shorter", topic: "Measurement", category: "Pattern Thinking",
@@ -27,7 +29,7 @@
     example: { q: "A book is 4 paper clips long. A pencil is 6 paper clips long. Which is longer?", steps: ["Compare the numbers: 4 and 6.", "6 is more than 4.", "The pencil is longer."] },
     questions: [
       { type: "mcq", q: "Which is longer?", pics: ["🐍", "🐛"], options: ["The snake", "The caterpillar"], answer: 0, hints: ["Which stretches further?", "Snakes are long.", "The snake."], explain: "The snake is longer." },
-      { type: "mcq", q: "Why do we line things up at the same start?", options: ["So the comparison is fair", "To make them look nice", "Because it is faster", "It doesn't matter"], answer: 0, hints: ["If one starts further ahead…", "…it might look longer.", "Fair."], explain: "Starting at the same line makes the comparison fair." },
+      { type: "order", q: "Put the steps for comparing two ribbons in order.", items: ["Lay the ribbons side by side", "Line up the starting ends", "Compare the other ends"], orderLabel: "first to last", hints: ["Make sure both ribbons start on the same line."], explain: "When both ribbons start together, the one that reaches farther is longer." },
       { type: "num", q: "A desk is 5 hand spans. A rug is 9 hand spans. How many more hand spans is the rug?", answer: "4", options: ["4", "14", "5", "9"], hints: ["Find the difference.", "9 − 5.", "4."], explain: "9 − 5 = 4 hand spans." },
       { type: "order", q: "Put them in order, shortest first.", items: ["Ant", "Cat", "Giraffe"], orderLabel: "shortest to longest", hints: ["Which is tiny?", "Which is in the middle?", "Which is very tall?"], explain: "Ant, cat, giraffe." }
     ],
@@ -49,7 +51,7 @@
       { type: "mcq", q: "How does Lindi's story begin?", pics: ["🌱", "🌻", "🌧️"], options: ["Lindi plants a seed", "A sunflower grows", "It rains"], answer: 0, hints: ["What happens first?", "Before the problem.", "She plants a seed."], explain: "The story begins when Lindi plants a seed." },
       { type: "mcq", q: "How does the story end?", pics: ["🌻", "🌱", "☀️"], options: ["It grows into a sunflower", "She plants a seed", "The sun shines"], answer: 0, hints: ["What happens last?", "After she waters it.", "A sunflower."], explain: "It ends when the seed grows into a sunflower." },
       { type: "order", q: "Put the story in order.", items: ["Lindi planted a seed", "It did not grow", "She watered it every day", "It grew into a sunflower"], orderLabel: "first to last", hints: ["Start with planting.", "Then the problem.", "Watering comes before growing."], explain: "Plant, problem, water, grow." },
-      { type: "mcq", q: "What does the middle of a story usually have?", options: ["A problem", "The title", "The end", "Nothing"], answer: 0, hints: ["Something goes wrong.", "In the middle.", "A problem."], explain: "The middle usually has a problem." }
+      { type: "sort", q: "Match each part of Lindi’s story to its job.", items: ["The seed did not grow", "Lindi planted a seed", "Lindi watered it and it grew"], bins: ["Beginning", "Problem", "Solution"], answer: [1, 0, 2], hints: ["Find the part that tells what went wrong for the seed."], explain: "Planting starts the story. The seed needs water. Lindi waters it and it grows." }
     ],
     reflect: R("The pictures", "Retelling the story"),
     parent: "Your child found the beginning, middle and end of a story.",
@@ -67,8 +69,8 @@
     example: { q: "Is an apple or a packet of sweets a healthier snack?", steps: ["An apple has vitamins and fibre.", "Sweets have lots of sugar.", "The apple is healthier."] },
     questions: [
       { type: "mcq", q: "Which is a healthy snack?", pics: ["🍌", "🍭", "🍟"], options: ["A banana", "A lollipop", "Chips"], answer: 0, hints: ["Which grows on a plant?", "Fruit.", "A banana."], explain: "Fruit is a healthy snack." },
-      { type: "mcq", q: "What does your body need every night?", pics: ["😴", "📱", "🍬"], options: ["Sleep", "A phone", "Sweets"], answer: 0, hints: ["At night we…", "…rest.", "Sleep."], explain: "Sleep helps your body grow and rest." },
-      { type: "mcq", q: "Which keeps your body strong?", pics: ["🏃", "📺", "🛋️"], options: ["Running and playing", "Watching TV all day", "Sitting all day"], answer: 0, hints: ["Move your body.", "Exercise.", "Running."], explain: "Exercise keeps you strong." },
+      { type: "sort", q: "Sort the activities into rest and movement.", items: ["Running", "Sleeping", "Skipping", "Sitting quietly"], bins: ["Rest", "Movement"], answer: [1, 0, 1, 0], hints: ["Which activities make your legs work harder?"], explain: "Running and skipping get us moving. Sleep and quiet time help us rest." },
+      { type: "order", q: "Build a movement routine. Start slowly and finish slowly.", items: ["Walk to warm up", "Play a running game", "Walk to cool down"], orderLabel: "first to last", hints: ["The running game comes between two walks."], explain: "A slow walk starts the routine. Another slow walk ends it." },
       { type: "mcq", q: "What should you drink most?", pics: ["💧", "🥤", "🧋"], options: ["Water", "Fizzy drinks", "Sweet tea"], answer: 0, hints: ["It has no sugar.", "From the tap.", "Water."], explain: "Water is the best drink." }
     ],
     reflect: R("The pictures", "Thinking about my day"),
@@ -87,9 +89,9 @@
     ],
     example: { q: "Which fruit is the most popular in the pictograph?", steps: ["Count the pictures for each fruit.", "Apples 4, bananas 2, oranges 3.", "Apples are the most popular."] },
     questions: [
-      { type: "mcq", q: "Apples 4, bananas 2, oranges 3. Which is least popular?", pics: ["🍌", "🍎", "🍊"], options: ["Bananas", "Apples", "Oranges"], answer: 0, hints: ["Find the smallest number.", "2 is smallest.", "Bananas."], explain: "Bananas have the fewest votes: 2." },
+      { type: "order", q: "Four chose apples, two chose bananas and three chose oranges. Order the fruit from fewest votes to most.", items: ["Bananas", "Oranges", "Apples"], orderLabel: "first to last", hints: ["Start with the fruit that got two votes."], explain: "Bananas got two votes, oranges three and apples four." },
       { type: "num", q: "Apples 4, bananas 2, oranges 3. How many children voted altogether?", answer: "9", options: ["9", "4", "7", "10"], hints: ["Add all the votes.", "4 + 2 + 3.", "9."], explain: "4 + 2 + 3 = 9." },
-      { type: "num", q: "How many more children chose apples than bananas?", answer: "2", options: ["2", "6", "4", "1"], hints: ["Apples 4, bananas 2.", "4 − 2.", "2."], explain: "4 − 2 = 2." },
+      { type: "sort", q: "Four chose apples, two chose bananas and three chose oranges. Match each pair to the difference in votes.", items: ["Apples and bananas", "Oranges and bananas", "Apples and oranges"], bins: ["1 vote", "2 votes"], answer: [1, 0, 0], hints: ["Count from the smaller number up to the larger number."], explain: "Four is two more than two. Three and two differ by one, as do four and three." },
       { type: "num", q: "How many does a full tally group stand for?", answer: "5", options: ["5", "4", "10", "1"], hints: ["Four lines and one across.", "Count them.", "5."], explain: "A tally group stands for 5." }
     ],
     reflect: R("Counting the pictures", "Using tally marks"),
@@ -107,9 +109,9 @@
     ],
     example: { q: "Make this more interesting: 'I ate a mango.'", steps: ["How did it taste? Sweet.", "How did it feel? Juicy.", "'I ate a sweet, juicy mango.'"] },
     questions: [
-      { type: "mcq", q: "Which is a describing word?", options: ["soft", "run", "cat", "and"], answer: 0, hints: ["It tells you more about a thing.", "How it feels.", "Soft."], explain: "'Soft' describes how something feels." },
+      { type: "sort", q: "Sort the words into naming words and describing words.", items: ["soft", "blanket", "puppy", "tiny"], bins: ["Naming", "Describing"], answer: [1, 0, 0, 1], hints: ["Which words tell you what something is like?"], explain: "Soft and tiny describe things. Blanket and puppy name things." },
       { type: "mcq", q: "Which sense does 'crunchy' use?", pics: ["👂", "👃", "👁️"], options: ["Hearing (and taste)", "Smell", "Sight"], answer: 0, hints: ["You hear a crunch.", "When you bite.", "Hearing."], explain: "You hear the crunch as you bite." },
-      { type: "mcq", q: "Which sentence paints the best picture?", options: ["The tiny, shivering puppy hid under the bed.", "The puppy hid.", "There was a puppy.", "Puppy."], answer: 0, hints: ["Which has describing words?", "Tiny, shivering.", "The first."], explain: "'Tiny' and 'shivering' help us picture the puppy." },
+      { type: "order", q: "Build a sentence that tells us how the puppy feels. Start with The.", items: ["The", "tiny puppy", "shivers", "in the rain."], orderLabel: "first to last", hints: ["Put the puppy before the action."], explain: "The tiny puppy shivers in the rain. Tiny tells us its size and shivers helps us imagine the cold." },
       { type: "mcq", q: "Which word describes the smell of bread baking?", options: ["warm", "loud", "blue", "fast"], answer: 0, hints: ["Bread smells cosy.", "Fresh from the oven.", "Warm."], explain: "'Warm' fits the smell of fresh bread." }
     ],
     reflect: R("Using my senses", "Adding describing words"),
@@ -128,8 +130,8 @@
     example: { q: "Gogo walked 5 km to school. Many children now take a taxi or bus. What has changed?", steps: ["Then: walking long distances.", "Now: transport is easier to find.", "How children travel to school has changed."] },
     questions: [
       { type: "mcq", q: "Which belongs to long ago?", pics: ["📻", "📱", "💻"], options: ["An old radio", "A smartphone", "A laptop"], answer: 0, hints: ["Which is the oldest?", "People listened to it.", "The radio."], explain: "Radios were common long before phones." },
-      { type: "mcq", q: "How can we find out about the past?", options: ["Ask older people", "Guess", "Ignore it", "Only watch cartoons"], answer: 0, hints: ["Someone who was there.", "Grandparents.", "Ask them."], explain: "Asking older people helps us learn about the past." },
-      { type: "mcq", q: "Which is a good question for Gogo?", options: ["'What games did you play as a child?'", "'Why are you old?'", "'Can I have sweets?'", "'Where is the TV?'"], answer: 0, hints: ["It is about the past.", "And polite.", "The first."], explain: "It asks politely about her childhood." },
+      { type: "order", q: "Put the steps for finding out about Gogo’s childhood in order.", items: ["Choose a topic", "Write a question about it", "Ask Gogo the question", "Listen to her answer"], orderLabel: "first to last", hints: ["What do you need before you can ask your question?"], explain: "Choose what to learn about, prepare a question, ask and listen." },
+      { type: "sort", q: "Sort the questions for Gogo. Do they ask about the past or about now?", items: ["What did you play as a child?", "What do you play today?", "Where do you live now?", "Where did you grow up?"], bins: ["Now", "Past"], answer: [1, 0, 0, 1], hints: ["Look for did or a word like today."], explain: "Did points to the past. Today and now ask about the present." },
       { type: "mcq", q: "What is something that has stayed the same?", options: ["Families eat meals together", "Everyone has a phone", "People cook on wood fires", "Nobody walks"], answer: 0, hints: ["Then and now.", "Something people still do.", "Eating together."], explain: "Families eating together hasn't changed." }
     ],
     reflect: R("Comparing then and now", "Asking good questions"),
@@ -148,8 +150,8 @@
     ],
     example: { q: "A shape has 5 sides. What is it called?", steps: ["Count the sides: 5.", "A 5-sided shape is a pentagon.", "It also has 5 corners."] },
     questions: [
-      { type: "num", q: "How many sides does a triangle have?", answer: "3", options: ["3", "4", "5", "0"], hints: ["Tri means three.", "Count them.", "3."], explain: "A triangle has 3 sides." },
-      { type: "mcq", q: "Which shape has no corners?", pics: ["⭕", "🔺", "⬛"], options: ["Circle", "Triangle", "Square"], answer: 0, hints: ["It is round.", "No points.", "Circle."], explain: "A circle has no corners." },
+      { type: "sort", q: "Match each shape to its number of straight sides.", items: ["Triangle", "Square", "Hexagon"], bins: ["6", "3", "4"], answer: [1, 2, 0], hints: ["Trace the edges and count each side once."], explain: "A triangle has three sides, a square has four and a hexagon has six." },
+      { type: "order", q: "Order the shapes from fewest corners to most.", items: ["Circle", "Triangle", "Square", "Hexagon"], orderLabel: "first to last", hints: ["Start with the shape that has no corners."], explain: "A circle has no corners. The other shapes have three, four and six corners." },
       { type: "num", q: "How many sides does a hexagon have?", answer: "6", options: ["6", "5", "8", "4"], hints: ["Like a honeycomb cell.", "Hex means six.", "6."], explain: "A hexagon has 6 sides." },
       { type: "mcq", q: "What makes a square different from other rectangles?", options: ["All 4 sides are equal", "It has 3 sides", "It is round", "It has no corners"], answer: 0, hints: ["Both have 4 sides.", "A square's sides are…", "…all equal."], explain: "A square has 4 equal sides." }
     ],
@@ -158,19 +160,19 @@
     teacher: "Shows identifying and describing 2D shapes by their properties (thinker).",
     done: "Describe shapes by counting their sides and corners." },
 
-  { ...LA, id: "pyp3-poem", grade: 3, title: "Patterns in poems", topic: "Reading: poetry", category: "Creativity",
+  { ...LA, id: "pyp3-poem", passage: rainPoem, grade: 3, title: "Patterns in poems", topic: "Reading: poetry", category: "Creativity",
     caps: pyp("Language", "reading and writing poetry (rhythm, repetition and rhyme)"),
     intention: "Today I am finding patterns in a poem.", prompt: "Do you know a song you can clap along to?",
     lesson: [
       IDEA("Poets use patterns of sound to express ideas and feelings.", "Form", "Communicators"),
-      { h: "A poem", say: "Rain on the roof, tap tap tap. Rain on the road, slap slap slap. Rain on my nose, I laugh, I clap!", html: P("Rain on the roof, tap tap tap.<br>Rain on the road, slap slap slap.<br>Rain on my nose, I laugh, I clap!") },
+      { h: "A poem", say: "Rain on the roof, tap tap tap. Rain on the road, slap slap slap. Rain on my nose, I laugh, I clap!", html: rainPoem },
       { h: "Repetition and rhyme", say: "The poem repeats 'Rain on the'. Tap, slap and clap rhyme. Patterns make poems fun to say aloud.", html: chainRow(["Repetition: Rain on the…", "Rhyme: tap, slap, clap"]) }
     ],
     example: { q: "Which words rhyme in the poem?", steps: ["Look at the ends of the lines.", "Tap, slap, clap.", "They all end in 'ap'."] },
     questions: [
       { type: "mcq", q: "Which words are repeated at the start of each line?", options: ["Rain on the", "I laugh", "Tap tap", "My nose"], answer: 0, hints: ["Look at how each line starts.", "The same three words.", "Rain on the."], explain: "Each line begins with 'Rain on the'." },
-      { type: "mcq", q: "Which word rhymes with 'tap'?", options: ["clap", "rain", "roof", "nose"], answer: 0, hints: ["Same ending sound.", "-ap.", "Clap."], explain: "Tap and clap both end in 'ap'." },
-      { type: "mcq", q: "What sound does the rain make on the roof?", options: ["tap tap tap", "slap slap slap", "boom", "whoosh"], answer: 0, hints: ["Read the first line.", "On the roof.", "Tap tap tap."], explain: "On the roof it goes tap tap tap." },
+      { type: "sort", q: "Sort words by the sound at the end.", items: ["tap", "rain", "train", "clap"], bins: ["Rhymes with plain", "Rhymes with slap"], answer: [1, 0, 0, 1], hints: ["Say the last part of each word aloud."], explain: "Tap and clap rhyme with slap. Rain and train rhyme with plain." },
+      { type: "sort", q: "Match each part of the rain poem to its sound or action.", items: ["On the roof", "On the road", "On my nose"], bins: ["Laugh and clap", "Tap tap tap", "Slap slap slap"], answer: [1, 2, 0], hints: ["Read each line to the end."], explain: "The roof goes tap, the road goes slap and the speaker laughs and claps." },
       { type: "mcq", q: "How does the speaker feel at the end?", options: ["Happy", "Scared", "Angry", "Bored"], answer: 0, hints: ["Look at the last line.", "I laugh, I clap.", "Happy."], explain: "Laughing and clapping show happiness." }
     ],
     reflect: R("Saying it aloud", "Clapping the rhythm", "Finding the rhymes"),
@@ -188,9 +190,9 @@
     ],
     example: { q: "Continue the pattern: red, blue, red, blue, …", steps: ["Look at what repeats.", "Red, then blue.", "The next colour is red."] },
     questions: [
-      { type: "mcq", q: "What comes next? 🔺🔷🔺🔷", pics: ["🔺", "🔷", "⭐"], options: ["Triangle", "Diamond", "Star"], answer: 0, hints: ["Triangle, diamond, triangle, diamond…", "It repeats.", "Triangle."], explain: "The pattern repeats triangle, diamond." },
+      { type: "order", q: "Build two repeats of a pattern. Start with a triangle and alternate with a diamond.", items: ["Triangle", "Diamond", "Triangle", "Diamond"], orderLabel: "first to last", hints: ["Repeat the first pair in the same order."], explain: "Triangle then diamond is the part that repeats." },
       { type: "mcq", q: "Why might people use special colours in beadwork?", options: ["To share messages and show who they are", "Because they ran out of other colours", "To make it heavier", "For no reason"], answer: 0, hints: ["Colours can have meaning.", "They express identity.", "Messages."], explain: "Colours and patterns can carry meaning." },
-      { type: "mcq", q: "What is a pattern?", options: ["Something that repeats in a regular way", "A single dot", "A messy scribble", "A blank page"], answer: 0, hints: ["Look for repeating.", "In order.", "Repeats regularly."], explain: "A pattern repeats in a regular way." },
+      { type: "sort", q: "Sort the rows. Which repeat a pair twice?", items: ["A B A B", "A B B A", "X Y X Y", "X Y Y X"], bins: ["Repeats a pair", "Changes the pair"], answer: [0, 1, 0, 1], hints: ["Check whether the last two letters match the first two in order."], explain: "A B and X Y repeat in the same order in the repeating rows." },
       { type: "mcq", q: "Which shows being open-minded about art from another culture?", options: ["Asking what the patterns mean", "Saying it is strange", "Ignoring it", "Laughing at it"], answer: 0, hints: ["Open-minded means curious and respectful.", "Ask questions.", "The first."], explain: "Asking about meaning shows respect and curiosity." }
     ],
     reflect: R("Continuing patterns", "Learning what symbols mean", "Designing my own"),
@@ -210,8 +212,8 @@
     example: { q: "What is 2/5 of 20?", steps: ["Find 1/5: 20 ÷ 5 = 4.", "2/5 is two of those.", "2 × 4 = 8."] },
     questions: [
       { type: "mcq", q: "A cake is cut into 8 equal pieces. What fraction is one piece?", options: ["1/8", "1/4", "8", "1/2"], answer: 0, hints: ["8 equal parts.", "One of them.", "1/8."], explain: "One of 8 equal parts is 1/8." },
-      { type: "num", q: "What is 1/4 of 16?", answer: "4", options: ["4", "12", "8", "64"], hints: ["Divide by 4.", "16 ÷ 4.", "4."], explain: "16 ÷ 4 = 4." },
-      { type: "num", q: "What is 3/4 of 12?", answer: "9", options: ["9", "3", "4", "16"], hints: ["1/4 of 12 = 3.", "Three of those.", "3 × 3."], explain: "3 × 3 = 9." },
+      { type: "sort", q: "Match each set of counters to half the set.", items: ["8 counters", "12 counters", "10 counters"], bins: ["5", "4", "6"], answer: [1, 2, 0], hints: ["Share each set equally between two people."], explain: "The equal shares are four, six and five counters." },
+      { type: "sort", q: "Match each total to three quarters of it.", items: ["12 counters", "8 counters", "16 counters"], bins: ["6", "12", "9"], answer: [2, 0, 1], hints: ["Find one quarter first. Then triple it."], explain: "Three quarters of 12 is 9, of 8 is 6 and of 16 is 12." },
       { type: "mcq", q: "Why must the parts be equal?", options: ["So the sharing is fair", "To make more pieces", "Because it looks nice", "It doesn't matter"], answer: 0, hints: ["Fractions mean equal parts.", "Fair shares.", "Fairness."], explain: "Fractions only work when the parts are equal." }
     ],
     reflect: R("Drawing equal parts", "Dividing by the bottom number"),
@@ -229,10 +231,10 @@
     ],
     example: { q: "Write a slogan for a poster about picking up litter.", steps: ["Keep it short.", "Make it catchy.", "'Bin it, don't drop it!'"] },
     questions: [
-      { type: "mcq", q: "Which is the best slogan?", options: ["Bin it, don't drop it!", "Litter exists in many places around the school grounds.", "Hello.", "Rubbish."], answer: 0, hints: ["Short and catchy.", "Tells you what to do.", "The first."], explain: "It is short, catchy and tells people what to do." },
+      { type: "sort", q: "Sort the poster lines by purpose.", items: ["Join our club!", "We meet on Tuesdays.", "Sign up today!", "The room has six tables."], bins: ["Gives information", "Calls for action"], answer: [1, 0, 1, 0], hints: ["Look for a verb asking the reader to act."], explain: "Join and sign up ask the reader to do something." },
       { type: "mcq", q: "What should a persuasive poster tell people?", options: ["Exactly what to do", "A long story", "Nothing", "Only the date"], answer: 0, hints: ["Persuade means get them to act.", "An action.", "What to do."], explain: "It should give a clear action." },
       { type: "mcq", q: "Why add a picture?", options: ["To catch people's attention quickly", "To fill space", "Because words are banned", "To confuse people"], answer: 0, hints: ["People walk past posters.", "Pictures are quick to see.", "Attention."], explain: "Pictures catch attention fast." },
-      { type: "mcq", q: "Which reason best persuades people to save water?", options: ["'Every drop we save helps our town in a drought.'", "'Water is wet.'", "'I like water.'", "'Taps are metal.'"], answer: 0, hints: ["It explains why it matters.", "A real reason.", "The first."], explain: "It gives a real reason that matters." }
+      { type: "order", q: "Build a persuasive message. Start with the request and give the reason last.", items: ["Please bring", "a reusable bottle", "because it helps us", "cut down on waste."], orderLabel: "first to last", hints: ["Find the word that introduces a reason."], explain: "The message asks for an action and explains how it helps." }
     ],
     reflect: R("Making a catchy slogan", "Choosing a picture", "Giving a reason"),
     parent: "Your child designed a persuasive poster with a slogan, image and reason.",
@@ -249,8 +251,8 @@
     ],
     example: { q: "Why is a wheelbarrow easier than carrying bricks?", steps: ["The wheel rolls, so you don't drag the load.", "The handles act as a lever.", "Together they make the load feel lighter to move."] },
     questions: [
-      { type: "mcq", q: "Which is a lever?", pics: ["🎢", "🪜", "🧱"], options: ["A see-saw", "A ladder", "A brick"], answer: 0, hints: ["It turns on a point.", "Up and down.", "See-saw."], explain: "A see-saw turns on a fulcrum." },
-      { type: "mcq", q: "What is a fulcrum?", options: ["The point a lever turns on", "A type of wheel", "A heavy load", "A ramp"], answer: 0, hints: ["The middle of a see-saw.", "Where it balances.", "The turning point."], explain: "The fulcrum is the turning point of a lever." },
+      { type: "sort", q: "Match each object to the simple machine it uses.", items: ["Seesaw", "Loading ramp", "Cart wheel and rod"], bins: ["Inclined plane", "Wheel and axle", "Lever"], answer: [2, 0, 1], hints: ["Which object turns on a fixed support in the middle?"], explain: "A seesaw is a lever. A ramp slopes and a cart wheel turns on an axle." },
+      { type: "sort", q: "Match the parts of a seesaw to their jobs.", items: ["Central support", "Long board", "Downward push"], bins: ["Effort", "Fulcrum", "Lever arm"], answer: [1, 2, 0], hints: ["Find the point around which the board turns."], explain: "The support is the fulcrum, the board acts as the lever arm and the push supplies effort." },
       { type: "mcq", q: "Why use a ramp to load a heavy box onto a truck?", options: ["It takes less effort than lifting straight up", "It is faster to climb", "Boxes like ramps", "It makes the box lighter"], answer: 0, hints: ["Push gradually.", "Instead of lifting.", "Less effort."], explain: "A ramp spreads the effort over a longer distance." },
       { type: "mcq", q: "What do wheels help with?", options: ["Moving heavy loads more easily", "Making things heavier", "Stopping things", "Lifting straight up"], answer: 0, hints: ["They roll.", "Less dragging.", "Moving loads."], explain: "Wheels roll, making loads easier to move." }
     ],
@@ -271,8 +273,8 @@
     example: { q: "A garden bed is 6 m long and 2 m wide. Find the perimeter and area.", steps: ["Perimeter: 6 + 2 + 6 + 2 = 16 m.", "Area: 6 × 2 = 12 m².", "Fencing needs 16 m; soil covers 12 m²."] },
     questions: [
       { type: "num", q: "Find the perimeter of a rectangle 4 m by 2 m, in metres.", answer: "12", options: ["12", "8", "6", "16"], hints: ["Add all four sides.", "4 + 2 + 4 + 2.", "12."], explain: "4 + 2 + 4 + 2 = 12 m." },
-      { type: "num", q: "Find the area of a rectangle 7 cm by 3 cm, in cm².", answer: "21", options: ["21", "20", "10", "14"], hints: ["Length × width.", "7 × 3.", "21."], explain: "7 × 3 = 21 cm²." },
-      { type: "mcq", q: "You want to put a fence around a field. What do you need?", options: ["The perimeter", "The area", "The weight", "The height"], answer: 0, hints: ["A fence goes around.", "Distance around.", "Perimeter."], explain: "A fence goes around, so you need the perimeter." },
+      { type: "order", q: "Order these rectangles by area, smallest first. Sides are in centimetres.", items: ["3 by 4", "4 by 4", "7 by 3", "5 by 5"], orderLabel: "first to last", hints: ["Multiply each pair of lengths."], explain: "The areas are 12, 16, 21 and 25 square centimetres." },
+      { type: "sort", q: "Which measurement is needed for each job?", items: ["Fence a field", "Tile a floor", "Paint a wall", "Edge a garden"], bins: ["Area", "Perimeter"], answer: [1, 0, 0, 1], hints: ["Decide whether the job covers a surface or follows an edge."], explain: "Fencing and edging follow the boundary. Tiling and painting cover a surface." },
       { type: "mcq", q: "You want to cover a floor with tiles. What do you need?", options: ["The area", "The perimeter", "The temperature", "The time"], answer: 0, hints: ["Tiles cover the inside.", "Space inside.", "Area."], explain: "Tiles cover the space inside: the area." }
     ],
     reflect: R("Around or inside?", "Adding sides", "Multiplying length by width"),
@@ -290,8 +292,8 @@
     ],
     example: { q: "Write a first sentence for a report about a school clean-up.", steps: ["Who: Grade 5 learners. What: cleaned the river. Where: Mngeni River.", "When: on Friday. Why: to protect wildlife.", "'On Friday, Grade 5 learners cleaned the banks of the Mngeni River to protect wildlife.'"] },
     questions: [
-      { type: "mcq", q: "What is a headline?", options: ["A short title that grabs attention", "The last sentence", "A picture", "The writer's name"], answer: 0, hints: ["It is at the top.", "Short and bold.", "A title."], explain: "A headline is a short, attention-grabbing title." },
-      { type: "mcq", q: "Which question is NOT one of the five Ws?", options: ["Which colour?", "Who?", "Where?", "Why?"], answer: 0, hints: ["Who, what, where, when, why.", "Which one is missing?", "Which colour?"], explain: "The five Ws are who, what, where, when and why." },
+      { type: "sort", q: "Match the news features to their purposes.", items: ["Headline", "Opening paragraph", "Direct quote"], bins: ["Gives the key facts", "Reports exact words", "Attracts attention"], answer: [2, 0, 1], hints: ["Find the short title above the story."], explain: "A headline attracts attention, the opening gives key facts and a quote records someone’s words." },
+      { type: "sort", q: "Match the questions to the details they ask for.", items: ["Who?", "Where?", "Why?"], bins: ["Place", "Reason", "Person"], answer: [2, 0, 1], hints: ["Which question asks for a cause?"], explain: "Who asks about a person, where about a place and why about a reason." },
       { type: "mcq", q: "What comes first in a news report?", options: ["The most important facts", "The smallest details", "The writer's opinion", "A joke"], answer: 0, hints: ["Readers may stop early.", "Give them the key facts.", "Most important."], explain: "The most important facts come first." },
       { type: "mcq", q: "Why should a reporter check their facts?", options: ["So the report is true and fair", "To make it longer", "Because it is fun", "It doesn't matter"], answer: 0, hints: ["People trust the news.", "It must be true.", "True and fair."], explain: "Reporters are responsible for telling the truth." }
     ],
@@ -311,7 +313,7 @@
     example: { q: "Why is money easier than swapping?", steps: ["Swapping only works if both people want what the other has.", "Money can be used to buy anything.", "So money makes trade easier."] },
     questions: [
       { type: "mcq", q: "Which is a need?", pics: ["💧", "🎮", "🧸"], options: ["Water", "A game", "A teddy"], answer: 0, hints: ["We can't live without it.", "We drink it.", "Water."], explain: "Water is a need." },
-      { type: "mcq", q: "What is bartering?", options: ["Swapping goods without money", "Saving money", "Building a shop", "Growing food"], answer: 0, hints: ["Long ago.", "Swapping.", "Without money."], explain: "Bartering is swapping goods directly." },
+      { type: "sort", q: "Sort the exchanges by how the goods are paid for.", items: ["Maize for beans", "Coins for bread", "Money for fruit", "Eggs for flour"], bins: ["Money", "Barter"], answer: [1, 0, 0, 1], hints: ["Find exchanges of goods for other goods."], explain: "Barter swaps goods directly. The other exchanges use money." },
       { type: "order", q: "Put bread's journey in order.", items: ["Farm grows wheat", "Bakery makes bread", "Truck delivers it", "Shop sells it"], orderLabel: "first to last", hints: ["Wheat comes first.", "Bread is made from wheat.", "It is sold last."], explain: "Farm, bakery, truck, shop." },
       { type: "mcq", q: "What would happen if the trucks stopped running?", options: ["Shops would run out of bread", "Nothing", "Farms would close at once", "Bread would be cheaper"], answer: 0, hints: ["The bread can't reach the shop.", "Everything is connected.", "Empty shelves."], explain: "Without delivery, shops can't get bread." }
     ],
@@ -331,8 +333,8 @@
     ],
     example: { q: "Find the mean of 4, 6, 8.", steps: ["Add: 4 + 6 + 8 = 18.", "There are 3 values.", "18 ÷ 3 = 6."] },
     questions: [
-      { type: "num", q: "Find the mean of 2, 4, 6, 8.", answer: "5", options: ["5", "20", "4", "6"], hints: ["Add: 20.", "4 values.", "20 ÷ 4."], explain: "20 ÷ 4 = 5." },
-      { type: "num", q: "Find the median of 3, 9, 5.", answer: "5", options: ["5", "9", "3", "17"], hints: ["Put them in order: 3, 5, 9.", "The middle value.", "5."], explain: "In order: 3, 5, 9. The median is 5." },
+      { type: "order", q: "Put the steps for finding the mean of 2, 4, 6 and 8 in order.", items: ["Add the four values", "Write the total of 20", "Divide 20 by four", "Record the mean of five"], orderLabel: "first to last", hints: ["Find the total before sharing it equally."], explain: "The total is 20. Dividing by four gives a mean of five." },
+      { type: "order", q: "Find the median of 9, 3 and 5 by ordering them from smallest to largest.", items: ["3", "5", "9"], orderLabel: "first to last", hints: ["Put the smallest value first. Look for the middle position."], explain: "Five sits between three and nine, so the median is five." },
       { type: "num", q: "Find the mode of 2, 3, 3, 7, 3, 5.", answer: "3", options: ["3", "2", "7", "5"], hints: ["Most common.", "3 appears three times.", "3."], explain: "3 appears most often." },
       { type: "num", q: "Find the range of 12, 4, 9, 15.", answer: "11", options: ["11", "15", "4", "40"], hints: ["Highest − lowest.", "15 − 4.", "11."], explain: "15 − 4 = 11." }
     ],
@@ -351,9 +353,9 @@
     ],
     example: { q: "How might the window repairer tell the story?", steps: ["Think about what they see and care about.", "A job to do; glass to measure.", "'I was called to fix a window broken by a soccer ball. It took an hour.'"] },
     questions: [
-      { type: "mcq", q: "How does Zola feel?", options: ["Sorry", "Proud", "Bored", "Excited"], answer: 0, hints: ["'I felt terrible.'", "It was an accident.", "Sorry."], explain: "Zola feels terrible and sorry." },
+      { type: "sort", q: "Match each detail to the person who reports it.", items: ["Kicked the ball", "Was reading", "Felt frightened", "Felt sorry"], bins: ["Mr Pillay", "Zola"], answer: [1, 0, 0, 1], hints: ["Which person was inside when the window broke?"], explain: "Zola kicked the ball and felt sorry. Mr Pillay was reading and got a fright." },
       { type: "mcq", q: "Why does Mr Pillay get a fright?", options: ["He didn't know a ball was coming", "He dislikes soccer", "He saw Zola kick it", "He was expecting it"], answer: 0, hints: ["He was reading.", "It was sudden.", "A surprise."], explain: "He didn't expect it, so it frightened him." },
-      { type: "mcq", q: "What does Zola know that Mr Pillay doesn't?", options: ["It was an accident", "The window is broken", "It is a ball", "It is Saturday"], answer: 0, hints: ["Mr Pillay only sees the result.", "Zola knows the cause.", "An accident."], explain: "Zola knows it wasn't on purpose." },
+      { type: "sort", q: "Sort the observations by viewpoint.", items: ["I knew it was an accident.", "I heard the window break while reading.", "I did not mean to break it."], bins: ["Zola", "Mr Pillay"], answer: [0, 1, 0], hints: ["Who knows the kicker’s intention directly?"], explain: "Zola knows the kick was accidental. Mr Pillay experiences the unexpected noise." },
       { type: "mcq", q: "Which shows being open-minded?", options: ["Listening to both sides before deciding", "Only believing your friend", "Refusing to listen", "Deciding straight away"], answer: 0, hints: ["Open-minded means considering others.", "Both sides.", "Listen first."], explain: "Hearing both perspectives is open-minded." }
     ],
     reflect: R("Comparing the two tellings", "Thinking about what each person knows"),
@@ -372,8 +374,8 @@
     example: { q: "A leaking tap wastes 20 litres a day. How much is that in a week?", steps: ["7 days in a week.", "20 × 7.", "140 litres wasted."] },
     questions: [
       { type: "mcq", q: "What happens during evaporation?", options: ["Water is heated and turns into vapour", "Rain falls", "Water freezes", "Clouds disappear"], answer: 0, hints: ["The sun heats water.", "It rises.", "Vapour."], explain: "Heated water evaporates into vapour." },
-      { type: "num", q: "A leaking tap wastes 15 litres a day. How much in 4 days, in litres?", answer: "60", options: ["60", "19", "11", "45"], hints: ["15 × 4.", "Count in fifteens.", "60."], explain: "15 × 4 = 60 litres." },
-      { type: "mcq", q: "Which action saves water?", options: ["Fixing a leaking tap", "Leaving the tap running", "Washing the car every day", "Long showers"], answer: 0, hints: ["Stop the waste.", "Leaks waste water.", "Fix it."], explain: "Fixing leaks stops water being wasted." },
+      { type: "order", q: "A tap loses 15 litres each hour. Order the totals after one, two, three and four hours.", items: ["15 litres", "30 litres", "45 litres", "60 litres"], orderLabel: "first to last", hints: ["Add the same amount for each hour."], explain: "Four lots of fifteen litres make sixty litres." },
+      { type: "sort", q: "Group the actions by their effect on water use.", items: ["Repair a leaking tap", "Leave a tap dripping", "Turn off an unused tap", "Let water overflow"], bins: ["Saves water", "Wastes water"], answer: [0, 1, 0, 1], hints: ["Check whether water is running without a purpose."], explain: "Repairs and turning taps off reduce losses. Drips and overflow waste water." },
       { type: "mcq", q: "Why should we save water even if we have plenty at home?", options: ["Water is shared, so our use affects others", "Water is free", "Saving is boring", "It doesn't matter"], answer: 0, hints: ["Rivers and dams are shared.", "Other people need it.", "Shared."], explain: "Water comes from shared sources, so our choices affect others." }
     ],
     reflect: R("Following the water cycle", "Calculating water waste", "Thinking about others"),

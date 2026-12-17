@@ -39,20 +39,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the value of the 7 in 742?",
-     "options": [
-      "700",
+     "type": "sort",
+     "q": "Match each number to the value of its 7.",
+     "items": [
+      "742",
+      "427",
+      "274"
+     ],
+     "bins": [
       "70",
+      "700",
       "7"
      ],
-     "answer": 0,
-     "hints": [
-      "Which place is the 7 in?",
-      "It is the first of three digits.",
-      "That is the hundreds place."
+     "answer": [
+      1,
+      2,
+      0
      ],
-     "explain": "The 7 is in the hundreds place, so it is worth 700."
+     "hints": [
+      "Find the 7. Is it in the hundreds, tens or ones place?"
+     ],
+     "explain": "In 742 the 7 is worth 700. In 427 it is worth 7 and in 274 it is worth 70."
     },
     {
      "type": "mcq",
@@ -71,20 +78,19 @@
      "explain": "600 + 0 + 3 = 603."
     },
     {
-     "type": "mcq",
-     "q": "Which number is bigger?",
-     "options": [
+     "type": "order",
+     "q": "Put the numbers in order from smallest to biggest.",
+     "items": [
       "815",
-      "851"
+      "851",
+      "858",
+      "885"
      ],
-     "fixed": true,
-     "answer": 1,
+     "orderLabel": "first to last",
      "hints": [
-      "The hundreds are the same.",
-      "Compare the tens.",
-      "5 tens is more than 1 ten."
+      "All have eight hundreds. Compare the tens before the ones."
      ],
-     "explain": "851 is bigger because 5 tens is more than 1 ten."
+     "explain": "815 has just one ten. Of the two numbers with five tens, 851 has fewer ones than 858. 885 has the most tens."
     },
     {
      "type": "num",
@@ -189,36 +195,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is 4 times 6?",
-     "options": [
-      "24",
-      "10",
-      "20"
+     "type": "order",
+     "q": "Count the eggs in four boxes of six. Start with one box and add one box at a time.",
+     "items": [
+      "6",
+      "12",
+      "18",
+      "24"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "6 groups of 4.",
-      "Count in 4s six times.",
-      "4, 8, 12, 16, 20, 24."
+      "Add six each time."
      ],
-     "explain": "4 × 6 = 24."
+     "explain": "Four groups of six make 24 eggs."
     },
     {
-     "type": "mcq",
-     "q": "What is 30 divided by 3?",
-     "options": [
-      "10",
-      "3",
-      "27"
+     "type": "sort",
+     "q": "Match each division to the number in each equal share.",
+     "items": [
+      "30 ÷ 3",
+      "24 ÷ 4",
+      "18 ÷ 3",
+      "20 ÷ 2"
      ],
-     "answer": 0,
+     "bins": [
+      "6",
+      "10"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "How many 3s make 30?",
-      "3 × what = 30?",
-      "3 × 10 = 30."
+      "Multiply a possible share by the number of groups to check it."
      ],
-     "explain": "30 ÷ 3 = 10."
+     "explain": "Three tens make 30 and two tens make 20. Four sixes make 24 and three sixes make 18."
     },
     {
      "type": "num",
@@ -255,20 +268,28 @@
      "explain": "23 ÷ 4 = 5 remainder 3. Each child gets 5."
     },
     {
-     "type": "mcq",
-     "q": "Which is the same as 2 × 8?",
-     "options": [
-      "8 × 2",
-      "2 + 8",
-      "8 − 2"
+     "type": "sort",
+     "q": "Group the sums that have the same total.",
+     "items": [
+      "2 × 8",
+      "6 × 2",
+      "2 × 6",
+      "8 × 2"
      ],
-     "answer": 0,
+     "bins": [
+      "12",
+      "16"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "You can swap the numbers when you multiply.",
-      "2 groups of 8 is the same as 8 groups of 2.",
-      "8 × 2."
+      "Try swapping the two numbers in a multiplication."
      ],
-     "explain": "2 × 8 = 8 × 2 = 16."
+     "explain": "Two eights and eight twos both make 16. Two sixes and six twos both make 12."
     }
    ],
    "reflect": {
@@ -339,20 +360,28 @@
      "explain": "2 of 5 parts are shaded: 2/5."
     },
     {
-     "type": "mcq",
-     "q": "Which fraction is the same as one half?",
-     "options": [
+     "type": "sort",
+     "q": "Group the fractions by their size.",
+     "items": [
       "2/4",
-      "1/4",
-      "2/3"
+      "2/8",
+      "3/6",
+      "1/4"
      ],
-     "answer": 0,
+     "bins": [
+      "One quarter",
+      "One half"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Half of 4 parts is …",
-      "2 parts.",
-      "2/4."
+      "For one half the top number is half the bottom number."
      ],
-     "explain": "2/4 = 1/2."
+     "explain": "Two fourths and three sixths each equal one half. Two eighths equal one quarter."
     },
     {
      "type": "mcq",
@@ -371,21 +400,27 @@
      "explain": "1/3 is bigger than 1/6."
     },
     {
-     "type": "num",
-     "q": "What is one third of 12?",
-     "answer": "4",
-     "options": [
+     "type": "sort",
+     "q": "Match each number of counters to one third of it.",
+     "items": [
+      "12 counters",
+      "9 counters",
+      "15 counters"
+     ],
+     "bins": [
+      "5",
       "4",
-      "3",
-      "9",
-      "6"
+      "3"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Share 12 into 3 equal groups.",
-      "12 ÷ 3.",
-      "3 × 4 = 12."
+      "Share each set into three equal groups. Count one group."
      ],
-     "explain": "One third of 12 is 4."
+     "explain": "Three groups of four make 12. A third of nine is three and a third of 15 is five."
     },
     {
      "type": "order",
@@ -455,20 +490,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which unit would you use for the mass of a watermelon?",
-     "options": [
-      "kilograms",
-      "millilitres",
-      "centimetres"
+     "type": "sort",
+     "q": "Match each measurement to a suitable unit.",
+     "items": [
+      "Mass of a watermelon",
+      "Length of a room",
+      "Water in a bucket"
      ],
-     "answer": 0,
+     "bins": [
+      "Litres",
+      "Kilograms",
+      "Metres"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Mass means how heavy.",
-      "A watermelon is heavy.",
-      "Kilograms."
+      "Which one measures how much liquid a container holds?"
      ],
-     "explain": "A watermelon's mass is measured in kilograms."
+     "explain": "We can weigh a watermelon in kilograms, measure a room in metres and measure water in litres."
     },
     {
      "type": "mcq",
@@ -503,21 +545,27 @@
      "explain": "A cup holds about 250 ml."
     },
     {
-     "type": "num",
-     "q": "A rope is 3 metres long. How many centimetres is that?",
-     "answer": "300",
-     "options": [
-      "300",
-      "30",
-      "3",
-      "103"
+     "type": "sort",
+     "q": "Match each rope length to the same length in centimetres.",
+     "items": [
+      "3 m",
+      "1 m",
+      "2 m"
+     ],
+     "bins": [
+      "100 cm",
+      "200 cm",
+      "300 cm"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "1 metre is 100 cm.",
-      "3 metres is 3 × 100.",
-      "300 cm."
+      "Count a hundred centimetres for each metre."
      ],
-     "explain": "3 m = 300 cm."
+     "explain": "One metre is 100 cm. Two metres are 200 cm and three metres are 300 cm."
     },
     {
      "type": "sort",
@@ -614,36 +662,51 @@
      "explain": "Insects have six legs."
     },
     {
-     "type": "mcq",
-     "q": "What is a big group of ants called?",
-     "options": [
-      "A colony",
-      "A herd",
-      "A flock"
+     "type": "sort",
+     "q": "Match each word from Amazing Ants to its meaning.",
+     "items": [
+      "Colony",
+      "Scent trail",
+      "Queen"
      ],
-     "answer": 0,
+     "bins": [
+      "A smell to follow",
+      "An ant that lays eggs",
+      "A group of ants"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Look under Living together.",
-      "It starts with c.",
-      "A colony."
+      "Look back at the parts about living together and finding food."
      ],
-     "explain": "A group of ants is a colony."
+     "explain": "A colony is a group of ants. A scent trail guides ants to food. The queen lays eggs."
     },
     {
-     "type": "mcq",
-     "q": "Who lays the eggs?",
-     "options": [
-      "The queen",
-      "The worker ants",
-      "The soldiers"
+     "type": "sort",
+     "q": "Sort the jobs in the colony.",
+     "items": [
+      "Find food",
+      "Lay eggs",
+      "Build the nest",
+      "Care for young ants"
      ],
-     "answer": 0,
+     "bins": [
+      "Queen",
+      "Workers"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "Look under Living together.",
-      "Each colony has one.",
-      "The queen."
+      "Read the paragraph called Hard workers."
      ],
-     "explain": "The queen lays the eggs."
+     "explain": "The queen lays eggs. Workers find food, build the nest and care for the young."
     },
     {
      "type": "mcq",
@@ -662,20 +725,18 @@
      "explain": "The text is about how ants live together and help nature."
     },
     {
-     "type": "mcq",
-     "q": "How do ants help the soil?",
-     "options": [
-      "They dig tunnels that let in air and water",
-      "They eat the soil",
-      "They make it hot"
+     "type": "order",
+     "q": "Show how ants help the soil. Put the cause first.",
+     "items": [
+      "Ants dig underground",
+      "Tunnels form",
+      "Air and water enter the soil"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look under Why ants matter.",
-      "Tunnels.",
-      "Air and water get in."
+      "What makes a path into the soil?"
      ],
-     "explain": "Ant tunnels let air and water into the soil."
+     "explain": "Digging makes tunnels. Air and water can pass through them."
     }
    ],
    "reflect": {
@@ -729,52 +790,57 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "I brushed my teeth … I went to bed.",
-     "options": [
+     "type": "order",
+     "q": "Start with I. Join the two actions in the order they happened. Brushing came first.",
+     "items": [
+      "I",
+      "brushed my teeth",
       "and",
-      "but",
-      "because"
+      "went to bed."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Both things happened.",
-      "One idea is added to the other.",
-      "And."
+      "Put the joining word between the actions."
      ],
-     "explain": "I brushed my teeth and I went to bed."
+     "explain": "I brushed my teeth and went to bed. And joins the two actions."
     },
     {
-     "type": "mcq",
-     "q": "The shop was open, … it had no bread.",
-     "options": [
+     "type": "sort",
+     "q": "Match each joining word to its job.",
+     "items": [
       "but",
-      "and",
-      "because"
-     ],
-     "answer": 0,
-     "hints": [
-      "Is the second part a surprise?",
-      "Open, but no bread.",
-      "But."
-     ],
-     "explain": "The shop was open, but it had no bread."
-    },
-    {
-     "type": "mcq",
-     "q": "We stayed inside … it was storming.",
-     "options": [
       "because",
-      "but",
       "and"
      ],
-     "answer": 0,
-     "hints": [
-      "Why did we stay inside?",
-      "It gives a reason.",
-      "Because."
+     "bins": [
+      "Adds an idea",
+      "Shows a contrast",
+      "Gives a reason"
      ],
-     "explain": "We stayed inside because it was storming."
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Which word helps answer why?"
+     ],
+     "explain": "“But” shows a contrast. “Because” gives a reason. “And” adds another idea."
+    },
+    {
+     "type": "order",
+     "q": "Start with We. Build a sentence that gives the reason after the action.",
+     "items": [
+      "We",
+      "stayed inside",
+      "because",
+      "it was storming."
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "The part after because tells us why."
+     ],
+     "explain": "We stayed inside because it was storming. The storm explains why we stayed inside."
     },
     {
      "type": "mcq",
@@ -860,36 +926,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word means the same as small?",
-     "options": [
-      "little",
-      "huge",
-      "tall"
+     "type": "sort",
+     "q": "Match each word to another word with a similar meaning.",
+     "items": [
+      "small",
+      "begin",
+      "quick"
      ],
-     "answer": 0,
+     "bins": [
+      "start",
+      "fast",
+      "little"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Synonym means same.",
-      "Small means not big.",
-      "Little."
+      "Try swapping the word in a sentence. Does the meaning stay the same?"
      ],
-     "explain": "Small and little are synonyms."
+     "explain": "Small means little, begin means start and quick means fast."
     },
     {
-     "type": "mcq",
-     "q": "Which word is the opposite of early?",
-     "options": [
-      "late",
-      "soon",
-      "first"
+     "type": "sort",
+     "q": "Match each word to its opposite.",
+     "items": [
+      "early",
+      "quiet",
+      "empty"
      ],
-     "answer": 0,
+     "bins": [
+      "noisy",
+      "full",
+      "late"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Antonym means opposite.",
-      "If you are not early, you are …",
-      "Late."
+      "Think of arriving before or after school starts."
      ],
-     "explain": "Early and late are antonyms."
+     "explain": "Early and late are opposites. So are quiet and noisy, and empty and full."
     },
     {
      "type": "mcq",
@@ -1001,36 +1081,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which sentence uses speech marks correctly?",
-     "options": [
-      "\"Come here,\" said Dad.",
-      "Come \"here, said\" Dad.",
-      "\"Come here, said Dad.\""
+     "type": "order",
+     "q": "Build the sentence. Start with Dad’s exact words and put the speaker last.",
+     "items": [
+      "“Come",
+      "here,”",
+      "said",
+      "Dad."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Only the spoken words go inside.",
-      "What did Dad say?",
-      "Come here."
+      "The speech marks go around the words Dad says."
      ],
-     "explain": "\"Come here,\" said Dad. Only Dad's words are inside."
+     "explain": "“Come here,” said Dad. The words outside the speech marks tell us who spoke."
     },
     {
-     "type": "mcq",
-     "q": "What is the short way to write do not?",
-     "options": [
-      "don't",
-      "dont",
-      "do'nt"
+     "type": "sort",
+     "q": "Match the short forms to the words they stand for.",
+     "items": [
+      "don’t",
+      "I’m",
+      "we’re"
      ],
-     "answer": 0,
+     "bins": [
+      "we are",
+      "do not",
+      "I am"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The o in not is missing.",
-      "Put the apostrophe where the letter is missing.",
-      "Don't."
+      "Say each short form slowly. Which letters are missing?"
      ],
-     "explain": "Do not becomes don't."
+     "explain": "Don’t stands for do not, I’m for I am and we’re for we are."
     },
     {
      "type": "mcq",
@@ -1065,20 +1151,20 @@
      "explain": "Lerato is speaking."
     },
     {
-     "type": "mcq",
-     "q": "What is the long way to write we're?",
-     "options": [
-      "we are",
-      "we were",
-      "were"
+     "type": "order",
+     "q": "Spell the two words that make we’re. Put the letters of the first word before the second.",
+     "items": [
+      "w",
+      "e",
+      "a",
+      "r",
+      "e"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The apostrophe hides a letter.",
-      "We, are.",
-      "We are."
+      "Start with the word for a group that includes you."
      ],
-     "explain": "We're means we are."
+     "explain": "We’re is short for we are. The apostrophe takes the place of the a."
     }
    ],
    "reflect": {
@@ -1132,20 +1218,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Your friend moves away. You miss her. How might you feel?",
-     "options": [
-      "Sad or lonely",
-      "Excited",
-      "Angry at her"
+     "type": "sort",
+     "q": "Sort the words into feelings and actions.",
+     "items": [
+      "Lonely",
+      "Talking",
+      "Counting",
+      "Worried"
      ],
-     "answer": 0,
+     "bins": [
+      "Action",
+      "Feeling"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Missing someone.",
-      "It is not a happy feeling.",
-      "Sad or lonely."
+      "Can you say “I feel” before the word here?"
      ],
-     "explain": "Missing someone can make us sad or lonely."
+     "explain": "Lonely and worried name feelings. Talking and counting are things we can do."
     },
     {
      "type": "mcq",
@@ -1164,20 +1258,18 @@
      "explain": "Deep breaths help us calm down."
     },
     {
-     "type": "mcq",
-     "q": "Which is the best apology?",
-     "options": [
-      "I'm sorry I pushed you. I'll be more careful.",
-      "Sorry, whatever.",
-      "It wasn't my fault."
+     "type": "order",
+     "q": "Build an apology. Name what happened first, then say sorry and offer to fix it.",
+     "items": [
+      "I took your pencil.",
+      "I am sorry.",
+      "I will give it back."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "A good apology names what happened.",
-      "It also says how to fix it.",
-      "The first one."
+      "Which part puts things right?"
      ],
-     "explain": "A good apology names what happened and how to fix it."
+     "explain": "The apology names the action, says sorry and offers to return the pencil."
     },
     {
      "type": "mcq",
@@ -1273,36 +1365,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is an example of reducing?",
-     "options": [
-      "Taking a cloth bag to the shop",
-      "Buying lots of plastic bags",
-      "Throwing food away"
+     "type": "sort",
+     "q": "Sort the ways to cut down waste.",
+     "items": [
+      "Buy less packaging",
+      "Use a jar as a vase",
+      "Write on the back of old paper",
+      "Print fewer pages"
      ],
-     "answer": 0,
+     "bins": [
+      "Use again",
+      "Use less"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Reduce means use less.",
-      "A cloth bag can be used many times.",
-      "Taking a cloth bag."
+      "Is an old item getting another job or is less material used from the start?"
      ],
-     "explain": "A cloth bag means fewer plastic bags."
+     "explain": "A jar and used paper can have another use. Less packaging and fewer printouts reduce waste at the start."
     },
     {
-     "type": "mcq",
-     "q": "What can fruit peels become?",
-     "options": [
-      "Compost",
-      "Glass",
-      "Plastic"
+     "type": "order",
+     "q": "Put the compost story in order.",
+     "items": [
+      "Collect fruit peels",
+      "Add them to a compost heap",
+      "The peels break down",
+      "Mix the finished compost into soil"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Peels rot.",
-      "Rotting food feeds the soil.",
-      "Compost."
+      "What must happen before the peels become compost?"
      ],
-     "explain": "Peels can become compost."
+     "explain": "Fruit peels break down in a compost heap. The finished compost can go into soil."
     },
     {
      "type": "mcq",
@@ -1431,20 +1530,27 @@
      "explain": "Egg, caterpillar, pupa, butterfly."
     },
     {
-     "type": "mcq",
-     "q": "What is a baby frog called?",
-     "options": [
-      "A tadpole",
-      "A chick",
-      "A puppy"
+     "type": "sort",
+     "q": "Match each young animal to the adult it grows into.",
+     "items": [
+      "Tadpole",
+      "Puppy",
+      "Chick"
      ],
-     "answer": 0,
+     "bins": [
+      "Dog",
+      "Chicken",
+      "Frog"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It lives in water.",
-      "It has a tail and no legs at first.",
-      "A tadpole."
+      "Which young animal starts life swimming in water?"
      ],
-     "explain": "A baby frog is a tadpole."
+     "explain": "A tadpole grows into a frog, a puppy into a dog and a chick into a chicken."
     },
     {
      "type": "mcq",
@@ -1484,20 +1590,28 @@
      "explain": "All insects have six legs."
     },
     {
-     "type": "mcq",
-     "q": "A puppy is born alive, not from an egg. Which animal is this like?",
-     "options": [
-      "A dog, a mammal",
-      "A frog",
-      "A chicken"
+     "type": "sort",
+     "q": "Group the animals by how their young arrive.",
+     "items": [
+      "Dog",
+      "Chicken",
+      "Frog",
+      "Cat"
      ],
-     "answer": 0,
+     "bins": [
+      "Hatch from eggs",
+      "Born live"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Frogs and chickens lay eggs.",
-      "Mammals are born alive.",
-      "A dog."
+      "Think about a chick breaking out of its shell."
      ],
-     "explain": "Dogs are mammals. Puppies are born alive."
+     "explain": "Chickens and frogs hatch from eggs. Dogs and cats give birth to live young."
     }
    ],
    "reflect": {
@@ -1583,41 +1697,51 @@
      "explain": "Stay away and tell a grown-up."
     },
     {
-     "type": "mcq",
-     "q": "What does a skull sign on a bottle mean?",
-     "pics": [
-      "☠️",
-      "🍬",
-      "💧"
+     "type": "sort",
+     "q": "Match the warning pictures from the lesson to their meanings.",
+     "items": [
+      "Skull",
+      "Flame",
+      "Lightning bolt"
      ],
-     "options": [
+     "bins": [
+      "Electricity",
       "Poison",
-      "Sweets",
-      "Water"
+      "Can catch fire"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It is a warning.",
-      "It can make you very sick.",
-      "Poison."
+      "Think of the picture that looks like a spark in the sky."
      ],
-     "explain": "A skull means poison."
+     "explain": "The skull warns of poison, the flame warns of fire risk and the lightning bolt warns of electricity."
     },
     {
-     "type": "mcq",
-     "q": "What does a flame sign mean?",
-     "options": [
-      "It can catch fire",
-      "It is cold",
-      "It is food"
+     "type": "sort",
+     "q": "Group the words by what they describe.",
+     "items": [
+      "Flame",
+      "Poison",
+      "Skull",
+      "Electricity"
      ],
-     "answer": 0,
+     "bins": [
+      "Warning picture",
+      "Danger it names"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "A flame is fire.",
-      "Keep it away from heat.",
-      "It can catch fire."
+      "Which words name pictures on the signs in the lesson?"
      ],
-     "explain": "A flame sign means flammable: it can catch fire."
+     "explain": "The flame and skull are pictures. Poison and electricity are dangers."
     },
     {
      "type": "sort",
@@ -1698,38 +1822,50 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "What is half of 10?",
-     "answer": "5",
-     "options": [
-      "5",
-      "2",
-      "20",
-      "10"
-     ],
-     "hints": [
-      "Share into 2 groups.",
-      "10 ÷ 2.",
-      "5."
-     ],
-     "explain": "Half of 10 is 5."
-    },
-    {
-     "type": "num",
-     "q": "What is a quarter of 16?",
-     "answer": "4",
-     "options": [
-      "4",
-      "8",
-      "2",
+     "type": "sort",
+     "q": "Find half of each number.",
+     "items": [
+      "10",
+      "16",
       "12"
      ],
-     "hints": [
-      "Share into 4 groups.",
-      "16 ÷ 4.",
-      "4."
+     "bins": [
+      "6",
+      "5",
+      "8"
      ],
-     "explain": "A quarter of 16 is 4."
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "hints": [
+      "Double a possible answer to see where it belongs."
+     ],
+     "explain": "Two fives make 10, two eights make 16 and two sixes make 12."
+    },
+    {
+     "type": "sort",
+     "q": "Find one quarter of each number.",
+     "items": [
+      "16",
+      "8",
+      "12"
+     ],
+     "bins": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Split each number into four equal groups."
+     ],
+     "explain": "Four fours make 16. A quarter of eight is two and a quarter of 12 is three."
     },
     {
      "type": "mcq",
@@ -1801,21 +1937,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a command verb?",
-     "options": [
+     "type": "sort",
+     "q": "Sort words from a planting guide. Which tell you what to do and which name things?",
+     "items": [
       "Mix",
-      "Happy",
-      "Bowl",
-      "Slowly"
+      "Seed",
+      "Pot",
+      "Pour"
      ],
-     "answer": 0,
+     "bins": [
+      "Things",
+      "Commands"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It tells you to do something.",
-      "An action word.",
-      "Mix."
+      "Imagine the first word of a step telling you what to do."
      ],
-     "explain": "'Mix' is a command verb."
+     "explain": "Mix and pour are commands. Seed and pot name things in the guide."
     },
     {
      "type": "order",
@@ -1903,38 +2046,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A plant kept in the dark will…",
-     "options": [
-      "grow pale and weak",
-      "grow faster and greener",
-      "turn into a flower",
-      "not change"
+     "type": "order",
+     "q": "Order the steps of a test about light.",
+     "items": [
+      "Choose two similar seedlings",
+      "Put one in light and one in darkness",
+      "Wait one week",
+      "Compare the leaves"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Plants need light.",
-      "Without it they can't make food well.",
-      "Pale and weak."
+      "Choose the plants before changing the light."
      ],
-     "explain": "Without light, a plant grows pale and weak."
+     "explain": "After the same amount of time, compare the leaves of the two seedlings."
     },
     {
-     "type": "mcq",
-     "q": "In a fair test about light, what should you change?",
-     "options": [
-      "Only the light",
-      "The water, soil and light",
-      "Nothing",
-      "The type of plant"
+     "type": "sort",
+     "q": "Sort the parts of a fair test about light.",
+     "items": [
+      "Amount of water",
+      "Amount of light",
+      "Type of plant",
+      "Size of pot"
      ],
-     "answer": 0,
+     "bins": [
+      "Change",
+      "Keep the same"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "Change one thing only.",
-      "We are testing light.",
-      "Only light."
+      "Change only the thing you are investigating."
      ],
-     "explain": "Change only the light so the test is fair."
+     "explain": "Change the light. Use the same type of plant, pot size and amount of water."
     },
     {
      "type": "mcq",
@@ -2049,21 +2197,18 @@
      "explain": "Forces change movement, not colour."
     },
     {
-     "type": "mcq",
-     "q": "To make a swing go higher, you…",
-     "options": [
-      "push harder",
-      "push more gently",
-      "stop pushing",
-      "pull it backwards and let go only once"
+     "type": "order",
+     "q": "Order the pushes on a swing from weakest to strongest.",
+     "items": [
+      "A gentle push",
+      "A medium push",
+      "A strong push"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "A bigger force…",
-      "…makes a bigger change.",
-      "Push harder."
+      "Imagine how much effort each push takes."
      ],
-     "explain": "A bigger push gives the swing more speed, so it goes higher."
+     "explain": "With the same starting position, a stronger push can send the swing higher."
     }
    ],
    "reflect": {
@@ -2135,21 +2280,27 @@
      "explain": "It is 5 o'clock."
     },
     {
-     "type": "mcq",
-     "q": "Where is the long hand at half past?",
-     "options": [
+     "type": "sort",
+     "q": "Match the long hand’s position to the time past the hour.",
+     "items": [
       "On 6",
-      "On 12",
       "On 3",
-      "On 9"
+      "On 12"
      ],
-     "answer": 0,
+     "bins": [
+      "On the hour",
+      "Half past",
+      "Quarter past"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Half way round.",
-      "Opposite the 12.",
-      "On 6."
+      "Count five minutes for each step around the clock."
      ],
-     "explain": "At half past, the long hand points to 6."
+     "explain": "The long hand reaches 3 at quarter past and 6 at half past. It points to 12 on the hour."
     },
     {
      "type": "mcq",
@@ -2169,21 +2320,19 @@
      "explain": "On 3, it is quarter past."
     },
     {
-     "type": "num",
-     "q": "The long hand points to 4. How many minutes past the hour is it?",
-     "answer": "20",
-     "options": [
-      "20",
-      "4",
-      "40",
-      "15"
+     "type": "order",
+     "q": "Order the long hand positions as time moves from one o’clock to half past one.",
+     "items": [
+      "On 12",
+      "On 2",
+      "On 4",
+      "On 6"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Each number is 5 minutes.",
-      "4 × 5.",
-      "20."
+      "Start at the top and count round in fives."
      ],
-     "explain": "4 × 5 = 20 minutes past."
+     "explain": "The hand passes 2 at ten past and 4 at twenty past. At half past it reaches 6."
     }
    ],
    "reflect": {
@@ -2271,21 +2420,27 @@
      "explain": "Swim is something you do."
     },
     {
-     "type": "mcq",
-     "q": "Which word is an adjective in 'a tall tree'?",
-     "options": [
-      "tall",
-      "tree",
-      "a",
-      "none"
+     "type": "sort",
+     "q": "Sort the words in “Tall trees sway” by their jobs.",
+     "items": [
+      "Tall",
+      "trees",
+      "sway"
      ],
-     "answer": 0,
+     "bins": [
+      "Verb",
+      "Adjective",
+      "Noun"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It describes the tree.",
-      "What kind of tree?",
-      "Tall."
+      "Find what moves. Then find the word that describes it."
      ],
-     "explain": "Tall describes the tree."
+     "explain": "Tall describes the trees, trees names them and sway tells what they do."
     },
     {
      "type": "sort",
@@ -2365,23 +2520,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Kicking a ball is a…",
-     "pics": [
-      "👉",
-      "👈"
+     "type": "sort",
+     "q": "Group the movements into pushes and pulls.",
+     "items": [
+      "Kick a ball away",
+      "Draw a drawer towards you",
+      "Tug a rope towards you",
+      "Press a button"
      ],
-     "options": [
-      "Push",
-      "Pull"
+     "bins": [
+      "Pull",
+      "Push"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Your foot moves the ball away.",
-      "Away from you.",
-      "Push."
+      "Think about which way you apply the force."
      ],
-     "explain": "Kicking pushes the ball away."
+     "explain": "A kick or a press pushes. Drawing something closer or tugging it towards you pulls."
     },
     {
      "type": "mcq",
@@ -2403,21 +2563,27 @@
      "explain": "You pull a drawer towards you."
     },
     {
-     "type": "mcq",
-     "q": "What can a force do?",
-     "options": [
-      "Make something stop",
-      "Make something invisible",
-      "Change its colour",
-      "Make it sing"
+     "type": "sort",
+     "q": "Match each force to its effect on a ball.",
+     "items": [
+      "Catch a moving ball",
+      "Kick a resting ball",
+      "Deflect a rolling ball sideways"
      ],
-     "answer": 0,
+     "bins": [
+      "Starts moving",
+      "Changes direction",
+      "Stops moving"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Forces change movement.",
-      "Start, stop…",
-      "Stop."
+      "Think about how the ball was moving before each action."
      ],
-     "explain": "Forces can start, stop or change movement."
+     "explain": "Catching stops the ball, kicking starts it moving and deflecting turns it."
     },
     {
      "type": "mcq",
@@ -2463,12 +2629,12 @@
    "lesson": [
     {
      "h": "Bars",
-     "say": "A bar graph uses bars to show how many. The taller the bar, the more there are.",
-     "html": "<p>Walk ▇▇▇▇▇▇ 6 · Taxi ▇▇▇▇ 4 · Car ▇▇ 2</p>"
+     "say": "A bar graph uses bars to show how many. The longer the bar, the more learners travel that way.",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>"
     },
     {
      "h": "Axes",
-     "say": "One axis shows the categories. The other shows the numbers. Read across from the top of a bar.",
+     "say": "Read the travel method on the left and the number at the end of its bar.",
      "html": "<p>Category → number</p>"
     },
     {
@@ -2487,42 +2653,47 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which way do most learners travel?",
-     "options": [
-      "Walk",
+     "type": "order",
+     "q": "Order the ways of travelling from the fewest learners to the most.",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>",
+     "items": [
+      "Car",
       "Taxi",
-      "Car"
+      "Walk"
      ],
-     "answer": 0,
-     "fixed": true,
+     "orderLabel": "first to last",
      "hints": [
-      "Find the tallest bar.",
-      "Walk has 6.",
-      "Walk."
+      "Compare the lengths of the bars."
      ],
-     "explain": "Walk has the tallest bar (6)."
+     "explain": "Two travel by car, four by taxi and six walk."
     },
     {
-     "type": "num",
-     "q": "How many more walk than take a taxi?",
-     "answer": "2",
-     "options": [
-      "2",
-      "10",
-      "4",
-      "6"
+     "type": "sort",
+     "q": "Match each pair of bars to the difference in learners.",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>",
+     "items": [
+      "Walk and taxi",
+      "Walk and car",
+      "Taxi and car"
+     ],
+     "bins": [
+      "4 learners",
+      "2 learners"
+     ],
+     "answer": [
+      1,
+      0,
+      1
      ],
      "hints": [
-      "Walk 6, taxi 4.",
-      "6 − 4.",
-      "2."
+      "Subtract the smaller count from the larger count."
      ],
-     "explain": "6 − 4 = 2 more."
+     "explain": "Six minus four and four minus two both give two. Six minus two gives four."
     },
     {
      "type": "num",
      "q": "How many come by taxi or car?",
+     "html": "<div role=\"img\" aria-label=\"Travel to school. Walk 6, taxi 4, car 2.\">\n    <div><span style=\"display:inline-block;width:3em\">Walk</span> ▇▇▇▇▇▇ 6</div>\n    <div><span style=\"display:inline-block;width:3em\">Taxi</span> ▇▇▇▇ 4</div>\n    <div><span style=\"display:inline-block;width:3em\">Car</span> ▇▇ 2</div>\n  </div>",
      "answer": "6",
      "options": [
       "6",
@@ -2549,7 +2720,7 @@
    },
    "parent": "Your child read a bar graph. Make one about the family's favourite foods.",
    "teacher": "Shows interpreting bar graphs and answering comparison questions (CAPS Grade 3 Mathematics: data handling).",
-   "done": "The taller the bar, the more there are."
+   "done": "The longer the bar, the more learners travel that way."
   },
   {
    "subject": "English Home Language",
@@ -2589,38 +2760,51 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Plural of 'dish'?",
-     "options": [
-      "dishes",
-      "dishs",
-      "dishies",
-      "dish"
+     "type": "sort",
+     "q": "Match the singular words to their plurals.",
+     "items": [
+      "dish",
+      "box",
+      "brush"
      ],
-     "answer": 0,
+     "bins": [
+      "boxes",
+      "brushes",
+      "dishes"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It ends in sh.",
-      "Add es.",
-      "Dishes."
+      "Look for the original word before the ending es."
      ],
-     "explain": "Words ending in sh add es: dishes."
+     "explain": "Add es to dish, box and brush to make dishes, boxes and brushes."
     },
     {
-     "type": "mcq",
-     "q": "Plural of 'story'?",
-     "options": [
-      "stories",
-      "storys",
-      "storyes",
-      "storeys"
+     "type": "sort",
+     "q": "Match the words to the spelling change for more than one.",
+     "items": [
+      "story",
+      "book",
+      "baby",
+      "cat"
      ],
-     "answer": 0,
+     "bins": [
+      "Add s",
+      "Change y to ies"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Consonant + y.",
-      "Change y to ies.",
-      "Stories."
+      "Look at the last letter of each word."
      ],
-     "explain": "Story → stories."
+     "explain": "Story and baby become stories and babies. Book and cat just add s."
     },
     {
      "type": "mcq",
@@ -2691,38 +2875,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is a children's right?",
-     "options": [
-      "To go to school",
-      "To have a phone",
-      "To stay up late",
-      "To eat sweets daily"
+     "type": "sort",
+     "q": "Sort the examples into rights and responsibilities.",
+     "items": [
+      "Access to education",
+      "Let others learn",
+      "Listen to classmates",
+      "Being heard"
      ],
-     "answer": 0,
+     "bins": [
+      "Responsibility",
+      "Right"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Something every child needs.",
-      "Learning.",
-      "Education."
+      "Which examples describe what you can do for others?"
      ],
-     "explain": "Every child has the right to education."
+     "explain": "Children have the right to learn and be heard. Listening and letting others learn respect those rights."
     },
     {
-     "type": "mcq",
-     "q": "You have the right to be heard. What is your responsibility?",
-     "options": [
-      "Listen to others too",
-      "Shout over others",
-      "Never speak",
-      "Ignore the teacher"
+     "type": "order",
+     "q": "Put a turn-taking conversation in order. Start when Lindi asks to speak.",
+     "items": [
+      "Lindi asks for a turn",
+      "The group gives her a turn",
+      "Lindi shares her idea",
+      "She listens to the next speaker"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Others have the same right.",
-      "Take turns.",
-      "Listen too."
+      "What happens after Lindi finishes speaking?"
      ],
-     "explain": "Being heard comes with the responsibility to listen to others."
+     "explain": "Everyone gets a chance to speak and listen."
     },
     {
      "type": "mcq",
@@ -2759,6 +2948,7 @@
    "subject": "English Home Language",
    "domain": "Communication and Expression",
    "id": "e3-invitation",
+   "passage": "<div class=\"passage-text\"><p><b>Invitation</b> <span class=\"muted\">(a 2to.iQ text)</span></p><p>Dear Lerato,<br>Please come to my birthday party!<br>Date: Saturday 14 March<br>Time: 2 p.m. to 5 p.m.<br>Place: 12 Acacia Street<br>Please reply by 10 March.<br>From Sipho</p></div>",
    "grade": 3,
    "title": "Writing an invitation",
    "topic": "Writing: an invitation",
@@ -2793,21 +2983,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which information must an invitation have?",
-     "options": [
-      "What, when and where",
-      "Your favourite food",
-      "A long story",
-      "Your shoe size"
+     "type": "sort",
+     "q": "Match the details on Sipho’s invitation to the questions they answer.",
+     "items": [
+      "Birthday party",
+      "Saturday 14 March",
+      "12 Acacia Street"
      ],
-     "answer": 0,
+     "bins": [
+      "Where?",
+      "What?",
+      "When?"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "What does the guest need to know?",
-      "The event, the time and the place.",
-      "What, when, where."
+      "Find the event, the date and the address."
      ],
-     "explain": "Guests need to know what the event is, when it is and where it is."
+     "explain": "The event is a birthday party on Saturday 14 March at 12 Acacia Street."
     },
     {
      "type": "mcq",
@@ -2827,21 +3023,19 @@
      "explain": "The place is 12 Acacia Street."
     },
     {
-     "type": "mcq",
-     "q": "Why does the invitation say 'Please reply by 10 March'?",
-     "options": [
-      "So Sipho knows who is coming",
-      "Because it's a rule for all letters",
-      "To make it longer",
-      "So Lerato can buy a gift"
+     "type": "order",
+     "q": "Put the events in order. The host plans the food after the replies arrive.",
+     "items": [
+      "Sipho sends invitations",
+      "Guests reply",
+      "Sipho counts the guests",
+      "He plans the food"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Sipho is planning the party.",
-      "He needs to know numbers.",
-      "Who is coming."
+      "When does Sipho know how many people are coming?"
      ],
-     "explain": "A reply tells the host who is coming, so they can plan."
+     "explain": "Replies tell Sipho how many guests to plan for."
     }
    ],
    "reflect": {
@@ -2912,21 +3106,27 @@
      "explain": "A line of symmetry divides a shape into two matching halves."
     },
     {
-     "type": "num",
-     "q": "How many lines of symmetry does a square have?",
-     "answer": "4",
-     "options": [
+     "type": "sort",
+     "q": "Match each shape to its number of lines of symmetry.",
+     "items": [
+      "Square",
+      "Non-square rectangle",
+      "Equilateral triangle"
+     ],
+     "bins": [
+      "3",
       "4",
-      "2",
-      "1",
-      "0"
+      "2"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Fold it top to bottom and side to side.",
-      "Also corner to corner, both ways.",
-      "4."
+      "Imagine folding the shape so both halves match exactly."
      ],
-     "explain": "A square has 4 lines of symmetry: 2 straight and 2 diagonal."
+     "explain": "A square has four matching folds, a non-square rectangle has two and an equilateral triangle has three."
     },
     {
      "type": "sort",
@@ -3024,46 +3224,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does STOP mean?",
-     "pics": [
-      "🛑",
-      "🏃",
-      "🎉"
+     "type": "sort",
+     "q": "Match each sign to its message.",
+     "items": [
+      "STOP",
+      "EXIT",
+      "TOILET"
      ],
-     "options": [
-      "Do not go",
-      "Run fast",
-      "Party"
+     "bins": [
+      "Way out",
+      "Bathroom",
+      "Do not go"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "The sign is red.",
-      "It tells you not to move.",
-      "Do not go."
+      "Which sign tells you where to leave?"
      ],
-     "explain": "STOP means do not go."
+     "explain": "STOP means do not go. EXIT marks the way out. TOILET marks the bathroom."
     },
     {
-     "type": "mcq",
-     "q": "Which sign shows the way out?",
-     "pics": [
-      "🚪",
-      "🍔",
-      "🛏️"
+     "type": "order",
+     "q": "Build the word on the way-out sign.",
+     "items": [
+      "E",
+      "X",
+      "I",
+      "T"
      ],
-     "options": [
-      "EXIT",
-      "FOOD",
-      "BED"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Out of a building.",
-      "Through a door.",
-      "EXIT."
+      "Start with E. Say the word EXIT."
      ],
-     "explain": "EXIT shows the way out."
+     "explain": "The way-out sign reads EXIT."
     },
     {
      "type": "mcq",
@@ -3180,25 +3376,27 @@
      "explain": "We sleep at night."
     },
     {
-     "type": "mcq",
-     "q": "When do we eat breakfast?",
-     "pics": [
-      "🌅",
-      "🌙",
-      "☀️"
+     "type": "sort",
+     "q": "Match the routine from the story to the time of day.",
+     "items": [
+      "Eat breakfast",
+      "Play after lunch",
+      "Go to sleep"
      ],
-     "options": [
-      "In the morning",
-      "At night",
-      "In the afternoon"
+     "bins": [
+      "Night",
+      "Morning",
+      "Afternoon"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "It is the first meal.",
-      "After we wake up.",
-      "Morning."
+      "Remember what happens just after waking up."
      ],
-     "explain": "Breakfast is in the morning."
+     "explain": "In this story breakfast is in the morning, play is in the afternoon and sleep is at night."
     },
     {
      "type": "order",
@@ -3268,42 +3466,42 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "How many sides does a triangle have?",
-     "answer": "3",
-     "options": [
+     "type": "sort",
+     "q": "Match each shape to its number of straight sides.",
+     "items": [
+      "Triangle",
+      "Square",
+      "Hexagon"
+     ],
+     "bins": [
+      "6",
       "3",
-      "4",
-      "5",
-      "0"
+      "4"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Tri means three.",
-      "Count them.",
-      "3."
+      "Trace the edges and count each side once."
      ],
-     "explain": "A triangle has 3 sides."
+     "explain": "A triangle has three sides, a square has four and a hexagon has six."
     },
     {
-     "type": "mcq",
-     "q": "Which shape has no corners?",
-     "pics": [
-      "⭕",
-      "🔺",
-      "⬛"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Order the shapes from fewest corners to most.",
+     "items": [
       "Circle",
       "Triangle",
-      "Square"
+      "Square",
+      "Hexagon"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It is round.",
-      "No points.",
-      "Circle."
+      "Start with the shape that has no corners."
      ],
-     "explain": "A circle has no corners."
+     "explain": "A circle has no corners. The other shapes have three, four and six corners."
     },
     {
      "type": "num",
@@ -3357,6 +3555,7 @@
    "subject": "Language",
    "domain": "Communication and Expression",
    "id": "pyp3-poem",
+   "passage": "<div class=\"passage-text\"><p>Rain on the roof, tap tap tap.<br>Rain on the road, slap slap slap.<br>Rain on my nose, I laugh, I clap!</p></div>",
    "grade": 3,
    "title": "Patterns in poems",
    "topic": "Reading: poetry",
@@ -3373,7 +3572,7 @@
     {
      "h": "A poem",
      "say": "Rain on the roof, tap tap tap. Rain on the road, slap slap slap. Rain on my nose, I laugh, I clap!",
-     "html": "<p>Rain on the roof, tap tap tap.<br>Rain on the road, slap slap slap.<br>Rain on my nose, I laugh, I clap!</p>"
+     "html": "<div class=\"passage-text\"><p>Rain on the roof, tap tap tap.<br>Rain on the road, slap slap slap.<br>Rain on my nose, I laugh, I clap!</p></div>"
     },
     {
      "h": "Repetition and rhyme",
@@ -3408,38 +3607,51 @@
      "explain": "Each line begins with 'Rain on the'."
     },
     {
-     "type": "mcq",
-     "q": "Which word rhymes with 'tap'?",
-     "options": [
-      "clap",
+     "type": "sort",
+     "q": "Sort words by the sound at the end.",
+     "items": [
+      "tap",
       "rain",
-      "roof",
-      "nose"
+      "train",
+      "clap"
      ],
-     "answer": 0,
+     "bins": [
+      "Rhymes with plain",
+      "Rhymes with slap"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Same ending sound.",
-      "-ap.",
-      "Clap."
+      "Say the last part of each word aloud."
      ],
-     "explain": "Tap and clap both end in 'ap'."
+     "explain": "Tap and clap rhyme with slap. Rain and train rhyme with plain."
     },
     {
-     "type": "mcq",
-     "q": "What sound does the rain make on the roof?",
-     "options": [
-      "tap tap tap",
-      "slap slap slap",
-      "boom",
-      "whoosh"
+     "type": "sort",
+     "q": "Match each part of the rain poem to its sound or action.",
+     "items": [
+      "On the roof",
+      "On the road",
+      "On my nose"
      ],
-     "answer": 0,
+     "bins": [
+      "Laugh and clap",
+      "Tap tap tap",
+      "Slap slap slap"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Read the first line.",
-      "On the roof.",
-      "Tap tap tap."
+      "Read each line to the end."
      ],
-     "explain": "On the roof it goes tap tap tap."
+     "explain": "The roof goes tap, the road goes slap and the speaker laughs and claps."
     },
     {
      "type": "mcq",
@@ -3511,25 +3723,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What comes next? 🔺🔷🔺🔷",
-     "pics": [
-      "🔺",
-      "🔷",
-      "⭐"
-     ],
-     "options": [
+     "type": "order",
+     "q": "Build two repeats of a pattern. Start with a triangle and alternate with a diamond.",
+     "items": [
       "Triangle",
       "Diamond",
-      "Star"
+      "Triangle",
+      "Diamond"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Triangle, diamond, triangle, diamond…",
-      "It repeats.",
-      "Triangle."
+      "Repeat the first pair in the same order."
      ],
-     "explain": "The pattern repeats triangle, diamond."
+     "explain": "Triangle then diamond is the part that repeats."
     },
     {
      "type": "mcq",
@@ -3549,21 +3755,28 @@
      "explain": "Colours and patterns can carry meaning."
     },
     {
-     "type": "mcq",
-     "q": "What is a pattern?",
-     "options": [
-      "Something that repeats in a regular way",
-      "A single dot",
-      "A messy scribble",
-      "A blank page"
+     "type": "sort",
+     "q": "Sort the rows. Which repeat a pair twice?",
+     "items": [
+      "A B A B",
+      "A B B A",
+      "X Y X Y",
+      "X Y Y X"
      ],
-     "answer": 0,
+     "bins": [
+      "Repeats a pair",
+      "Changes the pair"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Look for repeating.",
-      "In order.",
-      "Repeats regularly."
+      "Check whether the last two letters match the first two in order."
      ],
-     "explain": "A pattern repeats in a regular way."
+     "explain": "A B and X Y repeat in the same order in the repeating rows."
     },
     {
      "type": "mcq",
@@ -3635,25 +3848,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is round like a circle?",
-     "pics": [
-      "🍽️",
-      "🍕",
-      "🪟"
+     "type": "sort",
+     "q": "Group the objects by shape.",
+     "items": [
+      "Round plate",
+      "Triangular flag",
+      "Round coin",
+      "Triangular sign"
      ],
-     "options": [
-      "Plate",
-      "Pizza slice",
-      "Window"
+     "bins": [
+      "Triangle",
+      "Circle"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Round, no corners.",
-      "You eat from it.",
-      "Plate."
+      "Look for an edge that curves all the way round."
      ],
-     "explain": "A plate is round like a circle."
+     "explain": "The plate and coin are circles. The flag and sign have three straight sides."
     },
     {
      "type": "mcq",

@@ -39,55 +39,65 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which decimal is the same as 7/10?",
-     "options": [
-      "0,7",
-      "7,0",
+     "type": "order",
+     "q": "Order the decimals from least to greatest.",
+     "items": [
       "0,07",
-      "0,17"
+      "0,17",
+      "0,7",
+      "0,77"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Tenths are the first place after the comma.",
-      "You need 7 tenths.",
-      "Write 7 in the tenths place."
+      "Write all four amounts in hundredths."
      ],
-     "explain": "7/10 = 0,7."
+     "explain": "These represent 7, 17, 70 and 77 hundredths."
     },
     {
-     "type": "mcq",
-     "q": "Which is the same as 0,45?",
-     "options": [
-      "45%",
-      "4,5%",
-      "0,45%",
-      "450%"
+     "type": "sort",
+     "q": "Match the decimals to their percentages.",
+     "items": [
+      "0,45",
+      "0,05",
+      "0,5"
      ],
-     "answer": 0,
+     "bins": [
+      "5%",
+      "50%",
+      "45%"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Percent means out of 100.",
-      "0,45 is 45 hundredths.",
-      "45/100 = ?%"
+      "A percentage tells you how many hundredths."
      ],
-     "explain": "0,45 = 45/100 = 45%."
+     "explain": "The decimals represent 45, 5 and 50 hundredths respectively."
     },
     {
-     "type": "mcq",
-     "q": "Which fraction is the same as 75%?",
-     "options": [
+     "type": "sort",
+     "q": "Match each fraction to a percentage.",
+     "items": [
       "3/4",
-      "7/5",
-      "1/75",
-      "3/5"
+      "1/5",
+      "2/5"
      ],
-     "answer": 0,
+     "bins": [
+      "40%",
+      "75%",
+      "20%"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "75% means 75 out of 100.",
-      "Think about quarters of 100.",
-      "100 ÷ 4 = 25, and 3 × 25 = 75."
+      "Find an equivalent fraction with denominator 100."
      ],
-     "explain": "75% = 75/100 = 3/4."
+     "explain": "Three quarters is 75%. One fifth is 20% and two fifths is 40%."
     },
     {
      "type": "num",
@@ -231,21 +241,27 @@
      "explain": "The advert wants people to buy Sunrise Oat Rusks."
     },
     {
-     "type": "mcq",
-     "q": "Who is the advertisement mainly aimed at?",
-     "options": [
-      "Families with school children",
-      "Farmers",
-      "Taxi drivers",
-      "Babies"
+     "type": "sort",
+     "q": "Match the advertising clues to what they suggest.",
+     "items": [
+      "School days",
+      "Hurry!",
+      "Price in rand"
      ],
-     "answer": 0,
+     "bins": [
+      "Cost",
+      "Audience",
+      "Urgency"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Look for clues about who uses the product.",
-      "Find the words \"school day\" and \"children\".",
-      "Who buys breakfast for school children?"
+      "Which clue tells you who might buy the rusks?"
      ],
-     "explain": "It mentions school days and children, so it is aimed at families with school children."
+     "explain": "School days suggests families with learners. Hurry creates urgency and the price gives the cost."
     },
     {
      "type": "sort",
@@ -274,21 +290,28 @@
      "explain": "The price and the end date can be checked, so they are facts. \"Best start\" and \"champion\" are opinions."
     },
     {
-     "type": "mcq",
-     "q": "Which words create a feeling that you must buy quickly?",
-     "options": [
-      "Hurry! This special price ends on Friday.",
-      "Packed with crunchy oats",
-      "Sunrise Oat Rusks",
-      "A box of 12"
+     "type": "sort",
+     "q": "Sort phrases by the technique used.",
+     "items": [
+      "Hurry!",
+      "Best start",
+      "Ends on Friday",
+      "Feel like a champion"
      ],
-     "answer": 0,
+     "bins": [
+      "Praise",
+      "Time pressure"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Look for words about time.",
-      "Which sentence tells you the offer will end?",
-      "\"Hurry\" is a command about time."
+      "Which phrases suggest there is little time left?"
      ],
-     "explain": "\"Hurry!\" and \"ends on Friday\" create urgency."
+     "explain": "A deadline and a call to hurry create urgency. The other phrases praise the product or buyer."
     },
     {
      "type": "mcq",
@@ -421,21 +444,19 @@
      "explain": "Most photosynthesis happens in the green leaves."
     },
     {
-     "type": "mcq",
-     "q": "How does water get to the leaves?",
-     "options": [
-      "It is taken up by the roots and carried up the stem",
-      "It falls on the leaves as rain only",
-      "It comes from the air",
-      "Animals bring it"
+     "type": "order",
+     "q": "Trace water from the ground to a leaf.",
+     "items": [
+      "Soil",
+      "Roots",
+      "Stem",
+      "Leaf"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Which part of the plant is in the soil?",
-      "The stem acts like a pipe.",
-      "From the roots, up the stem, to the leaves."
+      "Where does water enter the plant?"
      ],
-     "explain": "Roots take up water from the soil, and the stem carries it to the leaves."
+     "explain": "Roots take in water and the stem carries it towards the leaves."
     },
     {
      "type": "mcq",
@@ -455,21 +476,19 @@
      "explain": "Plants give off oxygen during photosynthesis."
     },
     {
-     "type": "mcq",
-     "q": "Lindiwe puts a plant in a dark cupboard for a week. What do you predict?",
-     "options": [
-      "It will make less food and become pale and weak",
-      "It will grow faster",
-      "It will make more oxygen",
-      "Nothing will change"
+     "type": "order",
+     "q": "Plan a fair comparison of plants in light and darkness.",
+     "items": [
+      "Choose two similar plants",
+      "Put one in light and one in darkness",
+      "Wait the same length of time",
+      "Compare the leaves"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "What does photosynthesis need?",
-      "Is there light in the cupboard?",
-      "No light means no food being made."
+      "Choose the plants before changing the light."
      ],
-     "explain": "Without light, the plant cannot photosynthesise, so it becomes pale and weak."
+     "explain": "Changing the light while keeping other conditions alike makes the comparison fair."
     },
     {
      "type": "mcq",
@@ -566,21 +585,19 @@
      "explain": "Joining a club and studying are positive. Teasing and stealing are negative."
     },
     {
-     "type": "mcq",
-     "q": "A friend says, \"Copy my homework, nobody will know.\" What is a strong response?",
-     "options": [
-      "\"No thanks, I'll try it myself.\"",
-      "Copy it quickly",
-      "Tell everyone to copy",
-      "Rip up the homework"
+     "type": "order",
+     "q": "Build a reply to a request to copy. Refuse first and offer an alternative last.",
+     "items": [
+      "No.",
+      "I want to do",
+      "my own work.",
+      "Let’s study together instead."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Which answer says no clearly?",
-      "It is polite but firm.",
-      "It also shows you can do it yourself."
+      "Which part gives another way to help?"
      ],
-     "explain": "Saying no politely and firmly is a strong, respectful response."
+     "explain": "The reply sets a boundary and offers a way to learn together."
     },
     {
      "type": "mcq",
@@ -600,21 +617,28 @@
      "explain": "Wanting to fit in can make saying no feel hard. Knowing this helps you prepare."
     },
     {
-     "type": "mcq",
-     "q": "Your group is pressuring you to leave someone out of a game. What could you suggest instead?",
-     "options": [
-      "\"Let's all play together.\"",
-      "\"Okay, leave them out.\"",
-      "Walk away and say nothing ever",
-      "Join in the teasing"
+     "type": "sort",
+     "q": "Sort replies by whether they respect a friend’s choice.",
+     "items": [
+      "That’s your decision.",
+      "Everyone else agreed.",
+      "I won’t ask again.",
+      "Do it or leave."
      ],
-     "answer": 0,
+     "bins": [
+      "Pressure",
+      "Respect"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Suggesting something else is a good strategy.",
-      "Which answer includes everyone?",
-      "It is kind and changes the plan."
+      "Which replies let the friend decide freely?"
      ],
-     "explain": "Suggesting that everyone plays together changes the plan in a kind way."
+     "explain": "Respect accepts the choice. Threats and appeals to the crowd put pressure on someone."
     },
     {
      "type": "mcq",
@@ -710,21 +734,29 @@
      "explain": "7, 11 and 2 are prime. 9, 15 and 21 are composite."
     },
     {
-     "type": "mcq",
-     "q": "Why is 1 not a prime number?",
-     "options": [
-      "It has only one factor",
-      "It is odd",
-      "It is too small to divide",
-      "It has many factors"
+     "type": "sort",
+     "q": "Group the numbers by their number of positive factors.",
+     "items": [
+      "1",
+      "7",
+      "11",
+      "9"
      ],
-     "answer": 0,
+     "bins": [
+      "One",
+      "Two",
+      "More than two"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      2
+     ],
      "hints": [
-      "How many factors must a prime have?",
-      "Exactly two.",
-      "What are the factors of 1?"
+      "List every number that divides each exactly."
      ],
-     "explain": "A prime has exactly two factors. 1 has only one factor, itself."
+     "explain": "One has only itself. Seven and eleven each have two factors. Nine has three."
     },
     {
      "type": "mcq",
@@ -744,21 +776,27 @@
      "explain": "2 is the only even prime. Every other even number has 2 as a factor."
     },
     {
-     "type": "mcq",
-     "q": "What is 20 written as a product of prime factors?",
-     "options": [
+     "type": "sort",
+     "q": "Match each number to its prime factors multiplied together.",
+     "items": [
+      "20",
+      "18",
+      "12"
+     ],
+     "bins": [
+      "2 × 2 × 3",
       "2 × 2 × 5",
-      "4 × 5",
-      "2 × 10",
-      "1 × 20"
+      "2 × 3 × 3"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Every number in the answer must be prime.",
-      "Is 4 prime? Is 10 prime?",
-      "20 = 2 × 10 = 2 × 2 × 5."
+      "Multiply the first two factors and then the third."
      ],
-     "explain": "20 = 2 × 2 × 5, and 2 and 5 are both prime."
+     "explain": "Four fives make 20, six threes make 18 and four threes make 12."
     },
     {
      "type": "num",
@@ -841,21 +879,27 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "5 + 3 × 4 = ?",
-     "answer": "17",
-     "options": [
+     "type": "sort",
+     "q": "Match each calculation to its result.",
+     "items": [
+      "5 + 3 × 4",
+      "(5 + 3) × 4",
+      "5 × 4 + 3"
+     ],
+     "bins": [
+      "23",
       "17",
-      "32",
-      "20",
-      "12"
+      "32"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "There are no brackets.",
-      "Multiply before you add.",
-      "3 × 4 = 12, then 5 + 12."
+      "Work inside brackets first. Otherwise multiply before adding."
      ],
-     "explain": "3 × 4 = 12, then 5 + 12 = 17."
+     "explain": "The first result is 5 plus 12. The second is 8 times 4. The third is 20 plus 3."
     },
     {
      "type": "num",
@@ -875,38 +919,34 @@
      "explain": "(5 + 3) = 8, and 8 × 4 = 32."
     },
     {
-     "type": "num",
-     "q": "36 ÷ (4 + 2) = ?",
-     "answer": "6",
-     "options": [
-      "6",
-      "11",
-      "9",
-      "15"
+     "type": "order",
+     "q": "Order the working for 36 ÷ (4 + 2).",
+     "items": [
+      "Start with 36 ÷ (4 + 2)",
+      "Replace the brackets with 6",
+      "Divide 36 by 6",
+      "Write the result 6"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Brackets first.",
-      "4 + 2 = 6.",
-      "36 ÷ 6 = ?"
+      "Which operation is inside the brackets?"
      ],
-     "explain": "4 + 2 = 6, and 36 ÷ 6 = 6."
+     "explain": "Four plus two gives the divisor six. Thirty-six divided by six is six."
     },
     {
-     "type": "num",
-     "q": "50 − 4 × 6 + 2 = ?",
-     "answer": "28",
-     "options": [
-      "28",
-      "24",
-      "278",
-      "32"
+     "type": "order",
+     "q": "Put the working in order for 50 − 4 × 6 + 2.",
+     "items": [
+      "Multiply 4 by 6",
+      "Subtract 24 from 50",
+      "Add 2 to 26",
+      "Write 28"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Multiply first.",
-      "4 × 6 = 24. Now it is 50 − 24 + 2.",
-      "Work left to right: 50 − 24 = 26, then 26 + 2."
+      "After multiplication work from left to right."
      ],
-     "explain": "4 × 6 = 24, then 50 − 24 = 26, then 26 + 2 = 28."
+     "explain": "The product is 24. Subtracting gives 26 and adding two gives 28."
     },
     {
      "type": "mcq",
@@ -990,38 +1030,51 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Where does the play take place?",
-     "options": [
-      "In a classroom at break time",
-      "In the science lab",
-      "At home",
-      "On the playground"
+     "type": "sort",
+     "q": "Match each clue to the part of the play it describes.",
+     "items": [
+      "Classroom",
+      "Break time",
+      "Missing lunchbox"
      ],
-     "answer": 0,
+     "bins": [
+      "Problem",
+      "Place",
+      "Time"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Look at the first stage direction.",
-      "It describes the setting.",
-      "It mentions break time."
+      "Read the first stage direction and Thando’s first line."
      ],
-     "explain": "The first stage direction says it is a classroom at break time."
+     "explain": "The scene is in a classroom at break time. Thando cannot find his lunchbox."
     },
     {
-     "type": "mcq",
-     "q": "What are stage directions for?",
-     "options": [
-      "To tell actors what to do and how to speak",
-      "To be read aloud by the actors",
-      "To list the prices of tickets",
-      "To give the title"
+     "type": "sort",
+     "q": "Group the extracts into spoken lines and stage directions.",
+     "items": [
+      "Scratching his head",
+      "Calm down.",
+      "Is anyone missing something?",
+      "Entering with a lunchbox"
      ],
-     "answer": 0,
+     "bins": [
+      "Dialogue",
+      "Stage direction"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "They are in brackets.",
-      "Actors do not say them.",
-      "They describe actions and feelings."
+      "Which parts tell an actor what to do?"
      ],
-     "explain": "Stage directions tell actors what to do and how to say their lines."
+     "explain": "The movements are stage directions. The request and question are spoken."
     },
     {
      "type": "mcq",
@@ -1041,21 +1094,19 @@
      "explain": "The stage direction says he is relieved and grinning."
     },
     {
-     "type": "mcq",
-     "q": "What is the problem in the play, and how is it solved?",
-     "options": [
-      "Thando loses his lunchbox, and Mr Khumalo finds it",
-      "Nadia is late, and the bell rings",
-      "The plants die, and Thando waters them",
-      "Mr Khumalo is lost, and Nadia helps him"
+     "type": "order",
+     "q": "Retell the scene in the order the audience sees it.",
+     "items": [
+      "Thando searches under desks",
+      "Nadia asks him to think back",
+      "Thando remembers the science lab",
+      "Mr Khumalo enters with the lunchbox"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "What is Thando searching for?",
-      "Who brings it back?",
-      "Problem first, then solution."
+      "Use the order of speakers in the script."
      ],
-     "explain": "Thando's lunchbox is missing, and Mr Khumalo found it in the science lab."
+     "explain": "Nadia’s question prompts the memory before the teacher appears."
     },
     {
      "type": "mcq",
@@ -1122,38 +1173,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "\"The city is a sleeping giant.\" What kind of language is this?",
-     "options": [
-      "Metaphor",
-      "Simile",
-      "Rhyme",
-      "A fact"
+     "type": "sort",
+     "q": "Match each image in the poem to what it describes.",
+     "items": [
+      "Sleeping giant",
+      "Golden blanket",
+      "Tired eyes"
      ],
-     "answer": 0,
+     "bins": [
+      "Streetlights",
+      "City",
+      "Morning"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Does it use \"like\" or \"as\"?",
-      "It says the city IS a giant.",
-      "Saying one thing is another is a…"
+      "Look for the noun beside each image."
      ],
-     "explain": "It says the city is a giant, without \"like\" or \"as\", so it is a metaphor."
+     "explain": "The city is a giant, morning is a blanket and the streetlights blink their eyes."
     },
     {
-     "type": "mcq",
-     "q": "Which line uses personification?",
-     "options": [
-      "The wind whispers down the empty roads",
-      "The city at night",
-      "In rows",
-      "Across the skies"
+     "type": "sort",
+     "q": "Which things are given these human actions in the poem?",
+     "items": [
+      "Whispers",
+      "Keeps watch",
+      "Stand guard"
      ],
-     "answer": 0,
+     "bins": [
+      "Towers",
+      "Wind",
+      "Moon"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Look for something that is not human doing a human action.",
-      "Can wind really whisper?",
-      "Whispering is something people do."
+      "Find the subject of each action."
      ],
-     "explain": "The wind is given a human action: whispering."
+     "explain": "The wind whispers, the moon watches and the towers stand guard."
     },
     {
      "type": "mcq",
@@ -1293,21 +1356,27 @@
      "explain": "Rice and bread are carbohydrates, eggs and beans are proteins, oranges and carrots give vitamins and minerals."
     },
     {
-     "type": "mcq",
-     "q": "Which nutrient helps your body grow and repair itself?",
-     "options": [
+     "type": "sort",
+     "q": "Match each nutrient group to its role in this lesson.",
+     "items": [
       "Protein",
-      "Fat",
-      "Carbohydrate",
-      "Sugar"
+      "Carbohydrates",
+      "Vitamins and minerals"
      ],
-     "answer": 0,
+     "bins": [
+      "Supply energy",
+      "Support growth and repair",
+      "Help body processes"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Think of what helps muscles and skin heal.",
-      "Found in beans, eggs and fish.",
-      "It starts with P."
+      "Think about the role linked to repairing tissue."
      ],
-     "explain": "Proteins help the body grow and repair itself."
+     "explain": "Protein supports growth and repair. Carbohydrates supply energy. Vitamins and minerals help body processes."
     },
     {
      "type": "mcq",
@@ -1327,21 +1396,29 @@
      "explain": "Pasta is rich in carbohydrates, which give the body energy."
     },
     {
-     "type": "mcq",
-     "q": "Which lunch is the most balanced?",
-     "options": [
-      "Brown bread, egg, an apple and water",
-      "Chips and a fizzy drink",
-      "Only sweets",
-      "Only an apple"
+     "type": "sort",
+     "q": "Group the lunch ingredients using the food groups in the lesson.",
+     "items": [
+      "Bread",
+      "Egg",
+      "Apple",
+      "Rice"
      ],
-     "answer": 0,
+     "bins": [
+      "Starchy foods",
+      "Protein foods",
+      "Fruit"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Look for a carbohydrate, a protein and a fruit or vegetable.",
-      "Which lunch has variety?",
-      "Avoid too much sugar and fat."
+      "Which foods belong with pasta?"
      ],
-     "explain": "Bread, egg and an apple give carbohydrates, protein, vitamins and fibre, with water."
+     "explain": "Bread and rice are starchy foods. Egg is a protein food and apple is a fruit."
     },
     {
      "type": "mcq",
@@ -1442,21 +1519,27 @@
      "explain": "Sugar, salt and instant coffee dissolve. Sand, stones and oil do not."
     },
     {
-     "type": "mcq",
-     "q": "In salt water, what is the solvent?",
-     "options": [
-      "Water",
+     "type": "sort",
+     "q": "Match each term to its role when salt dissolves in water.",
+     "items": [
       "Salt",
-      "The spoon",
-      "Air"
+      "Water",
+      "Salt water"
      ],
-     "answer": 0,
+     "bins": [
+      "Solvent",
+      "Solution",
+      "Solute"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "The solvent does the dissolving.",
-      "The solute is what dissolves.",
-      "Salt dissolves in…"
+      "Identify the substance being dissolved first."
      ],
-     "explain": "Water is the solvent. Salt is the solute."
+     "explain": "Salt is the solute and water is the solvent. Together they form a solution."
     },
     {
      "type": "mcq",
@@ -1493,21 +1576,28 @@
      "explain": "A magnet attracts the iron filings and leaves the sand behind."
     },
     {
-     "type": "mcq",
-     "q": "Lerato wants to test if sugar dissolves faster in hot or cold water. What must she keep the same?",
-     "options": [
-      "The amount of sugar and water, and the stirring",
-      "Nothing",
-      "Only the cup colour",
-      "The temperature"
+     "type": "sort",
+     "q": "Plan a test of how temperature affects dissolving. Sort the variables.",
+     "items": [
+      "Water temperature",
+      "Amount of water",
+      "Amount of salt",
+      "Stirring speed"
      ],
-     "answer": 0,
+     "bins": [
+      "Keep the same",
+      "Change"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      0
+     ],
      "hints": [
-      "In a fair test, only one thing changes.",
-      "What is she testing?",
-      "Temperature is what changes, so everything else stays the same."
+      "Which single factor is the question about?"
      ],
-     "explain": "Only the temperature should change. The sugar, water and stirring must stay the same."
+     "explain": "Vary temperature while keeping the quantities and stirring speed the same."
     }
    ],
    "reflect": {
@@ -1599,21 +1689,27 @@
      "explain": "Potential is what you could become with effort and support."
     },
     {
-     "type": "mcq",
-     "q": "Which is the best goal for an action plan?",
-     "options": [
-      "\"Practise guitar 15 minutes a day for a month\"",
-      "\"Be good at stuff\"",
-      "\"Be famous\"",
-      "\"Try harder\""
+     "type": "sort",
+     "q": "Match the parts of a goal to their jobs.",
+     "items": [
+      "Practise reading",
+      "Ten minutes each day",
+      "Review on Friday"
      ],
-     "answer": 0,
+     "bins": [
+      "Review date",
+      "Activity",
+      "Amount and frequency"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "A good goal is clear and specific.",
-      "Can you check if you did it?",
-      "It has an amount and a time."
+      "Which part says how often?"
      ],
-     "explain": "It is specific, has a time and can be checked."
+     "explain": "The activity is reading. Ten minutes daily is measurable and Friday is the review day."
     },
     {
      "type": "order",
@@ -1761,21 +1857,19 @@
      "explain": "Listening, taking responsibility and co-operating are peacekeeping skills."
     },
     {
-     "type": "mcq",
-     "q": "Why does the mediator repeat what each person said?",
-     "options": [
-      "To check they understood correctly",
-      "To embarrass them",
-      "To waste time",
-      "To take sides"
+     "type": "order",
+     "q": "Order a listening check. Start with one person explaining what happened.",
+     "items": [
+      "One person speaks",
+      "The mediator repeats the main point",
+      "The speaker corrects a detail",
+      "The mediator checks the revised version"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Misunderstandings cause conflict.",
-      "Repeating shows you listened.",
-      "It checks that you got it right."
+      "When can the speaker spot a misunderstanding?"
      ],
-     "explain": "Repeating back checks understanding and shows each person they were heard."
+     "explain": "Repeating the point gives the speaker a chance to clarify it."
     },
     {
      "type": "mcq",
@@ -1847,37 +1941,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which point is 3 left and 1 up from the origin?",
-     "options": [
+     "type": "sort",
+     "q": "Match each point to a move from the origin.",
+     "items": [
       "(−3, 1)",
       "(3, −1)",
-      "(1, −3)",
-      "(3, 1)"
+      "(−3, −1)"
      ],
-     "answer": 0,
+     "bins": [
+      "3 left and 1 down",
+      "3 left and 1 up",
+      "3 right and 1 down"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Left is negative x.",
-      "Up is positive y.",
-      "(−3, 1)."
+      "Read the horizontal coordinate first."
      ],
-     "explain": "3 left is x = −3; 1 up is y = 1."
+     "explain": "Negative x goes left and negative y goes down. Positive x goes right and positive y goes up."
     },
     {
-     "type": "mcq",
-     "q": "Which comes first in a coordinate pair?",
-     "options": [
-      "x (along)",
-      "y (up)"
+     "type": "order",
+     "q": "Plot (2; 3) by moving horizontally first. Order the steps.",
+     "items": [
+      "Start at the origin",
+      "Move two units right",
+      "Move three units up",
+      "Mark the endpoint"
      ],
-     "answer": 0,
-     "fixed": true,
+     "orderLabel": "first to last",
      "hints": [
-      "Along the corridor…",
-      "…then up the stairs.",
-      "x first."
+      "Use the first coordinate for the first move."
      ],
-     "explain": "The x-coordinate comes first."
+     "explain": "The x-coordinate gives the horizontal move and the y-coordinate gives the vertical move."
     },
     {
      "type": "mcq",
@@ -1949,21 +2048,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How is Musa probably feeling?",
-     "options": [
-      "Worried about his report",
-      "Excited about supper",
-      "Bored",
-      "Angry at his sister"
+     "type": "sort",
+     "q": "Sort what the story says and what a reader might infer.",
+     "items": [
+      "Musa folded his report.",
+      "He may feel worried.",
+      "He said he was not hungry.",
+      "He may want to hide his marks."
      ],
-     "answer": 0,
+     "bins": [
+      "Inference",
+      "Stated detail"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Look at what he does with the report.",
-      "He hides it.",
-      "Worried."
+      "Could you point to the exact action in the story?"
      ],
-     "explain": "Hiding the report and losing his appetite suggest he is worried."
+     "explain": "The folding and the words at supper are details. The possible feelings and motives are inferences."
     },
     {
      "type": "mcq",
@@ -1983,21 +2089,19 @@
      "explain": "Folding it small enough to hide in his fist suggests hiding it."
     },
     {
-     "type": "mcq",
-     "q": "What is an inference?",
-     "options": [
-      "A conclusion based on clues",
-      "A word copied from the text",
-      "A spelling rule",
-      "The title of a story"
+     "type": "order",
+     "q": "Order the reasoning from observation to inference.",
+     "items": [
+      "Notice Musa folding the report",
+      "Notice it fits inside his fist",
+      "Link the small size to hiding something",
+      "Suggest he may want to hide it"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Reading between the lines.",
-      "Using evidence.",
-      "A conclusion."
+      "Start with the action the writer describes."
      ],
-     "explain": "An inference is a conclusion drawn from clues."
+     "explain": "The conclusion is a possibility supported by details about the report."
     }
    ],
    "reflect": {
@@ -2078,21 +2182,19 @@
      "explain": "Melting and freezing are reversible; burning and frying are irreversible."
     },
     {
-     "type": "mcq",
-     "q": "How can you get salt back from salty water?",
-     "options": [
-      "Let the water evaporate",
-      "Freeze it",
-      "Stir it",
-      "Add sugar"
+     "type": "order",
+     "q": "Order what happens as salt water evaporates.",
+     "items": [
+      "Salt is dissolved in water",
+      "Some water becomes vapour",
+      "The remaining solution gets more concentrated",
+      "Salt crystals remain after the water is gone"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Remove the water.",
-      "Heat or sunshine dries it.",
-      "Evaporation."
+      "Which part of the solution leaves as vapour?"
      ],
-     "explain": "Evaporating the water leaves the salt behind."
+     "explain": "Water evaporates and salt stays behind. The salt can be recovered."
     },
     {
      "type": "mcq",
@@ -2164,21 +2266,28 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Juice is 1 cup of concentrate to 4 cups of water. How many cups of water for 2 cups of concentrate?",
-     "answer": "8",
-     "options": [
-      "8",
-      "6",
-      "5",
-      "4"
+     "type": "sort",
+     "q": "Group the equivalent ratios.",
+     "items": [
+      "2 to 8",
+      "3 to 6",
+      "4 to 8",
+      "3 to 12"
+     ],
+     "bins": [
+      "1 to 2",
+      "1 to 4"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
      ],
      "hints": [
-      "Double the ratio.",
-      "2 : 8.",
-      "8."
+      "Divide both parts by the first number."
      ],
-     "explain": "1 : 4 doubled is 2 : 8."
+     "explain": "Two to eight and three to twelve reduce to one to four. The other two reduce to one to two."
     },
     {
      "type": "num",
@@ -2198,21 +2307,27 @@
      "explain": "Shares are 10 and 20."
     },
     {
-     "type": "num",
-     "q": "3 pens cost $6. How much do 5 pens cost, in dollars?",
-     "answer": "10",
-     "options": [
-      "10",
-      "11",
-      "15",
-      "8"
+     "type": "sort",
+     "q": "Two pens cost four dollars. Match each quantity to its cost at that rate.",
+     "items": [
+      "5 pens",
+      "2 pens",
+      "3 pens"
+     ],
+     "bins": [
+      "6 dollars",
+      "10 dollars",
+      "4 dollars"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Find one pen first.",
-      "$6 ÷ 3 = $2.",
-      "5 × $2."
+      "Find the cost of one pen first."
      ],
-     "explain": "One pen is $2, so 5 cost $10."
+     "explain": "At two dollars each, five pens cost ten dollars, two cost four and three cost six."
     },
     {
      "type": "mcq",
@@ -2284,21 +2399,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is formal?",
-     "options": [
-      "Thank you for your letter.",
-      "Thanks, mate!",
-      "Cheers for that!",
-      "Cool, got it."
+     "type": "sort",
+     "q": "Group the phrases by the tone of the letter.",
+     "items": [
+      "Dear Principal",
+      "Hey there!",
+      "Cheers!",
+      "Yours sincerely"
      ],
-     "answer": 0,
+     "bins": [
+      "Informal",
+      "Formal"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Polite and full.",
-      "No slang.",
-      "The first."
+      "Imagine writing to the school principal about a request."
      ],
-     "explain": "'Thank you for your letter' is formal."
+     "explain": "Dear Principal and Yours sincerely suit a formal letter. The other phrases are casual."
     },
     {
      "type": "mcq",
@@ -2335,21 +2457,27 @@
      "explain": "'Awesome' is informal."
     },
     {
-     "type": "mcq",
-     "q": "What is the formal version of 'can't'?",
-     "options": [
+     "type": "sort",
+     "q": "Match each contraction to its full form.",
+     "items": [
+      "can’t",
+      "we’re",
+      "they’ll"
+     ],
+     "bins": [
+      "they will",
       "cannot",
-      "cant",
-      "can'tt",
-      "can not't"
+      "we are"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Write the full form.",
-      "No apostrophe.",
-      "Cannot."
+      "Read each contraction aloud slowly."
      ],
-     "explain": "'Cannot' is the full, formal form."
+     "explain": "Can’t means cannot, we’re means we are and they’ll means they will."
     }
    ],
    "reflect": {
@@ -2420,21 +2548,28 @@
      "explain": "The circuit must be a complete loop."
     },
     {
-     "type": "mcq",
-     "q": "Which material is a conductor?",
-     "options": [
+     "type": "sort",
+     "q": "Classify the materials used in a simple circuit.",
+     "items": [
       "Copper",
       "Plastic",
       "Rubber",
-      "Wood"
+      "Aluminium"
      ],
-     "answer": 0,
+     "bins": [
+      "Insulator",
+      "Conductor"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Metals conduct.",
-      "Wires are made of it.",
-      "Copper."
+      "Which materials are metals?"
      ],
-     "explain": "Copper is a metal conductor."
+     "explain": "Copper and aluminium conduct electricity. Plastic and rubber are insulators."
     },
     {
      "type": "mcq",
@@ -2454,21 +2589,19 @@
      "explain": "The plastic insulates, so we don't get a shock."
     },
     {
-     "type": "mcq",
-     "q": "What happens when you open a switch?",
-     "options": [
-      "The bulb goes off",
-      "The bulb gets brighter",
-      "Nothing",
-      "The cell charges"
+     "type": "order",
+     "q": "Follow the change in a working lamp circuit when its switch opens.",
+     "items": [
+      "The switch opens",
+      "A gap breaks the loop",
+      "Current stops flowing",
+      "The lamp goes out"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Open means a gap.",
-      "The circuit breaks.",
-      "Off."
+      "What happens to the path for current?"
      ],
-     "explain": "An open switch breaks the circuit."
+     "explain": "An open switch breaks the path, so current stops and the lamp goes out."
     }
    ],
    "reflect": {
@@ -2522,37 +2655,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "In 5,72, what is the value of the 7?",
-     "options": [
-      "7 tenths",
-      "7 hundredths",
-      "7 units",
-      "70"
+     "type": "sort",
+     "q": "Match each decimal to the place occupied by 7.",
+     "items": [
+      "5,72",
+      "7,25",
+      "2,57"
      ],
-     "answer": 0,
+     "bins": [
+      "Hundredths",
+      "Tenths",
+      "Ones"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "First place after the comma.",
-      "That's tenths.",
-      "7 tenths."
+      "Find the decimal comma and count places from there."
      ],
-     "explain": "The first digit after the comma is tenths."
+     "explain": "The first place after the comma is tenths and the second is hundredths. Ones are just before the comma."
     },
     {
-     "type": "mcq",
-     "q": "Which is bigger?",
-     "options": [
-      "0,8",
-      "0,75"
+     "type": "order",
+     "q": "Order the numbers from smallest to largest.",
+     "items": [
+      "0,07",
+      "0,7",
+      "0,75",
+      "0,8"
      ],
-     "answer": 0,
-     "fixed": true,
+     "orderLabel": "first to last",
      "hints": [
-      "Compare tenths first.",
-      "8 tenths vs 7 tenths.",
-      "0,8."
+      "Write them all to two decimal places."
      ],
-     "explain": "0,8 has 8 tenths, more than 7 tenths."
+     "explain": "Seven hundredths is less than seventy, seventy-five and eighty hundredths."
     },
     {
      "type": "num",
@@ -2623,21 +2761,18 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Of all the learners, Thandi is the ___.",
-     "options": [
-      "fastest",
-      "faster",
+     "type": "order",
+     "q": "Order the forms of fast. Start with the base form and end with the superlative.",
+     "items": [
       "fast",
-      "most fast"
+      "faster",
+      "fastest"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "All the learners: more than two.",
-      "Superlative.",
-      "Fastest."
+      "Think about describing one runner, comparing two and choosing the quickest of all."
      ],
-     "explain": "Comparing many: superlative, fastest."
+     "explain": "Faster compares two. Fastest picks out the one with the greatest speed."
     },
     {
      "type": "mcq",
@@ -2657,21 +2792,27 @@
      "explain": "Long adjectives use 'more' for the comparative."
     },
     {
-     "type": "mcq",
-     "q": "Good, better, ___",
-     "options": [
+     "type": "sort",
+     "q": "Match the forms of good to their jobs.",
+     "items": [
       "best",
-      "goodest",
-      "more good",
-      "bestest"
+      "good",
+      "better"
      ],
-     "answer": 0,
+     "bins": [
+      "Base form",
+      "Comparative",
+      "Superlative"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It's irregular.",
-      "Not goodest.",
-      "Best."
+      "Which word compares two things?"
      ],
-     "explain": "Good, better, best."
+     "explain": "Good is the base, better compares and best is the superlative."
     }
    ],
    "reflect": {
@@ -2725,38 +2866,33 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Ingredients are listed…",
-     "options": [
-      "from most to least",
-      "in alphabetical order",
-      "from least to most",
-      "randomly"
+     "type": "order",
+     "q": "Order the ingredients on a label from greatest mass to least.",
+     "items": [
+      "Oats 60 g",
+      "Raisins 25 g",
+      "Seeds 10 g",
+      "Cinnamon 5 g"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The biggest amount comes first.",
-      "Most to least.",
-      "Most to least."
+      "Start with the ingredient that weighs most."
      ],
-     "explain": "Ingredients go from the largest amount to the smallest."
+     "explain": "The ingredients appear in descending order by mass."
     },
     {
-     "type": "mcq",
-     "q": "Why compare foods per 100 g?",
-     "options": [
-      "So the comparison is fair",
-      "Because it's shorter",
-      "To find the price",
-      "To see the colour"
+     "type": "order",
+     "q": "Three labels show sugar per 100 g. Order them from least to most sugar.",
+     "items": [
+      "Cereal B 3 g",
+      "Cereal A 6 g",
+      "Cereal C 11 g"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Packets are different sizes.",
-      "Same amount for both.",
-      "Fair comparison."
+      "The amounts all refer to the same mass of cereal."
      ],
-     "explain": "Using the same amount, 100 g, makes the comparison fair."
+     "explain": "Comparing the same amount of each cereal gives three, six and eleven grams in order."
     },
     {
      "type": "mcq",
@@ -2827,21 +2963,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does a summary include?",
-     "options": [
-      "Only the main ideas",
-      "Every detail",
-      "Your opinion",
-      "Copied sentences"
+     "type": "sort",
+     "q": "Sort the planning notes for a summary about how bees help plants.",
+     "items": [
+      "Bees carry pollen.",
+      "The garden gate is blue.",
+      "Pollination helps seeds form.",
+      "The path is narrow."
      ],
-     "answer": 0,
+     "bins": [
+      "Side detail",
+      "Main idea"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "It is shorter than the text.",
-      "Leave out details.",
-      "Main ideas."
+      "Which notes explain how bees help plants?"
      ],
-     "explain": "A summary keeps only the main ideas."
+     "explain": "The pollen and seed facts explain the topic. The gate and path do not."
     },
     {
      "type": "mcq",
@@ -2861,21 +3004,19 @@
      "explain": "Pollination is one of the text's main ideas."
     },
     {
-     "type": "mcq",
-     "q": "Why should a summary be in your own words?",
-     "options": [
-      "It shows you understood the text",
-      "It makes it longer",
-      "Copying is faster",
-      "Teachers like big words"
+     "type": "order",
+     "q": "Order the steps for writing a summary in your own words.",
+     "items": [
+      "Read the whole text",
+      "Select its main ideas",
+      "Rewrite those ideas briefly",
+      "Check the draft against the text"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Rewriting needs understanding.",
-      "Copying doesn't prove you understood.",
-      "Understanding."
+      "You need a draft before checking it."
      ],
-     "explain": "Using your own words shows you understood the ideas."
+     "explain": "Choose important ideas, restate them and check that their meaning is still accurate."
     }
    ],
    "reflect": {
@@ -2946,21 +3087,27 @@
      "explain": "45° is less than 90°, so it is acute."
     },
     {
-     "type": "mcq",
-     "q": "What kind of angle is 200°?",
-     "options": [
-      "Reflex",
+     "type": "sort",
+     "q": "Match each angle to its type.",
+     "items": [
+      "200°",
+      "90°",
+      "120°"
+     ],
+     "bins": [
+      "Right",
       "Obtuse",
-      "Straight",
-      "Acute"
+      "Reflex"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It is more than 180°.",
-      "Bigger than a straight line.",
-      "Reflex."
+      "Compare each angle with a right angle and a straight angle."
      ],
-     "explain": "200° is more than 180°, so it is reflex."
+     "explain": "A right angle is 90°. An angle of 120° is obtuse and 200° is reflex."
     },
     {
      "type": "sort",
@@ -3074,21 +3221,28 @@
      "explain": "Mapungubwe traded gold and ivory."
     },
     {
-     "type": "mcq",
-     "q": "Why is the golden rhinoceros important to historians?",
-     "options": [
-      "It is evidence of wealth and skilled craft",
-      "It was used as money",
-      "It shows the weather",
-      "It was a toy"
+     "type": "sort",
+     "q": "Sort observations about the golden rhino and conclusions drawn from it.",
+     "items": [
+      "It is made with gold.",
+      "Its makers had metalworking skills.",
+      "It has a rhino shape.",
+      "The community had access to gold."
      ],
-     "answer": 0,
+     "bins": [
+      "Evidence",
+      "Inference"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "It is made of gold.",
-      "Someone skilled made it.",
-      "It tells us about the kingdom."
+      "Which details can you observe on the object itself?"
      ],
-     "explain": "The golden rhino shows the kingdom had gold and skilled craftspeople."
+     "explain": "The material and shape are evidence. Skills and access to resources are conclusions drawn from that evidence."
     },
     {
      "type": "mcq",
@@ -3185,21 +3339,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which line is latitude 0°?",
-     "options": [
-      "The equator",
-      "The prime meridian",
-      "The Tropic of Capricorn",
-      "The North Pole"
+     "type": "sort",
+     "q": "Match the map lines to their descriptions.",
+     "items": [
+      "Equator",
+      "Prime meridian",
+      "Parallel south of the Equator"
      ],
-     "answer": 0,
+     "bins": [
+      "Zero longitude",
+      "Southern latitude",
+      "Zero latitude"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It runs around the middle of the Earth.",
-      "It splits north from south.",
-      "The equator."
+      "Which line divides north from south?"
      ],
-     "explain": "The equator is latitude 0°."
+     "explain": "The Equator marks zero latitude. The prime meridian marks zero longitude. A parallel to the south has southern latitude."
     },
     {
      "type": "mcq",
@@ -3314,38 +3474,33 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Find the mean of 2, 4, 6, 8.",
-     "answer": "5",
-     "options": [
-      "5",
-      "20",
-      "4",
-      "6"
+     "type": "order",
+     "q": "Put the steps for finding the mean of 2, 4, 6 and 8 in order.",
+     "items": [
+      "Add the four values",
+      "Write the total of 20",
+      "Divide 20 by four",
+      "Record the mean of five"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Add: 20.",
-      "4 values.",
-      "20 ÷ 4."
+      "Find the total before sharing it equally."
      ],
-     "explain": "20 ÷ 4 = 5."
+     "explain": "The total is 20. Dividing by four gives a mean of five."
     },
     {
-     "type": "num",
-     "q": "Find the median of 3, 9, 5.",
-     "answer": "5",
-     "options": [
-      "5",
-      "9",
+     "type": "order",
+     "q": "Find the median of 9, 3 and 5 by ordering them from smallest to largest.",
+     "items": [
       "3",
-      "17"
+      "5",
+      "9"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Put them in order: 3, 5, 9.",
-      "The middle value.",
-      "5."
+      "Put the smallest value first. Look for the middle position."
      ],
-     "explain": "In order: 3, 5, 9. The median is 5."
+     "explain": "Five sits between three and nine, so the median is five."
     },
     {
      "type": "num",
@@ -3433,21 +3588,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How does Zola feel?",
-     "options": [
-      "Sorry",
-      "Proud",
-      "Bored",
-      "Excited"
+     "type": "sort",
+     "q": "Match each detail to the person who reports it.",
+     "items": [
+      "Kicked the ball",
+      "Was reading",
+      "Felt frightened",
+      "Felt sorry"
      ],
-     "answer": 0,
+     "bins": [
+      "Mr Pillay",
+      "Zola"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "'I felt terrible.'",
-      "It was an accident.",
-      "Sorry."
+      "Which person was inside when the window broke?"
      ],
-     "explain": "Zola feels terrible and sorry."
+     "explain": "Zola kicked the ball and felt sorry. Mr Pillay was reading and got a fright."
     },
     {
      "type": "mcq",
@@ -3467,21 +3629,26 @@
      "explain": "He didn't expect it, so it frightened him."
     },
     {
-     "type": "mcq",
-     "q": "What does Zola know that Mr Pillay doesn't?",
-     "options": [
-      "It was an accident",
-      "The window is broken",
-      "It is a ball",
-      "It is Saturday"
+     "type": "sort",
+     "q": "Sort the observations by viewpoint.",
+     "items": [
+      "I knew it was an accident.",
+      "I heard the window break while reading.",
+      "I did not mean to break it."
      ],
-     "answer": 0,
+     "bins": [
+      "Zola",
+      "Mr Pillay"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Mr Pillay only sees the result.",
-      "Zola knows the cause.",
-      "An accident."
+      "Who knows the kicker’s intention directly?"
      ],
-     "explain": "Zola knows it wasn't on purpose."
+     "explain": "Zola knows the kick was accidental. Mr Pillay experiences the unexpected noise."
     },
     {
      "type": "mcq",
@@ -3569,38 +3736,43 @@
      "explain": "Heated water evaporates into vapour."
     },
     {
-     "type": "num",
-     "q": "A leaking tap wastes 15 litres a day. How much in 4 days, in litres?",
-     "answer": "60",
-     "options": [
-      "60",
-      "19",
-      "11",
-      "45"
+     "type": "order",
+     "q": "A tap loses 15 litres each hour. Order the totals after one, two, three and four hours.",
+     "items": [
+      "15 litres",
+      "30 litres",
+      "45 litres",
+      "60 litres"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "15 × 4.",
-      "Count in fifteens.",
-      "60."
+      "Add the same amount for each hour."
      ],
-     "explain": "15 × 4 = 60 litres."
+     "explain": "Four lots of fifteen litres make sixty litres."
     },
     {
-     "type": "mcq",
-     "q": "Which action saves water?",
-     "options": [
-      "Fixing a leaking tap",
-      "Leaving the tap running",
-      "Washing the car every day",
-      "Long showers"
+     "type": "sort",
+     "q": "Group the actions by their effect on water use.",
+     "items": [
+      "Repair a leaking tap",
+      "Leave a tap dripping",
+      "Turn off an unused tap",
+      "Let water overflow"
      ],
-     "answer": 0,
+     "bins": [
+      "Saves water",
+      "Wastes water"
+     ],
+     "answer": [
+      0,
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Stop the waste.",
-      "Leaks waste water.",
-      "Fix it."
+      "Check whether water is running without a purpose."
      ],
-     "explain": "Fixing leaks stops water being wasted."
+     "explain": "Repairs and turning taps off reduce losses. Drips and overflow waste water."
     },
     {
      "type": "mcq",

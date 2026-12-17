@@ -1,7 +1,7 @@
 import { fromAttempt } from "@tl/adaptation";
 import { CATALOGUE, COHORTS, cohortFor } from "@tl/content";
 import { canEditPlan, type Account, type Learner } from "@tl/data";
-import { More } from "@tl/ui";
+import { SymbolIcon, More } from "@tl/ui";
 import { buildReport, reportFileName, reportToDocx, reportToPdf, type ActivityInfo, type ReportModel, type ReportOptions } from "@tl/reports";
 import { useState } from "react";
 import { useServices } from "../../platform";
@@ -49,8 +49,8 @@ export function Report({ me, learner }: { me: Account; learner: Learner }) {
         {opts.kind === "specialist" ? <label className="tl-row"><input type="checkbox" checked={!!opts.history} onChange={e => setOpts({ ...opts, history: e.target.checked })} /> Include every session</label> : null}
       </div>
       <div className="tl-row">
-        <button className="btn primary" onClick={() => save("pdf")}><span className="em" aria-hidden="true">📄</span><span>Download PDF</span></button>
-        <button className="btn" onClick={() => save("docx")}><span className="em" aria-hidden="true">📝</span><span>Download Word</span></button>
+        <button className="btn primary" onClick={() => save("pdf")}><SymbolIcon name="report" /><span>Download PDF</span></button>
+        <button className="btn" onClick={() => save("docx")}><SymbolIcon name="notes" /><span>Download Word</span></button>
       </div>
       <p className="note" role="status">{msg}</p>
       <div className="note"><More label="About this">PDF is best for sending and printing. Word is best if you need to add to it or edit it. Both are made on this device; nothing is uploaded. The report contains information about a child, so share it only with people who support them.</More></div>

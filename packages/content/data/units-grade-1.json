@@ -39,21 +39,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What number comes after 34?",
-     "html": "<div class=\"row\" style=\"gap:8px\"><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">32</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">33</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">34</span><span aria-hidden=\"true\">&rarr;</span><span class=\"chip\" style=\"font-size:1rem;padding:0 10px\">?</span></div>",
-     "options": [
+     "type": "order",
+     "q": "Start at 34. Put the next four numbers in order.",
+     "items": [
       "35",
-      "33",
-      "44"
+      "36",
+      "37",
+      "38"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Count on one more.",
-      "Thirty-four, …",
-      "Thirty-five."
+      "Count one more each time."
      ],
-     "explain": "35 comes after 34."
+     "explain": "One step after 34 is 35. Keep counting to 38."
     },
     {
      "type": "mcq",
@@ -105,20 +103,19 @@
      "explain": "5, 10, 15, 20."
     },
     {
-     "type": "mcq",
-     "q": "Count back: 18, 17, 16, what comes next?",
-     "options": [
-      "15",
+     "type": "order",
+     "q": "Count back from 18. Put the next four numbers in order.",
+     "items": [
       "17",
-      "19"
+      "16",
+      "15",
+      "14"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Counting back means one less each time.",
-      "Sixteen take away one.",
-      "Fifteen."
+      "Start one less than 18."
      ],
-     "explain": "18, 17, 16, 15."
+     "explain": "Counting back takes one away each time. After 18 come 17, 16, 15 and 14."
     },
     {
      "type": "order",
@@ -188,21 +185,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is 8 plus 4?",
-     "html": "<p class=\"pics\" role=\"img\" aria-label=\"8 apples and 4 apples\">🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 ➕ 🍎 🍎 🍎 🍎</p>",
-     "options": [
-      "12",
-      "11",
-      "4"
+     "type": "sort",
+     "q": "Match each sum to its total.",
+     "items": [
+      "8 + 4",
+      "7 + 3",
+      "9 + 1",
+      "6 + 6"
      ],
-     "answer": 0,
+     "bins": [
+      "10",
+      "12"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Start at 8.",
-      "Count on 4.",
-      "9, 10, 11, 12."
+      "Start with the bigger number and count on."
      ],
-     "explain": "8 + 4 = 12."
+     "explain": "Eight and four make twelve, just like six and six. The other pairs make ten."
     },
     {
      "type": "mcq",
@@ -237,21 +241,18 @@
      "explain": "7 + 3 = 10."
     },
     {
-     "type": "num",
-     "q": "There are 11 children on the bus. 5 get off. How many are still on the bus?",
-     "answer": "6",
-     "options": [
-      "6",
-      "16",
-      "5",
-      "7"
+     "type": "order",
+     "q": "Children get off the bus. Put the story in order.",
+     "items": [
+      "11 children ride the bus",
+      "5 get off",
+      "6 stay on the bus"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Getting off means fewer.",
-      "Take away 5 from 11.",
-      "Count back 5 from 11: 10, 9, 8, 7, 6."
+      "Find how many were riding before the stop."
      ],
-     "explain": "11 − 5 = 6 children."
+     "explain": "Taking 5 away from 11 leaves 6 on the bus."
     },
     {
      "type": "num",
@@ -348,21 +349,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Share 8 apples between 2 children. How many does each child get?",
-     "html": "<p class=\"pics\" role=\"img\" aria-label=\"8 apples\">🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎</p>",
-     "options": [
-      "4",
-      "6",
-      "2"
+     "type": "order",
+     "q": "Share 8 apples fairly. Put the steps in order.",
+     "items": [
+      "Start with 8 apples",
+      "Give one to each child",
+      "Keep taking turns until none are left",
+      "Count 4 apples each"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Give one to each child at a time.",
-      "Keep going until all are given.",
-      "Each child gets 4."
+      "Give both children the same number."
      ],
-     "explain": "8 shared between 2 is 4 each."
+     "explain": "Four apples for each of two children makes eight in all."
     },
     {
      "type": "mcq",
@@ -381,20 +380,18 @@
      "explain": "15 makes 3 groups of 5."
     },
     {
-     "type": "mcq",
-     "q": "What is 4 plus 4 plus 4?",
-     "options": [
-      "12",
+     "type": "order",
+     "q": "Count the marbles as you add three groups of four. Start with one group.",
+     "items": [
+      "4",
       "8",
-      "16"
+      "12"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Add the 4s one at a time.",
-      "4 and 4 is 8.",
-      "8 and 4 more is 12."
+      "Add four each time."
      ],
-     "explain": "4 + 4 + 4 = 12."
+     "explain": "Four and four make eight. Four more make twelve."
     },
     {
      "type": "mcq",
@@ -413,24 +410,28 @@
      "explain": "Each child gets 4, and 1 pencil is left over."
     },
     {
-     "type": "mcq",
-     "q": "Which is a fair share?",
-     "pics": [
-      "🍪🍪🍪 | 🍪🍪🍪",
-      "🍪🍪🍪🍪 | 🍪🍪"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Two friends share fruit. Sort the pairs of shares.",
+     "items": [
       "3 and 3",
-      "4 and 2"
+      "4 and 2",
+      "1 and 5",
+      "2 and 2"
      ],
-     "fixed": true,
-     "answer": 0,
+     "bins": [
+      "Equal",
+      "Unequal"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Fair means the same.",
-      "Is 4 the same as 2?",
-      "3 and 3 are the same."
+      "Compare the two numbers in each pair."
      ],
-     "explain": "3 and 3 is fair because each child gets the same."
+     "explain": "Equal shares give both friends the same number of pieces."
     }
    ],
    "reflect": {
@@ -484,36 +485,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is the biggest amount?",
-     "options": [
-      "R5",
+     "type": "order",
+     "q": "Put the rand amounts in order. Start with the least money.",
+     "items": [
+      "R1",
       "R2",
-      "R1"
+      "R5",
+      "R10"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Look at the numbers.",
-      "5 is more than 2.",
-      "R5 is the most."
+      "Read the number after the R."
      ],
-     "explain": "R5 is more than R2 and R1."
+     "explain": "One rand is the least here and ten rand is the most."
     },
     {
-     "type": "mcq",
-     "q": "R2 and R2 and R1. How much is that?",
-     "options": [
+     "type": "sort",
+     "q": "Match each group of coins to its total.",
+     "items": [
+      "R2 + R2",
+      "R2 + R2 + R1",
+      "R2 + R1 + R1",
+      "R2 + R1 + R2"
+     ],
+     "bins": [
       "R5",
-      "R4",
-      "R3"
+      "R4"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Add the first two.",
-      "R2 + R2 = R4.",
-      "R4 + R1 = R5."
+      "Count the two-rand coins first. Add the ones."
      ],
-     "explain": "R2 + R2 + R1 = R5."
+     "explain": "Two twos make four rand. Another rand makes five."
     },
     {
      "type": "mcq",
@@ -642,46 +650,42 @@
      "explain": "Cat and hat both end with -at."
     },
     {
-     "type": "mcq",
-     "q": "Which word is in the same family as pig?",
-     "pics": [
-      "🪵",
-      "☀️",
-      "🎩"
+     "type": "sort",
+     "q": "Sort the words by their endings.",
+     "items": [
+      "pig",
+      "run",
+      "fun",
+      "big"
      ],
-     "options": [
-      "big",
-      "sun",
-      "hat"
+     "bins": [
+      "Ends in un",
+      "Ends in ig"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Pig ends with i g.",
-      "Say each word.",
-      "Big ends with i g."
+      "Say each word and listen to the last two sounds."
      ],
-     "explain": "Pig and big are in the -ig family."
+     "explain": "Pig and big end in ig. Run and fun end in un."
     },
     {
-     "type": "mcq",
-     "q": "Blend the sounds s, u, n. What is the word?",
-     "pics": [
-      "☀️",
-      "🐶",
-      "🧺"
+     "type": "order",
+     "q": "Blend the sounds. Build the word sun.",
+     "items": [
+      "s",
+      "u",
+      "n"
      ],
-     "options": [
-      "sun",
-      "son",
-      "sat"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Say the sounds slowly.",
-      "s, u, n.",
-      "Sun."
+      "Stretch out the first sound in sun."
      ],
-     "explain": "s-u-n makes sun."
+     "explain": "The sounds s, u and n blend to make sun."
     },
     {
      "type": "mcq",
@@ -777,36 +781,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which one is a sentence?",
-     "options": [
-      "The bird sings.",
-      "the bird",
-      "sings bird the"
+     "type": "order",
+     "q": "Build a sentence about a bird.",
+     "items": [
+      "The",
+      "bird",
+      "can",
+      "fly."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "A sentence makes sense.",
-      "It starts with a capital and ends with a full stop.",
-      "The bird sings."
+      "Start with the capital letter. Look for the full stop."
      ],
-     "explain": "The bird sings. It makes sense, starts with a capital and ends with a full stop."
+     "explain": "The bird can fly. The words tell us what the bird can do."
     },
     {
-     "type": "mcq",
-     "q": "Which sentence is written correctly?",
-     "options": [
-      "I like rice.",
-      "i like rice.",
-      "I like rice"
+     "type": "sort",
+     "q": "Sort the lines. Look for a capital letter and a full stop.",
+     "items": [
+      "We run.",
+      "dogs bark.",
+      "I jump",
+      "She sings."
      ],
-     "answer": 0,
+     "bins": [
+      "Ready",
+      "Needs a fix"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Check the first letter.",
-      "Check the end.",
-      "Capital I and a full stop."
+      "Check the first letter and the last mark."
      ],
-     "explain": "I like rice. has a capital letter and a full stop."
+     "explain": "“We run.” and “She sings.” both start with capitals and end with full stops."
     },
     {
      "type": "mcq",
@@ -910,46 +921,52 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What did Sipho find?",
-     "pics": [
-      "🌰",
-      "🐛",
-      "🪨"
+     "type": "sort",
+     "q": "Match each clue to the seed or the sunflower in Sipho’s story.",
+     "items": [
+      "Found in the garden",
+      "Tall and yellow",
+      "Taller than Sipho",
+      "Put in a hole"
      ],
-     "options": [
-      "A big seed",
-      "A worm",
-      "A stone"
+     "bins": [
+      "Sunflower",
+      "Seed"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look at the title.",
-      "It is something that grows.",
-      "A big seed."
+      "Think about what Sipho had before he planted anything."
      ],
-     "explain": "Sipho found a big seed in the garden."
+     "explain": "Sipho put the seed in a hole. The tall yellow sunflower grew later."
     },
     {
-     "type": "mcq",
-     "q": "What did Sipho give the seed every day?",
-     "pics": [
-      "💧",
-      "🍞",
-      "🎈"
+     "type": "sort",
+     "q": "Sort Sipho’s actions and the plant’s changes.",
+     "items": [
+      "Gave water",
+      "Sent up a shoot",
+      "Grew tall",
+      "Dug a hole"
      ],
-     "options": [
-      "Water",
-      "Bread",
-      "A balloon"
+     "bins": [
+      "Sipho",
+      "Plant"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Plants need something to drink.",
-      "He watered it.",
-      "Water."
+      "Who could hold a watering can?"
      ],
-     "explain": "Sipho watered the seed every day."
+     "explain": "Sipho dug and watered. The plant sent up a shoot and grew tall."
     },
     {
      "type": "mcq",
@@ -1088,36 +1105,43 @@
      "explain": "Swim is a verb. It is an action."
     },
     {
-     "type": "mcq",
-     "q": "One book, two …",
-     "options": [
+     "type": "sort",
+     "q": "Sort the naming words. Do they name one or more than one?",
+     "items": [
       "books",
-      "book",
-      "bookes"
+      "dog",
+      "shoe",
+      "trees"
      ],
-     "answer": 0,
+     "bins": [
+      "One",
+      "More than one"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "More than one.",
-      "Add s.",
-      "Books."
+      "Look for the ending that tells you there are several."
      ],
-     "explain": "One book, two books."
+     "explain": "Books and trees name more than one. Dog and shoe name one each."
     },
     {
-     "type": "mcq",
-     "q": "Thabo kicks the ball. Which word tells what Thabo does?",
-     "options": [
+     "type": "order",
+     "q": "Build the sentence. Tell what Thabo does with the ball.",
+     "items": [
+      "Thabo",
       "kicks",
-      "ball",
-      "Thabo"
+      "the",
+      "ball."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "What does Thabo do?",
-      "He …",
-      "Kicks."
+      "Put the action after Thabo’s name."
      ],
-     "explain": "Kicks is the doing word."
+     "explain": "Thabo kicks the ball. Kicks tells what Thabo does."
     },
     {
      "type": "sort",
@@ -1197,41 +1221,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "When should you wash your hands?",
-     "options": [
-      "Before you eat",
-      "Only on Sunday",
-      "Never"
+     "type": "order",
+     "q": "Put the steps for clean hands before a snack in order.",
+     "items": [
+      "Wet hands",
+      "Rub with soap",
+      "Rinse",
+      "Dry hands"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Germs can get on our food.",
-      "Think about meal times.",
-      "Before you eat."
+      "What washes the soap away?"
      ],
-     "explain": "Wash your hands before you eat and after the toilet."
+     "explain": "Rinse the soap off before drying your hands."
     },
     {
-     "type": "mcq",
-     "q": "Which snack is the healthiest?",
-     "pics": [
-      "🍌",
-      "🍭",
-      "🍟"
+     "type": "sort",
+     "q": "Pack the lunch box. Sort the fruit and vegetables.",
+     "items": [
+      "Carrot",
+      "Apple",
+      "Banana",
+      "Spinach"
      ],
-     "options": [
-      "A banana",
-      "A lollipop",
-      "Chips"
+     "bins": [
+      "Fruit",
+      "Vegetables"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Which one is fruit?",
-      "Fruit is good for you.",
-      "A banana."
+      "Think of the fruits you can peel."
      ],
-     "explain": "A banana is fruit, so it is the healthiest."
+     "explain": "Apple and banana are fruits. Carrot and spinach are vegetables."
     },
     {
      "type": "mcq",
@@ -1347,25 +1373,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which of these is dangerous to play with?",
-     "pics": [
-      "🔥",
-      "🧸",
-      "📚"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort the things at home. Which are toys?",
+     "items": [
+      "Ball",
       "Matches",
-      "A teddy bear",
-      "A book"
+      "Plug",
+      "Teddy"
      ],
-     "answer": 0,
+     "bins": [
+      "Toy",
+      "Leave alone"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Which one can burn?",
-      "Fire is dangerous.",
-      "Matches."
+      "Find the things made for play."
      ],
-     "explain": "Matches can start a fire. Do not play with them."
+     "explain": "Balls and teddies are toys. Matches and plugs are not for play."
     },
     {
      "type": "mcq",
@@ -1426,20 +1455,28 @@
      "explain": "Telling a grown-up and knowing your address are safe things to do."
     },
     {
-     "type": "mcq",
-     "q": "A pot is boiling on the stove. What should you do?",
-     "options": [
-      "Stay away",
-      "Touch it",
-      "Put your hand in"
+     "type": "sort",
+     "q": "Group the toys and the things that can burn you.",
+     "items": [
+      "Hot pot",
+      "Doll",
+      "Toy car",
+      "Hot stove"
      ],
-     "answer": 0,
+     "bins": [
+      "Toys",
+      "Can burn"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Boiling water is very hot.",
-      "It can burn you.",
-      "Stay away."
+      "Look for the things that are hot."
      ],
-     "explain": "Stay away from hot pots and the stove."
+     "explain": "A hot stove and a hot pot can burn. Leave them alone."
     }
    ],
    "reflect": {
@@ -1493,20 +1530,18 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which part of the plant is under the ground?",
-     "options": [
-      "The roots",
-      "The flower",
-      "The leaves"
+     "type": "order",
+     "q": "Build a sunflower from the bottom up.",
+     "items": [
+      "Roots",
+      "Stem",
+      "Flower"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It drinks water from the soil.",
-      "You cannot see it.",
-      "The roots."
+      "Start with the part in the soil."
      ],
-     "explain": "The roots are under the ground."
+     "explain": "Roots grow in the soil. The stem holds the flower up."
     },
     {
      "type": "mcq",
@@ -1639,20 +1674,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A friend gives you a crayon. What do you say?",
-     "options": [
-      "Thank you",
-      "Go away",
-      "Nothing"
+     "type": "order",
+     "q": "Put the conversation in order.",
+     "items": [
+      "May I borrow a crayon?",
+      "Here you are.",
+      "Thank you.",
+      "You are welcome."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "They did something kind.",
-      "Which words show you are glad?",
-      "Thank you."
+      "Who needs to ask first?"
      ],
-     "explain": "We say thank you when someone helps us."
+     "explain": "Ask politely, thank the person who helps and answer kindly."
     },
     {
      "type": "mcq",
@@ -1713,20 +1747,28 @@
      "explain": "Sharing and saying please are kind."
     },
     {
-     "type": "mcq",
-     "q": "How do you greet your teacher in the morning?",
-     "options": [
+     "type": "sort",
+     "q": "Sort the words you use when you meet or leave someone.",
+     "items": [
       "Good morning",
-      "Bye",
-      "What?"
+      "See you later",
+      "Goodbye",
+      "Hello"
      ],
-     "answer": 0,
+     "bins": [
+      "Leaving",
+      "Meeting"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It is morning.",
-      "A friendly greeting.",
-      "Good morning."
+      "Imagine arriving at school in the morning."
      ],
-     "explain": "We say good morning to greet someone in the morning."
+     "explain": "Hello and good morning are greetings. Goodbye and see you later are ways to leave."
     }
    ],
    "reflect": {
@@ -1781,38 +1823,40 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "The bird is ___ the tree (higher than it).",
-     "options": [
-      "above",
-      "under",
-      "behind",
-      "in"
+     "type": "sort",
+     "q": "Where is each thing compared with the top of the tree?",
+     "items": [
+      "Bird high over the top",
+      "Roots in the ground",
+      "Kite higher than the top"
      ],
-     "answer": 0,
+     "bins": [
+      "Below",
+      "Above"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Higher means up.",
-      "Over the top.",
-      "Above."
+      "Compare each thing with the top of the tree."
      ],
-     "explain": "Higher than the tree means above it."
+     "explain": "The bird and kite are above the top of the tree. The roots are below it."
     },
     {
-     "type": "mcq",
-     "q": "Which word means the opposite of 'in front of'?",
-     "options": [
-      "behind",
-      "on",
-      "under",
-      "next to"
+     "type": "order",
+     "q": "The line starts with a dog. The cat is behind the dog. The duck is behind the cat. Build the line.",
+     "items": [
+      "Dog",
+      "Cat",
+      "Duck"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Front and…",
-      "Back.",
-      "Behind."
+      "Find the animal in front first."
      ],
-     "explain": "The opposite of in front of is behind."
+     "explain": "The cat stands between the dog and the duck."
     },
     {
      "type": "mcq",
@@ -1917,21 +1961,18 @@
      "explain": "She smiled, so she felt happy."
     },
     {
-     "type": "mcq",
-     "q": "Which word helps you start retelling?",
-     "options": [
+     "type": "order",
+     "q": "Put the story words in the order you would use them.",
+     "items": [
       "First",
-      "Blue",
-      "Table",
-      "Jump"
+      "Then",
+      "At the end"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It tells you the order.",
-      "It means at the start.",
-      "First."
+      "Start with the word that introduces the beginning."
      ],
-     "explain": "'First' is a good word to begin retelling."
+     "explain": "First starts the story. Then links the next event. At the end tells how it finishes."
     }
    ],
    "reflect": {
@@ -1986,38 +2027,52 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which body part do you hear with?",
-     "options": [
-      "Ears",
+     "type": "sort",
+     "q": "Match each job to a body part.",
+     "items": [
+      "Hear a bell",
+      "See a bird",
+      "See a rainbow",
+      "Hear a drum"
+     ],
+     "bins": [
       "Eyes",
-      "Nose",
-      "Tongue"
+      "Ears"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Sound goes in here.",
-      "On the sides of your head.",
-      "Ears."
+      "Which jobs use sound?"
      ],
-     "explain": "We hear with our ears."
+     "explain": "Eyes see the bird and rainbow. Ears hear the bell and drum."
     },
     {
-     "type": "mcq",
-     "q": "You touch ice. Which sense tells you it is cold?",
-     "options": [
+     "type": "sort",
+     "q": "Match each clue to a sense.",
+     "items": [
+      "Cold ice in your hand",
+      "Sweet mango on your tongue",
+      "Soft cloth on your arm",
+      "Salty soup on your tongue"
+     ],
+     "bins": [
       "Touch",
-      "Sight",
-      "Hearing",
       "Taste"
      ],
-     "answer": 0,
-     "hints": [
-      "You feel it with your skin.",
-      "Feeling.",
-      "Touch."
+     "answer": [
+      0,
+      1,
+      0,
+      1
      ],
-     "explain": "Touch, through your skin, tells you it is cold."
+     "hints": [
+      "Which clues come from your skin?"
+     ],
+     "explain": "Skin feels the cold and the softness. Your tongue tastes sweet and salty."
     },
     {
      "type": "num",
@@ -2132,21 +2187,28 @@
      "explain": "Rock and metal are hard; pillows and wool are soft."
     },
     {
-     "type": "mcq",
-     "q": "Why are windows made of glass?",
-     "options": [
-      "We can see through it",
-      "It is soft",
-      "It is bendy",
-      "It is warm"
+     "type": "sort",
+     "q": "Sort the materials. Can you see through them?",
+     "items": [
+      "Clear glass",
+      "Thick wood",
+      "Cardboard",
+      "Clear plastic"
      ],
-     "answer": 0,
+     "bins": [
+      "Can see through",
+      "Cannot see through"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Look through a window.",
-      "Light comes through.",
-      "See-through."
+      "Think of looking through a window."
      ],
-     "explain": "Glass is transparent, so we can see through it."
+     "explain": "Clear glass and clear plastic let you see through them. Thick wood and cardboard block the view."
     }
    ],
    "reflect": {
@@ -2201,42 +2263,51 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "3 + ? = 10",
-     "pics": [
-      "7️⃣",
-      "6️⃣",
-      "3️⃣"
-     ],
-     "options": [
-      "7",
+     "type": "sort",
+     "q": "Match each number to the number it needs to make ten.",
+     "items": [
+      "3",
       "6",
-      "3"
+      "2"
      ],
-     "answer": 0,
+     "bins": [
+      "8",
+      "7",
+      "4"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Count on from 3.",
-      "4, 5, 6, 7, 8, 9, 10.",
-      "7."
+      "Count on from each number until you reach ten."
      ],
-     "explain": "3 + 7 = 10."
+     "explain": "Three needs seven, six needs four and two needs eight."
     },
     {
-     "type": "mcq",
-     "q": "Which pair makes 10?",
-     "options": [
-      "4 and 6",
-      "4 and 5",
-      "3 and 3",
-      "2 and 9"
+     "type": "sort",
+     "q": "Sort the pairs by their totals.",
+     "items": [
+      "4 + 6",
+      "3 + 6",
+      "5 + 5",
+      "2 + 7"
      ],
-     "answer": 0,
+     "bins": [
+      "9",
+      "10"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Add each pair.",
-      "4 + 6.",
-      "10."
+      "Try counting on from the larger number."
      ],
-     "explain": "4 + 6 = 10."
+     "explain": "Four and six make ten, as do two fives. Three and six or two and seven make nine."
     },
     {
      "type": "num",
@@ -2324,25 +2395,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word rhymes with 'cat'?",
-     "pics": [
-      "🎩",
-      "🐶",
-      "☀️"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort the words that rhyme with cat or sun.",
+     "items": [
       "hat",
-      "dog",
-      "sun"
+      "fun",
+      "run",
+      "mat"
      ],
-     "answer": 0,
+     "bins": [
+      "sun",
+      "cat"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Listen to the end sound.",
-      "c-at.",
-      "h-at."
+      "Listen to the end of each word."
      ],
-     "explain": "Cat and hat both end in 'at'."
+     "explain": "Hat and mat rhyme with cat. Fun and run rhyme with sun."
     },
     {
      "type": "mcq",
@@ -2366,25 +2440,28 @@
      "explain": "Sun and run both end in 'un'."
     },
     {
-     "type": "mcq",
-     "q": "Which word rhymes with 'log'?",
-     "pics": [
-      "🐸",
-      "🐄",
-      "🚗"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Match the rhyming words to log or bee.",
+     "items": [
+      "tree",
+      "dog",
       "frog",
-      "cow",
-      "car"
+      "see"
      ],
-     "answer": 0,
+     "bins": [
+      "bee",
+      "log"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "l-og.",
-      "Which ends in 'og'?",
-      "Frog."
+      "Say the words aloud. Listen for the same ending."
      ],
-     "explain": "Log and frog both end in 'og'."
+     "explain": "Tree and see rhyme with bee. Dog and frog rhyme with log."
     },
     {
      "type": "mcq",
@@ -2455,25 +2532,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which one is living?",
-     "pics": [
-      "🌻",
-      "🪨",
-      "🧸"
+     "type": "sort",
+     "q": "Sort the things you might find in a garden.",
+     "items": [
+      "Pebble",
+      "Ant",
+      "Bean plant",
+      "Metal bucket"
      ],
-     "options": [
-      "A sunflower",
-      "A rock",
-      "A teddy"
+     "bins": [
+      "Living",
+      "Non-living"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Which one grows?",
-      "It needs water.",
-      "The sunflower."
+      "Which things grow and need water?"
      ],
-     "explain": "A sunflower grows and needs water."
+     "explain": "Ants and bean plants are living things. Pebbles and buckets are not alive."
     },
     {
      "type": "mcq",
@@ -2611,21 +2691,19 @@
      "explain": "There are 7 days in a week."
     },
     {
-     "type": "mcq",
-     "q": "What day comes after Wednesday?",
-     "options": [
+     "type": "order",
+     "q": "Start on Wednesday. Put the next four days in order.",
+     "items": [
       "Thursday",
-      "Tuesday",
       "Friday",
-      "Monday"
+      "Saturday",
+      "Sunday"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Mon, Tue, Wed…",
-      "Next is…",
-      "Thursday."
+      "The weekend comes after Friday."
      ],
-     "explain": "Thursday comes after Wednesday."
+     "explain": "Thursday follows Wednesday. Friday comes before Saturday and Sunday."
     },
     {
      "type": "order",
@@ -2695,38 +2773,43 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which word is an adjective?",
-     "options": [
-      "happy",
-      "run",
-      "the",
-      "and"
+     "type": "sort",
+     "q": "Sort the words. Which name things and which describe them?",
+     "items": [
+      "soft",
+      "elephant",
+      "river",
+      "tall"
      ],
-     "answer": 0,
+     "bins": [
+      "Naming",
+      "Describing"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It describes.",
-      "It tells how someone feels.",
-      "Happy."
+      "Try putting the word before elephant."
      ],
-     "explain": "'Happy' describes, so it is an adjective."
+     "explain": "Soft and tall describe things. Elephant and river name things."
     },
     {
-     "type": "mcq",
-     "q": "The ___ elephant stomped.",
-     "options": [
+     "type": "order",
+     "q": "Build a sentence that describes the elephant.",
+     "items": [
+      "The",
       "huge",
-      "ran",
-      "slowly",
-      "and"
+      "elephant",
+      "stomped."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Describe the elephant.",
-      "Elephants are big.",
-      "Huge."
+      "Put the describing word just before elephant."
      ],
-     "explain": "'Huge' describes the elephant."
+     "explain": "The huge elephant stomped. Huge tells us about its size."
     },
     {
      "type": "mcq",
@@ -2796,25 +2879,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who helps when you are sick?",
-     "pics": [
-      "👩‍⚕️",
-      "👩‍🍳",
-      "🧑‍🌾"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Match the helpers to their jobs.",
+     "items": [
       "Nurse",
-      "Chef",
-      "Farmer"
+      "Teacher",
+      "Firefighter"
      ],
-     "answer": 0,
+     "bins": [
+      "Helps us learn",
+      "Puts out fires",
+      "Cares for sick people"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "They work at a clinic.",
-      "They care for sick people.",
-      "Nurse."
+      "Who works in a classroom?"
      ],
-     "explain": "Nurses help sick people."
+     "explain": "Teachers help us learn, nurses care for sick people and firefighters put out fires."
     },
     {
      "type": "mcq",
@@ -2834,25 +2919,28 @@
      "explain": "The police number in South Africa is 10111."
     },
     {
-     "type": "mcq",
-     "q": "Who puts out fires?",
-     "pics": [
-      "👩‍🚒",
-      "👩‍🏫",
-      "👮"
+     "type": "sort",
+     "q": "Match the tools to the people who use them for work.",
+     "items": [
+      "Fire hose",
+      "Chalkboard",
+      "Fire engine",
+      "Class register"
      ],
-     "options": [
-      "Firefighter",
+     "bins": [
       "Teacher",
-      "Police officer"
+      "Firefighter"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "They use hoses.",
-      "A big red truck.",
-      "Firefighter."
+      "Which things belong in a classroom?"
      ],
-     "explain": "Firefighters put out fires."
+     "explain": "A teacher uses a board and register. A firefighter uses a hose and fire engine."
     }
    ],
    "reflect": {
@@ -2940,21 +3028,19 @@
      "explain": "The cat drinks milk."
     },
     {
-     "type": "mcq",
-     "q": "What goes at the end of a sentence?",
-     "options": [
-      "A full stop",
-      "A capital letter",
-      "A picture",
-      "A number"
+     "type": "order",
+     "q": "Build a sentence. Put the full stop in its own place.",
+     "items": [
+      "We",
+      "play",
+      "outside",
+      "."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It is a small dot.",
-      "It shows the sentence is finished.",
-      "A full stop."
+      "The full stop goes after the last word."
      ],
-     "explain": "A sentence ends with a full stop."
+     "explain": "We play outside. A full stop finishes the sentence."
     }
    ],
    "reflect": {
@@ -3008,21 +3094,29 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "How many sides does a triangle have?",
-     "answer": "3",
-     "options": [
-      "3",
-      "4",
+     "type": "sort",
+     "q": "Match each shape to its number of straight sides.",
+     "items": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Rectangle"
+     ],
+     "bins": [
       "0",
-      "5"
+      "3",
+      "4"
+     ],
+     "answer": [
+      2,
+      1,
+      0,
+      2
      ],
      "hints": [
-      "Tri means three.",
-      "Count the straight lines.",
-      "3."
+      "Trace the edge and count the straight sides."
      ],
-     "explain": "A triangle has 3 sides."
+     "explain": "A circle has no straight sides, a triangle has three and both a square and a rectangle have four."
     },
     {
      "type": "mcq",
@@ -3158,25 +3252,26 @@
      "explain": "We say hello when we meet someone."
     },
     {
-     "type": "mcq",
-     "q": "Your friend is going home. What do you say?",
-     "pics": [
-      "👋",
-      "🎂",
-      "🐶"
-     ],
-     "options": [
+     "type": "sort",
+     "q": "Sort the words we use to meet and leave.",
+     "items": [
+      "Hello",
       "Goodbye",
-      "Happy birthday",
-      "Dog"
+      "Good morning"
      ],
-     "answer": 0,
+     "bins": [
+      "Leaving",
+      "Meeting"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Your friend is leaving.",
-      "What do we say when someone leaves?",
-      "Goodbye."
+      "Think of a friend arriving."
      ],
-     "explain": "We say goodbye when someone leaves."
+     "explain": "Hello and good morning are greetings. Goodbye is for leaving."
     },
     {
      "type": "order",
@@ -3267,25 +3362,28 @@
      "explain": "We brush in the morning and at night."
     },
     {
-     "type": "mcq",
-     "q": "What do we brush our teeth with?",
-     "pics": [
-      "🪥",
-      "🍴",
-      "🖍️"
+     "type": "sort",
+     "q": "Sort the things you use for your teeth and your hair.",
+     "items": [
+      "Comb",
+      "Toothpaste",
+      "Toothbrush",
+      "Hairbrush"
      ],
-     "options": [
-      "A toothbrush",
-      "A fork",
-      "A crayon"
+     "bins": [
+      "Teeth",
+      "Hair"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It has soft bristles.",
-      "Not for eating or drawing.",
-      "A toothbrush."
+      "Which brush goes in your mouth?"
      ],
-     "explain": "We use a toothbrush."
+     "explain": "Toothpaste goes on a toothbrush. A comb and a hairbrush are for hair."
     },
     {
      "type": "order",
@@ -3375,21 +3473,18 @@
      "explain": "The snake is longer."
     },
     {
-     "type": "mcq",
-     "q": "Why do we line things up at the same start?",
-     "options": [
-      "So the comparison is fair",
-      "To make them look nice",
-      "Because it is faster",
-      "It doesn't matter"
+     "type": "order",
+     "q": "Put the steps for comparing two ribbons in order.",
+     "items": [
+      "Lay the ribbons side by side",
+      "Line up the starting ends",
+      "Compare the other ends"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "If one starts further ahead…",
-      "…it might look longer.",
-      "Fair."
+      "Make sure both ribbons start on the same line."
      ],
-     "explain": "Starting at the same line makes the comparison fair."
+     "explain": "When both ribbons start together, the one that reaches farther is longer."
     },
     {
      "type": "num",
@@ -3535,21 +3630,27 @@
      "explain": "Plant, problem, water, grow."
     },
     {
-     "type": "mcq",
-     "q": "What does the middle of a story usually have?",
-     "options": [
-      "A problem",
-      "The title",
-      "The end",
-      "Nothing"
+     "type": "sort",
+     "q": "Match each part of Lindi’s story to its job.",
+     "items": [
+      "The seed did not grow",
+      "Lindi planted a seed",
+      "Lindi watered it and it grew"
      ],
-     "answer": 0,
+     "bins": [
+      "Beginning",
+      "Problem",
+      "Solution"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Something goes wrong.",
-      "In the middle.",
-      "A problem."
+      "Find the part that tells what went wrong for the seed."
      ],
-     "explain": "The middle usually has a problem."
+     "explain": "Planting starts the story. The seed needs water. Lindi waters it and it grows."
     }
    ],
    "reflect": {
@@ -3624,46 +3725,42 @@
      "explain": "Fruit is a healthy snack."
     },
     {
-     "type": "mcq",
-     "q": "What does your body need every night?",
-     "pics": [
-      "😴",
-      "📱",
-      "🍬"
+     "type": "sort",
+     "q": "Sort the activities into rest and movement.",
+     "items": [
+      "Running",
+      "Sleeping",
+      "Skipping",
+      "Sitting quietly"
      ],
-     "options": [
-      "Sleep",
-      "A phone",
-      "Sweets"
+     "bins": [
+      "Rest",
+      "Movement"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "At night we…",
-      "…rest.",
-      "Sleep."
+      "Which activities make your legs work harder?"
      ],
-     "explain": "Sleep helps your body grow and rest."
+     "explain": "Running and skipping get us moving. Sleep and quiet time help us rest."
     },
     {
-     "type": "mcq",
-     "q": "Which keeps your body strong?",
-     "pics": [
-      "🏃",
-      "📺",
-      "🛋️"
+     "type": "order",
+     "q": "Build a movement routine. Start slowly and finish slowly.",
+     "items": [
+      "Walk to warm up",
+      "Play a running game",
+      "Walk to cool down"
      ],
-     "options": [
-      "Running and playing",
-      "Watching TV all day",
-      "Sitting all day"
-     ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Move your body.",
-      "Exercise.",
-      "Running."
+      "The running game comes between two walks."
      ],
-     "explain": "Exercise keeps you strong."
+     "explain": "A slow walk starts the routine. Another slow walk ends it."
     },
     {
      "type": "mcq",
@@ -3738,25 +3835,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which matches 🍌?",
-     "pics": [
-      "🍌",
-      "🍎",
-      "🥕"
+     "type": "sort",
+     "q": "Put each shape with its twin.",
+     "items": [
+      "●",
+      "■",
+      "●",
+      "■"
      ],
-     "options": [
-      "Banana",
-      "Apple",
-      "Carrot"
+     "bins": [
+      "■ Square",
+      "● Dot"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Look at the shape.",
-      "It is yellow.",
-      "Banana."
+      "Look for the same shape."
      ],
-     "explain": "🍌 matches 🍌."
+     "explain": "Each round dot matches a round dot. Each square matches a square."
     },
     {
      "type": "mcq",

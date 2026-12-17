@@ -1,5 +1,7 @@
+import { Piece } from "../../GameArt";
+import { SymbolIcon } from "@tl/ui";
 import { useRef, useState } from "react";
-import { Art, Icon, LabHead, LabRow, newRec, Think, useHints, usePlayFrames, type GameItem, type GameProps, type LabRun } from "../../kit";
+import { Art, Feedback, LabHead, LabRow, newRec, Think, useHints, usePlayFrames, type GameItem, type GameProps, type LabRun } from "../../kit";
 import { IW_GROUND, IW_LEVELS, IW_PARTS, IW_POWER, IW_TERRAIN, iwIcon, iwTest, type PartId, type PowerId, type TestResult } from "./logic";
 
 // Records how many tests, whether the learner revises after a failure, how many different designs they try, and how
@@ -40,7 +42,7 @@ function Challenge({ run, ti, parts, setParts, power, setPower, onTested, onNext
       let msg: string;
       if (r.ok) { setDone(true); msg = `Water reached the garden! It cost ${r.cost} coins${r.speed <= 1 ? ", but it's slow" : r.speed >= 3 ? ", and it flows fast" : ""}.${x.tests === 1 ? " It worked first time." : " You tested, found the problem and fixed it."}`; }
       else { failedLast.current = true; msg = r.at >= 0 ? `The water stopped at part ${r.at + 1}. ${r.why}` : r.why; }
-      setFb(msg); run.say(msg);
+      setFb(msg); run.feedback(msg);
     });
   };
   return (
@@ -48,7 +50,7 @@ function Challenge({ run, ti, parts, setParts, power, setPower, onTested, onNext
       <LabHead run={run} step={`${ti + 1} of ${lv.tasks.length}`} />
       <h2>{task.title}</h2>
       {task.say ? <p className="lead">{task.say}</p> : <p className="muted">Choose a part for each piece of ground, then test it.</p>}
-      <div className="iw-line"><span className="iw-end" aria-hidden="true">🏞️<small>River</small></span>{lv.segs.map((sg, i) => {
+      <div className="iw-line"><span className="iw-end" aria-hidden="true"><Piece name="river" /><small>River</small></span>{lv.segs.map((sg, i) => {
         const flows = result && (result.ok || result.at < 0 || i < result.at), stops = result && !result.ok && i === result.at; // at -1: works, but over budget
         const state = result && i <= wet ? (flows ? " wet" : "") + (stops ? " stop" : "") : "";
         const p = parts[i];
@@ -56,7 +58,7 @@ function Challenge({ run, ti, parts, setParts, power, setPower, onTested, onNext
           aria-label={`Part ${i + 1}, over ${IW_TERRAIN[sg]}: ${p ? IW_PARTS[p].name : "empty"}`}>
           <svg viewBox="0 0 80 60" aria-hidden="true"><path className="iw-ground" d={IW_GROUND[sg]} /><path className="iw-water" d={IW_GROUND[sg]} /></svg>
           <span className="iw-part">{p ? <Art svg={iwIcon(p, 34)} /> : <span className="iw-empty">?</span>}</span></button>;
-      })}<span className="iw-end" aria-hidden="true">🌻<small>Garden</small></span></div>
+      })}<span className="iw-end" aria-hidden="true"><Piece name="garden" /><small>Garden</small></span></div>
       <p className="sr">From the river to the garden: {lv.segs.map((sg, i) => { const p = parts[i]; return `${IW_TERRAIN[sg]} with ${p ? `a ${IW_PARTS[p].name.toLowerCase()}` : "nothing yet"}`; }).join(", then ")}.</p>
       {busy || done ? null : <>
         <p className="eyebrow">Parts for {IW_TERRAIN[lv.segs[sel]!]} (part {sel + 1})</p>
@@ -64,14 +66,17 @@ function Challenge({ run, ti, parts, setParts, power, setPower, onTested, onNext
           const p = [...parts]; p[sel] = id; setParts(p); setActed(true); revised();
           const nxt = p.findIndex(x => !x); if (nxt >= 0) setSel(nxt);
         }}><Art svg={iwIcon(id, 36)} /><span className="lbl"><b>{IW_PARTS[id].name}</b> · {IW_PARTS[id].cost} coin{IW_PARTS[id].cost > 1 ? "s" : ""}<br /><small>{IW_PARTS[id].does}</small></span></button>)}</div>
+        {parts[sel] && <button className="btn" onClick={() => {
+          const p = [...parts]; p[sel] = null; setParts(p); revised(); setActed(true);
+        }}>Remove part {sel + 1}</button>}
         {lv.power ? <><p className="eyebrow">Power</p><div className="iw-tray">{(Object.entries(IW_POWER) as [PowerId, { name: string; cost: number }][]).map(([id, p]) =>
           <button key={id} className="choice iw-card" aria-pressed={power === id} onClick={() => { setPower(id); revised(); }}><Art svg={iwIcon(id, 30)} /><span className="lbl"><b>{p.name}</b>{p.cost ? ` · ${p.cost} coins` : ""}</span></button>)}</div></> : null}
       </>}
-      <p className="iw-cost"><Icon e="🪙" /> Cost: <b>{cost}</b> coins{task.rules.budget ? ` (budget ${task.rules.budget})` : ""}</p>
+      <p className="iw-cost"><SymbolIcon name="circle" /> Cost: <b>{cost}</b> coins{task.rules.budget ? ` (budget ${task.rules.budget})` : ""}</p>
       <Think run={run} acted={acted} />{hints.box}
-      {fb ? <div className={`feedback${done ? "" : " gentle"}`} role="status">{fb}</div> : null}
+      <Feedback run={run} text={fb} done={done} />
       {done ? <div className="row"><button className="btn primary" autoFocus onClick={() => onNext(rec.current)}>{ti + 1 < lv.tasks.length ? "Next challenge" : "Name my invention"}</button></div>
-        : <LabRow main={{ id: "iwTest", label: <><Icon e="💧" /><span>Test it</span></>, onClick: test, disabled: busy }} hints={hints} onSkip={() => { rec.current.movedOn = true; onNext(rec.current); }} />}
+        : <LabRow main={{ id: "iwTest", label: <><SymbolIcon name="water" /><span>Test it</span></>, onClick: test, disabled: busy }} hints={hints} onSkip={() => { rec.current.movedOn = true; onNext(rec.current); }} />}
     </section>
   );
 }

@@ -39,54 +39,65 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Is 4, 12, 36, 108 … arithmetic or geometric?",
-     "options": [
+     "type": "sort",
+     "q": "Classify the sequences.",
+     "items": [
+      "2, 4, 8, 16",
+      "81, 27, 9, 3",
+      "2, 4, 6, 8"
+     ],
+     "bins": [
       "Geometric",
-      "Arithmetic",
-      "Neither"
+      "Arithmetic"
      ],
-     "answer": 0,
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Check differences: 8, 24, 72.",
-      "Check ratios: 3, 3, 3.",
-      "Constant ratio."
+      "Compare differences and ratios."
      ],
-     "explain": "The ratio is constant (3), so it is geometric."
+     "explain": "2, 4, 8, 16 → Geometric. 81, 27, 9, 3 → Geometric. 2, 4, 6, 8 → Arithmetic."
     },
     {
-     "type": "num",
-     "q": "Find T₁₀ for 2, 7, 12, 17 …",
-     "answer": "47",
-     "options": [
+     "type": "sort",
+     "q": "Match term positions to Tₙ = 5n − 3.",
+     "items": [
+      "n = 3",
+      "n = 5",
+      "n = 10"
+     ],
+     "bins": [
       "47",
-      "52",
-      "50",
-      "45"
+      "22",
+      "12"
+     ],
+     "answer": [
+      2,
+      1,
+      0
      ],
      "hints": [
-      "a = 2, d = 5.",
-      "T₁₀ = 2 + 9 × 5.",
-      "2 + 45."
+      "Multiply the position by five before subtracting."
      ],
-     "explain": "T₁₀ = 47."
+     "explain": "n = 3 → 12. n = 5 → 22. n = 10 → 47."
     },
     {
-     "type": "num",
-     "q": "Find T₆ for 3, 6, 12, 24 …",
-     "answer": "96",
-     "options": [
-      "96",
+     "type": "order",
+     "q": "Build a geometric sequence starting at 6 with ratio 2.",
+     "items": [
+      "6",
+      "12",
+      "24",
       "48",
-      "192",
-      "36"
+      "96"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "a = 3, r = 2.",
-      "T₆ = 3 × 2⁵.",
-      "3 × 32."
+      "Double each term."
      ],
-     "explain": "T₆ = 96."
+     "explain": "6 → 12 → 24 → 48 → 96."
     },
     {
      "type": "num",
@@ -174,55 +185,72 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Differentiate: f(x) = x⁵",
-     "options": [
+     "type": "sort",
+     "q": "Match powers to derivatives.",
+     "items": [
+      "x³",
+      "x⁵",
+      "x²"
+     ],
+     "bins": [
       "5x⁴",
-      "x⁴",
-      "5x⁵",
-      "4x⁵"
+      "3x²",
+      "2x"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Multiply by the power.",
-      "Reduce the power by 1.",
-      "5x⁴."
+      "Multiply by the exponent and reduce it by one."
      ],
-     "explain": "f′(x) = 5x⁴."
+     "explain": "x³ → 3x². x⁵ → 5x⁴. x² → 2x."
     },
     {
-     "type": "mcq",
-     "q": "Differentiate: f(x) = 3x² + 6x",
-     "options": [
-      "6x + 6",
-      "6x² + 6",
-      "3x + 6",
-      "6x"
+     "type": "sort",
+     "q": "Match terms to derivatives.",
+     "items": [
+      "Term 6x",
+      "Term 6",
+      "Term 3x²"
      ],
-     "answer": 0,
+     "bins": [
+      "6x",
+      "6",
+      "0"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "3x² → 6x.",
-      "6x → 6.",
-      "6x + 6."
+      "Differentiate each term separately."
      ],
-     "explain": "f′(x) = 6x + 6."
+     "explain": "Term 6x → 6. Term 6 → 0. Term 3x² → 6x."
     },
     {
-     "type": "mcq",
-     "q": "What is the derivative of a constant, like 9?",
-     "options": [
-      "0",
-      "9",
-      "1",
-      "9x"
+     "type": "sort",
+     "q": "Group functions by whether their derivative is identically zero.",
+     "items": [
+      "f(x) = x",
+      "f(x) = −3",
+      "f(x) = 7"
      ],
-     "answer": 0,
+     "bins": [
+      "Zero",
+      "Nonzero"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "A constant does not change.",
-      "Its rate of change is…",
-      "Zero."
+      "Constants have no change."
      ],
-     "explain": "The derivative of a constant is 0."
+     "explain": "f(x) = x → Nonzero. f(x) = −3 → Zero. f(x) = 7 → Zero."
     },
     {
      "type": "num",
@@ -310,55 +338,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which formula is for saving regular amounts?",
-     "options": [
-      "Future value",
-      "Present value",
-      "Simple interest",
-      "Depreciation"
+     "type": "sort",
+     "q": "Match questions to the value sought.",
+     "items": [
+      "Balance after final deposit",
+      "Savings at retirement",
+      "Loan principal today"
      ],
-     "answer": 0,
+     "bins": [
+      "Future",
+      "Present"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Building up savings.",
-      "The value in the future.",
-      "Future value."
+      "Locate the value on the timeline."
      ],
-     "explain": "Regular savings use the future value annuity formula."
+     "explain": "Balance after final deposit → Future. Savings at retirement → Future. Loan principal today → Present."
     },
     {
-     "type": "mcq",
-     "q": "An annual interest rate of 12% compounded monthly. What is i per month?",
-     "options": [
-      "0,01",
-      "0,12",
-      "0,0012",
-      "1,2"
+     "type": "sort",
+     "q": "Match nominal annual rates to monthly rates.",
+     "items": [
+      "6%",
+      "12%",
+      "18%"
      ],
-     "answer": 0,
+     "bins": [
+      "1%",
+      "0.5%",
+      "1.5%"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Divide by 12.",
-      "12% ÷ 12 = 1%.",
-      "As a decimal."
+      "Divide by twelve."
      ],
-     "explain": "i = 0,12 ÷ 12 = 0,01."
+     "explain": "6% → 0.5%. 12% → 1%. 18% → 1.5%."
     },
     {
-     "type": "num",
-     "q": "R2 500 per month for 72 months. Total paid?",
-     "answer": "R180 000",
-     "options": [
-      "R180 000",
-      "R30 000",
-      "R2 572",
-      "R18 000"
+     "type": "order",
+     "q": "Order total contributions of R2 500 per month, least first.",
+     "items": [
+      "12 months",
+      "36 months",
+      "72 months"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Payment × months.",
-      "2 500 × 72.",
-      "R180 000."
+      "Multiply by the number of payments."
      ],
-     "explain": "R2 500 × 72 = R180 000."
+     "explain": "The totals are R30 000, R90 000 and R180 000."
     },
     {
      "type": "mcq",
@@ -446,55 +482,64 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A kettle costs R300 before VAT. What does it cost with 15% VAT, in rand?",
-     "answer": "345",
-     "options": [
-      "345",
-      "315",
-      "45",
-      "300"
+     "type": "sort",
+     "q": "Match amounts before tax to a 15% charge.",
+     "items": [
+      "R1 000",
+      "R600",
+      "R2 300"
+     ],
+     "bins": [
+      "R345",
+      "R150",
+      "R90"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "Multiply by 1,15.",
-      "Or add 15% of 300 = R45.",
-      "300 + 45."
+      "Multiply by 0.15."
      ],
-     "explain": "300 × 1,15 = R345."
+     "explain": "R1 000 → R150. R600 → R90. R2 300 → R345."
     },
     {
-     "type": "num",
-     "q": "A price including 15% VAT is R230. What was the price before VAT, in rand?",
-     "answer": "200",
-     "options": [
-      "200",
-      "195,50",
-      "215",
-      "264,50"
+     "type": "order",
+     "q": "Recover the original price from R230 including 15% tax.",
+     "items": [
+      "Express the total as 115%",
+      "Divide R230 by 1.15",
+      "Record R200"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Don't subtract 15% of R230.",
-      "Divide by 1,15.",
-      "230 ÷ 1,15."
+      "The original amount is 100%."
      ],
-     "explain": "230 ÷ 1,15 = R200."
+     "explain": "Express the total as 115% → Divide R230 by 1.15 → Record R200."
     },
     {
-     "type": "num",
-     "q": "Gross pay is R9 000. Deductions are R1 350. What is the net pay, in rand?",
-     "answer": "7 650",
-     "options": [
-      "7 650",
-      "10 350",
-      "9 000",
-      "1 350"
+     "type": "sort",
+     "q": "Match a flat 10% charge to income.",
+     "items": [
+      "R12 000",
+      "R76 500",
+      "R50 000"
+     ],
+     "bins": [
+      "R7 650",
+      "R5 000",
+      "R1 200"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Net = gross − deductions.",
-      "9 000 − 1 350.",
-      "7 650."
+      "Divide by ten for this example."
      ],
-     "explain": "9 000 − 1 350 = R7 650."
+     "explain": "R12 000 → R1 200. R76 500 → R7 650. R50 000 → R5 000."
     },
     {
      "type": "num",
@@ -582,55 +627,62 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Find the surface area of a box 10 cm × 5 cm × 2 cm, in cm².",
-     "answer": "160",
-     "options": [
-      "160",
-      "100",
-      "80",
-      "17"
+     "type": "sort",
+     "q": "Match box dimensions in cm to volume.",
+     "items": [
+      "10 × 8 × 2",
+      "8 × 5 × 4",
+      "4 × 5 × 3"
+     ],
+     "bins": [
+      "160 cm³",
+      "60 cm³"
+     ],
+     "answer": [
+      0,
+      0,
+      1
      ],
      "hints": [
-      "Faces: 10 × 5 = 50, 10 × 2 = 20, 5 × 2 = 10.",
-      "Each face comes twice.",
-      "2 × (50 + 20 + 10)."
+      "Multiply all three dimensions."
      ],
-     "explain": "2 × (50 + 20 + 10) = 160 cm²."
+     "explain": "10 × 8 × 2 → 160 cm³. 8 × 5 × 4 → 160 cm³. 4 × 5 × 3 → 60 cm³."
     },
     {
-     "type": "num",
-     "q": "Small boxes are 20 cm × 20 cm × 20 cm. A crate is 100 cm × 60 cm × 40 cm. How many boxes fit?",
-     "answer": "30",
-     "options": [
-      "30",
-      "24",
-      "60",
-      "15"
+     "type": "sort",
+     "q": "Match rectangular labels to area.",
+     "items": [
+      "3 cm by 10 cm",
+      "5 cm by 6 cm",
+      "3 cm by 8 cm"
+     ],
+     "bins": [
+      "30 cm²",
+      "24 cm²"
+     ],
+     "answer": [
+      0,
+      0,
+      1
      ],
      "hints": [
-      "100 ÷ 20 = 5.",
-      "60 ÷ 20 = 3 and 40 ÷ 20 = 2.",
-      "5 × 3 × 2."
+      "Multiply length and width."
      ],
-     "explain": "5 × 3 × 2 = 30 boxes."
+     "explain": "3 cm by 10 cm → 30 cm². 5 cm by 6 cm → 30 cm². 3 cm by 8 cm → 24 cm²."
     },
     {
-     "type": "num",
-     "q": "A crate is 45 cm long. Boxes are 10 cm long. How many fit along the length?",
-     "answer": "4",
-     "options": [
-      "4",
-      "4,5",
-      "5",
-      "3"
+     "type": "order",
+     "q": "Order boxes by how many 2 cm cubes fit, fewest first.",
+     "items": [
+      "4 × 2 × 2 cm",
+      "4 × 4 × 2 cm",
+      "4 × 4 × 4 cm"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "45 ÷ 10 = 4,5.",
-      "You can't fit half a box.",
-      "Round down."
+      "Divide each dimension by two then multiply."
      ],
-     "explain": "4,5 rounds down to 4 whole boxes."
+     "explain": "The boxes fit 2, 4 and 8 cubes."
     },
     {
      "type": "num",
@@ -718,55 +770,64 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which drawing shows how high a house's windows are?",
-     "options": [
-      "An elevation",
-      "A floor plan",
-      "A map",
-      "A tally table"
+     "type": "sort",
+     "q": "Match construction drawings to views.",
+     "items": [
+      "Section",
+      "Floor plan",
+      "Elevation"
      ],
-     "answer": 0,
+     "bins": [
+      "From above",
+      "From the side",
+      "Cut through"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Height is seen from the side.",
-      "Not from above.",
-      "An elevation."
+      "Imagine the viewing direction."
      ],
-     "explain": "Elevations show the building from the side, with heights."
+     "explain": "Section → Cut through. Floor plan → From above. Elevation → From the side."
     },
     {
-     "type": "num",
-     "q": "A wall is 4 m by 2,5 m. What is its area, in m²?",
-     "answer": "10",
-     "options": [
-      "10",
-      "13",
-      "6,5",
-      "100"
+     "type": "sort",
+     "q": "Match lengths at scale 1 to 100.",
+     "items": [
+      "4 cm",
+      "10 cm",
+      "5 cm"
+     ],
+     "bins": [
+      "10 m",
+      "5 m",
+      "4 m"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Area = length × height.",
-      "4 × 2,5.",
-      "10."
+      "A centimetre represents a metre."
      ],
-     "explain": "4 × 2,5 = 10 m²."
+     "explain": "4 cm → 4 m. 10 cm → 10 m. 5 cm → 5 m."
     },
     {
-     "type": "num",
-     "q": "A wall of 10 m² has a door of 2 m². About 50 bricks cover 1 m². How many bricks are needed?",
-     "answer": "400",
-     "options": [
-      "400",
-      "500",
-      "600",
-      "8"
+     "type": "order",
+     "q": "Order square tiles by area, smallest first.",
+     "items": [
+      "Side 10 cm",
+      "Side 20 cm",
+      "Side 30 cm"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Subtract the door: 10 − 2 = 8 m².",
-      "Multiply by 50.",
-      "8 × 50."
+      "Square each length."
      ],
-     "explain": "8 m² × 50 = 400 bricks."
+     "explain": "The areas are 100, 400 and 900 cm²."
     },
     {
      "type": "num",
@@ -854,55 +915,58 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Find the median of 3, 7, 8, 12, 15, 18, 20.",
-     "answer": "12",
-     "options": [
+     "type": "order",
+     "q": "Order the values to locate the median.",
+     "items": [
+      "3",
+      "7",
+      "8",
       "12",
       "15",
-      "11,9",
-      "8"
-     ],
-     "hints": [
-      "The data is in order, with 7 values.",
-      "The middle value is the 4th.",
-      "12."
-     ],
-     "explain": "The 4th of 7 values is 12."
-    },
-    {
-     "type": "num",
-     "q": "Q1 = 20 and Q3 = 35. What is the interquartile range?",
-     "answer": "15",
-     "options": [
-      "15",
-      "55",
-      "27,5",
+      "18",
       "20"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "IQR = Q3 − Q1.",
-      "35 − 20.",
-      "15."
+      "Start with the smallest."
      ],
-     "explain": "35 − 20 = 15."
+     "explain": "The middle of seven values is the fourth, 12."
     },
     {
-     "type": "mcq",
-     "q": "Two taxi routes have the same median trip time. Route A's IQR is 5 minutes and Route B's is 20 minutes. Which route is more reliable?",
-     "options": [
-      "Route A",
-      "Route B",
-      "They are the same",
-      "You can't tell"
+     "type": "sort",
+     "q": "Match quartile pairs (Q1, Q3) to IQR.",
+     "items": [
+      "20, 35",
+      "5, 25",
+      "10, 25"
      ],
-     "answer": 0,
+     "bins": [
+      "15",
+      "20"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "IQR shows spread.",
-      "Less spread means more predictable.",
-      "The smaller IQR."
+      "Subtract Q1 from Q3."
      ],
-     "explain": "Route A's times vary less, so it is more reliable."
+     "explain": "20, 35 → 15. 5, 25 → 20. 10, 25 → 15."
+    },
+    {
+     "type": "order",
+     "q": "Order routes from most to least consistent by IQR.",
+     "items": [
+      "IQR 5 minutes",
+      "IQR 10 minutes",
+      "IQR 20 minutes"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "A tighter middle half means less variation."
+     ],
+     "explain": "IQR 5 minutes → IQR 10 minutes → IQR 20 minutes."
     },
     {
      "type": "mcq",
@@ -990,55 +1054,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "A coin is tossed 10 times and lands heads 7 times. What does this show?",
-     "options": [
-      "Small experiments can differ from the theory",
-      "The coin is definitely unfair",
-      "Heads has a 70% chance for ever",
-      "The theory is wrong"
+     "type": "order",
+     "q": "Order fair coin experiments by sample size, smallest first.",
+     "items": [
+      "Two sets of five flips",
+      "Five sets of ten flips",
+      "Ten sets of twenty flips"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "10 tosses is a small number.",
-      "Results vary in small experiments.",
-      "More tosses get closer to 1/2."
+      "Multiply sets by flips."
      ],
-     "explain": "In a few trials, results often differ from the theory."
+     "explain": "Two sets of five flips → Five sets of ten flips → Ten sets of twenty flips."
     },
     {
-     "type": "mcq",
-     "q": "A wins if a dice shows 1, 2 or 3. B wins on 4, 5 or 6. Is the game fair?",
-     "options": [
-      "Yes, each has a 1/2 chance",
-      "No, A is more likely to win",
-      "No, B is more likely to win",
-      "You can't tell"
+     "type": "sort",
+     "q": "Group two-player games by fairness with equal prizes.",
+     "items": [
+      "One wins 70%",
+      "One wins 90%",
+      "Each wins half the time"
      ],
-     "answer": 0,
+     "bins": [
+      "Fair",
+      "Unequal"
+     ],
+     "answer": [
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "Count each player's numbers.",
-      "3 each.",
-      "3/6 = 1/2 each."
+      "Compare winning probabilities."
      ],
-     "explain": "Each player has 3 of the 6 numbers: 1/2 each."
+     "explain": "One wins 70% → Unequal. One wins 90% → Unequal. Each wins half the time → Fair."
     },
     {
-     "type": "num",
-     "q": "A R10 ticket has a 1 in 100 chance of winning R500. What are the expected winnings per ticket, in rand?",
-     "answer": "5",
-     "options": [
-      "5",
-      "50",
-      "500",
-      "10"
+     "type": "sort",
+     "q": "Match the expected payout for a 1 in 10 chance and zero otherwise.",
+     "items": [
+      "R50 prize",
+      "R100 prize",
+      "R20 prize"
+     ],
+     "bins": [
+      "R5",
+      "R10",
+      "R2"
+     ],
+     "answer": [
+      0,
+      1,
+      2
      ],
      "hints": [
-      "Expected winnings = chance × prize.",
-      "1/100 × 500.",
-      "5."
+      "Multiply the prize by 0.1."
      ],
-     "explain": "500 ÷ 100 = R5."
+     "explain": "R50 prize → R5. R100 prize → R10. R20 prize → R2."
     },
     {
      "type": "mcq",
@@ -1127,55 +1199,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does the empty bucket symbolise?",
-     "options": [
-      "Hardship and the needs of home",
-      "Wealth",
-      "University",
-      "A holiday"
+     "type": "sort",
+     "q": "Separate object from symbolic reading.",
+     "items": [
+      "Hardship",
+      "Needs of home",
+      "Empty bucket"
      ],
-     "answer": 0,
+     "bins": [
+      "Object",
+      "Meaning"
+     ],
+     "answer": [
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "The borehole dried up.",
-      "What does the family lack?",
-      "Hardship."
+      "Which detail can be touched?"
      ],
-     "explain": "It represents hardship and the needs of home."
+     "explain": "Hardship → Meaning. Needs of home → Meaning. Empty bucket → Object."
     },
     {
-     "type": "mcq",
-     "q": "Why does Makhulu not look up?",
-     "options": [
-      "She may be hiding her emotions",
-      "She is blind",
-      "She is angry at the peas",
-      "She is asleep"
+     "type": "sort",
+     "q": "Classify details about Makhulu.",
+     "items": [
+      "She does not look up.",
+      "She hides her feelings.",
+      "She may be sad."
      ],
-     "answer": 0,
+     "bins": [
+      "Observation",
+      "Inference"
+     ],
+     "answer": [
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "She is facing a painful moment.",
-      "Avoiding eye contact.",
-      "Hiding feelings."
+      "Which statement can be seen directly?"
      ],
-     "explain": "Not looking up suggests she is hiding her feelings."
+     "explain": "She does not look up. → Observation. She hides her feelings. → Inference. She may be sad. → Inference."
     },
     {
-     "type": "mcq",
-     "q": "Like a bird before it flies is an example of …",
-     "options": [
+     "type": "sort",
+     "q": "Match figures of speech.",
+     "items": [
+      "Home was an anchor",
+      "Like a bird before it flies",
+      "As quiet as dust"
+     ],
+     "bins": [
       "Simile",
-      "Metaphor",
-      "Personification",
-      "Onomatopoeia"
+      "Metaphor"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Look for like or as.",
-      "Like a bird.",
-      "Simile."
+      "Look for explicit comparison."
      ],
-     "explain": "It uses like, so it is a simile."
+     "explain": "Home was an anchor → Metaphor. Like a bird before it flies → Simile. As quiet as dust → Simile."
     },
     {
      "type": "mcq",
@@ -1263,55 +1350,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What type of question is: Where was Makhulu sitting?",
-     "options": [
+     "type": "sort",
+     "q": "Match instructions to reading skills.",
+     "items": [
+      "Infer a motive",
+      "Judge the argument",
+      "Name the speaker"
+     ],
+     "bins": [
       "Literal",
       "Inferential",
-      "Evaluative",
-      "Appreciative"
+      "Evaluative"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Is the answer directly in the text?",
-      "On the stoep.",
-      "Literal."
+      "Does the answer require a judgement?"
      ],
-     "explain": "The answer is stated directly."
+     "explain": "Infer a motive → Inferential. Judge the argument → Evaluative. Name the speaker → Literal."
     },
     {
-     "type": "mcq",
-     "q": "Quote a phrase that shows the setting is dry. What should you do?",
-     "options": [
-      "Copy exact words in quotation marks",
-      "Write it in your own words",
-      "Explain the setting",
-      "Give your opinion"
+     "type": "order",
+     "q": "Order the steps for quoting evidence.",
+     "items": [
+      "Locate the relevant words",
+      "Copy them in quotation marks",
+      "Check against the original"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Quote means exact words.",
-      "Use quotation marks.",
-      "Copy exactly."
+      "Preserve the wording."
      ],
-     "explain": "Quote exact words from the text in quotation marks."
+     "explain": "Locate the relevant words → Copy them in quotation marks → Check against the original."
     },
     {
-     "type": "mcq",
-     "q": "A question is worth 3 marks. How many points should you make?",
-     "options": [
-      "About 3",
-      "1",
-      "10",
-      "None"
+     "type": "sort",
+     "q": "Group instructions by expected response.",
+     "items": [
+      "Paraphrase",
+      "Quote",
+      "Summarise"
      ],
-     "answer": 0,
+     "bins": [
+      "Exact words",
+      "Own words"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Marks guide length.",
-      "One mark per point.",
-      "About 3."
+      "Look at the command verb."
      ],
-     "explain": "Usually about one point per mark."
+     "explain": "Paraphrase → Own words. Quote → Exact words. Summarise → Own words."
     },
     {
      "type": "mcq",
@@ -1399,55 +1494,55 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is a hook in a speech?",
-     "options": [
-      "An opening that grabs attention",
-      "The final sentence",
-      "A cue card",
-      "A question from the audience"
+     "type": "order",
+     "q": "Order a speech.",
+     "items": [
+      "Attention-grabbing hook",
+      "Main points",
+      "Closing appeal"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "It starts the speech.",
-      "It catches interest.",
-      "Grabs attention."
+      "Win attention before developing points."
      ],
-     "explain": "A hook grabs the audience's attention."
+     "explain": "Attention-grabbing hook → Main points → Closing appeal."
     },
     {
-     "type": "mcq",
-     "q": "What should cue cards contain?",
-     "options": [
+     "type": "sort",
+     "q": "Group speaking aids.",
+     "items": [
+      "Full transcript",
       "Keywords",
-      "The full speech word for word",
-      "Nothing",
-      "Jokes only"
+      "Topic heading"
      ],
-     "answer": 0,
+     "bins": [
+      "Brief cue",
+      "Detailed text"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "You should not read.",
-      "Just reminders.",
-      "Keywords."
+      "Which can be read at a glance?"
      ],
-     "explain": "Keywords remind you what to say, so you do not need to read it all."
+     "explain": "Full transcript → Detailed text. Keywords → Brief cue. Topic heading → Brief cue."
     },
     {
-     "type": "mcq",
-     "q": "What does STAR stand for?",
-     "options": [
-      "Situation, Task, Action, Result",
-      "Start, Talk, Answer, Repeat",
-      "Smile, Talk, Ask, Return",
-      "Speak, Think, Act, Rest"
+     "type": "order",
+     "q": "Order an interview answer using STAR.",
+     "items": [
+      "Situation",
+      "Task",
+      "Action",
+      "Result"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "An interview method.",
-      "Telling a story about yourself.",
-      "Situation, Task, Action, Result."
+      "Explain the context before the outcome."
      ],
-     "explain": "Situation, Task, Action, Result."
+     "explain": "Situation → Task → Action → Result."
     },
     {
      "type": "mcq",
@@ -1535,21 +1630,30 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "In DNA, adenine pairs with …",
-     "options": [
+     "type": "sort",
+     "q": "Match DNA bases to partners.",
+     "items": [
       "Thymine",
-      "Guanine",
       "Cytosine",
-      "Uracil"
+      "Adenine",
+      "Guanine"
      ],
-     "answer": 0,
+     "bins": [
+      "T",
+      "A",
+      "G",
+      "C"
+     ],
+     "answer": [
+      1,
+      2,
+      0,
+      3
+     ],
      "hints": [
-      "A–T.",
-      "Uracil is only in RNA.",
-      "Thymine."
+      "Use complementary pairing."
      ],
-     "explain": "A pairs with T in DNA."
+     "explain": "Thymine → A. Cytosine → G. Adenine → T. Guanine → C."
     },
     {
      "type": "mcq",
@@ -1569,21 +1673,27 @@
      "explain": "Transcription happens in the nucleus."
     },
     {
-     "type": "mcq",
-     "q": "Which base replaces thymine in RNA?",
-     "options": [
-      "Uracil",
+     "type": "sort",
+     "q": "Classify bases in standard DNA and RNA.",
+     "items": [
       "Adenine",
-      "Guanine",
-      "Cytosine"
+      "Thymine",
+      "Uracil"
      ],
-     "answer": 0,
+     "bins": [
+      "RNA only",
+      "DNA only",
+      "Both"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "U.",
-      "Only in RNA.",
-      "Uracil."
+      "Which base replaces thymine?"
      ],
-     "explain": "RNA uses uracil."
+     "explain": "Adenine → Both. Thymine → DNA only. Uracil → RNA only."
     },
     {
      "type": "mcq",
@@ -1671,55 +1781,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is a phenotype?",
-     "options": [
-      "The trait you can see",
-      "The alleles you have",
-      "A type of cell",
-      "A chromosome"
+     "type": "sort",
+     "q": "Separate genotype from phenotype.",
+     "items": [
+      "Aa",
+      "aa",
+      "Brown eyes"
      ],
-     "answer": 0,
+     "bins": [
+      "Genotype",
+      "Phenotype"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Observable.",
-      "Like eye colour.",
-      "Visible trait."
+      "Look for allele symbols."
      ],
-     "explain": "The phenotype is the observable trait."
+     "explain": "Aa → Genotype. aa → Genotype. Brown eyes → Phenotype."
     },
     {
-     "type": "mcq",
-     "q": "Which genotype is homozygous recessive?",
-     "options": [
+     "type": "sort",
+     "q": "Classify the genotypes.",
+     "items": [
       "aa",
       "AA",
-      "Aa",
-      "aA"
+      "Aa"
      ],
-     "answer": 0,
+     "bins": [
+      "Homozygous",
+      "Heterozygous"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Two the same.",
-      "Both lowercase.",
-      "aa."
+      "Do the alleles match?"
      ],
-     "explain": "aa is homozygous recessive."
+     "explain": "aa → Homozygous. AA → Homozygous. Aa → Heterozygous."
     },
     {
-     "type": "mcq",
-     "q": "Two Bb parents. What is the chance of a bb child?",
-     "options": [
-      "1/4",
-      "1/2",
-      "3/4",
-      "0"
+     "type": "sort",
+     "q": "Match genotypes to probabilities for Aa × Aa.",
+     "items": [
+      "Aa",
+      "aa",
+      "AA"
      ],
-     "answer": 0,
+     "bins": [
+      "¼",
+      "½"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Draw the Punnett square.",
-      "BB, Bb, Bb, bb.",
-      "One out of four."
+      "List four equally likely combinations."
      ],
-     "explain": "1/4 chance of bb."
+     "explain": "Aa → ½. aa → ¼. AA → ¼."
     },
     {
      "type": "mcq",
@@ -1807,38 +1932,40 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is needed for natural selection to happen?",
-     "options": [
-      "Variation in a population",
-      "All individuals being identical",
-      "No competition",
-      "No reproduction"
+     "type": "order",
+     "q": "Order a natural selection explanation.",
+     "items": [
+      "Individuals vary in a heritable trait",
+      "Some leave more offspring because of the trait",
+      "The trait becomes more common over generations"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Differences between individuals.",
-      "Some traits help more than others.",
-      "Variation."
+      "Variation comes first."
      ],
-     "explain": "Variation is essential."
+     "explain": "Individuals vary in a heritable trait → Some leave more offspring because of the trait → The trait becomes more common over generations."
     },
     {
-     "type": "mcq",
-     "q": "Who proposed the theory of natural selection?",
-     "options": [
-      "Charles Darwin and Alfred Russel Wallace",
-      "Isaac Newton",
-      "Albert Einstein",
-      "Gregor Mendel only"
+     "type": "sort",
+     "q": "Group examples by selection pressure.",
+     "items": [
+      "Drought favours tolerant plants",
+      "Breeders choose cattle",
+      "Farmer chooses seed parents"
      ],
-     "answer": 0,
+     "bins": [
+      "Artificial",
+      "Natural"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "The 1850s.",
-      "On the Origin of Species.",
-      "Darwin and Wallace."
+      "Who or what influences reproductive success?"
      ],
-     "explain": "Darwin and Wallace proposed it."
+     "explain": "Drought favours tolerant plants → Natural. Breeders choose cattle → Artificial. Farmer chooses seed parents → Artificial."
     },
     {
      "type": "mcq",
@@ -1943,55 +2070,56 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Why use past papers?",
-     "options": [
-      "To practise question styles and timing",
-      "To memorise exact answers",
-      "They are not useful",
-      "To skip studying"
+     "type": "order",
+     "q": "Plan past-paper practice.",
+     "items": [
+      "Attempt under timed conditions",
+      "Mark against the guide",
+      "Review missed skills",
+      "Retry missed questions"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Questions are similar in style.",
-      "Practise under time.",
-      "Styles and timing."
+      "Try independently before checking."
      ],
-     "explain": "They help you practise style and timing."
+     "explain": "Attempt under timed conditions → Mark against the guide → Review missed skills → Retry missed questions."
     },
     {
-     "type": "mcq",
-     "q": "What should you do first in an exam?",
-     "options": [
-      "Read through the whole paper",
-      "Start at the hardest question",
-      "Leave early",
-      "Write your answers quickly without reading"
+     "type": "order",
+     "q": "Order exam actions.",
+     "items": [
+      "Read instructions",
+      "Allocate time by marks",
+      "Write answers",
+      "Review your work"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Get an overview.",
-      "Plan before answering.",
-      "Read it all."
+      "Check the requirements before starting."
      ],
-     "explain": "Reading the whole paper helps you plan."
+     "explain": "Read instructions → Allocate time by marks → Write answers → Review your work."
     },
     {
-     "type": "mcq",
-     "q": "Which is better the night before an exam?",
-     "options": [
-      "A good night's sleep",
-      "Staying up all night",
-      "Energy drinks only",
-      "Skipping supper"
+     "type": "sort",
+     "q": "Group preparation tasks.",
+     "items": [
+      "Check exam venue",
+      "Pack stationery",
+      "Review formulas"
      ],
-     "answer": 0,
+     "bins": [
+      "Practical",
+      "Revision"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "The brain consolidates memory in sleep.",
-      "Rested minds perform better.",
-      "Sleep."
+      "Separate logistics from studying."
      ],
-     "explain": "Sleep helps memory and focus."
+     "explain": "Check exam venue → Practical. Pack stationery → Practical. Review formulas → Revision."
     },
     {
      "type": "num",
@@ -2079,55 +2207,56 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is a plan B?",
-     "options": [
-      "A backup if plan A does not work",
-      "A second university only",
-      "A holiday",
-      "Giving up"
+     "type": "order",
+     "q": "Plan two routes after school.",
+     "items": [
+      "Identify your goal",
+      "Compare routes to that goal",
+      "Choose a first option and backup"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Backup.",
-      "An alternative route.",
-      "A backup plan."
+      "Start with the outcome."
      ],
-     "explain": "Plan B is your backup."
+     "explain": "Identify your goal → Compare routes to that goal → Choose a first option and backup."
     },
     {
-     "type": "mcq",
-     "q": "Which is a good use of time while job hunting?",
-     "options": [
-      "Volunteering and learning new skills",
-      "Staying in bed",
-      "Avoiding everyone",
-      "Doing nothing"
+     "type": "sort",
+     "q": "Match activities to opportunities.",
+     "items": [
+      "Starting a business",
+      "Unpaid community work",
+      "Work with formal learning"
      ],
-     "answer": 0,
+     "bins": [
+      "Volunteering",
+      "Learnership",
+      "Entrepreneurship"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Keep growing.",
-      "Build your CV.",
-      "Volunteer and learn."
+      "Look for the main purpose."
      ],
-     "explain": "Volunteering and learning build skills and contacts."
+     "explain": "Starting a business → Entrepreneurship. Unpaid community work → Volunteering. Work with formal learning → Learnership."
     },
     {
-     "type": "mcq",
-     "q": "What does an entrepreneur do?",
-     "options": [
-      "Starts a business to meet a need",
-      "Only works for others",
-      "Only studies",
-      "Avoids risk completely"
+     "type": "order",
+     "q": "Order a small business trial.",
+     "items": [
+      "Identify a customer need",
+      "Make a sample for that need",
+      "Ask customers to test it",
+      "Revise using feedback"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Spots opportunities.",
-      "Creates something.",
-      "Starts a business."
+      "Test before investing more."
      ],
-     "explain": "Entrepreneurs create businesses to meet needs."
+     "explain": "Identify a customer need → Make a sample for that need → Ask customers to test it → Revise using feedback."
     },
     {
      "type": "mcq",
@@ -2232,55 +2361,64 @@
      "explain": "You can vote from 18."
     },
     {
-     "type": "mcq",
-     "q": "Who runs elections in South Africa?",
-     "options": [
-      "The IEC",
-      "The SAPS",
-      "SARS",
-      "The SABC"
+     "type": "sort",
+     "q": "Match civic roles.",
+     "items": [
+      "Ward councillor",
+      "IEC",
+      "Voter"
      ],
-     "answer": 0,
+     "bins": [
+      "Manages elections",
+      "Local representation",
+      "Casts a ballot"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Electoral Commission.",
-      "Independent.",
-      "IEC."
+      "Which role administers the process?"
      ],
-     "explain": "The Electoral Commission (IEC) runs elections."
+     "explain": "Ward councillor → Local representation. IEC → Manages elections. Voter → Casts a ballot."
     },
     {
-     "type": "mcq",
-     "q": "Who represents your area in the municipality?",
-     "options": [
-      "Your ward councillor",
-      "The President",
-      "A school principal",
-      "A judge"
+     "type": "order",
+     "q": "Order a local service request.",
+     "items": [
+      "Record the issue",
+      "Submit the report",
+      "Save the reference number",
+      "Follow up using that number"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Local government.",
-      "A ward.",
-      "Ward councillor."
+      "Collect details first."
      ],
-     "explain": "Your ward councillor represents your ward."
+     "explain": "Record the issue → Submit the report → Save the reference number → Follow up using that number."
     },
     {
-     "type": "mcq",
-     "q": "Which is a peaceful way to participate?",
-     "options": [
-      "Signing a petition",
-      "Damaging property",
-      "Threatening officials",
-      "Spreading false news"
+     "type": "sort",
+     "q": "Group participation methods.",
+     "items": [
+      "Sign a petition",
+      "Cast a ballot",
+      "Submit a joint letter"
      ],
-     "answer": 0,
+     "bins": [
+      "Collective request",
+      "Voting"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Legal and non-violent.",
-      "Collecting signatures.",
-      "A petition."
+      "Separate elections from requests."
      ],
-     "explain": "A petition is a peaceful form of participation."
+     "explain": "Sign a petition → Collective request. Cast a ballot → Voting. Submit a joint letter → Collective request."
     },
     {
      "type": "mcq",
@@ -2352,38 +2490,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Complete the square: x² − 4x + 7.",
-     "options": [
-      "(x − 2)² + 3",
-      "(x − 4)² + 7",
-      "(x + 2)² + 3",
-      "(x − 2)² + 7"
+     "type": "order",
+     "q": "Complete the square for x² − 4x + 7.",
+     "items": [
+      "Halve −4 to get −2",
+      "Square −2 to get 4",
+      "Rewrite as (x − 2)² + 7 − 4",
+      "Simplify to (x − 2)² + 3"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Half of −4 is −2.",
-      "(x − 2)² = x² − 4x + 4.",
-      "7 − 4 = 3."
+      "Keep the expression equivalent."
      ],
-     "explain": "x² − 4x + 7 = (x − 2)² − 4 + 7 = (x − 2)² + 3."
+     "explain": "Halve −4 to get −2 → Square −2 to get 4 → Rewrite as (x − 2)² + 7 − 4 → Simplify to (x − 2)² + 3."
     },
     {
-     "type": "mcq",
-     "q": "What is the vertex of y = (x − 2)² + 3?",
-     "options": [
+     "type": "sort",
+     "q": "Match each function to its vertex.",
+     "items": [
+      "(x + 2)² + 3",
+      "(x − 2)² + 3",
+      "(x − 2)² − 3"
+     ],
+     "bins": [
       "(2, 3)",
       "(−2, 3)",
-      "(2, −3)",
-      "(3, 2)"
+      "(2, −3)"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "The form is (x − p)² + q.",
-      "p = 2, q = 3.",
-      "(2, 3)."
+      "Set the squared bracket to zero."
      ],
-     "explain": "The vertex is (p, q) = (2, 3)."
+     "explain": "(x + 2)² + 3 → (−2, 3). (x − 2)² + 3 → (2, 3). (x − 2)² − 3 → (2, −3)."
     },
     {
      "type": "num",
@@ -2472,21 +2614,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the main effect of the one-word sentence 'Dawn.'?",
-     "options": [
-      "It slows the pace and sets a calm scene",
-      "It shows the writer is in a hurry",
-      "It gives statistics",
-      "It is a grammatical error"
+     "type": "sort",
+     "q": "Group possible effects on reading pace.",
+     "items": [
+      "Long reflective aside",
+      "Repeated pauses",
+      "Rapid action verbs in succession"
      ],
-     "answer": 0,
+     "bins": [
+      "Slower",
+      "Faster"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Short sentences force a pause.",
-      "Think about mood.",
-      "A calm opening."
+      "Imagine reading the text aloud."
      ],
-     "explain": "The minor sentence slows the reader and sets a calm, cinematic scene."
+     "explain": "Long reflective aside → Slower. Repeated pauses → Slower. Rapid action verbs in succession → Faster."
     },
     {
      "type": "mcq",
@@ -2591,21 +2738,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How do enzymes speed up reactions?",
-     "options": [
-      "By lowering the activation energy",
-      "By raising the temperature",
-      "By being used up",
-      "By adding more substrate"
+     "type": "sort",
+     "q": "Match enzyme terms.",
+     "items": [
+      "Activation energy",
+      "Catalyst",
+      "Active site"
      ],
-     "answer": 0,
+     "bins": [
+      "Energy barrier",
+      "Binding region",
+      "Speeds reaction"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "They are catalysts.",
-      "Catalysts provide an easier path.",
-      "Lower activation energy."
+      "Separate a region from an energy requirement."
      ],
-     "explain": "Enzymes lower the activation energy needed for the reaction."
+     "explain": "Activation energy → Energy barrier. Catalyst → Speeds reaction. Active site → Binding region."
     },
     {
      "type": "mcq",
@@ -2716,21 +2869,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the purpose of Source A most likely to be?",
-     "options": [
-      "To justify the police's actions",
-      "To criticise the police",
-      "To record weather",
-      "To entertain readers"
+     "type": "sort",
+     "q": "Match source evaluation questions.",
+     "items": [
+      "What is missing?",
+      "Who created it?",
+      "Why publish it?"
      ],
-     "answer": 0,
+     "bins": [
+      "Origin",
+      "Purpose",
+      "Limitation"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Who wrote it?",
-      "The government.",
-      "Justify."
+      "Consider author, motive and omissions."
      ],
-     "explain": "As a government statement, its purpose is to justify the police's actions."
+     "explain": "What is missing? → Limitation. Who created it? → Origin. Why publish it? → Purpose."
     },
     {
      "type": "mcq",
@@ -2827,38 +2986,48 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is the minimum sea temperature needed for a tropical cyclone?",
-     "options": [
-      "About 26.5 °C",
-      "About 10 °C",
-      "About 0 °C",
-      "About 40 °C"
+     "type": "sort",
+     "q": "Group tropical cyclone conditions.",
+     "items": [
+      "Warm ocean",
+      "Strong vertical wind shear",
+      "Dry air entering the storm"
      ],
-     "answer": 0,
+     "bins": [
+      "Favourable",
+      "Disruptive"
+     ],
+     "answer": [
+      0,
+      1,
+      1
+     ],
      "hints": [
-      "The ocean must be warm.",
-      "Tropical waters.",
-      "26.5 °C."
+      "Consider the warm moist air supply."
      ],
-     "explain": "Cyclones need ocean water of at least about 26.5 °C."
+     "explain": "Warm ocean → Favourable. Strong vertical wind shear → Disruptive. Dry air entering the storm → Disruptive."
     },
     {
-     "type": "mcq",
-     "q": "In the Southern Hemisphere, cyclone winds spiral…",
-     "options": [
-      "clockwise",
-      "anticlockwise",
-      "straight",
-      "upwards only"
+     "type": "sort",
+     "q": "Match cyclone circulation to hemisphere.",
+     "items": [
+      "North Atlantic",
+      "East of Madagascar",
+      "Near Mozambique"
      ],
-     "answer": 0,
+     "bins": [
+      "Clockwise",
+      "Anticlockwise"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "The Coriolis force deflects winds to the left in the south.",
-      "It's the opposite of the north.",
-      "Clockwise."
+      "Identify which side of the equator each lies."
      ],
-     "explain": "Southern Hemisphere cyclones spiral clockwise."
+     "explain": "North Atlantic → Anticlockwise. East of Madagascar → Clockwise. Near Mozambique → Clockwise."
     },
     {
      "type": "mcq",
@@ -2946,21 +3115,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who chaired the TRC?",
-     "options": [
-      "Archbishop Desmond Tutu",
-      "Nelson Mandela",
-      "F.W. de Klerk",
-      "Thabo Mbeki"
+     "type": "sort",
+     "q": "Match roles at a truth commission hearing.",
+     "items": [
+      "Interpreter",
+      "Witness",
+      "Chairperson"
      ],
-     "answer": 0,
+     "bins": [
+      "Leads proceedings",
+      "Gives testimony",
+      "Translates speech"
+     ],
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "A church leader.",
-      "Nobel Peace Prize winner.",
-      "Tutu."
+      "Who communicates across languages?"
      ],
-     "explain": "Archbishop Desmond Tutu chaired the TRC."
+     "explain": "Interpreter → Translates speech. Witness → Gives testimony. Chairperson → Leads proceedings."
     },
     {
      "type": "mcq",
@@ -3057,38 +3232,49 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Current assets R450 000; current liabilities R300 000. What is the current ratio?",
-     "options": [
-      "1.5 : 1",
-      "2 : 1",
-      "0.67 : 1",
-      "3 : 1"
+     "type": "sort",
+     "q": "Match current assets and liabilities to current ratios.",
+     "items": [
+      "150 and 100",
+      "200 and 100",
+      "300 and 200"
      ],
-     "answer": 0,
+     "bins": [
+      "1.5 to 1",
+      "2 to 1"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "CA ÷ CL.",
-      "450 ÷ 300.",
-      "1.5."
+      "Divide assets by liabilities."
      ],
-     "explain": "450 000 ÷ 300 000 = 1.5 : 1."
+     "explain": "150 and 100 → 1.5 to 1. 200 and 100 → 2 to 1. 300 and 200 → 1.5 to 1."
     },
     {
-     "type": "num",
-     "q": "Net profit R80 000 on sales of R400 000. What is the net profit percentage?",
-     "answer": "20",
-     "options": [
-      "20",
-      "5",
-      "80",
-      "40"
+     "type": "sort",
+     "q": "Match profit to margin on sales of R1 000.",
+     "items": [
+      "R100",
+      "R200",
+      "R250"
+     ],
+     "bins": [
+      "20%",
+      "10%",
+      "25%"
+     ],
+     "answer": [
+      1,
+      0,
+      2
      ],
      "hints": [
-      "Net profit ÷ sales × 100.",
-      "80 000 ÷ 400 000 = 0.2.",
-      "× 100."
+      "Divide by sales and multiply by 100."
      ],
-     "explain": "80 000 ÷ 400 000 × 100 = 20%."
+     "explain": "R100 → 10%. R200 → 20%. R250 → 25%."
     },
     {
      "type": "mcq",
@@ -3159,38 +3345,41 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is an unethical practice?",
-     "options": [
-      "Accepting a bribe to award a tender",
-      "Paying staff on time",
-      "Giving honest product information",
-      "Recycling waste"
+     "type": "sort",
+     "q": "Group business practices.",
+     "items": [
+      "Falsify records",
+      "Disclose conflicts",
+      "Accept a bribe"
      ],
-     "answer": 0,
+     "bins": [
+      "Unethical",
+      "Ethical"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Which one is corrupt?",
-      "Tenders should be fair.",
-      "Bribery."
+      "Look for honesty and transparency."
      ],
-     "explain": "Accepting a bribe is unethical and corrupt."
+     "explain": "Falsify records → Unethical. Disclose conflicts → Ethical. Accept a bribe → Unethical."
     },
     {
-     "type": "mcq",
-     "q": "How can a business encourage ethical behaviour?",
-     "options": [
-      "Adopt and enforce a code of ethics",
-      "Ignore complaints",
-      "Punish whistle-blowers",
-      "Hide its finances"
+     "type": "order",
+     "q": "Order the introduction of an ethics code.",
+     "items": [
+      "Draft the rules",
+      "Approve the draft",
+      "Train staff on the approved code",
+      "Review how it works"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "A clear set of rules helps.",
-      "It must be enforced.",
-      "A code of ethics."
+      "Agree on expectations before training."
      ],
-     "explain": "A code of ethics, enforced consistently, guides behaviour."
+     "explain": "Draft the rules → Approve the draft → Train staff on the approved code → Review how it works."
     },
     {
      "type": "mcq",
@@ -3260,38 +3449,49 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A 5 kg ball moves at 4 m/s. What is its momentum in kg·m/s?",
-     "answer": "20",
-     "options": [
+     "type": "sort",
+     "q": "Match mass and velocity to momentum in kg·m·s⁻¹.",
+     "items": [
+      "2 kg at 10 m·s⁻¹",
+      "5 kg at 4 m·s⁻¹",
+      "3 kg at 5 m·s⁻¹"
+     ],
+     "bins": [
       "20",
-      "9",
-      "1.25",
-      "45"
+      "15"
+     ],
+     "answer": [
+      0,
+      0,
+      1
      ],
      "hints": [
-      "p = m × v.",
-      "5 × 4.",
-      "20."
+      "Multiply mass by velocity."
      ],
-     "explain": "p = 5 × 4 = 20 kg·m/s."
+     "explain": "2 kg at 10 m·s⁻¹ → 20. 5 kg at 4 m·s⁻¹ → 20. 3 kg at 5 m·s⁻¹ → 15."
     },
     {
-     "type": "num",
-     "q": "A force of 200 N acts for 0.5 s. What is the impulse in N·s?",
-     "answer": "100",
-     "options": [
-      "100",
-      "400",
-      "200.5",
-      "0.0025"
+     "type": "sort",
+     "q": "Match impulse for a constant force of 50 N.",
+     "items": [
+      "3 s",
+      "2 s",
+      "1 s"
+     ],
+     "bins": [
+      "100 N·s",
+      "50 N·s",
+      "150 N·s"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Impulse = F × Δt.",
-      "200 × 0.5.",
-      "100."
+      "Multiply by duration."
      ],
-     "explain": "Impulse = 200 × 0.5 = 100 N·s."
+     "explain": "3 s → 150 N·s. 2 s → 100 N·s. 1 s → 50 N·s."
     },
     {
      "type": "mcq",
@@ -3379,21 +3579,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Why does a higher temperature increase the rate of reaction?",
-     "options": [
-      "More particles have enough energy to react",
-      "Particles get bigger",
-      "The activation energy increases",
-      "There are fewer collisions"
+     "type": "sort",
+     "q": "Group effects of raising temperature at constant activation energy.",
+     "items": [
+      "Average kinetic energy",
+      "Activation energy",
+      "Fraction above barrier"
      ],
-     "answer": 0,
+     "bins": [
+      "Increases",
+      "Unchanged"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Heat gives particles energy.",
-      "More can pass the activation energy.",
-      "More effective collisions."
+      "Separate particle energies from the barrier."
      ],
-     "explain": "At higher temperature, more particles have at least the activation energy."
+     "explain": "Average kinetic energy → Increases. Activation energy → Unchanged. Fraction above barrier → Increases."
     },
     {
      "type": "mcq",
@@ -3513,55 +3718,64 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "What is ⁵C₂?",
-     "answer": "10",
-     "options": [
+     "type": "sort",
+     "q": "Match binomial coefficients.",
+     "items": [
+      "5 choose 3",
+      "5 choose 1",
+      "5 choose 2"
+     ],
+     "bins": [
       "10",
-      "5",
-      "20",
-      "25"
+      "5"
+     ],
+     "answer": [
+      0,
+      1,
+      0
      ],
      "hints": [
-      "Row 5: 1, 5, 10, 10, 5, 1.",
-      "Position r = 2.",
-      "10."
+      "Use symmetry in Pascal’s triangle."
      ],
-     "explain": "⁵C₂ = 10."
+     "explain": "5 choose 3 → 10. 5 choose 1 → 5. 5 choose 2 → 10."
     },
     {
-     "type": "mcq",
-     "q": "Which is row 4 of Pascal's triangle?",
-     "options": [
-      "1 4 6 4 1",
+     "type": "order",
+     "q": "Order Pascal rows from lowest to highest power.",
+     "items": [
+      "1 1",
+      "1 2 1",
       "1 3 3 1",
-      "1 4 4 1",
-      "1 5 10 10 5 1"
+      "1 4 6 4 1"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Add pairs from 1 3 3 1.",
-      "1, 4, 6, 4, 1.",
-      "The first."
+      "Each new row has one more entry."
      ],
-     "explain": "1 4 6 4 1."
+     "explain": "1 1 → 1 2 1 → 1 3 3 1 → 1 4 6 4 1."
     },
     {
-     "type": "num",
-     "q": "Find the coefficient of x² in (x + 2)⁴.",
-     "answer": "24",
-     "options": [
+     "type": "sort",
+     "q": "Match the x coefficient in each expansion.",
+     "items": [
+      "(1 + 6x)⁴",
+      "(1 + 3x)³",
+      "(1 + 2x)⁴"
+     ],
+     "bins": [
       "24",
-      "6",
-      "12",
-      "16"
+      "8",
+      "9"
+     ],
+     "answer": [
+      0,
+      2,
+      1
      ],
      "hints": [
-      "r = 2: ⁴C₂ x² 2².",
-      "6 × 4.",
-      "24."
+      "Multiply the exponent by the coefficient inside."
      ],
-     "explain": "⁴C₂ × 2² = 6 × 4 = 24."
+     "explain": "(1 + 6x)⁴ → 24. (1 + 3x)³ → 9. (1 + 2x)⁴ → 8."
     },
     {
      "type": "num",
@@ -3655,55 +3869,73 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does H₀ state in a χ² test for independence?",
-     "options": [
-      "The variables are independent",
-      "The variables are dependent",
-      "The data is wrong",
-      "The mean is zero"
+     "type": "sort",
+     "q": "Match test terms.",
+     "items": [
+      "Association",
+      "Observed count",
+      "No association"
      ],
-     "answer": 0,
+     "bins": [
+      "Null hypothesis",
+      "Alternative",
+      "Data"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "The null hypothesis.",
-      "No association.",
-      "Independent."
+      "Which statement assumes independence?"
      ],
-     "explain": "H₀: the variables are independent."
+     "explain": "Association → Alternative. Observed count → Data. No association → Null hypothesis."
     },
     {
-     "type": "num",
-     "q": "Row total 40, column total 50, grand total 200. Find the expected frequency.",
-     "answer": "10",
-     "options": [
+     "type": "sort",
+     "q": "Match expected counts when the row total is 20 and table total is 100.",
+     "items": [
+      "Column total 20",
+      "Column total 50",
+      "Column total 30"
+     ],
+     "bins": [
       "10",
-      "20",
-      "90",
+      "6",
       "4"
      ],
-     "hints": [
-      "40 × 50 ÷ 200.",
-      "2 000 ÷ 200.",
-      "10."
+     "answer": [
+      2,
+      0,
+      1
      ],
-     "explain": "2 000 ÷ 200 = 10."
+     "hints": [
+      "Multiply the two margins and divide by the grand total."
+     ],
+     "explain": "Column total 20 → 4. Column total 50 → 10. Column total 30 → 6."
     },
     {
-     "type": "num",
-     "q": "How many degrees of freedom for a 3 × 4 table?",
-     "answer": "6",
-     "options": [
+     "type": "sort",
+     "q": "Match table sizes to degrees of freedom.",
+     "items": [
+      "4 by 4",
+      "2 by 3",
+      "3 by 4"
+     ],
+     "bins": [
       "6",
-      "12",
-      "7",
-      "5"
+      "2",
+      "9"
+     ],
+     "answer": [
+      2,
+      1,
+      0
      ],
      "hints": [
-      "(3 − 1)(4 − 1).",
-      "2 × 3.",
-      "6."
+      "Subtract one from each dimension before multiplying."
      ],
-     "explain": "(3 − 1)(4 − 1) = 6."
+     "explain": "4 by 4 → 9. 2 by 3 → 2. 3 by 4 → 6."
     },
     {
      "type": "mcq",
@@ -3797,55 +4029,62 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How many texts does the individual oral use?",
-     "options": [
-      "Two: one literary, one non-literary",
-      "One",
-      "Four",
-      "Only non-literary texts"
+     "type": "sort",
+     "q": "Group texts for comparison.",
+     "items": [
+      "Poem",
+      "Advertisement",
+      "Novel"
      ],
-     "answer": 0,
+     "bins": [
+      "Literary",
+      "Non-literary"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "One of each kind.",
-      "Literary and non-literary.",
-      "Two."
+      "Consider genre."
      ],
-     "explain": "One literary and one non-literary text."
+     "explain": "Poem → Literary. Advertisement → Non-literary. Novel → Literary."
     },
     {
-     "type": "mcq",
-     "q": "Which is a suitable global issue?",
-     "options": [
+     "type": "order",
+     "q": "Narrow a global issue from broadest to most specific.",
+     "items": [
+      "Inequality",
       "Unequal access to education",
-      "My favourite food",
-      "The plot of a novel",
-      "Last week's weather"
+      "Transport barriers to rural schooling"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Significant and transnational.",
-      "Affects many people.",
-      "Education."
+      "Specify a sector and a barrier."
      ],
-     "explain": "Access to education is significant and transnational."
+     "explain": "Inequality → Unequal access to education → Transport barriers to rural schooling."
     },
     {
-     "type": "mcq",
-     "q": "What should the oral focus on?",
-     "options": [
-      "How each text's content and form present the issue",
-      "Retelling the stories",
-      "The authors' biographies only",
-      "Your opinion only"
+     "type": "sort",
+     "q": "Match author choices to media.",
+     "items": [
+      "Camera angle",
+      "Stanza pattern",
+      "Line break"
      ],
-     "answer": 0,
+     "bins": [
+      "Poem",
+      "Photograph"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Analysis, not summary.",
-      "Content and form.",
-      "How the issue is presented."
+      "Identify the form."
      ],
-     "explain": "Analyse how the texts present the issue."
+     "explain": "Camera angle → Photograph. Stanza pattern → Poem. Line break → Poem."
     },
     {
      "type": "mcq",
@@ -3939,55 +4178,71 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "At dynamic equilibrium…",
-     "options": [
-      "forward and reverse rates are equal",
-      "the reaction has stopped",
-      "only products remain",
-      "concentrations keep changing"
+     "type": "sort",
+     "q": "Group properties at dynamic equilibrium in a closed system.",
+     "items": [
+      "Forward and reverse rates",
+      "Reactant and product concentrations",
+      "Concentrations over time"
      ],
-     "answer": 0,
+     "bins": [
+      "Equal",
+      "Constant",
+      "May differ"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "Dynamic means still moving.",
-      "Both directions continue.",
-      "Equal rates."
+      "Rates balance while both reactions continue."
      ],
-     "explain": "Both reactions continue at equal rates."
+     "explain": "Forward and reverse rates → Equal. Reactant and product concentrations → May differ. Concentrations over time → Constant."
     },
     {
-     "type": "mcq",
-     "q": "N₂ + 3H₂ ⇌ 2NH₃ is exothermic. Raising the temperature…",
-     "options": [
-      "shifts equilibrium left and lowers the yield",
-      "shifts it right",
-      "has no effect",
-      "stops the reaction"
+     "type": "sort",
+     "q": "Match disturbances to the favoured response.",
+     "items": [
+      "Add reactant",
+      "Add product",
+      "Remove product"
      ],
-     "answer": 0,
+     "bins": [
+      "Forward",
+      "Reverse"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Heat favours the endothermic direction.",
-      "The reverse is endothermic.",
-      "Left."
+      "Consider how the system opposes the change."
      ],
-     "explain": "Higher temperature favours the endothermic reverse reaction."
+     "explain": "Add reactant → Forward. Add product → Reverse. Remove product → Forward."
     },
     {
-     "type": "mcq",
-     "q": "What effect does a catalyst have on the position of equilibrium?",
-     "options": [
-      "None; it reaches equilibrium faster",
-      "Shifts it right",
-      "Shifts it left",
-      "Removes the equilibrium"
+     "type": "sort",
+     "q": "Group effects of a catalyst at fixed temperature.",
+     "items": [
+      "Reverse rate at given concentrations",
+      "Forward rate at given concentrations",
+      "Equilibrium constant"
      ],
-     "answer": 0,
+     "bins": [
+      "Increases",
+      "Unchanged"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "It speeds both directions.",
-      "Equally.",
-      "No shift."
+      "Both directions are accelerated."
      ],
-     "explain": "A catalyst speeds both directions equally."
+     "explain": "Reverse rate at given concentrations → Increases. Forward rate at given concentrations → Increases. Equilibrium constant → Unchanged."
     },
     {
      "type": "mcq",
@@ -4081,55 +4336,64 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Find the momentum of a 5 kg ball moving at 4 m/s, in kg m/s.",
-     "answer": "20",
-     "options": [
+     "type": "sort",
+     "q": "Match momentum in kg·m·s⁻¹ for a 4 kg mass.",
+     "items": [
+      "−5 m·s⁻¹",
+      "5 m·s⁻¹",
+      "0 m·s⁻¹"
+     ],
+     "bins": [
       "20",
-      "9",
-      "1.25",
-      "80"
+      "−20",
+      "0"
+     ],
+     "answer": [
+      1,
+      0,
+      2
      ],
      "hints": [
-      "p = mv.",
-      "5 × 4.",
-      "20."
+      "Keep the velocity sign."
      ],
-     "explain": "5 × 4 = 20 kg m/s."
+     "explain": "−5 m·s⁻¹ → −20. 5 m·s⁻¹ → 20. 0 m·s⁻¹ → 0."
     },
     {
-     "type": "num",
-     "q": "A 3 kg cart at 4 m/s hits a stationary 1 kg cart, and they stick together. Find their speed, in m/s.",
-     "answer": "3",
-     "options": [
-      "3",
-      "4",
-      "12",
-      "1"
+     "type": "order",
+     "q": "Find the speed when momentum is 12 kg·m·s⁻¹ and mass is 4 kg.",
+     "items": [
+      "Write p = mv",
+      "Divide both sides by m",
+      "Evaluate 12 ÷ 4"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Before: 12 kg m/s.",
-      "After: 4v = 12.",
-      "v = 3."
+      "Rearrange for velocity."
      ],
-     "explain": "12 ÷ 4 = 3 m/s."
+     "explain": "The speed is 3 m·s⁻¹."
     },
     {
-     "type": "num",
-     "q": "A force of 10 N acts for 3 s. What is the impulse, in N s?",
-     "answer": "30",
-     "options": [
+     "type": "sort",
+     "q": "Match momentum changes in kg·m·s⁻¹.",
+     "items": [
+      "10 to 40",
+      "40 to 10",
+      "20 to 20"
+     ],
+     "bins": [
       "30",
-      "13",
-      "3.3",
-      "7"
+      "−30",
+      "0"
+     ],
+     "answer": [
+      0,
+      1,
+      2
      ],
      "hints": [
-      "Impulse = FΔt.",
-      "10 × 3.",
-      "30."
+      "Subtract initial momentum from final momentum."
      ],
-     "explain": "10 × 3 = 30 N s."
+     "explain": "10 to 40 → 30. 40 to 10 → −30. 20 to 20 → 0."
     },
     {
      "type": "mcq",
@@ -4218,55 +4482,64 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "What is the maximum length of the TOK essay, in words?",
-     "answer": "1 600",
-     "options": [
-      "1 600",
-      "4 000",
-      "1 000",
-      "2 500"
+     "type": "order",
+     "q": "Order essay planning milestones.",
+     "items": [
+      "Interpret the title",
+      "Select examples for the title",
+      "Draft the argument",
+      "Edit for length"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Shorter than the EE.",
-      "Sixteen hundred.",
-      "1 600."
+      "Understand the question first."
      ],
-     "explain": "The TOK essay is up to 1 600 words."
+     "explain": "Interpret the title → Select examples for the title → Draft the argument → Edit for length."
     },
     {
-     "type": "mcq",
-     "q": "What is a counterclaim?",
-     "options": [
-      "A point that challenges your claim",
-      "A repeat of your claim",
-      "Your conclusion",
-      "A quotation"
+     "type": "sort",
+     "q": "Match argument roles.",
+     "items": [
+      "Initial position",
+      "Weighing both views",
+      "Challenge to the position"
      ],
-     "answer": 0,
+     "bins": [
+      "Claim",
+      "Counterclaim",
+      "Evaluation"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "Counter means against.",
-      "The other side.",
-      "Challenges."
+      "Look for challenge and judgement."
      ],
-     "explain": "A counterclaim tests your claim from another angle."
+     "explain": "Initial position → Claim. Weighing both views → Evaluation. Challenge to the position → Counterclaim."
     },
     {
-     "type": "mcq",
-     "q": "Which is the best example?",
-     "options": [
-      "The revision of Newton's physics by Einstein's relativity",
-      "'Imagine a scientist who…'",
-      "'Everyone knows science is true'",
-      "A dictionary definition of science"
+     "type": "sort",
+     "q": "Group examples by field.",
+     "items": [
+      "Revising a theory of gravity",
+      "Reinterpreting an archive",
+      "Testing a motion model"
      ],
-     "answer": 0,
+     "bins": [
+      "Natural sciences",
+      "History"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Real and specific.",
-      "Not hypothetical.",
-      "The first."
+      "Consider the method used."
      ],
-     "explain": "It is a real, specific example from the history of science."
+     "explain": "Revising a theory of gravity → Natural sciences. Reinterpreting an archive → History. Testing a motion model → Natural sciences."
     },
     {
      "type": "mcq",
@@ -4355,55 +4628,64 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "At a maximum or minimum, what is the derivative?",
-     "options": [
-      "0",
-      "1",
-      "Undefined",
-      "Negative"
+     "type": "sort",
+     "q": "Match slopes at points on a smooth curve.",
+     "items": [
+      "Rising with positive slope",
+      "Falling with negative slope",
+      "Horizontal tangent"
      ],
-     "answer": 0,
+     "bins": [
+      "Positive",
+      "Negative",
+      "Zero"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
      "hints": [
-      "The tangent is flat.",
-      "Gradient 0.",
-      "f′(x) = 0."
+      "Look at tangent direction."
      ],
-     "explain": "The gradient is zero at a turning point."
+     "explain": "Rising with positive slope → Positive. Falling with negative slope → Negative. Horizontal tangent → Zero."
     },
     {
-     "type": "mcq",
-     "q": "If A = 40x − 2x², what is A′?",
-     "options": [
-      "40 − 4x",
-      "40 − 2x",
-      "40x − 4x",
-      "−4x"
+     "type": "sort",
+     "q": "Differentiate A = 40x − 2x² in parts.",
+     "items": [
+      "40x",
+      "40x − 2x²",
+      "−2x²"
      ],
-     "answer": 0,
-     "hints": [
-      "Differentiate each term.",
-      "40x → 40; −2x² → −4x.",
-      "40 − 4x."
-     ],
-     "explain": "A′ = 40 − 4x."
-    },
-    {
-     "type": "num",
-     "q": "Solve 40 − 4x = 0.",
-     "answer": "10",
-     "options": [
-      "10",
-      "4",
+     "bins": [
       "40",
-      "20"
+      "−4x",
+      "40 − 4x"
+     ],
+     "answer": [
+      0,
+      2,
+      1
      ],
      "hints": [
-      "4x = 40.",
-      "x = 40 ÷ 4.",
-      "10."
+      "Use the power rule term by term."
      ],
-     "explain": "x = 10."
+     "explain": "40x → 40. 40x − 2x² → 40 − 4x. −2x² → −4x."
+    },
+    {
+     "type": "order",
+     "q": "Solve for the stationary point.",
+     "items": [
+      "Set 40 − 4x equal to zero",
+      "Add 4x to get 40 = 4x",
+      "Divide by 4 to get x = 10"
+     ],
+     "orderLabel": "first to last",
+     "hints": [
+      "Set the derivative to zero."
+     ],
+     "explain": "Set 40 − 4x equal to zero → Add 4x to get 40 = 4x → Divide by 4 to get x = 10."
     },
     {
      "type": "num",
@@ -4492,55 +4774,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What disproves 'All prime numbers are odd'?",
-     "options": [
+     "type": "sort",
+     "q": "Group integers by parity.",
+     "items": [
       "2",
-      "3",
-      "9",
-      "11"
+      "−4",
+      "7"
      ],
-     "answer": 0,
+     "bins": [
+      "Even",
+      "Odd"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Find a prime that is even.",
-      "There is only one.",
-      "2."
+      "Check divisibility by two."
      ],
-     "explain": "2 is prime and even."
+     "explain": "2 → Even. −4 → Even. 7 → Odd."
     },
     {
-     "type": "mcq",
-     "q": "How do we write a general even number in algebra?",
-     "options": [
-      "2n",
-      "n + 2",
-      "n²",
-      "2n + 1"
+     "type": "sort",
+     "q": "Group expressions for integer n.",
+     "items": [
+      "2n + 2",
+      "2n + 1",
+      "2n"
      ],
-     "answer": 0,
+     "bins": [
+      "Even",
+      "Odd"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Even numbers are multiples of 2.",
-      "2 times something.",
-      "2n."
+      "Factor out two where possible."
      ],
-     "explain": "2n is even for every integer n."
+     "explain": "2n + 2 → Even. 2n + 1 → Odd. 2n → Even."
     },
     {
-     "type": "mcq",
-     "q": "Why doesn't checking 10 examples prove a statement?",
-     "options": [
-      "The next case might not work",
-      "10 is too small",
-      "Examples are always wrong",
-      "It does prove it"
+     "type": "sort",
+     "q": "Classify evidence about an integer claim.",
+     "items": [
+      "Ten successful cases",
+      "One successful example",
+      "Algebra covering every integer"
      ],
-     "answer": 0,
+     "bins": [
+      "Examples only",
+      "General proof"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "There are infinitely many cases.",
-      "You can't check them all.",
-      "One might fail."
+      "How many cases does the reasoning cover?"
      ],
-     "explain": "Examples can't cover every case."
+     "explain": "Ten successful cases → Examples only. One successful example → Examples only. Algebra covering every integer → General proof."
     },
     {
      "type": "mcq",
@@ -4635,55 +4932,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What should you do on a second reading?",
-     "options": [
-      "Re-read with the question in mind and mark key words",
-      "Skip to the last line",
-      "Count the syllables",
-      "Start writing immediately"
+     "type": "order",
+     "q": "Order a close reading.",
+     "items": [
+      "Read for overall meaning",
+      "Reread with the question in mind",
+      "Mark relevant quotations",
+      "Build an interpretation from them"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Focus.",
-      "On the question.",
-      "Mark key words."
+      "Understand the whole poem first."
      ],
-     "explain": "A focused second reading targets what the question asks."
+     "explain": "Read for overall meaning → Reread with the question in mind → Mark relevant quotations → Build an interpretation from them."
     },
     {
-     "type": "mcq",
-     "q": "What technique is 'the paraffin stove once argued with her'?",
-     "options": [
+     "type": "sort",
+     "q": "Match poetic devices.",
+     "items": [
+      "Hands like maps",
+      "The wind complained",
+      "The stove argued"
+     ],
+     "bins": [
       "Personification",
-      "Simile",
-      "Alliteration",
-      "Onomatopoeia"
+      "Simile"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Can a stove argue?",
-      "A human action.",
-      "Personification."
+      "Which objects act like people?"
      ],
-     "explain": "The stove is given a human action."
+     "explain": "Hands like maps → Simile. The wind complained → Personification. The stove argued → Personification."
     },
     {
-     "type": "mcq",
-     "q": "Where does the poem turn?",
-     "options": [
-      "At the start of the second stanza",
-      "In the title",
-      "In the last word",
-      "There is no turn"
+     "type": "sort",
+     "q": "Group structural features.",
+     "items": [
+      "Repeated initial sound",
+      "Change of speaker",
+      "New stanza"
      ],
-     "answer": 0,
+     "bins": [
+      "Structure",
+      "Sound"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "From describing her hands…",
-      "…to what the speaker inherited.",
-      "Second stanza."
+      "Look for shifts in organisation."
      ],
-     "explain": "The second stanza shifts to the speaker's inheritance."
+     "explain": "Repeated initial sound → Sound. Change of speaker → Structure. New stanza → Structure."
     },
     {
      "type": "mcq",
@@ -4772,55 +5077,71 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who is a report usually written for?",
-     "options": [
-      "Someone who must make a decision",
-      "A friend",
-      "A diary",
-      "A poem's reader"
+     "type": "sort",
+     "q": "Match documents to readers.",
+     "items": [
+      "Personal diary",
+      "Board report",
+      "Notice for pupils"
      ],
-     "answer": 0,
+     "bins": [
+      "Decision makers",
+      "Writer",
+      "Learners"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
      "hints": [
-      "Reports lead to action.",
-      "Who acts?",
-      "A decision-maker."
+      "Consider who will use the information."
      ],
-     "explain": "Reports inform decision-makers."
+     "explain": "Personal diary → Writer. Board report → Decision makers. Notice for pupils → Learners."
     },
     {
-     "type": "mcq",
-     "q": "How should information from several sources be organised?",
-     "options": [
-      "Grouped by theme",
-      "One paragraph per source",
-      "In random order",
-      "Copied exactly"
+     "type": "sort",
+     "q": "Group findings by theme.",
+     "items": [
+      "Absence rates",
+      "Days present",
+      "Bus fares"
      ],
-     "answer": 0,
+     "bins": [
+      "Attendance",
+      "Transport"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Synthesise.",
-      "Combine related points.",
-      "By theme."
+      "Find a shared topic."
      ],
-     "explain": "Grouping by theme shows synthesis."
+     "explain": "Absence rates → Attendance. Days present → Attendance. Bus fares → Transport."
     },
     {
-     "type": "mcq",
-     "q": "Which sentence suits a formal report?",
-     "options": [
-      "Learner attendance decreased by 12% during winter.",
-      "Loads of kids didn't pitch in winter.",
-      "I think winter is bad.",
-      "Winter's the worst, hey."
+     "type": "sort",
+     "q": "Group wording for a formal report.",
+     "items": [
+      "Loads stayed away.",
+      "Attendance fell by 12%.",
+      "The survey covered 50 learners."
      ],
-     "answer": 0,
+     "bins": [
+      "Formal",
+      "Informal"
+     ],
+     "answer": [
+      1,
+      0,
+      0
+     ],
      "hints": [
-      "Formal register.",
-      "Precise data.",
-      "The first."
+      "Look for precision and register."
      ],
-     "explain": "It is formal, precise and in the third person."
+     "explain": "Loads stayed away. → Informal. Attendance fell by 12%. → Formal. The survey covered 50 learners. → Formal."
     },
     {
      "type": "mcq",
@@ -4909,55 +5230,63 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Resistance rose from 5% to 60%. By how many percentage points did it rise?",
-     "answer": "55",
-     "options": [
+     "type": "sort",
+     "q": "Match changes to percentage point increases.",
+     "items": [
+      "5% to 60%",
+      "10% to 20%",
+      "15% to 70%"
+     ],
+     "bins": [
       "55",
-      "65",
-      "12",
-      "60"
+      "10"
+     ],
+     "answer": [
+      0,
+      1,
+      0
      ],
      "hints": [
-      "Subtract.",
-      "60 − 5.",
-      "55."
+      "Subtract the initial percentage."
      ],
-     "explain": "60 − 5 = 55 percentage points."
+     "explain": "5% to 60% → 55. 10% to 20% → 10. 15% to 70% → 55."
     },
     {
-     "type": "mcq",
-     "q": "What is the selecting agent in this example?",
-     "options": [
-      "The antibiotic",
-      "The hospital",
-      "The bacteria",
-      "The patients"
+     "type": "sort",
+     "q": "Match terms in a selection study.",
+     "items": [
+      "Antibiotic exposure",
+      "Share resistant",
+      "Existing differences"
      ],
-     "answer": 0,
+     "bins": [
+      "Selection pressure",
+      "Variation",
+      "Measured proportion"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "What kills some bacteria?",
-      "Not all of them.",
-      "The antibiotic."
+      "Separate conditions from measurements."
      ],
-     "explain": "The antibiotic selects against non-resistant bacteria."
+     "explain": "Antibiotic exposure → Selection pressure. Share resistant → Measured proportion. Existing differences → Variation."
     },
     {
-     "type": "mcq",
-     "q": "Where did the resistance come from?",
-     "options": [
-      "Variation already present in the population",
-      "The antibiotic created it on purpose",
-      "The bacteria chose to resist",
-      "The hospital added it"
+     "type": "order",
+     "q": "Order the observed percentages from lowest to highest.",
+     "items": [
+      "5%",
+      "20%",
+      "60%"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Natural selection acts on variation.",
-      "It was already there.",
-      "A few resistant bacteria."
+      "Compare each proportion out of 100."
      ],
-     "explain": "Some bacteria were already resistant; the antibiotic didn't create it."
+     "explain": "5% → 20% → 60%."
     },
     {
      "type": "mcq",
@@ -5046,55 +5375,70 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is one benefit of pest-resistant GM maize?",
-     "options": [
-      "Less pesticide may be needed",
-      "It is always cheaper for every farmer",
-      "It never needs water",
-      "It removes all pests for ever"
+     "type": "sort",
+     "q": "Group possible effects of a crop choice.",
+     "items": [
+      "Reduced pesticide spending",
+      "Better yield",
+      "High seed cost"
      ],
-     "answer": 0,
+     "bins": [
+      "Benefit",
+      "Concern"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "The plant resists pests.",
-      "So…",
-      "less spraying."
+      "Consider a grower’s perspective."
      ],
-     "explain": "Pest resistance can reduce pesticide use."
+     "explain": "Reduced pesticide spending → Benefit. Better yield → Benefit. High seed cost → Concern."
     },
     {
-     "type": "mcq",
-     "q": "What is one concern about GM seed for small farmers?",
-     "options": [
-      "The cost of buying patented seed each season",
-      "The seeds are too small",
-      "GM maize is blue",
-      "There are no concerns"
+     "type": "sort",
+     "q": "Group farm costs.",
+     "items": [
+      "Fertiliser purchase",
+      "Delivery to market",
+      "Seed purchase"
      ],
-     "answer": 0,
+     "bins": [
+      "Inputs",
+      "Transport"
+     ],
+     "answer": [
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "Think about money.",
-      "Patented seed.",
-      "Cost."
+      "When is the cost incurred?"
      ],
-     "explain": "Patented seed can be expensive to buy every season."
+     "explain": "Fertiliser purchase → Inputs. Delivery to market → Transport. Seed purchase → Inputs."
     },
     {
-     "type": "mcq",
-     "q": "Which is an ethical question about genetic testing?",
-     "options": [
-      "Should insurers be allowed to see the results?",
-      "How long is a DNA molecule?",
-      "What colour is DNA?",
-      "How many genes do humans have?"
+     "type": "sort",
+     "q": "Separate ethical and factual questions.",
+     "items": [
+      "Who should see genetic results?",
+      "Is sharing fair?",
+      "How many tests were done?"
      ],
-     "answer": 0,
+     "bins": [
+      "Ethical",
+      "Factual"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Ethics asks what is right.",
-      "Not a factual question.",
-      "Insurers."
+      "Look for value judgements."
      ],
-     "explain": "It asks what is right, not what is true."
+     "explain": "Who should see genetic results? → Ethical. Is sharing fair? → Ethical. How many tests were done? → Factual."
     },
     {
      "type": "mcq",
@@ -5183,55 +5527,63 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is ∫ x³ dx?",
-     "options": [
-      "x⁴ ÷ 4 + c",
-      "3x² + c",
-      "x⁴ + c",
-      "x³ ÷ 3 + c"
+     "type": "sort",
+     "q": "Match integrands to antiderivatives with constant zero.",
+     "items": [
+      "x³",
+      "x",
+      "x²"
      ],
-     "answer": 0,
+     "bins": [
+      "x⁴ ÷ 4",
+      "x³ ÷ 3",
+      "x² ÷ 2"
+     ],
+     "answer": [
+      0,
+      2,
+      1
+     ],
      "hints": [
-      "Add 1 to the power.",
-      "Divide by the new power.",
-      "x⁴ ÷ 4."
+      "Increase the exponent and divide by it."
      ],
-     "explain": "∫ x³ dx = x⁴ ÷ 4 + c."
+     "explain": "x³ → x⁴ ÷ 4. x → x² ÷ 2. x² → x³ ÷ 3."
     },
     {
-     "type": "mcq",
-     "q": "Why add + c to an indefinite integral?",
-     "options": [
-      "Constants vanish when you differentiate, so any constant is possible",
-      "c means calculus",
-      "It is always 0",
-      "To make it longer"
+     "type": "sort",
+     "q": "Match functions to derivatives.",
+     "items": [
+      "x² + 5",
+      "x² − 3",
+      "x³ + 5"
      ],
-     "answer": 0,
+     "bins": [
+      "2x",
+      "3x²"
+     ],
+     "answer": [
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Differentiate x² + 5.",
-      "You get 2x.",
-      "The constant is lost."
+      "Constants disappear."
      ],
-     "explain": "Any constant differentiates to 0, so it must be included."
+     "explain": "x² + 5 → 2x. x² − 3 → 2x. x³ + 5 → 3x²."
     },
     {
-     "type": "num",
-     "q": "Find ∫ from 0 to 2 of 3x² dx.",
-     "answer": "8",
-     "options": [
-      "8",
-      "12",
-      "6",
-      "4"
+     "type": "order",
+     "q": "Integrate 3x² from 0 to 2.",
+     "items": [
+      "Find the antiderivative x³",
+      "Evaluate 2³ and 0³",
+      "Subtract 0 from 8"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "The antiderivative is x³.",
-      "2³ − 0³.",
-      "8."
+      "Use upper value minus lower value."
      ],
-     "explain": "[x³] from 0 to 2 = 8."
+     "explain": "The integral is 8."
     },
     {
      "type": "num",
@@ -5320,55 +5672,65 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "Mean 60, standard deviation 10. Find the z-score of 80.",
-     "answer": "2",
-     "options": [
+     "type": "sort",
+     "q": "Match scores to z for mean 60 and standard deviation 10.",
+     "items": [
+      "60",
+      "50",
+      "80"
+     ],
+     "bins": [
       "2",
-      "20",
-      "1",
-      "0.5"
+      "0",
+      "−1"
+     ],
+     "answer": [
+      1,
+      2,
+      0
      ],
      "hints": [
-      "(80 − 60) ÷ 10.",
-      "20 ÷ 10.",
-      "2."
+      "Subtract 60 and divide by 10."
      ],
-     "explain": "z = 20 ÷ 10 = 2."
+     "explain": "60 → 0. 50 → −1. 80 → 2."
     },
     {
-     "type": "mcq",
-     "q": "About what percentage of values lie within 1 standard deviation of the mean?",
-     "options": [
+     "type": "sort",
+     "q": "Match normal intervals around the mean to approximate coverage.",
+     "items": [
+      "Three standard deviations",
+      "Two standard deviations",
+      "One standard deviation"
+     ],
+     "bins": [
       "68%",
       "95%",
-      "99.7%",
-      "50%"
+      "99.7%"
      ],
-     "answer": 0,
+     "answer": [
+      2,
+      1,
+      0
+     ],
      "hints": [
-      "The rule: 68, 95, 99.7.",
-      "1 standard deviation.",
-      "68%."
+      "Wider intervals contain more observations."
      ],
-     "explain": "About 68% lie within ±1σ."
+     "explain": "Three standard deviations → 99.7%. Two standard deviations → 95%. One standard deviation → 68%."
     },
     {
-     "type": "mcq",
-     "q": "What does a z-score of −1 mean?",
-     "options": [
-      "The value is 1 standard deviation below the mean",
-      "The value is negative",
-      "The value is the mean",
-      "The value is impossible"
+     "type": "order",
+     "q": "Order z-scores from lowest to highest.",
+     "items": [
+      "Two standard deviations below the mean",
+      "One standard deviation below the mean",
+      "At the mean",
+      "One standard deviation above the mean"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Negative z: below the mean.",
-      "By how many σ?",
-      "1."
+      "Below the mean gives negative values."
      ],
-     "explain": "z = −1 is one standard deviation below the mean."
+     "explain": "The z-scores are −2, −1, 0 and 1."
     },
     {
      "type": "num",

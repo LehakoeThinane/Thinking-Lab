@@ -56,38 +56,43 @@
      "explain": "The parts are the same size, and 5 parts are more than 2."
     },
     {
-     "type": "mcq",
-     "q": "Which fraction is bigger: 1/4 or 1/10?",
-     "options": [
-      "1/4",
+     "type": "order",
+     "q": "Order these unit fractions from smallest to largest.",
+     "items": [
       "1/10",
-      "They are equal"
+      "1/5",
+      "1/4",
+      "1/2"
      ],
-     "fixed": true,
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Both have 1 part. Which part is bigger?",
-      "Think of a pizza cut into 4 slices and one cut into 10 slices.",
-      "Fewer slices means bigger slices."
+      "Compare slices of the same whole."
      ],
-     "explain": "A quarter is bigger than a tenth, because the whole is cut into fewer parts."
+     "explain": "Ten equal slices are smaller than five equal slices of the same whole. A half is largest here."
     },
     {
-     "type": "mcq",
-     "q": "3/8 + 4/8 = ?",
-     "options": [
-      "7/8",
-      "7/16",
-      "1/8",
-      "12/8"
+     "type": "sort",
+     "q": "Group the sums by their totals.",
+     "items": [
+      "3/8 + 4/8",
+      "2/8 + 3/8",
+      "4/8 + 1/8",
+      "6/8 + 1/8"
      ],
-     "answer": 0,
+     "bins": [
+      "5/8",
+      "7/8"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "The denominators are the same.",
-      "Add the numerators only.",
-      "3 + 4 = 7. The denominator stays 8."
+      "Count the eighths in each sum."
      ],
-     "explain": "3/8 + 4/8 = 7/8. We add the parts; their size does not change."
+     "explain": "The denominators stay the same. Three plus four and six plus one both make seven."
     },
     {
      "type": "order",
@@ -140,21 +145,27 @@
      "explain": "2/6 + 3/6 = 5/6. One slice is left."
     },
     {
-     "type": "mcq",
-     "q": "Which mixed number is the same as 7/4?",
-     "options": [
-      "1¾",
+     "type": "sort",
+     "q": "Match each fraction to its mixed number.",
+     "items": [
+      "5/4",
+      "7/4",
+      "6/4"
+     ],
+     "bins": [
+      "1½",
       "1¼",
-      "2¾",
-      "7¼"
+      "1¾"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "How many quarters make one whole?",
-      "4 quarters make 1 whole. How many quarters are left over?",
-      "7 − 4 = 3, so it is 1 whole and 3 quarters."
+      "Take away four quarters to make one whole."
      ],
-     "explain": "7/4 = 4/4 + 3/4 = 1¾."
+     "explain": "Five quarters leaves one quarter after the whole. Seven leaves three quarters and six leaves half."
     }
    ],
    "reflect": {
@@ -209,21 +220,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Where do African penguins live?",
-     "options": [
-      "On the coasts of South Africa and Namibia",
-      "In the Karoo",
-      "At the South Pole only",
-      "In rivers"
+     "type": "sort",
+     "q": "Match each detail to its heading in the penguin text.",
+     "items": [
+      "Boulders Beach",
+      "Pink skin above the eyes",
+      "Black stripe on the chest",
+      "Coast of Namibia"
      ],
-     "answer": 0,
+     "bins": [
+      "Appearance",
+      "Habitat"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Look under the heading \"Where they live\".",
-      "Read the first sentence of that part.",
-      "It names two countries."
+      "Which details describe places?"
      ],
-     "explain": "They live along the coasts of South Africa and Namibia."
+     "explain": "The beach and coast are places. The skin patches and stripe describe the penguin."
     },
     {
      "type": "mcq",
@@ -307,21 +325,27 @@
      "explain": "swim, eat and live are present tense. dived, called and caught are past tense."
     },
     {
-     "type": "mcq",
-     "q": "Choose the correct past tense: \"Yesterday the penguin ___ into the sea.\"",
-     "options": [
-      "dived",
-      "dives",
-      "diving",
-      "will dive"
+     "type": "sort",
+     "q": "Match the verbs to their past forms.",
+     "items": [
+      "swim",
+      "eat",
+      "live"
      ],
-     "answer": 0,
+     "bins": [
+      "ate",
+      "lived",
+      "swam"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "\"Yesterday\" tells you it already happened.",
-      "You need the past tense.",
-      "Past tense often ends in -ed."
+      "Try putting yesterday before each action."
      ],
-     "explain": "\"Yesterday\" means the past, so we use \"dived\"."
+     "explain": "Swim becomes swam, eat becomes ate and live becomes lived."
     }
    ],
    "reflect": {
@@ -439,21 +463,19 @@
      "explain": "Cows and zebras are herbivores, lions and eagles are carnivores, baboons and humans are omnivores."
     },
     {
-     "type": "mcq",
-     "q": "Where does the energy in every food chain first come from?",
-     "options": [
-      "The sun",
-      "The soil",
-      "The water",
-      "The animals"
+     "type": "order",
+     "q": "Trace energy from its original source to a bird that eats insects.",
+     "items": [
+      "Sun",
+      "Grass",
+      "Grasshopper",
+      "Insect-eating bird"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Producers start every food chain.",
-      "How do green plants make food?",
-      "They use light energy from ..."
+      "Start with the source of light."
      ],
-     "explain": "Green plants use energy from the sun to make food. That energy passes along the chain."
+     "explain": "Grass uses sunlight to make food. The grasshopper eats the grass and the bird eats the grasshopper."
     },
     {
      "type": "mcq",
@@ -588,38 +610,42 @@
      "explain": "Breathing, taking a break and talking are helpful. Hurting, breaking and insulting are not."
     },
     {
-     "type": "mcq",
-     "q": "Your friend's pet died and they are sad. What shows empathy?",
-     "options": [
-      "\"I'm sorry. That must be really hard.\"",
-      "\"It was just a pet.\"",
-      "\"Let's talk about something else.\"",
-      "Laugh to cheer them up"
+     "type": "sort",
+     "q": "Match each reply to what it offers a friend whose pet died.",
+     "items": [
+      "I can sit with you.",
+      "Would you like to tell me about your pet?",
+      "That sounds painful."
      ],
-     "answer": 0,
+     "bins": [
+      "Invites sharing",
+      "Names the hurt",
+      "Offers company"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Empathy means understanding their feeling.",
-      "Which answer shows you understand?",
-      "It is kind and gentle."
+      "Which reply gives the friend a chance to tell their story?"
      ],
-     "explain": "Saying you are sorry and that it must be hard shows you understand how they feel."
+     "explain": "Sitting together offers company. A question invites sharing and naming the hurt recognises the feeling."
     },
     {
-     "type": "mcq",
-     "q": "What is a good first step when you feel a big emotion?",
-     "options": [
-      "Name the feeling",
-      "Pretend you feel nothing",
-      "Make a quick decision",
-      "Blame someone"
+     "type": "order",
+     "q": "Follow Sam’s plan after missing out on the team.",
+     "items": [
+      "Notice the disappointment",
+      "Pause before replying",
+      "Ask the coach what to practise",
+      "Try the coach’s suggestion"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Knowing what you feel helps you choose what to do.",
-      "\"I feel …\"",
-      "Putting a name to it is the first step."
+      "Which step needs advice from the coach first?"
      ],
-     "explain": "Naming the feeling helps you understand it and choose a healthy way to cope."
+     "explain": "Sam takes time to notice a feeling before asking for advice and acting on it."
     },
     {
      "type": "mcq",
@@ -702,38 +728,51 @@
      "explain": "The 8 is in the ten thousands place, so it is worth 80 000."
     },
     {
-     "type": "mcq",
-     "q": "Which number is 300 000 + 40 000 + 500 + 7?",
-     "options": [
+     "type": "sort",
+     "q": "Match each number to its expanded form.",
+     "items": [
       "340 507",
-      "345 007",
-      "340 057",
-      "304 507"
+      "304 507",
+      "340 057"
      ],
-     "answer": 0,
+     "bins": [
+      "300 000 + 40 000 + 50 + 7",
+      "300 000 + 40 000 + 500 + 7",
+      "300 000 + 4 000 + 500 + 7"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Put each part in its place.",
-      "There are no thousands and no tens.",
-      "3 hundred thousands, 4 ten thousands, 0 thousands, 5 hundreds, 0 tens, 7 units."
+      "Check whether the 4 stands for thousands or tens of thousands."
      ],
-     "explain": "300 000 + 40 000 + 500 + 7 = 340 507."
+     "explain": "The 4 in 304 507 is worth 4 000. In the others it is worth 40 000. Compare the position of the 5 next."
     },
     {
-     "type": "num",
-     "q": "Round 73 to the nearest 5.",
-     "answer": "75",
-     "options": [
-      "75",
+     "type": "sort",
+     "q": "Group these numbers by the nearest multiple of five.",
+     "items": [
+      "73",
+      "71",
+      "69",
+      "76"
+     ],
+     "bins": [
       "70",
-      "80",
-      "73"
+      "75"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
      ],
      "hints": [
-      "The answer must end in 0 or 5.",
-      "Is 73 closer to 70 or 75?",
-      "73 is 2 away from 75 and 3 away from 70."
+      "Count the steps to 70 and to 75."
      ],
-     "explain": "73 is closer to 75 than to 70."
+     "explain": "73 and 76 are closer to 75. Both 71 and 69 are one step from 70."
     },
     {
      "type": "num",
@@ -879,21 +918,20 @@
      "explain": "4, 5 and 10 are factors of 20. 6, 8 and 3 are not."
     },
     {
-     "type": "num",
-     "q": "How many factors does 16 have?",
-     "answer": "5",
-     "options": [
-      "5",
+     "type": "order",
+     "q": "Order the factors of 16 from smallest to largest.",
+     "items": [
+      "1",
+      "2",
       "4",
-      "6",
-      "8"
+      "8",
+      "16"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Find the factor pairs of 16.",
-      "1 × 16, 2 × 8, 4 × 4.",
-      "Count each number once: 1, 2, 4, 8, 16."
+      "Pair numbers that multiply to sixteen."
      ],
-     "explain": "16 has 5 factors: 1, 2, 4, 8 and 16."
+     "explain": "One times sixteen, two times eight and four times four give five distinct factors."
     },
     {
      "type": "mcq",
@@ -930,21 +968,28 @@
      "explain": "63 = 7 × 9, so 63 chairs make 9 full rows."
     },
     {
-     "type": "mcq",
-     "q": "Which number is a common multiple of 3 and 4?",
-     "options": [
-      "24",
-      "14",
-      "18",
-      "30"
+     "type": "sort",
+     "q": "Sort the multiples of three. Which are also multiples of four?",
+     "items": [
+      "12",
+      "9",
+      "15",
+      "24"
      ],
-     "answer": 0,
+     "bins": [
+      "Three and four",
+      "Three but not four"
+     ],
+     "answer": [
+      0,
+      1,
+      1,
+      0
+     ],
      "hints": [
-      "It must be in the 3 times table and the 4 times table.",
-      "Multiples of 4: 4, 8, 12, 16, 20, 24, …",
-      "Which of these is also a multiple of 3?"
+      "Check whether four divides each without a remainder."
      ],
-     "explain": "24 is 3 × 8 and 4 × 6, so it is a common multiple."
+     "explain": "12 and 24 divide by both three and four. Nine and fifteen do not divide by four."
     }
    ],
    "reflect": {
@@ -994,21 +1039,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Who collected the litter?",
-     "options": [
-      "Grade 5 learners from Seaview Primary",
-      "A lifeguard",
-      "The newspaper reporter",
-      "Fishermen"
+     "type": "sort",
+     "q": "Match facts from the report to the questions they answer.",
+     "items": [
+      "Seaview Primary learners",
+      "Last Saturday morning",
+      "Beach near the school"
      ],
-     "answer": 0,
+     "bins": [
+      "When?",
+      "Where?",
+      "Who?"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "\"Who\" is answered in the first paragraph.",
-      "Read the first sentence.",
-      "They go to Seaview Primary School."
+      "Look for the people, time and place in the opening paragraph."
      ],
-     "explain": "Grade 5 learners from Seaview Primary School collected the litter."
+     "explain": "The learners collected litter on Saturday morning at the beach near their school."
     },
     {
      "type": "mcq",
@@ -1028,21 +1079,27 @@
      "explain": "They wanted to protect the birds and fish along the coast."
     },
     {
-     "type": "mcq",
-     "q": "What is the job of the headline?",
-     "options": [
-      "To tell the main news in a few words",
-      "To list everyone's names",
-      "To give the date",
-      "To show the price of the paper"
+     "type": "sort",
+     "q": "Match each part of a news report to its job.",
+     "items": [
+      "Headline",
+      "Byline",
+      "Quotation"
      ],
-     "answer": 0,
+     "bins": [
+      "Names the writer",
+      "Gives exact words",
+      "Announces the news"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "A headline is short.",
-      "It is the first thing you read.",
-      "It sums up the story."
+      "Look at the line beginning with By."
      ],
-     "explain": "A headline tells the main news quickly, so readers want to read on."
+     "explain": "The headline announces the news. A byline names the writer and a quotation gives exact words."
     },
     {
      "type": "mcq",
@@ -1153,21 +1210,27 @@
      "explain": "\"As warm as the sun\" compares her voice to the sun."
     },
     {
-     "type": "mcq",
-     "q": "\"Her hands are as soft as bread dough.\" What does this tell us?",
-     "options": [
-      "Her hands are gentle and soft",
-      "She is a baker",
-      "Her hands are covered in flour",
-      "Her hands are cold"
+     "type": "sort",
+     "q": "Match each comparison to the quality it suggests.",
+     "items": [
+      "Soft as dough",
+      "Quick as lightning",
+      "Warm as sunshine"
      ],
-     "answer": 0,
+     "bins": [
+      "Speed",
+      "Warmth",
+      "Softness"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "What does bread dough feel like?",
-      "The poet compares how her hands feel.",
-      "Soft dough is gentle to touch."
+      "Look at the describing word before as."
      ],
-     "explain": "Her hands feel soft and gentle, like bread dough."
+     "explain": "Dough suggests softness, lightning suggests speed and sunshine suggests warmth."
     },
     {
      "type": "mcq",
@@ -1187,21 +1250,19 @@
      "explain": "Blankets are warm and comforting, and so are her hugs."
     },
     {
-     "type": "mcq",
-     "q": "Complete the simile: \"The child ran as fast as ___.\"",
-     "options": [
-      "a cheetah",
-      "a tortoise",
-      "a table",
-      "a cloud"
+     "type": "order",
+     "q": "Build a simile about speed. Start with The runner.",
+     "items": [
+      "The runner",
+      "was as",
+      "fast as",
+      "a cheetah."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "You need something that is very fast.",
-      "Which animal is famous for speed?",
-      "It hunts on the savanna."
+      "Put the quality between the two uses of as."
      ],
-     "explain": "A cheetah is very fast, so it makes a good simile for speed."
+     "explain": "The runner was as fast as a cheetah. The comparison highlights speed."
     },
     {
      "type": "sort",
@@ -1349,21 +1410,27 @@
      "explain": "Adults make young, so the stages repeat in a circle: a cycle."
     },
     {
-     "type": "mcq",
-     "q": "Which comes straight after a seed in a plant's life cycle?",
-     "options": [
+     "type": "sort",
+     "q": "Match each stage to the next one in its own life cycle.",
+     "items": [
+      "Tadpole",
+      "Caterpillar",
+      "Seed"
+     ],
+     "bins": [
       "Seedling",
-      "Flower",
-      "Fruit",
-      "Adult tree"
+      "Froglet",
+      "Pupa"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "What grows first when a seed germinates?",
-      "It is a very young plant.",
-      "Its name has \"seed\" in it."
+      "Identify the animal or plant before looking for the next stage."
      ],
-     "explain": "A seed germinates and grows into a seedling."
+     "explain": "A tadpole becomes a froglet, a caterpillar becomes a pupa and a seed grows into a seedling."
     }
    ],
    "reflect": {
@@ -1442,21 +1509,28 @@
      "explain": "Iron, copper and aluminium are metals. Wood, plastic and glass are non-metals."
     },
     {
-     "type": "mcq",
-     "q": "Why is a cooking pot made of metal?",
-     "options": [
-      "Metal lets heat pass through to the food",
-      "Metal is light",
-      "Metal is soft",
-      "Metal keeps food cold"
+     "type": "sort",
+     "q": "Match each material to the part of the pot where it suits the job.",
+     "items": [
+      "Copper",
+      "Wood",
+      "Aluminium",
+      "Heat-resistant plastic"
      ],
-     "answer": 0,
+     "bins": [
+      "Insulating grip",
+      "Heat-conducting base"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "What does a pot need to do on the stove?",
-      "Heat must reach the food.",
-      "Metals are good conductors of heat."
+      "Which materials let heat travel through them easily?"
      ],
-     "explain": "Metals conduct heat, so heat passes through the pot to cook the food."
+     "explain": "Copper and aluminium conduct heat well. Wood and suitable plastics slow heat transfer."
     },
     {
      "type": "mcq",
@@ -1493,21 +1567,27 @@
      "explain": "Plastic is an insulator, so it keeps you safe from electric shocks."
     },
     {
-     "type": "mcq",
-     "q": "Which property lets metal be shaped into a car door?",
-     "options": [
-      "It can be bent and hammered",
-      "It is see-through",
-      "It melts in the sun",
-      "It floats"
+     "type": "sort",
+     "q": "Match the property to the way a material can be shaped or used.",
+     "items": [
+      "Ductile",
+      "Malleable",
+      "Conducts heat"
      ],
-     "answer": 0,
+     "bins": [
+      "Pressed into sheets",
+      "Transfers heat",
+      "Drawn into wire"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "A car door is a curved shape.",
-      "How do you change the shape of metal?",
-      "Metals can be pressed and bent."
+      "Think about how the shape of a wire differs from a sheet."
      ],
-     "explain": "Metals can be bent and hammered into shapes like car doors."
+     "explain": "Ductile materials stretch into wires. Malleable materials form sheets. Conductors transfer heat."
     }
    ],
    "reflect": {
@@ -1599,21 +1679,19 @@
      "explain": "Comments about the handwriting and labels are specific. \"Nice\" and \"Good job\" are vague."
     },
     {
-     "type": "mcq",
-     "q": "Your teacher says your maths needs more working out. What is a good way to respond?",
-     "options": [
-      "\"Thank you. I'll show my steps next time.\"",
-      "Roll your eyes",
-      "\"That's unfair!\"",
-      "Tear up the page"
+     "type": "order",
+     "q": "Use the teacher’s suggestion to show your working. Put the steps in order.",
+     "items": [
+      "Read the comment",
+      "Find the missing step",
+      "Write that calculation",
+      "Check the revised answer"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Receiving feedback well means listening and thanking.",
-      "Which answer shows you will use it?",
-      "It is calm and positive."
+      "Find the gap before filling it."
      ],
-     "explain": "Thanking the teacher and planning to show your steps shows you can use feedback."
+     "explain": "Feedback guides a change that you can check afterwards."
     },
     {
      "type": "mcq",
@@ -1633,21 +1711,28 @@
      "explain": "Feedback is about the work, so people can improve without feeling attacked."
     },
     {
-     "type": "mcq",
-     "q": "Which is a \"wish\" in two stars and a wish?",
-     "options": [
-      "\"I wish your title was a bit bigger.\"",
-      "\"I love your colours.\"",
-      "\"Your facts are correct.\"",
-      "\"I wish I had your pencils.\""
+     "type": "sort",
+     "q": "Sort comments into strengths and suggestions.",
+     "items": [
+      "Your labels are clear.",
+      "Add a title.",
+      "Use a ruler next time.",
+      "Your diagram shows every part."
      ],
-     "answer": 0,
+     "bins": [
+      "Wish",
+      "Star"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "A wish suggests one improvement.",
-      "It is about their work.",
-      "Which one helps them make it better?"
+      "A wish suggests a change for next time."
      ],
-     "explain": "\"I wish your title was a bit bigger\" suggests a helpful improvement."
+     "explain": "The stars name what works. The wishes suggest a title and a ruler."
     }
    ],
    "reflect": {
@@ -1739,38 +1824,51 @@
      "explain": "Never go with a stranger. Go to a safe place and tell a trusted adult."
     },
     {
-     "type": "mcq",
-     "q": "What information is safe to share with a new online friend?",
-     "options": [
-      "Your favourite book",
-      "Your home address",
-      "Your school's name",
-      "A photo in your school uniform"
+     "type": "sort",
+     "q": "Sort these examples by the kind of information they contain.",
+     "items": [
+      "Home address",
+      "Favourite colour",
+      "Favourite game",
+      "Account password"
      ],
-     "answer": 0,
+     "bins": [
+      "General preference",
+      "Private detail"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Personal information could tell someone where to find you.",
-      "Which answer does not reveal where you are?",
-      "Hobbies are safer than places."
+      "Which details identify a home or give access to an account?"
      ],
-     "explain": "A favourite book doesn't tell anyone where you are. Your address, school and uniform photos do."
+     "explain": "An address and a password need protection. A favourite colour or game describes a preference."
     },
     {
-     "type": "mcq",
-     "q": "How do you show respect to older people?",
-     "options": [
-      "Greet them and listen politely",
-      "Ignore them",
-      "Interrupt them",
-      "Laugh at them"
+     "type": "sort",
+     "q": "Match a respectful response to each situation.",
+     "items": [
+      "Someone is speaking",
+      "A friend says no",
+      "Two people want a turn"
      ],
-     "answer": 0,
+     "bins": [
+      "Accept the answer",
+      "Agree on turns",
+      "Listen without interrupting"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "Respect means treating people well.",
-      "How do you greet a gogo or a neighbour?",
-      "Listening shows respect."
+      "Think about what each person is asking for."
      ],
-     "explain": "Greeting older people and listening politely shows respect."
+     "explain": "Listen to the speaker, respect a refusal and find a fair way to share turns."
     },
     {
      "type": "mcq",
@@ -1859,38 +1957,42 @@
      "explain": "The sun rising is certain."
     },
     {
-     "type": "mcq",
-     "q": "Rolling a 7 on a normal six-sided dice is…",
-     "options": [
-      "impossible",
-      "likely",
-      "certain",
-      "even chance"
+     "type": "order",
+     "q": "Order the chances on a fair six-sided die from least to most likely.",
+     "items": [
+      "Rolling 7",
+      "Rolling 6",
+      "Rolling an even number",
+      "Rolling less than 7"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The highest number is 6.",
-      "There's no 7.",
-      "Impossible."
+      "Count the faces that work for each event."
      ],
-     "explain": "A normal dice has no 7, so it's impossible."
+     "explain": "The events match zero, one, three and six faces."
     },
     {
-     "type": "mcq",
-     "q": "Rolling an even number on a dice is…",
-     "options": [
-      "even chance",
-      "certain",
-      "impossible",
-      "unlikely"
+     "type": "sort",
+     "q": "Match each event on a fair six-sided die to its chance.",
+     "items": [
+      "Roll an odd number",
+      "Roll 8",
+      "Roll 1 to 6"
      ],
-     "answer": 0,
+     "bins": [
+      "Certain",
+      "Even chance",
+      "Impossible"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Even numbers: 2, 4, 6.",
-      "Odd: 1, 3, 5.",
-      "3 out of 6."
+      "There are three odd faces out of six."
      ],
-     "explain": "3 out of 6 numbers are even, so it's an even chance."
+     "explain": "Odd numbers cover half the faces. Eight is impossible and every face is between one and six."
     }
    ],
    "reflect": {
@@ -1963,21 +2065,27 @@
      "explain": "Opening, build-up, problem, resolution, ending."
     },
     {
-     "type": "mcq",
-     "q": "In the lost-dog story, what is the problem?",
-     "options": [
+     "type": "sort",
+     "q": "Match the story events to their roles.",
+     "items": [
       "The dog disappears",
-      "Zola walks in the park",
-      "They walk home",
-      "The dog chases a ball"
+      "The family searches nearby streets",
+      "The dog is found"
      ],
-     "answer": 0,
+     "bins": [
+      "Search",
+      "Resolution",
+      "Problem"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "What goes wrong?",
-      "Something is lost.",
-      "The dog disappears."
+      "Find the event that solves the problem."
      ],
-     "explain": "The dog going missing is the problem."
+     "explain": "The disappearance creates the problem. Finding the dog resolves it."
     },
     {
      "type": "mcq",
@@ -2049,38 +2157,35 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "How many hours does the Earth take to spin once?",
-     "answer": "24",
-     "options": [
-      "24",
-      "12",
-      "365",
-      "7"
+     "type": "order",
+     "q": "Order these durations from shortest to longest.",
+     "items": [
+      "One hour",
+      "Half a day",
+      "One day",
+      "Two days"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "One day and one night.",
-      "A full day.",
-      "24."
+      "Express each duration in hours."
      ],
-     "explain": "The Earth spins once every 24 hours."
+     "explain": "The durations are 1, 12, 24 and 48 hours."
     },
     {
-     "type": "mcq",
-     "q": "What causes day and night?",
-     "options": [
-      "The Earth spinning on its axis",
-      "The Sun switching off",
-      "The Moon blocking the Sun",
-      "Clouds"
+     "type": "order",
+     "q": "Follow one place through a full turn of Earth. Start at sunrise.",
+     "items": [
+      "Sunrise",
+      "Midday",
+      "Sunset",
+      "Midnight",
+      "Next sunrise"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "The Sun is always shining.",
-      "The Earth turns.",
-      "Spinning."
+      "Trace the move into daylight and back into darkness."
      ],
-     "explain": "As the Earth spins, places turn towards and away from the Sun."
+     "explain": "Earth rotates, carrying the place through daylight and night to another sunrise."
     },
     {
      "type": "mcq",
@@ -2152,38 +2257,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which is the same as 1/2?",
-     "options": [
+     "type": "sort",
+     "q": "Match each fraction to a percentage.",
+     "items": [
+      "1/2",
+      "1/4",
+      "3/4"
+     ],
+     "bins": [
+      "75%",
       "50%",
-      "25%",
-      "12%",
-      "0.2"
+      "25%"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Half of 100.",
-      "50.",
-      "50%."
+      "Think of one whole as one hundred equal parts."
      ],
-     "explain": "1/2 = 50%."
+     "explain": "Half is 50%, a quarter is 25% and three quarters is 75%."
     },
     {
-     "type": "mcq",
-     "q": "Write 0.25 as a fraction.",
-     "options": [
-      "1/4",
-      "1/2",
-      "2/5",
-      "1/25"
+     "type": "order",
+     "q": "Order the decimals from least to greatest.",
+     "items": [
+      "0.1",
+      "0.25",
+      "0.5",
+      "0.75"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "0.25 is 25 hundredths.",
-      "25 out of 100.",
-      "1/4."
+      "Write each as hundredths."
      ],
-     "explain": "0.25 = 25/100 = 1/4."
+     "explain": "The decimals stand for 10, 25, 50 and 75 hundredths."
     },
     {
      "type": "num",
@@ -2301,21 +2410,28 @@
      "explain": "'Best' shows an opinion."
     },
     {
-     "type": "mcq",
-     "q": "Which word often signals an opinion?",
-     "options": [
-      "beautiful",
-      "seven",
-      "river",
-      "measured"
+     "type": "sort",
+     "q": "Match each clue to the sort of statement it suggests.",
+     "items": [
+      "A recorded distance",
+      "A personal favourite",
+      "A measured temperature",
+      "A personal judgement of beauty"
      ],
-     "answer": 0,
+     "bins": [
+      "Opinion",
+      "Checkable fact"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "It is a judgement.",
-      "People see it differently.",
-      "Beautiful."
+      "Which claims could someone check by measuring?"
      ],
-     "explain": "'Beautiful' is a judgement."
+     "explain": "Distance and temperature can be checked. Favourites and judgements of beauty can differ."
     },
     {
      "type": "sort",
@@ -2395,21 +2511,19 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What makes a sound?",
-     "options": [
-      "Vibrations",
-      "Light",
-      "Colours",
-      "Smells"
+     "type": "order",
+     "q": "Follow a sound from a plucked string to a listener.",
+     "items": [
+      "A finger releases the string",
+      "The string vibrates",
+      "Sound travels through the air",
+      "The sound reaches the ear"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "Feel your throat when you hum.",
-      "It shakes.",
-      "Vibrations."
+      "What moves first after the pluck?"
      ],
-     "explain": "Sounds come from vibrations."
+     "explain": "A vibrating string causes sound to travel through air to the ear."
     },
     {
      "type": "mcq",
@@ -2446,21 +2560,28 @@
      "explain": "Short, tight strings vibrate faster: higher pitch."
     },
     {
-     "type": "mcq",
-     "q": "What is pitch?",
-     "options": [
-      "How high or low a sound is",
-      "How loud a sound is",
-      "How far sound goes",
-      "The colour of sound"
+     "type": "sort",
+     "q": "Sort the descriptions by the feature of sound.",
+     "items": [
+      "High",
+      "Quiet",
+      "Loud",
+      "Low"
      ],
-     "answer": 0,
+     "bins": [
+      "Loudness",
+      "Pitch"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Not loudness.",
-      "High or low.",
-      "Pitch."
+      "Can a high note also be quiet?"
      ],
-     "explain": "Pitch is how high or low a sound is."
+     "explain": "High and low describe pitch. Loud and quiet describe loudness."
     }
    ],
    "reflect": {
@@ -2513,38 +2634,42 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "How many millilitres are in 3 litres?",
-     "answer": "3000",
-     "options": [
-      "3000",
-      "300",
-      "30",
-      "30000"
+     "type": "sort",
+     "q": "Match the capacities to millilitres.",
+     "items": [
+      "3 litres",
+      "Half a litre",
+      "2 litres"
+     ],
+     "bins": [
+      "500 mL",
+      "2 000 mL",
+      "3 000 mL"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "1 ℓ = 1 000 mℓ.",
-      "3 × 1 000.",
-      "3 000."
+      "One litre contains a thousand millilitres."
      ],
-     "explain": "3 × 1 000 = 3 000 mℓ."
+     "explain": "Three litres hold 3 000 mL, half a litre holds 500 mL and two litres hold 2 000 mL."
     },
     {
-     "type": "mcq",
-     "q": "Which is the same as half a litre?",
-     "options": [
-      "500 mℓ",
-      "50 mℓ",
-      "5 000 mℓ",
-      "250 mℓ"
+     "type": "order",
+     "q": "Order the amounts from least to greatest.",
+     "items": [
+      "250 mL",
+      "Half a litre",
+      "750 mL",
+      "1 litre"
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "1 ℓ = 1 000 mℓ.",
-      "Half of 1 000.",
-      "500 mℓ."
+      "Convert litres to millilitres first."
      ],
-     "explain": "Half of 1 000 mℓ is 500 mℓ."
+     "explain": "The amounts go up by 250 mL each time."
     },
     {
      "type": "num",
@@ -2615,21 +2740,27 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What does 'reread' mean?",
-     "options": [
+     "type": "sort",
+     "q": "Match each word to its meaning.",
+     "items": [
+      "reread",
+      "unpack",
+      "careless"
+     ],
+     "bins": [
+      "Without care",
       "Read again",
-      "Not read",
-      "Read quickly",
-      "Full of reading"
+      "Take out of a bag"
      ],
-     "answer": 0,
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Re- means again.",
-      "Read + again.",
-      "Read again."
+      "Look for the part added to the base word."
      ],
-     "explain": "Re- means again: read again."
+     "explain": "Re means again, un reverses packing and less means without."
     },
     {
      "type": "mcq",
@@ -2649,21 +2780,28 @@
      "explain": "Fearless means without fear."
     },
     {
-     "type": "mcq",
-     "q": "Add a prefix to mean 'not honest'.",
-     "options": [
-      "dishonest",
-      "rehonest",
-      "honestful",
-      "honestless"
+     "type": "sort",
+     "q": "Group the words by what their prefix does.",
+     "items": [
+      "unhappy",
+      "rewrite",
+      "reread",
+      "unkind"
      ],
-     "answer": 0,
+     "bins": [
+      "Again",
+      "Not"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Dis- means not.",
-      "Dis + honest.",
-      "Dishonest."
+      "Look at the first two letters."
      ],
-     "explain": "Dishonest means not honest."
+     "explain": "Re signals repetition. Un gives the opposite in unhappy and unkind."
     }
    ],
    "reflect": {
@@ -2717,38 +2855,42 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "How long should you wash your hands with soap?",
-     "options": [
-      "About 20 seconds",
-      "1 second",
-      "10 minutes",
-      "No soap needed"
+     "type": "order",
+     "q": "Build the reminder from the lesson. Start with Wash.",
+     "items": [
+      "Wash",
+      "your hands",
+      "with soap",
+      "for 20 seconds."
      ],
-     "answer": 0,
+     "orderLabel": "first to last",
      "hints": [
-      "About as long as singing 'Happy Birthday' twice.",
-      "Not too short.",
-      "20 seconds."
+      "Put what you use before how long you wash."
      ],
-     "explain": "Wash for about 20 seconds with soap."
+     "explain": "The reminder gives both the material and the time for washing."
     },
     {
-     "type": "mcq",
-     "q": "Which spreads germs?",
-     "options": [
-      "Sneezing into your hands",
-      "Washing with soap",
-      "Covering food",
-      "Drinking clean water"
+     "type": "sort",
+     "q": "Match each everyday action to the habit from the lesson.",
+     "items": [
+      "Before eating",
+      "When coughing",
+      "After serving food"
      ],
-     "answer": 0,
+     "bins": [
+      "Cover leftover food",
+      "Wash hands",
+      "Cough into an elbow"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "Hands then touch things.",
-      "Germs go everywhere.",
-      "Sneezing into hands."
+      "Which habit involves hands before a meal?"
      ],
-     "explain": "Sneezing into your hands spreads germs to whatever you touch."
+     "explain": "The lesson pairs meals with clean hands, coughs with elbows and leftovers with covers."
     },
     {
      "type": "mcq",
@@ -2836,21 +2978,27 @@
      "explain": "The date goes at the top right, under your address."
     },
     {
-     "type": "mcq",
-     "q": "Which greeting suits a friendly letter?",
-     "options": [
-      "Dear Aunt Nomsa,",
-      "To whom it may concern,",
-      "Sir/Madam,",
-      "Attention: Manager"
+     "type": "sort",
+     "q": "Match the part of the letter to its example.",
+     "items": [
+      "Greeting",
+      "Closing",
+      "Date"
      ],
-     "answer": 0,
+     "bins": [
+      "14 March",
+      "Dear Zola",
+      "Your friend"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
      "hints": [
-      "You know this person well.",
-      "It is warm and personal.",
-      "Dear Aunt Nomsa."
+      "Find the words that welcome the reader."
      ],
-     "explain": "'Dear Aunt Nomsa,' is warm and personal."
+     "explain": "Dear Zola opens a letter. Your friend closes it and 14 March gives the date."
     },
     {
      "type": "order",
@@ -2921,21 +3069,27 @@
    },
    "questions": [
     {
-     "type": "num",
-     "q": "A rectangle is 6 cm long and 2 cm wide. What is its perimeter in cm?",
-     "answer": "16",
-     "options": [
-      "16",
-      "12",
-      "8",
-      "24"
+     "type": "sort",
+     "q": "Match each rectangle to its perimeter. Sides are in centimetres.",
+     "items": [
+      "6 by 2",
+      "5 by 2",
+      "4 by 5"
+     ],
+     "bins": [
+      "14 cm",
+      "18 cm",
+      "16 cm"
+     ],
+     "answer": [
+      2,
+      0,
+      1
      ],
      "hints": [
-      "Add all four sides.",
-      "6 + 2 + 6 + 2.",
-      "16."
+      "Double the sum of two adjacent sides."
      ],
-     "explain": "6 + 2 + 6 + 2 = 16 cm."
+     "explain": "The side sums are 8, 7 and 9. Doubling them gives 16, 14 and 18 cm."
     },
     {
      "type": "num",
@@ -2971,21 +3125,28 @@
      "explain": "A fence goes around the edge, so you need the perimeter."
     },
     {
-     "type": "mcq",
-     "q": "Which unit is used for area?",
-     "options": [
+     "type": "sort",
+     "q": "Group the units by what they measure.",
+     "items": [
       "cm²",
+      "m",
       "cm",
-      "kg",
-      "ℓ"
+      "m²"
      ],
-     "answer": 0,
+     "bins": [
+      "Length",
+      "Area"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Area counts squares.",
-      "Square centimetres.",
-      "cm²."
+      "Look for the small raised two."
      ],
-     "explain": "Area is measured in square units, such as cm²."
+     "explain": "Area uses square units. Length uses metres or centimetres."
     }
    ],
    "reflect": {
@@ -3039,21 +3200,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which crops did the first farmers grow?",
-     "options": [
-      "Sorghum and millet",
-      "Potatoes and tomatoes",
-      "Bananas and coffee",
-      "Rice and tea"
+     "type": "sort",
+     "q": "Sort the examples from early farming communities.",
+     "items": [
+      "Millet",
+      "Cattle",
+      "Sorghum",
+      "Goats"
      ],
-     "answer": 0,
+     "bins": [
+      "Livestock",
+      "Crops"
+     ],
+     "answer": [
+      1,
+      0,
+      1,
+      0
+     ],
      "hints": [
-      "They were African grains.",
-      "One starts with S.",
-      "Sorghum."
+      "Which examples are grains?"
      ],
-     "explain": "The first farmers in southern Africa grew grains like sorghum and millet."
+     "explain": "Millet and sorghum are crops. Cattle and goats are livestock."
     },
     {
      "type": "mcq",
@@ -3158,21 +3326,28 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "Which of these is a physical feature?",
-     "options": [
-      "A mountain",
-      "A shopping centre",
-      "A road",
-      "A school"
+     "type": "sort",
+     "q": "Group the features on a map.",
+     "items": [
+      "Mountain",
+      "Shop",
+      "Road",
+      "River"
      ],
-     "answer": 0,
+     "bins": [
+      "Built",
+      "Natural"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Physical features are natural.",
-      "People didn't build it.",
-      "A mountain."
+      "Which features were constructed by people?"
      ],
-     "explain": "Mountains are natural; shops, roads and schools are built by people."
+     "explain": "Mountains and rivers are natural features. Shops and roads are built."
     },
     {
      "type": "mcq",
@@ -3304,38 +3479,43 @@
      "explain": "4 + 2 + 4 + 2 = 12 m."
     },
     {
-     "type": "num",
-     "q": "Find the area of a rectangle 7 cm by 3 cm, in cm².",
-     "answer": "21",
-     "options": [
-      "21",
-      "20",
-      "10",
-      "14"
+     "type": "order",
+     "q": "Order these rectangles by area, smallest first. Sides are in centimetres.",
+     "items": [
+      "3 by 4",
+      "4 by 4",
+      "7 by 3",
+      "5 by 5"
      ],
+     "orderLabel": "first to last",
      "hints": [
-      "Length × width.",
-      "7 × 3.",
-      "21."
+      "Multiply each pair of lengths."
      ],
-     "explain": "7 × 3 = 21 cm²."
+     "explain": "The areas are 12, 16, 21 and 25 square centimetres."
     },
     {
-     "type": "mcq",
-     "q": "You want to put a fence around a field. What do you need?",
-     "options": [
-      "The perimeter",
-      "The area",
-      "The weight",
-      "The height"
+     "type": "sort",
+     "q": "Which measurement is needed for each job?",
+     "items": [
+      "Fence a field",
+      "Tile a floor",
+      "Paint a wall",
+      "Edge a garden"
      ],
-     "answer": 0,
+     "bins": [
+      "Area",
+      "Perimeter"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "A fence goes around.",
-      "Distance around.",
-      "Perimeter."
+      "Decide whether the job covers a surface or follows an edge."
      ],
-     "explain": "A fence goes around, so you need the perimeter."
+     "explain": "Fencing and edging follow the boundary. Tiling and painting cover a surface."
     },
     {
      "type": "mcq",
@@ -3407,38 +3587,50 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "What is a headline?",
-     "options": [
-      "A short title that grabs attention",
-      "The last sentence",
-      "A picture",
-      "The writer's name"
+     "type": "sort",
+     "q": "Match the news features to their purposes.",
+     "items": [
+      "Headline",
+      "Opening paragraph",
+      "Direct quote"
      ],
-     "answer": 0,
+     "bins": [
+      "Gives the key facts",
+      "Reports exact words",
+      "Attracts attention"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
      "hints": [
-      "It is at the top.",
-      "Short and bold.",
-      "A title."
+      "Find the short title above the story."
      ],
-     "explain": "A headline is a short, attention-grabbing title."
+     "explain": "A headline attracts attention, the opening gives key facts and a quote records someone’s words."
     },
     {
-     "type": "mcq",
-     "q": "Which question is NOT one of the five Ws?",
-     "options": [
-      "Which colour?",
+     "type": "sort",
+     "q": "Match the questions to the details they ask for.",
+     "items": [
       "Who?",
       "Where?",
       "Why?"
      ],
-     "answer": 0,
-     "hints": [
-      "Who, what, where, when, why.",
-      "Which one is missing?",
-      "Which colour?"
+     "bins": [
+      "Place",
+      "Reason",
+      "Person"
      ],
-     "explain": "The five Ws are who, what, where, when and why."
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "hints": [
+      "Which question asks for a cause?"
+     ],
+     "explain": "Who asks about a person, where about a place and why about a reason."
     },
     {
      "type": "mcq",
@@ -3548,21 +3740,28 @@
      "explain": "Water is a need."
     },
     {
-     "type": "mcq",
-     "q": "What is bartering?",
-     "options": [
-      "Swapping goods without money",
-      "Saving money",
-      "Building a shop",
-      "Growing food"
+     "type": "sort",
+     "q": "Sort the exchanges by how the goods are paid for.",
+     "items": [
+      "Maize for beans",
+      "Coins for bread",
+      "Money for fruit",
+      "Eggs for flour"
      ],
-     "answer": 0,
+     "bins": [
+      "Money",
+      "Barter"
+     ],
+     "answer": [
+      1,
+      0,
+      0,
+      1
+     ],
      "hints": [
-      "Long ago.",
-      "Swapping.",
-      "Without money."
+      "Find exchanges of goods for other goods."
      ],
-     "explain": "Bartering is swapping goods directly."
+     "explain": "Barter swaps goods directly. The other exchanges use money."
     },
     {
      "type": "order",
@@ -3740,25 +3939,26 @@
    },
    "questions": [
     {
-     "type": "mcq",
-     "q": "List: 🍞 🥛. What is still needed if you have 🍞?",
-     "pics": [
-      "🥛",
-      "🍞",
-      "🍬"
-     ],
-     "options": [
-      "Milk",
+     "type": "sort",
+     "q": "Your list says bread, milk and eggs. You have bread and eggs. Sort the list.",
+     "items": [
       "Bread",
-      "Sweets"
+      "Milk",
+      "Eggs"
      ],
-     "answer": 0,
+     "bins": [
+      "Still needed",
+      "In basket"
+     ],
+     "answer": [
+      1,
+      0,
+      1
+     ],
      "hints": [
-      "Look at the list.",
-      "Bread is done.",
-      "Milk."
+      "Check the basket one item at a time."
      ],
-     "explain": "You still need milk."
+     "explain": "Bread and eggs are in the basket. Milk is still needed."
     },
     {
      "type": "mcq",

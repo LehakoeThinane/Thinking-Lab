@@ -47,7 +47,7 @@ export function startDwell(speed: keyof typeof DWELL_MS, root: Document = docume
   let el: HTMLElement | null = null, timer: ReturnType<typeof setTimeout> | undefined, hold: [number, number] | null = null;
   const stop = () => { clearTimeout(timer); el?.classList.remove("dwelling"); el = null; };
   const move = (e: PointerEvent) => {
-    if (e.pointerType === "touch") { stop(); return; }
+    if (e.buttons || e.pointerType === "touch") { stop(); return; }
     if (hold) { if (Math.hypot(e.clientX - hold[0], e.clientY - hold[1]) < 40) return; hold = null; }
     const t = (e.target as Element | null)?.closest?.<HTMLElement>(DWELL_TARGETS) ?? null;
     if (t === el) return;
@@ -57,7 +57,8 @@ export function startDwell(speed: keyof typeof DWELL_MS, root: Document = docume
     el = t; t.style.setProperty("--dwell", `${ms}ms`); t.classList.add("dwelling");
     timer = setTimeout(() => { stop(); hold = at; if (t.isConnected) t.click(); }, ms);
   };
+  root.addEventListener("pointerdown", stop);
   root.addEventListener("pointermove", move);
   root.addEventListener("pointerleave", stop);
-  return () => { stop(); root.removeEventListener("pointermove", move); root.removeEventListener("pointerleave", stop); };
+  return () => { stop(); root.removeEventListener("pointerdown", stop); root.removeEventListener("pointermove", move); root.removeEventListener("pointerleave", stop); };
 }
